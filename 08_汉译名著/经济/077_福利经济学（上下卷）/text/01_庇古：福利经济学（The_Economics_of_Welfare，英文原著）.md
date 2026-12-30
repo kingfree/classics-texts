@@ -33,11 +33,13 @@ s^
 
 MACMILLAN  AND  CO.,  Limited
 
-LONDON  •  BOMBAY  • CALCUTTA  •  MADRAS MELBOURNE
+LONDON  •  BOMBAY  • CALCUTTA  •  MADRAS
+MELBOURNE
 
 THE  MACMILLAN  COMPANY
 
-NEW  YORK  •  BOSTON  •  CHICAGO DALLAS  •  SAN  FRANCISCO
+NEW  YORK  •  BOSTON  •  CHICAGO
+DALLAS  •  SAN  FRANCISCO
 
 THE  MACMILLAN  CO.  OF  CANADA,   Ltd.
 
@@ -71,7 +73,8 @@ COPYRIGHT
 PREFACE
 
 TfflS  volume  was  originally  conceived  as  a  rewritten  and revised  edition  of  my  Wealth  and  Welfare  published  in  1912.
-But  the  work  has  grown  to  such  an  extent  and  has  come  to cover  so  much  more  ground  that,  though  considerable  sections of  Wealth  and  Welfare  are  incorporated  in  it,  it  is  essentially an  independent  book.  In  writing  it  I  have  made  use  of passages  from  various  earlier  books  of  my  own,  and  also  from articles  contributed  by  me  to  the  Economic  Journal,  Quarterly Jourrud  of  Economics,  Nineteenth  Century  and  After  and Contemporary  Jteview.
+But  the  work  has  grown  to  such  an  extent  and  has  come  to cover  so  much  more  ground  that,  though  considerable  sections of  Wealth  and  Welfare  are  incorporated  in  it,  it  is  essentially an  independent  book.  In  writing  it  I  have  made  use  of passages  from  various  earlier  books  of  my  own,  and  also  from articles  contributed  by  me  to  the  Economic  Journal,  Quarterly Jourrud  of  Economics,  Nineteenth  Century  and  After  and
+Contemporary  Jteview.
 
 The  general  plan  is  as  follows.  In  Part  L  it  is  argued, subject,  of  course,  to  a  large  number  of  qualifications,  that the  economic  welfare  of  a  community  is  likely  to  be  greater  i
 
@@ -99,7 +102,8 @@ By  the  knowledge  that  our  science  seeks  it  is  possible  that they  may 
 
 A.  C.  P.
 
-King's  College, Cambridge,  June  1920.
+King's  College,
+Cambridge,  June  1920.
 
 ANALYTICAL  TABLE  OF  CONTENTS
 
@@ -859,7 +863,8 @@ INDEX
 931
 955
 
-PAET  I WELFARE  AND  THE  NATIONAL  DIVIDEND
+PAET  I
+WELFARE  AND  THE  NATIONAL  DIVIDEND
 
 CHAPTER   I
 
@@ -876,7 +881,8 @@ to  offer  for  the  better  culture  of  mankind.  In  the  sciences whose  sub
 In  psychology  the  theoretic  interest  is  dominant — particularly on  that  side  of  it  which  gives  data  to  metaphysics ;  but psychology  is  also  valued  in  some  measure  as  a  basis  for the  practical  art  of  education.  In  human  physiology,  on  the other  hand,  the  theoretic  interest,  though  present,  is  subordinate, and  the  science  has  long  been  valued  mainly  as a  basis  for  the  art  of  medicine.  Last  of  all  we  come  to  those sciences  that  deal,  not  with  individual  men,  but  with  groups of  men  ;  that  body  of  infant  sciences  which  some  writers call  sociology.  Light  on  the  laws  that  lie  behind  development in  history,  even  light  upon  particular  facts,  has,  in the  opinion  of  many,  high  value  for  its  own  sake.  But there  will,  I  think,  be  general  agreement  that  in  the  sciences of  human  society,  be  their  appeal  as  bearers  of  light  never so  high,  it  is  the  promise  of  fruit  and  not  of  light  that chiefly  merits  our  regard.  There  is  a  celebrated,  if  somewhat too  strenuous,  passage  in  Macaulay's  Essay  on  History :  "  No past  event  has  any  intrinsic  importance.  The  knowledge of  it  is  valuable,  only  as  it  leads  us  to  form  just  calculations with  regard  to  the  future,  A  history  which  does  not  serve this  purpose,  though  it  may  be  filled  with  battles,  treaties and  commotions,  is  as  useless  as  the  series  of  turnpike tickets  collected  by  Sir  Matthew  Mite."  That  paradox  is partly  true.  If  it  were  not  for  the  hope  that  a  scientific study  of  men's  social  actions  may  lead,  not  necessarily directly  or  immediately,  but  at  some  time  and  in  some way,  to  practical  results  in  social  improvement,  not  a few  students  of  these  actions  would  regard  the  time  devoted
 to    their    study    as    time    misspent.       That    is    true    of   all
 
-(social  sciences,  but  especially  true  of  Economics.  For Economics  "  is  a  study  of  mankind  in  the  ordinary  business of  life " ;  and  it  is  not  in  the  ordinary  business  of  life  that mankind  is  most  interesting  or  inspiring.  One  who  desired knowledge  of  man  apart  from  the  fruits  of  knowledge,  would seek  it  in  the  history  of  religious  enthusiasm,  of  martyrdom,
+(social  sciences,  but  especially  true  of  Economics.  For
+Economics  "  is  a  study  of  mankind  in  the  ordinary  business of  life " ;  and  it  is  not  in  the  ordinary  business  of  life  that mankind  is  most  interesting  or  inspiring.  One  who  desired knowledge  of  man  apart  from  the  fruits  of  knowledge,  would seek  it  in  the  history  of  religious  enthusiasm,  of  martyrdom,
 or  of  love  ;  he  would  not  seek  it  in  the  market-place.     When
 
 cH.i        WELFAEE  AND  ECONOMIC  WELFAEE  5
@@ -892,7 +898,9 @@ ECONOMICS  OF  WELFAEE
 PT.  I
 
 axioms  and  propositions  of  Euclid  hold  of  actual  space  or not :  this  is  a  question  for  realistic  mathematics,  to  be decided,  so  far  as  any  decision  is  possible,  by  experiment and  observation.  What  pure  mathematics  asserts  is  merely that  the  Euclidean  propositions  follow  from  the  Euclidean axioms,  i.e.  it  asserts  an  implication :  any  space  which has  such  and  such  properties  has  also  such  and  such  other properties.  Thus,  as  dealt  with  in  pure  mathematics,  the Euclidean  and  non-Euclidean  Geometries  are  equally  true : in  each  nothing  is  affirmed  except  implications.  All  propositions as  to  what  actually  exists,  like  the  space  we  live  in, belong  to  experimental  or  empirical  science,  not  to  mathematics." ^  This  distinction  is  applicable  to  the  field  of economic  investigation.  It  is  open  to  us  to  construct  an iconomic  Science  either  of  the  pure  type  represented  by  pure athematics  or  of  the  realistic  type  represented  by  experimental hysics.  Pure  economics  in  this  sense — an  unaccustomed  sense, no  doubt — would  study  equilibria  and  disturbances  of  equilibria among  groups  of  persons  actuated  by  any  set  of  motives  x.
-Under  it,  among  innumerable  other  subdivisions,  would  be included,  at  once  an  Adam-Smithian  Political  Economy,  in which  X  is  given  the  value  of  the  motives  assigned  to  the economic  man — or  to  the  normal  man — and  a  non-Adam-Smithian  Political  Economy,  corresponding  to  the  geometry of  Lobatschewsky,  under  which  x  consists  of  love  of  work and  hatred  of  earnings.  For  Pure  Economics  both  these Political  Economies  would  be  equally  true ;  it  would  not be  relevant  to  inquire  what  the  value  of  x  is  among  the actual  men  who  are  living  in  the  world  now.  Contrasted  with ;this  pure  science  stands  Eealistic  Economics,  the  interest of  which  is  concentrated  upon  the  world  known  in  experience, and  in  no  wise  extends  to  the  commercial  doings  of  a community  of  angels.  Now,  if  our  end  is  practice,  it  is obvious  that  a  Political  Economy  that  did  so  extend  would
+Under  it,  among  innumerable  other  subdivisions,  would  be included,  at  once  an  Adam-Smithian  Political  Economy,  in which  X  is  given  the  value  of  the  motives  assigned  to  the economic  man — or  to  the  normal  man — and  a  non-Adam-
+Smithian  Political  Economy,  corresponding  to  the  geometry of  Lobatschewsky,  under  which  x  consists  of  love  of  work and  hatred  of  earnings.  For  Pure  Economics  both  these
+Political  Economies  would  be  equally  true ;  it  would  not be  relevant  to  inquire  what  the  value  of  x  is  among  the actual  men  who  are  living  in  the  world  now.  Contrasted  with ;this  pure  science  stands  Eealistic  Economics,  the  interest of  which  is  concentrated  upon  the  world  known  in  experience, and  in  no  wise  extends  to  the  commercial  doings  of  a community  of  angels.  Now,  if  our  end  is  practice,  it  is obvious  that  a  Political  Economy  that  did  so  extend  would
 be  for  us   merely  an  amusing  toy.     Hence,  it  must  be  the
 
 I I  realistic,  and  not  the  pure,  type  of  science  that  constitutes  the
@@ -1048,7 +1056,8 @@ I
 
 OH.  I       WELFAEE  AND  ECONOMIC  WELFAEE         13
 
-the  beautiful  in  nature  or  in  art,  whose  character  is  simple and  sincere,  whose  passions  are  controlled  and  sympathies developed,  is  in  himself  an  important  element  in  the  ethical value  of  the  world ;  the  way  in  which  he  feels  and  thinks actually  constitutes  a  part  of  welfare.  On  the  other  hand, a  man  who  can  perform  complicated  industrial  operations, sift  difficult  evidence,  or  advance  some  branch  of  practical activity,  is  an  instrument  well-fitted  to  produce  things  whose use  yields  welfare.  The  welfare  to  which  the  former  of these  men  contributes  directly  is  non- economic ;  that  to which  the  latter  contributes  indirectly  is  economic.  The fact  we  have  to  face  is  that,  in  some  measure,  it  is  open  to the  community  to  choose  between  these  two  sorts  of  men, and  that,  by  concenVating  its  effort  upon  the  economic  welfare embodied  in  the  second,  it  may  unconsciously  sacrifice  the non-economic  welfare  embodied  in  the  first.  The  point  is easy  of  illustration.  The  weak  and  disjointed  Germany  of a  century  ago  was  the  home  of  Goethe  and  Schiller,  Kant and  Fichte.  "We  know  what  the  old  Germany  gave  the world,"  says  Mr.  Dawson  in  a  book  published  several  years before  the  war,  "  and  for  that  gift  the  world  will  ever  be grateful ;  we  do  not  know  what  modem  Germany,  the Germany  of  the  overflowing  barns  and  the  full  argosies,  has  to offer,  beyond  its  materialistic  science  and  its  merchandise.  .  .  .
+the  beautiful  in  nature  or  in  art,  whose  character  is  simple and  sincere,  whose  passions  are  controlled  and  sympathies developed,  is  in  himself  an  important  element  in  the  ethical value  of  the  world ;  the  way  in  which  he  feels  and  thinks actually  constitutes  a  part  of  welfare.  On  the  other  hand, a  man  who  can  perform  complicated  industrial  operations, sift  difficult  evidence,  or  advance  some  branch  of  practical activity,  is  an  instrument  well-fitted  to  produce  things  whose use  yields  welfare.  The  welfare  to  which  the  former  of these  men  contributes  directly  is  non- economic ;  that  to which  the  latter  contributes  indirectly  is  economic.  The fact  we  have  to  face  is  that,  in  some  measure,  it  is  open  to the  community  to  choose  between  these  two  sorts  of  men, and  that,  by  concenVating  its  effort  upon  the  economic  welfare embodied  in  the  second,  it  may  unconsciously  sacrifice  the non-economic  welfare  embodied  in  the  first.  The  point  is easy  of  illustration.  The  weak  and  disjointed  Germany  of a  century  ago  was  the  home  of  Goethe  and  Schiller,  Kant and  Fichte.  "We  know  what  the  old  Germany  gave  the world,"  says  Mr.  Dawson  in  a  book  published  several  years before  the  war,  "  and  for  that  gift  the  world  will  ever  be grateful ;  we  do  not  know  what  modem  Germany,  the
+Germany  of  the  overflowing  barns  and  the  full  argosies,  has  to offer,  beyond  its  materialistic  science  and  its  merchandise.  .  .  .
 The  German  systems  of  education,  which  are  incomparable so  far  as  their  purpose  is  the  production  of  scholars  and teachers,  or  of  officials  and  functionaries,  to  move  the  cranks, turn  the  screws,  gear  the  pulleys,  and  oil  the  wheels  of  the complicated  national  machine,  are  far  from  being  equally successful  in  the  making  of  character  or  individuality."  ^  In short,  the  attention  of  the  German  people  was  so  concentrated on  the  idea  of  learning  to  do  that  they  did  not care,  as  in  former  times,  for  learning  to  he.  Nor  does  Germany stand  alone  before  this  charge ;  as  witness  the  following description  of  modern  England  written  by  an  Englishman  from the  standpoint  of  an  Oriental  spectator.  "  By  your  works you  may  be  known.  Your  triumphs  in  the  mechanical  arts are  the  obverse  of  your  failure  in  all  that  calls  for  spiritual
 *  T?ie  Evolution  of  Modem  Oermany,  pp.  15-16.
 
@@ -1340,7 +1349,8 @@ effect  on  consumption  is  measured  by  the  alteration  in  the 1920  divide
 
 CH.  Ill  THE  NATIONAL  DIVIDEND  37
 
-to  be  defrayed,  as  well  as  profits."  ^  When,  however,  it is  desired  to  evaluate  the  national  dividend  as  a  whole, these  allowances  are  not  sutiicient.  There  is  no  real  difference between  the  flour  which  is  used  up  in  making  bread, and  bread-making  machinery  which  is  used  up  and  worn  out in  the  process  of  efifecting  the  conversion.  If  adding  together the  flour  and  the  bread  in  summing  the  national  dividend involves  double  counting,  so  also  does  adding  together  the machinery  and  the  bread.  "Logically,"  as  Dr.  Marshall observes,  "  we  ought  to  deduct  the  looms  which  a  weaving factory  buys  as  well  as  its  yarn.  Again,  if  the  factory  itself was  reckoned  as  a  product  of  the  building  trade,  its  value should  be  deducted  from  the  output  (over  a  term  of  years) of  the  wea\dng  trade.  Similarly  with  regard  to  farm  buildings. Farm  houses  ought  certainly  not  to  be  counted, nor  for  some  purposes  any  houses  used  in  trade."  ^  At  first sight  it  might  seem  that  these  considerations  could  be  taken quite  fully  into  account  by  simply  subtracting  from  the sum  of  the  values  of  the  net  products  of  various  industries, as  defined  in  the  Census  of  Production,  the  value  of  the annual  depreciation,  and,  therefore,  the  annual  renewal  of all  kinds  of  machinery  and  plant^  Thus,  if  a  particular sort  of  machinery  wears  out  in  ten  years — Professor Taussig's  estimate  for  the  average  life  of  machinery  in  a cotton  mill  * — it  is  obvious  that  the  value  of  the  national dividend  over  ten  years  falls  short  of  the  value  of  the
+to  be  defrayed,  as  well  as  profits."  ^  When,  however,  it is  desired  to  evaluate  the  national  dividend  as  a  whole, these  allowances  are  not  sutiicient.  There  is  no  real  difference between  the  flour  which  is  used  up  in  making  bread, and  bread-making  machinery  which  is  used  up  and  worn  out in  the  process  of  efifecting  the  conversion.  If  adding  together the  flour  and  the  bread  in  summing  the  national  dividend involves  double  counting,  so  also  does  adding  together  the machinery  and  the  bread.  "Logically,"  as  Dr.  Marshall observes,  "  we  ought  to  deduct  the  looms  which  a  weaving factory  buys  as  well  as  its  yarn.  Again,  if  the  factory  itself was  reckoned  as  a  product  of  the  building  trade,  its  value should  be  deducted  from  the  output  (over  a  term  of  years) of  the  wea\dng  trade.  Similarly  with  regard  to  farm  buildings. Farm  houses  ought  certainly  not  to  be  counted, nor  for  some  purposes  any  houses  used  in  trade."  ^  At  first sight  it  might  seem  that  these  considerations  could  be  taken quite  fully  into  account  by  simply  subtracting  from  the sum  of  the  values  of  the  net  products  of  various  industries, as  defined  in  the  Census  of  Production,  the  value  of  the annual  depreciation,  and,  therefore,  the  annual  renewal  of all  kinds  of  machinery  and  plant^  Thus,  if  a  particular sort  of  machinery  wears  out  in  ten  years — Professor
+Taussig's  estimate  for  the  average  life  of  machinery  in  a cotton  mill  * — it  is  obvious  that  the  value  of  the  national dividend  over  ten  years  falls  short  of  the  value  of  the
 aggregated    net   product    by    the    value    of   this   machiner}'.^
 
 »  [Cd.  6320],  p.  8.
@@ -1715,7 +1725,8 @@ EELATION  TO  NATIONAL  DIVIDEND
 
 hazard  the  following  rough  estimate  for  the  period  immediately prior  to  the  war.  The  12,000  richest  families  in  the  country received  about  one-fifteenth  of  the  total  national  income ;  the richest  fiftieth  of  the  population  received  about  one-quarter, and  the  richest  ninth  of  the  population  received  nearly  onehalf  of  that  total  income.  The  remainder  of  it,  a  little  more than  a  half,  was  left  to  be  shared  among  small  independent workers  and  salary-receivers  earning  less  than  £16U  a  year and  practically  the  whole  body  of  wage-earners.  The  table below,  giving  Dr.  Bowley's  estimate  of  distribution  among  a portion  of  this  last  group  in  1911,  carries  the  matter  a  little further.
 
-Weekly  Monky  Wages  op  Adult  Workmek  in  Ordinary Full  Work
+Weekly  Monky  Wages  op  Adult  Workmek  in  Ordinary
+Full  Work
 
 (xncludrsg  valuation  for  payment  in  kind)  ^
 
@@ -1862,7 +1873,8 @@ devoted  to  these  two  uses.  The  proportion  will  vary  at different  times
 ^  La  B/partition  des  richesses,  p.  439.
 
 ^  Cf.  Mombert,  Arckiv  fur  Sodalvnssenschaft,  vol.  rxxiv.  p.  817.     Cf.  also
-Aftalion,  Les  Crises  p6riodic[Ms  de  surprodicction,  vol.  i.  pp.  208-9. 5  Economic  Journal,  1910,  p.  385.
+Aftalion,  Les  Crises  p6riodic[Ms  de  surprodicction,  vol.  i.  pp.  208-9.
+5  Economic  Journal,  1910,  p.  385.
 
 62  ECONOMICS  OF  WELFARE  pt.  i
 
@@ -2067,7 +2079,8 @@ II     aJjffg  +  yi&2  +  V2    •    •    •  II     a;2«2  +  2/2*2  +  
 
 or  any  mean  between  them,  will  satisfy  the  condition  that  our measure  is  required  to  fulfil  as  a  criterion  of  changes  in  the volume  of  the  dividend.
 
-§  5.  In  the  above  circumstances,  therefore,  the  condition  we have  laid  down  does  not  determine  the  choice  of  a  measure, but  merely  fixes  the  limits  within  which  that  choice  must lie.  The  width  of  these  limits  depends  upon  the  extent  to which  the  two  fractions  differ  from  one  another.  In  some conditions  there  exists  between  them  a  relation  of  approximate equality.  In  recent  years,  as  regards  the  United  Kingdom, this  relation  seems  to  have  prevailed.  Half  a  century  ago,  no doubt,  man's  power  in  different  directions  was  increasing  very unevenly.  Of  late,  however,  the  dominant  factor  in  the Englishman's  increased  capacity  to  obtain  almost  every  important commodity  is  one  and  the  same,  namely,  improved transport ;  for  a  main  part  of  what  improvements  in  manufacture now  accomplish  is  to  cheapen  means  of  transport.  In other  conditions  the  difference  between  the  two  fractions  is considerable.  Illustrations  that  would  be  directly  applicable could  easily  be  found.  I  prefer,  however,  to  make  use of  one  drawn,  not  from  an  inter-temporary  comparison  of two  states  of  the  same  group,  but  from  a  contemporary comparison  of  the  states  of  two  groups.  This  illustration  is provided  in  the  Board  of  Trade's  Report  on  the  Cost  of  Living in  German  Tovms.  The  Report  shows  that,  at  the  time  when it  was  made,  what  an  English  workman  customarily  consumed cost  about  one-fifth  more  in  Germany  than  in  England,  while what  a  German  workman  customarily  consumed  cost  about
+§  5.  In  the  above  circumstances,  therefore,  the  condition  we have  laid  down  does  not  determine  the  choice  of  a  measure, but  merely  fixes  the  limits  within  which  that  choice  must lie.  The  width  of  these  limits  depends  upon  the  extent  to which  the  two  fractions  differ  from  one  another.  In  some conditions  there  exists  between  them  a  relation  of  approximate equality.  In  recent  years,  as  regards  the  United  Kingdom, this  relation  seems  to  have  prevailed.  Half  a  century  ago,  no doubt,  man's  power  in  different  directions  was  increasing  very unevenly.  Of  late,  however,  the  dominant  factor  in  the
+Englishman's  increased  capacity  to  obtain  almost  every  important commodity  is  one  and  the  same,  namely,  improved transport ;  for  a  main  part  of  what  improvements  in  manufacture now  accomplish  is  to  cheapen  means  of  transport.  In other  conditions  the  difference  between  the  two  fractions  is considerable.  Illustrations  that  would  be  directly  applicable could  easily  be  found.  I  prefer,  however,  to  make  use of  one  drawn,  not  from  an  inter-temporary  comparison  of two  states  of  the  same  group,  but  from  a  contemporary comparison  of  the  states  of  two  groups.  This  illustration  is provided  in  the  Board  of  Trade's  Report  on  the  Cost  of  Living in  German  Tovms.  The  Report  shows  that,  at  the  time  when it  was  made,  what  an  English  workman  customarily  consumed cost  about  one-fifth  more  in  Germany  than  in  England,  while what  a  German  workman  customarily  consumed  cost  about
 
 CH.  V   MEASUREMENT  OF  NATIONAL  DIVIDEND      75
 
@@ -2464,7 +2477,8 @@ H
 
 98  ECONOMICS  OF  WELFAKE  pt.  i
 
-however,  I  demur.  Mr.  Sidney  Webb  has  uttered  a  genial protest  against  a  too  exclusive  attention  to  the  biological aspect  of  social  problems.  "  After  all,"  he  writes,  "  it  would not  be  of  much  use  to  have  all  babies  born  from  good  stocks, if,  generation  after  generation,  they  were  made  to  grow  up into  bad  men  and  women.  A  world  of  well  -  bom,  but physically  and  morally  perverted  adults  is  not  attractive."^ My  criticism,  however,  goes  deeper  than  this.  Professor Punnett  and  his  fellow  -  workers  would  accept  Mr.  Webb's plea.  They  freely  grant  that  environing  circumstances  can affect  the  persons  immediately  subjected  to  them,  but  they, nevertheless,  hold  that  these  circumstances  are  unimportant, because,  not  being  able  to  influence  the  inborn  quality  of succeeding  generations,  they  cannot  produce  any  lasting result.  My  reply  is  that  the  environment  of  one  generation can  produce  a  lasting  result,  because  it  can  affect  the environment  of  future  generations.  Environments,  in  short, as  well  as  people,  have  children.  Though  education  and  so forth  cannot  influence  new  births  in  the  physical  world,  they  can influence  them  in  the  world  of  ideas ;  ^  and  ideas,  once  produced or  once  accepted  by  a  particular  generation,  whether
+however,  I  demur.  Mr.  Sidney  Webb  has  uttered  a  genial protest  against  a  too  exclusive  attention  to  the  biological aspect  of  social  problems.  "  After  all,"  he  writes,  "  it  would not  be  of  much  use  to  have  all  babies  born  from  good  stocks, if,  generation  after  generation,  they  were  made  to  grow  up into  bad  men  and  women.  A  world  of  well  -  bom,  but physically  and  morally  perverted  adults  is  not  attractive."^ My  criticism,  however,  goes  deeper  than  this.  Professor
+Punnett  and  his  fellow  -  workers  would  accept  Mr.  Webb's plea.  They  freely  grant  that  environing  circumstances  can affect  the  persons  immediately  subjected  to  them,  but  they, nevertheless,  hold  that  these  circumstances  are  unimportant, because,  not  being  able  to  influence  the  inborn  quality  of succeeding  generations,  they  cannot  produce  any  lasting result.  My  reply  is  that  the  environment  of  one  generation can  produce  a  lasting  result,  because  it  can  affect  the environment  of  future  generations.  Environments,  in  short, as  well  as  people,  have  children.  Though  education  and  so forth  cannot  influence  new  births  in  the  physical  world,  they  can influence  them  in  the  world  of  ideas ;  ^  and  ideas,  once  produced or  once  accepted  by  a  particular  generation,  whether
 
 *  Eugenics  Review,  November  1910,  p.  236.
 
@@ -2581,7 +2595,8 @@ of  social  problems.     For  example,  an  interesting  inquiry  into  the  in
 
 OH.  VI  THE  QUALITY  OF  THE  PEOPLE  105
 
-it  as  self-evident,  I  do  regard  it  as  probable,  that  a  considerable measure  of  correlation  exists  between  poverty  and "  bad "  original  properties.  For  it  is  apparent  that  among the  relatively  rich  are  many  persons  who  have  risen  from a  poor  environment,  which  their  fellows,  who  have  remained poor,  shared  with  them  in  childhood ;  and  this  sort  of movement  is  probably  becoming  more  marked,  as  opportunities of  education  and  so  forth  are  being  brought  more  within  the reach  of  the  poorer  classes.  In  like  manner,  of  course, among  the  poor  are  some  persons  who  have  fallen  from  a superior  environment.  Among  the  original  properties  of these  relatively  rich  there  are  presumably  qualities  making for  efficiency,  which  account  for  their  rise ;  while,  among  the original  properties  of  these  relatively  poor,  there  are,  presumably, qualities  of  an  opposite  kind.^  Hence,  it  is  probably true  that  causes  affecting  the  comparative  rate  of  childbearing  among  the  relatively  rich  and  the  relatively  poor respectively  affect  the  comparative  rate  among  those  with "  better "  and  "  worse "  original  properties  (from  the  point of  view  of  efficiency)  in  the  same  direction.  If  it  were  true that  increased  prosperity  in  a  poor  class  involved  a  higher rate  of  reproduction,  it  would  follow  that  an  improved  dis-
+it  as  self-evident,  I  do  regard  it  as  probable,  that  a  considerable measure  of  correlation  exists  between  poverty  and
+"  bad "  original  properties.  For  it  is  apparent  that  among the  relatively  rich  are  many  persons  who  have  risen  from a  poor  environment,  which  their  fellows,  who  have  remained poor,  shared  with  them  in  childhood ;  and  this  sort  of movement  is  probably  becoming  more  marked,  as  opportunities of  education  and  so  forth  are  being  brought  more  within  the reach  of  the  poorer  classes.  In  like  manner,  of  course, among  the  poor  are  some  persons  who  have  fallen  from  a superior  environment.  Among  the  original  properties  of these  relatively  rich  there  are  presumably  qualities  making for  efficiency,  which  account  for  their  rise ;  while,  among  the original  properties  of  these  relatively  poor,  there  are,  presumably, qualities  of  an  opposite  kind.^  Hence,  it  is  probably true  that  causes  affecting  the  comparative  rate  of  childbearing  among  the  relatively  rich  and  the  relatively  poor respectively  affect  the  comparative  rate  among  those  with "  better "  and  "  worse "  original  properties  (from  the  point of  view  of  efficiency)  in  the  same  direction.  If  it  were  true that  increased  prosperity  in  a  poor  class  involved  a  higher rate  of  reproduction,  it  would  follow  that  an  improved  dis-
 tribution  of  the  dividend   would   increase   the   number  and,
 
 of  ability,  as  indicated  by  the  Oxford  class  lists  and  the  school  lists  of  Harrow and  Charterhouse,  was  published  some  years  ago  by  Mr.  Schuster.  But,  the value  of  his  results  is  in  some  measure — it  is  not  possible  to  say  in  what measure — impaired  by  the  fact  that  the  possession  of  able  parents  is  apt  to be  correlated  with  the  reception  of  a  good  formal,  and,  still  more,  informal, education.  Mr.  Schuster  argues  (p.  23)  that  the  error  due  to  this  circumstance is  not  likely  to  be  large.  (Cf.  also  Karl  Pearson,  Biometrika,  vol.  iii. p.  156.)  M.  Nicefero,  on  the  other  hand,  in  his  study  of  Lts  Classes  pauvres, lays  stress  on  the  effects  of  environment  in  promoting  the  physical  and  psychical inferiority  of  these  classes  ;  but  he  does  not  seem  to  justify  by  evidence  his conclusion  that  ' '  tons  les  facteurs — en  derniere  analyse — plongent  leur  racine bien  plus  dans  le  milieu  economique  de  la  societe  modeme,  que  dans  la structure  meme  de  I'indiridu  "  (p.  332).
@@ -2621,7 +2636,8 @@ INTRODUCTORY
 
 8  1.  The  first  of  the  three  groups  of  causes,  whose  influence upon  the  average  volume  of  the  national  dividend  we  have agreed  to  investigate,  consists  of  those  that  affect  the  distribution of  the  nation's  productive  resources  among  different  uses or  occupations.  Throughout  this  inquiry — indeed  throughout the  whole  of  the  present  Part — it  is  assumed  that  no  resources of  any  kind  are  unemployed  contrary  to  the  will  of  their owners.  This  reservation  will  need  to  be  withdrawn  in  later Parts,  but  for  the  general  analysis  of  this  Part  it  conforms closely  enough  to  the  facts.  In  this  introductory  chapter  the general  scope  of  the  problem  before  us  will  be  indicated.
 
-§  2.  Certain  optimistic  followers  of  the  classical  economists have  sometimes  suggested  that  the  "  free  play  of  self-interest," if  only  Government  refrains  from  interference,  will  automatically cause  the  land,  capital  and  labour  of  any  country  to  be  so distributed  as  to  yield  a  larger  output  than  could  be  attained by  any  arrangement  other  than  that  which  comes  about "naturally."  And  Adam  Smith  himself,  while  making  an exception  in  favour  of  State  action  in  "  erecting  and  maintaining certain  public  works  and  certain  public  institutions  which it  can  never  be  for  the  interests  of  any  individual,  or  small number  of  individuals,  to  erect  and  maintain,"  lays  it  down that  "  any  system  which  endeavours,  either  by  extraordinary encouragements  to  draw  towards  a  particular  species  of  industry a  greater  share  of  the  capital  of  the  society  than  what  would naturally  go  to  it;  or,  by  extraordinary  restraints,  to  force from  a  particular  species  of  industry  some  share  of  the  capital which  would  otherwise  be  employed  in  it  .  .  .  retards,  instead
+§  2.  Certain  optimistic  followers  of  the  classical  economists have  sometimes  suggested  that  the  "  free  play  of  self-interest," if  only  Government  refrains  from  interference,  will  automatically cause  the  land,  capital  and  labour  of  any  country  to  be  so distributed  as  to  yield  a  larger  output  than  could  be  attained by  any  arrangement  other  than  that  which  comes  about
+"naturally."  And  Adam  Smith  himself,  while  making  an exception  in  favour  of  State  action  in  "  erecting  and  maintaining certain  public  works  and  certain  public  institutions  which it  can  never  be  for  the  interests  of  any  individual,  or  small number  of  individuals,  to  erect  and  maintain,"  lays  it  down that  "  any  system  which  endeavours,  either  by  extraordinary encouragements  to  draw  towards  a  particular  species  of  industry a  greater  share  of  the  capital  of  the  society  than  what  would naturally  go  to  it;  or,  by  extraordinary  restraints,  to  force from  a  particular  species  of  industry  some  share  of  the  capital which  would  otherwise  be  employed  in  it  .  .  .  retards,  instead
 
 111
 
@@ -2916,7 +2932,8 @@ The  judgment  that  they  make  about  the  capacity  of  wouldbe  borrowers  t
 
 138  ECONOMICS  OF  WELFARE  pt.  ii
 
-are  effectively  impressed  on  the  members'  minds."  ^  The recognised  machinery  for  exercising  this  type  of  control  and supervision  is  provided  by  People's  Banks,  such  as  the Eaiffeisen  Banks  in  Germany  and  their  Italian  counterparts.
+are  effectively  impressed  on  the  members'  minds."  ^  The recognised  machinery  for  exercising  this  type  of  control  and supervision  is  provided  by  People's  Banks,  such  as  the
+Eaiffeisen  Banks  in  Germany  and  their  Italian  counterparts.
 These  banks  evoke  the  necessary  knowledge  by  a  double process.  First,  the  persons  brought  together  as  members of  the  Bank  and,  therefore,  as  potential  borrowers,  are gathered  from  a  small  area  only,  in  such  wise  that  the controlling  committee  can  easily  obtain  intimate  personal information  concerning  all  of  them.  Only  those  persons are  allowed  to  become  members,  of  whose  probity  and  general good  character  the  committee  have  satisfied  themselves.  In some  banks — in  the  Italian  Banchi  Popolari,  for  instance — the  committee  draw  up,  db  initio  and  independently  of  any particular  application,  a  list  of  the  sums  which  in  their opinion  may  safely  be  lent  to  the  various  members.^  This list  is  afterwards  used  as  a  basis  for  loans,  just  as  the  lists of  the  communal  bureaux  de  hienfaisance  in  France  are  used as  a  basis  for  the  grant  of  Poor  Relief.  Secondly,  the grant  of  a  loan  is  often  made  conditional  on  its  being employed  for  a  specified  purpose,  and  subject  to  certain  rights of  supervision  reserved  for  the  lender.  Thus,  whereas  in most  land-banks  (where  material  security  is  taken)  "  the proceeds  of  mortgages  may  be  used  as  the  borrower  pleases, e.g.  in  paying  off  loans,  in  portioning  younger  sons,  etc.,"  in the  Raiffeisen  Banks  careful  inquiry  is  undertaken  into  the purpose  for  which  the  loan  is  required,  and  provision  is made  for  its  recall  should  the  borrower  divert  it  from  that purpose.^  The  general  tendency  of  this  arrangement  is  to  lessen the  number  of  investments  made  under  the  impulse  of ignorance  in  undertakings  that  yield  an  abnormally  low return,  and  so  indirectly  to  augment  the  national  dividend.
 
 ^  Report,  p.  15.
@@ -3066,7 +3083,8 @@ Passing  it  over,  therefore,  we  notice  that,  since  the  effects of  inves
 
 152  ECONOMICS  OF  WELFARE  pt.  n
 
-§  4.  The  form  of  tenancy  just  described  is  obviously illustrated  by  that  primitive  type  of  contract  between  landlord and  tenant,  in  which  nothing  is  said  about  the  condition of  the  land  at  the  end  of  the  lease.  But  it  is  by  no  means confined  to  this  type  of  contract.  Another  very  important field  in  which  it  is  present  is  that  of  "  concessions "  to  gas companies,  electric  lighting  companies  and  so  forth.  An arrangement  under  which  the  plant  of  a  concessionaire company  passes  ultimately,  without  compensation,  into  the hands  of  the  town  chartering  it,  corresponds  exactly  to  the system  of  land  leases  without  provision  for  compensation  for tenants'  improvements.  Such  an  arrangement  governs  the Berlin  Tramways.  The  Company's  charter  provides  that, "  at  the  end  of  the  contract,  all  property  of  the  road  located in  the  city  streets,  including  poles,  wires,  any  waiting-rooms built  on  city  property,  and  patents,  come  into  the  possession of  the  city  without  charge."  ^  From  the  present  point  of view,  this  system  is  similar  to  that  of  the  British  Tramways Act  of  1870  and  Electric  Lighting  Act  of  1881,  which provide  for  the  taking  over  of  the  company's  plant  "  upon terms  of  paying  the  then  value  (exclusive  of  any  allowance  for past  or  future  profits  of  the  undertaking,  or  any  compensation for  compulsory  sale  or  other  consideration  whatever)."  For the  "  reproduction  cost,"  which  value  in  this  sense  seems to  represent,  of  a  concern  established  many  years  back  bears very  little  relation  to  the  quantity  of  investment  originally made  in  it.  On  the  one  hand,  the  physical  cost  of  replacing  the plant  is  likely,  through  the  progress  of  industry,  to  be  quite different  from  the  cost  of  setting  it  up  ;  and,  on  the  other  hand, the  expenses  of  advertisement,  including  the  supply  of  service at  a  loss  with  a  view  to  establishing  a  connection  and  building up  goodwill,  are  not  counted  in  reproduction  cost  at  all.  It follows  that,  under  the  German  and  English  plans  alike,  the terminating  franchise  system  must,  unless  some  plan  is adopted  to  obviate  that  result,^  reduce  the  trade  net  product
+§  4.  The  form  of  tenancy  just  described  is  obviously illustrated  by  that  primitive  type  of  contract  between  landlord and  tenant,  in  which  nothing  is  said  about  the  condition of  the  land  at  the  end  of  the  lease.  But  it  is  by  no  means confined  to  this  type  of  contract.  Another  very  important field  in  which  it  is  present  is  that  of  "  concessions "  to  gas companies,  electric  lighting  companies  and  so  forth.  An arrangement  under  which  the  plant  of  a  concessionaire company  passes  ultimately,  without  compensation,  into  the hands  of  the  town  chartering  it,  corresponds  exactly  to  the system  of  land  leases  without  provision  for  compensation  for tenants'  improvements.  Such  an  arrangement  governs  the
+Berlin  Tramways.  The  Company's  charter  provides  that, "  at  the  end  of  the  contract,  all  property  of  the  road  located in  the  city  streets,  including  poles,  wires,  any  waiting-rooms built  on  city  property,  and  patents,  come  into  the  possession of  the  city  without  charge."  ^  From  the  present  point  of view,  this  system  is  similar  to  that  of  the  British  Tramways Act  of  1870  and  Electric  Lighting  Act  of  1881,  which provide  for  the  taking  over  of  the  company's  plant  "  upon terms  of  paying  the  then  value  (exclusive  of  any  allowance  for past  or  future  profits  of  the  undertaking,  or  any  compensation for  compulsory  sale  or  other  consideration  whatever)."  For the  "  reproduction  cost,"  which  value  in  this  sense  seems to  represent,  of  a  concern  established  many  years  back  bears very  little  relation  to  the  quantity  of  investment  originally made  in  it.  On  the  one  hand,  the  physical  cost  of  replacing  the plant  is  likely,  through  the  progress  of  industry,  to  be  quite different  from  the  cost  of  setting  it  up  ;  and,  on  the  other  hand, the  expenses  of  advertisement,  including  the  supply  of  service at  a  loss  with  a  view  to  establishing  a  connection  and  building up  goodwill,  are  not  counted  in  reproduction  cost  at  all.  It follows  that,  under  the  German  and  English  plans  alike,  the terminating  franchise  system  must,  unless  some  plan  is adopted  to  obviate  that  result,^  reduce  the  trade  net  product
 
 ^  Beamish,  Municipal  Problems,  p.  565.
 
@@ -3087,9 +3105,11 @@ This  contract  provided,  inter  aliu  :  "If,  during  the  life  of  the  con
 
 154  ECONOMICS  OF  WELFARE  pt.  ii
 
-leases.  In  its  simplest  form  it  consists  in  monetarypenalties  for  failure  on  the  part  of  tenants  to  return  their land  to  the  owner  in  "  tenantable  repair."  These  penalties may  be  made  operative  directly,  through  an  explicit  legal contract ;  or  they  may  be  made  operative  indirectly,  by  a rule  forbidding  the  tenant  to  depart  from  the  local  customs of  husbandry ;  or,  again,  they  may  be  made  operative  through a  modification  in  this  rule  concerning  local  customs,  so arranged  as  to  free  enterprising  tenants  from  the  burden which  the  rule  in  its  simple  form  imposes,  without  sacrificing the  purpose  of  the  rule.  Thus,  under  the  Agricultural Holdings  Act,  1906,  a  tenant  may  depart  from  local  custom, or  even  from  a  contract,  as  to  cropping  arable  land,  provided that  he  shall  make  "  suitable  and  adequate  provision  to protect  the  holding  from  injury  or  deterioration " — except in  the  year  before  the  expiration  of  the  contract  of  tenancy.
+leases.  In  its  simplest  form  it  consists  in  monetarypenalties  for  failure  on  the  part  of  tenants  to  return  their land  to  the  owner  in  "  tenantable  repair."  These  penalties may  be  made  operative  directly,  through  an  explicit  legal contract ;  or  they  may  be  made  operative  indirectly,  by  a rule  forbidding  the  tenant  to  depart  from  the  local  customs of  husbandry ;  or,  again,  they  may  be  made  operative  through a  modification  in  this  rule  concerning  local  customs,  so arranged  as  to  free  enterprising  tenants  from  the  burden which  the  rule  in  its  simple  form  imposes,  without  sacrificing the  purpose  of  the  rule.  Thus,  under  the  Agricultural
+Holdings  Act,  1906,  a  tenant  may  depart  from  local  custom, or  even  from  a  contract,  as  to  cropping  arable  land,  provided that  he  shall  make  "  suitable  and  adequate  provision  to protect  the  holding  from  injury  or  deterioration " — except in  the  year  before  the  expiration  of  the  contract  of  tenancy.
 If  the  tenant's  action  under  this  section  does  injure  the holding,  the  landlord  is  entitled  to  recover  damages  and to  obtain,  if  necessary,  an  injunction  against  the  continuance of  the  tenant's  conduct.  Positive  compensation  was  of  somewhat later  growth.  Rules  about  it  were  at  first  a  matter  of voluntary  arrangement  in  the  yearly  leases  made  by  landlords.
-Mr.  Taylor  quotes  a  Yorkshire  lease,  in  which  the  landlord covenants  to  allow  the  tenant  "  what  two  different  persons shall  deem  reasonable,"  in  payment  for  the  capital  put  into the  land  in  the  course  of  ordinary  farming  operations  during the  last  two  years  of  the  lease.^  Gradually,  compensation schemes  have  been  given  a  legal  status.  Something  in  this direction  was  done  in  Ireland  under  the  Act  of»  1870 — the need  for  it  being  specially  great  in  a  country  where  the  English custom,  under  which  the  landlord  provides  the  buildings and  permanent  improvements,  seldom  applied.^  In  1875  an Act  laying  down  conditions  for  compensating  the  outgoing tenant  in  England  and  Wales  was  passed,  but  contractingout  was  permitted.  In  1883  a  new  Act,  the  Agricultural Holdings  Act,  was  passed,  in  which  contracting-out  was
+Mr.  Taylor  quotes  a  Yorkshire  lease,  in  which  the  landlord covenants  to  allow  the  tenant  "  what  two  different  persons shall  deem  reasonable,"  in  payment  for  the  capital  put  into the  land  in  the  course  of  ordinary  farming  operations  during the  last  two  years  of  the  lease.^  Gradually,  compensation schemes  have  been  given  a  legal  status.  Something  in  this direction  was  done  in  Ireland  under  the  Act  of»  1870 — the need  for  it  being  specially  great  in  a  country  where  the  English custom,  under  which  the  landlord  provides  the  buildings and  permanent  improvements,  seldom  applied.^  In  1875  an
+Act  laying  down  conditions  for  compensating  the  outgoing tenant  in  England  and  Wales  was  passed,  but  contractingout  was  permitted.  In  1883  a  new  Act,  the  Agricultural Holdings  Act,  was  passed,  in  which  contracting-out  was
 forbidden.       This   Act   distinguished    between    improvements
 
 1  Cf.  Taylor,  Agricultural  Economics,  p.  305.
@@ -3126,7 +3146,8 @@ There  would  plainly  be  danger  in  the  grant  of  such  compensation  here,
 158  ECONOMICS  OF  WELFAEE  pt.  ii
 
 would  have  been  unnecessary.  We  are  thus  led  forward  to  a consideration  of  the  policy  of  legally  enforced  security  of tenure  plus  "  fair  rents."  In  the  way  of  this  policy there  are  two  principal  difficulties.  In  the  first  place,  the security  of  tenure  that  is  granted  cannot  be  absolute ;  for,  if it  were,  considerable  economic  waste  might  sometimes  result.
-It  would  appear,  therefore,  that  security  must  be  conditional upon  reasonably  good  farming.  Furthermore,  it  must  be "  conditional  upon  the  land  not  being  required  in  the  public interest,  whether  for  small  holdings,  allotments,  labourers' cottages,  urban  development,  the  working  of  minerals,  or  the making  of  water-courses,  roads,  and  sanitary  works.  When  it is  required  for  any  of  these  purposes  the  Land  Court  should have  the  power  to  terminate  the  tenancy,  while  ensuring adequate  compensation  to  the  tenant."  -^  The  precise  drafting of  appropriate  conditions  is  not  likely  to  prove  altogether  easy.
+It  would  appear,  therefore,  that  security  must  be  conditional upon  reasonably  good  farming.  Furthermore,  it  must  be
+"  conditional  upon  the  land  not  being  required  in  the  public interest,  whether  for  small  holdings,  allotments,  labourers' cottages,  urban  development,  the  working  of  minerals,  or  the making  of  water-courses,  roads,  and  sanitary  works.  When  it is  required  for  any  of  these  purposes  the  Land  Court  should have  the  power  to  terminate  the  tenancy,  while  ensuring adequate  compensation  to  the  tenant."  -^  The  precise  drafting of  appropriate  conditions  is  not  likely  to  prove  altogether  easy.
 In  the  second  place,  security  of  tenure  being  plainly  illusory if  the  landlord  can  force  the  tenant  to  give  notice  by  arbitrary increases  of  rent,  it  is  necessary  that  fair  rents  be  somehow enforced.  This  cannot  be  done  by  a  mere  prohibition  of  any increases  of  rent,  for  in  some  circumstances  an  increase  would be  fair.  There  would  be  no  justice,  for  example,  in  taking  from the  landlord  and  giving  to  the  tenant  the  benefit  of  an  addition to  the  value  of  the  land  brought  about  by  some  general  change in  agricultural  prices  wholly  independent  of  the  tenant's  action.
 Hence,  this  policy  seems  to  involve  the  setting  up  of  a  tribunal to  fix  rents,  or,  at  all  events,  to  settle  disputes  about  rents when  invoked  for  that  purpose.  Were  the  Land  Court,  or whatever  the  body  set  up  may  be,  omniscient  and  all-wise there  would,  indeed,  be  no  objection  to  this.  But,  in  view  of the  necessary  imperfection  of  all  human  institutions,  there  is some  danger  that  a  tenant  may  be  tempted  deliberately  to  let down  the  value  of  his  holding,  in  the  hope  of  obtaining  a reduced  rent.  Under  the  Irish  system  of  judicial  rents,  a defence  against  this  abuse  is  nominally  provided  in  the  form of  permission  to  the  Courts  to  refuse  revision.  But  this remedy  is  not  utilised  in  practice.  Very  often,  "  not  productivity, but  production,  and  more  especially  the  evidences  of
 *  Land  Ervquiry  Beport,  p.  378.
@@ -3358,7 +3379,8 @@ N
 
 178  ECONOMICS  OF  WELFAEE  pt.  n
 
-and  reality  is  likely  to  escape  notice."  ^  Deception  as  to the  future  yield,  which  it  is  reasonable  to  expect  from  a  thing offered  for  sale,  is  practised,  in  the  main,  by  unscrupulous financiers  selling  stocks  and  shares.  Among  the  methods employed  are  the  manipulation  of  dividend  payments, "  matched  orders,"  the  deliberate  publication  of  false information,^  and  —  a  practice  less  clearly  over  the  border line  of  fairness — the  deliberate  withholding  of  relevant information.^  It  is  evident  that,  up  to  a  point,  activities devoted  to  either  of  these  forms  of  deception  bring  about  a positive  trade  net  product,  but  not  a  positive  social  net product.  Furthermore,  they  often  lead  to  enhanced  purchases and,  therefore,  enhanced  production  of  the  thing  about  which deception  has  been  practised.  Hence,  they  divert  to  the production  of  this  thing  resources  that  would  otherwise  have been  devoted  to  investments  yielding  the  normal  marginal return.  Therefore,  when  this  indirect  consequence  is  taken into  account,  the  social  net  product,  even  of  the  earliest  dose of  resources  devoted  to  deception,  is,  in  general,  not  zero  but negative.  If  the  thing  in  question  is  something  the  production of  which  involves  no  expenditure  of  resources,  like
+and  reality  is  likely  to  escape  notice."  ^  Deception  as  to the  future  yield,  which  it  is  reasonable  to  expect  from  a  thing offered  for  sale,  is  practised,  in  the  main,  by  unscrupulous financiers  selling  stocks  and  shares.  Among  the  methods employed  are  the  manipulation  of  dividend  payments,
+"  matched  orders,"  the  deliberate  publication  of  false information,^  and  —  a  practice  less  clearly  over  the  border line  of  fairness — the  deliberate  withholding  of  relevant information.^  It  is  evident  that,  up  to  a  point,  activities devoted  to  either  of  these  forms  of  deception  bring  about  a positive  trade  net  product,  but  not  a  positive  social  net product.  Furthermore,  they  often  lead  to  enhanced  purchases and,  therefore,  enhanced  production  of  the  thing  about  which deception  has  been  practised.  Hence,  they  divert  to  the production  of  this  thing  resources  that  would  otherwise  have been  devoted  to  investments  yielding  the  normal  marginal return.  Therefore,  when  this  indirect  consequence  is  taken into  account,  the  social  net  product,  even  of  the  earliest  dose of  resources  devoted  to  deception,  is,  in  general,  not  zero  but negative.  If  the  thing  in  question  is  something  the  production of  which  involves  no  expenditure  of  resources,  like
 
 1  Sidgwick,  Frinciples  of  Political  Economy,  p.  416.
 
@@ -3390,7 +3412,8 @@ TO    INDUSTRIAL   FORMS
 cH.Tii  IKDUSTKIAL  FOEMS  181
 
 can  gradually  move  upwards,  as  their  capacity  improves  with practice,  to  larger  and  more  difficult  posts.  The  point  may be  put  in  this  way.  When  the  separate  steps  in  the  agricultural or  industrial  ladder  are  large,  it  is  difficult  for  a  man  adapted, if  adequate  practice  is  obtained,  for  life  at  one  stage,  but standing  by  some  accident  at  another  stage,  to  move  to  his proper  place.  Thus — to  take  a  hypothetical  example — if agriculture  or  industry  were  worked  exclusively  in  large  units consisting  of  one  or  two  large  entrepreneurs  assisted  by  a number  of  mere  labourers,  any  capacity  for  management  and direction  that  might  be  bom  among  people  in  the  labouring class  would  have  no  opportunity  for  use  or  development.
-Many  persons  endowed  with  native  capacity  would  thus  be compelled  to  be  watchers  only  and  not  doers.  But,  as Jevons  has  well  taught,  it  is  doing,  and  not  watching,  that trains.  "  A  few  specimens  probed  thoroughly,"  he  writes, "  teach  more  than  thousands  glanced  at  through  a  glass  case.
+Many  persons  endowed  with  native  capacity  would  thus  be compelled  to  be  watchers  only  and  not  doers.  But,  as
+Jevons  has  well  taught,  it  is  doing,  and  not  watching,  that trains.  "  A  few  specimens  probed  thoroughly,"  he  writes, "  teach  more  than  thousands  glanced  at  through  a  glass  case.
 The  whole  British  Museum  accordingly  will  not  teach  a youth  as  much  as  he  will  learn  by  collecting  a  few  fossils or  a  few  minerals,  in  situ  if  possible,  and  taking  them  home to  examine  and  read  and  think  about."  ^  The  point  was  put even  more  forcibly  by  Dr.  Marshall  in  his  address  to  the Co-operative  Society  in  1885:  "  It  is  a  better  training  in seamanship  to  sail  a  fishing-boat  than  to  watch  a  threemasted  ship,  the  tops  of  whose  masts  alone  appear  above the  horizon."  ■  Thus  it  would  seem  that,  in  the  absence  of  a proper  ladder,  a  great  deal  of  the  business  capacity  bom among  the  working  classes  must  run  to  wast€.  If,  however, industry  or  agriculture  is  organised  by  way  of  units  of  many diflferent  sizes,  a  workman  possessing  mental  power  beyond what  is  normal  to  his  class  can,  without  great  difficulty, himself  become  the  entrepreneur  of  a  small  establishment, and  gradually  advance,  educating  his  powers  the  while, higher  up  the  ladder  that  is  provided  for  him.
 
 §  3.  This  train  of  thought  suggests  that,  in  a  community organised  on  the  general  lines  of  a  modern  industrial  State, associations  of  workers  combined  together  in  small  co-partner-
@@ -3402,7 +3425,8 @@ The  whole  British  Museum  accordingly  will  not  teach  a youth  as  much  a
 
 ship  workshops  constitute  an  industrial  form,  investment in  which  is  likely  to  yield  a  marginal  social  net  product considerably  in  excess  of  the  marginal  trade  net  product.
 For  such  workshops  provide  the  first  stage  of  the  ladder that  is  needed  to  lift  upwards  the  great  fund  of  capacity for  management  that  is  almost  certainly  lying  latent  among the  manual  labouring  classes.  They  furnish,  as  it  were,  a first  school  in  which  this  capacity  can  be  developed,  and,  in so  doing,  contribute  for  the  service  of  the  community,  not merely  boots  and  shoes,  but  well-trained,  competent  men.
-Much  the  same  thing  holds  good  of  the  analogous  workers' businesses  in  agriculture.  Gardens  and  small  allotments near  their  cottages  for  workmen  in  regular  employment elsewhere,  large  allotments  for  workmen  occasionally  taking odd  jobs  elsewhere,  and  small  holdings  for  those  who  devote themselves  entirely  to  work  on  these  holdings,  provide  in combination  a  complete  ladder  from  the  status  of  labourer to  that  of  independent  farmer.  This  ladder  yields  a  product of  human  capacity  over  and  above  its  immediate  product  of crops.  That  element  of  social  net  product,  however,  does not  accrue  to  those  persons  by  whom  the  size  of  agricultural holdings  is  regulated,  and  is  not  included  in  the  marginal trade  net  product  of  the  resources  invested  in  them.  This is  enough  to  establish  a  prima  facie  case  for  the  "  artificial encouragement,"  by  State  action  or  by  private  philanthropy, of  Workers'  Associations  and  of  various  grades  of  allotments and  small  holdings.  Such  encouragement  is  given  to Workers'  Associations,  in  England  by  the  support  of  Eetail Co-operative  Societies,  and  in  France  and  Italy  by  the  grant of  special  facilities  for  tendering  on  Government  work.  The movement  for  developing  allotments  and  small  holdings has  also,  in  this  country,  received  governmental  help.
+Much  the  same  thing  holds  good  of  the  analogous  workers' businesses  in  agriculture.  Gardens  and  small  allotments near  their  cottages  for  workmen  in  regular  employment elsewhere,  large  allotments  for  workmen  occasionally  taking odd  jobs  elsewhere,  and  small  holdings  for  those  who  devote themselves  entirely  to  work  on  these  holdings,  provide  in combination  a  complete  ladder  from  the  status  of  labourer to  that  of  independent  farmer.  This  ladder  yields  a  product of  human  capacity  over  and  above  its  immediate  product  of crops.  That  element  of  social  net  product,  however,  does not  accrue  to  those  persons  by  whom  the  size  of  agricultural holdings  is  regulated,  and  is  not  included  in  the  marginal trade  net  product  of  the  resources  invested  in  them.  This is  enough  to  establish  a  prima  facie  case  for  the  "  artificial encouragement,"  by  State  action  or  by  private  philanthropy, of  Workers'  Associations  and  of  various  grades  of  allotments and  small  holdings.  Such  encouragement  is  given  to
+Workers'  Associations,  in  England  by  the  support  of  Eetail Co-operative  Societies,  and  in  France  and  Italy  by  the  grant of  special  facilities  for  tendering  on  Government  work.  The movement  for  developing  allotments  and  small  holdings has  also,  in  this  country,  received  governmental  help.
 
 §  4.  The  same  line  of  thought,  looked  at  from  the  other side,  suggests  that  the  marginal  social  net  product  of  activities devoted  to  bringing  about  any  widespread  "  trustification  "  of industry  is  likely  to  be  smaller  than  the  marginal  trade  net product.  For  large  combinations — this  does  not  apply  to those  Kartels  whose  members  remain  separate  and  independent on  the  productive  side — by  lessening  the  oppor-
 
@@ -3610,7 +3634,8 @@ through  imperfect    knowledge,   the    special   circumstances    of
 CH.  IX  STATE  REGULATION  OF  PEICES  205
 
 particular  districts  should  have  been  neglected  in  the  construction of  these  scales,  a  safeguard  was  sometimes  provided in  the  form  of  a  rule  empowering  local  Food  Committees, with  the  sanction  of  the  Food  Controller,  to  vary  the  maxima in  their  district.  This  provision  was  introduced  into  the Order  of  January  1918,  fixing  maximum  prices  for  rabbits.
-In  Hke  manner  it  was  provided  in  an  Order  of  September 1917,  that,  where  the  Food  Controller  or  a  local  Food Committee  was  satisfied  that,  by  reason  of  some  exceptional circumstance,  flour  or  bread  could  not  be  sold  by  retail  at the  official  maximum  price  "so  as  to  yield  a  reasonable profit,"  a  licence  might  be  issued,  either  for  the  whole  or  for a  part  of  any  Committee's  area,  permitting  higher  prices  to  be charged.  The  Order  of  January  1918,  fixing  a  schedule of  maximum  prices  for  most  kinds  of  fish,  was  made  subject, as  regards  retail  prices,  to  similar  local  revision,  as  was  also the  Milk  Prices  Order  of  March  1918.  A  like  power  of varying  local  retail  prices,  with  the  sanction  of  the  Food Controller,  was  accorded  to  the  local  Food  Committees  under the  Potato  Prices  Order  of  September  1917.
+In  Hke  manner  it  was  provided  in  an  Order  of  September 1917,  that,  where  the  Food  Controller  or  a  local  Food
+Committee  was  satisfied  that,  by  reason  of  some  exceptional circumstance,  flour  or  bread  could  not  be  sold  by  retail  at the  official  maximum  price  "so  as  to  yield  a  reasonable profit,"  a  licence  might  be  issued,  either  for  the  whole  or  for a  part  of  any  Committee's  area,  permitting  higher  prices  to  be charged.  The  Order  of  January  1918,  fixing  a  schedule of  maximum  prices  for  most  kinds  of  fish,  was  made  subject, as  regards  retail  prices,  to  similar  local  revision,  as  was  also the  Milk  Prices  Order  of  March  1918.  A  like  power  of varying  local  retail  prices,  with  the  sanction  of  the  Food Controller,  was  accorded  to  the  local  Food  Committees  under the  Potato  Prices  Order  of  September  1917.
 
 Hitherto  attention  has  been  confined  to  commodities  that come  into  the  consumer's  hands  in  much  the  same  form  as that  in  which  they  leave  the  hands  of  producers.  Further complications  are  introduced  when  we  have  to  do  with  raw materials  that  are  worked  up  into  elaborately  finished  articles.
 Here,  owing  to  the  various  parts  which  the  raw  material  plays in  different  types  and  grades  of  finished  goods,  it  is  not  generally possible  to  fix  schedules  of  price  beyond  the  raw  material Consequently,  for  two  important  articles,  boots  and  clothes,  an ingenious  roundabout  plan  was  adopted.  An  attempt  was made  to  induce  or  compel  manufacturers  to  devote  a  considerable part  of  their  plant  to  making  "  standard  articles  "  to  be sold  at  prices  calculated  on  a  basis  of  conversion  costs,  in  the hope  that  the  competition  of  these  articles  in  the  market would  indirectly  keep  down  the  price  that  it  is  profitable  to charge  for  similar  articles  that  are  not  standardised.  In  boots, manufacturers  were  ordered  to  devote  one-third  of  that  part of  their  plant  which  was  engaged  on  civilian  work  to  making
@@ -3728,7 +3753,8 @@ comparative  pre-war  purchases.     It  is  illustrated  by —
 
 (a)  The  regulation  of  the  Cotton  Control  Board  (1918), limiting  the  proportion  of  machinery  that  any  firm  might keep  at  work  on  American  cotton ;
 
-(b)  The  condition  imposed  on  importers  by  the  Paper Control  that  they  should  supply  their  customers  (ix.  manufacturers) in  the  same  proportion  as  in  1916—17.
+(b)  The  condition  imposed  on  importers  by  the  Paper
+Control  that  they  should  supply  their  customers  (ix.  manufacturers) in  the  same  proportion  as  in  1916—17.
 
 In  highly  organised  trades,  like  the  cotton  industry,  there was  no  technical  difficulty  in  applying  regulations  on  these lines.  But  in  many  of  the  metal  trades  a  special  organisation had  to  be  created  for  the  purpose.  It  is  clear  that  this  basis of  allocation  could  not  be  employed  in  connection  with  any policy  designed  to  last  for  more  than  a  short  period.  For an  arrangement,  which  tended  to  maintain  the  various  firms engaged  in  an  industry  always  in  the  same  relative  position as  they  occupied  in  an  arbitrarily  chosen  year,  would constitute  a  quite  intolerable  obstacle  to  efficiency  and progress.
 
@@ -3752,7 +3778,8 @@ CHAPTER    XI
 
 THE   CONDITIONS    OF   MONOPOLISATION
 
-§  1.  We  may  now  return  to  the  main  argument.  In Chapter  VIII.  we  supposed  self-interest  to  act  along  the route  of  simple  competition,  and  we  inquired  into  its tendency  to  equalise  the  values  of  marginal  trade  net  products in  all  uses  upon  the  basis  of  this  supposition.  The  supposition, however,  is  not  always  warranted.  As  has  already been  observed,  an  essential  note  of  "  simple  competition " is  that  the  supply  of  each  seller  constitutes  so  small  a  part of  the  aggregate  supply  that  his  advantage  is  best  consulted if  he  "  accepts  market  prices  without  trying,  of  set  purpose, to  modify  them."  ^  When  any  seller's  output  constitutes a  substantial  part  of  the  whole,  there  is  scope  for  various sorts  of  monopolistic  action ;  and,  when  any  sort  of monopolistic  action  is  present,  self-interest  does  not  tend to  evolve  an  output  such  that  the  value  of  the  marginal net  product  of  resources  devoted  to  its  production  is  equal to  that  yielded  by  resources  employed  elsewhere.  In  future chapters  I  shall  examine  monopolistic  action  in  detail.
+§  1.  We  may  now  return  to  the  main  argument.  In
+Chapter  VIII.  we  supposed  self-interest  to  act  along  the route  of  simple  competition,  and  we  inquired  into  its tendency  to  equalise  the  values  of  marginal  trade  net  products in  all  uses  upon  the  basis  of  this  supposition.  The  supposition, however,  is  not  always  warranted.  As  has  already been  observed,  an  essential  note  of  "  simple  competition " is  that  the  supply  of  each  seller  constitutes  so  small  a  part of  the  aggregate  supply  that  his  advantage  is  best  consulted if  he  "  accepts  market  prices  without  trying,  of  set  purpose, to  modify  them."  ^  When  any  seller's  output  constitutes a  substantial  part  of  the  whole,  there  is  scope  for  various sorts  of  monopolistic  action ;  and,  when  any  sort  of monopolistic  action  is  present,  self-interest  does  not  tend to  evolve  an  output  such  that  the  value  of  the  marginal net  product  of  resources  devoted  to  its  production  is  equal to  that  yielded  by  resources  employed  elsewhere.  In  future chapters  I  shall  examine  monopolistic  action  in  detail.
 Before  that  is  done,  however,  convenience  suggests  that  some study  should  be  made  of  the  conditions  which  determine the  appearance  of  monopolistic  power.
 
 §  2.  First,  other  things  being  equal,  circumstances  which, when  the  aggregate  scale  of  an  industry  is  given,  make  it structurally  economical  for  the  typical  individual  establishment to  be  large,  'pro  tanto  increase  the  likelihood  that  a single  seller  will  market  a  considerable  part  of  the  aggregate
@@ -3879,7 +3906,8 @@ monopolistic  power  the  same  commodity  produced  by   other
 
 CH.  XI  THE  CONDITIONS  OF  MONOPOLISATION     227
 
-sellers.  The  larger,  therefore,  is  the  proportion  of  the  total output  of  product  that  a  seller  exercising  monopolistic  power provides  in  any  market,  the  less  elastic  the  demand  for  his services  will  be.  Inelasticity  of  demand  for  monopoly  goods  is, therefore,  promoted  in  industries  where  importation  from  rival sources  is  hindered  by  high  transport  charges,  high  tariifs,  or international  agreements  providing  for  the  division  of  the  field between  the  combined  producers  of  different  countries.^ Furthermore,  in  order  that  the  elasticity  of  demand  may  be affected  by  substitutes,  it  is  not  necessary  that  the  rival  source of  supply  should  be  actually  existing.  In  some  industries manufacture  by  people  who  are  normally  purchasers  is itself  a  possible  rival  source  of  supply.  Thus,  the  Committee on  Home  Work  observe :  "  Unless  the  price,  at  which  these articles  (baby  linen  and  ladies'  blouses  and  underclothing)  are sold  to  the  wives  and  daughters  of  the  better-paid  working men  and  small  middle-class  people,  is  low,  those  who  would otherwise  be  purchasers  will  buy  the  materials  and  make the  articles  at  home."  The  same  remark  seems  to  apply to  laundry-work  and  charing.  The  poor  housewife  has  the power,  if  reason  offers,  to  do  these  things  for  herself.  Consequently, the  demand  for  the  services  of  specialists  at  such tasks  is  exceptionally  elastic.^  For  example,  it  has  been remarked  of  Birmingham :  "  The  washerwomen  are  among the  first  to  suffer  in  any  period  of  trade  depression,  for, as  the  first  economy  in  bad  times  is  to  do  your  own  washing, the  tiny  laundry  with  a  very  local  connection  is  soon emptied."  ^
+sellers.  The  larger,  therefore,  is  the  proportion  of  the  total output  of  product  that  a  seller  exercising  monopolistic  power provides  in  any  market,  the  less  elastic  the  demand  for  his services  will  be.  Inelasticity  of  demand  for  monopoly  goods  is, therefore,  promoted  in  industries  where  importation  from  rival sources  is  hindered  by  high  transport  charges,  high  tariifs,  or international  agreements  providing  for  the  division  of  the  field between  the  combined  producers  of  different  countries.^
+Furthermore,  in  order  that  the  elasticity  of  demand  may  be affected  by  substitutes,  it  is  not  necessary  that  the  rival  source of  supply  should  be  actually  existing.  In  some  industries manufacture  by  people  who  are  normally  purchasers  is itself  a  possible  rival  source  of  supply.  Thus,  the  Committee on  Home  Work  observe :  "  Unless  the  price,  at  which  these articles  (baby  linen  and  ladies'  blouses  and  underclothing)  are sold  to  the  wives  and  daughters  of  the  better-paid  working men  and  small  middle-class  people,  is  low,  those  who  would otherwise  be  purchasers  will  buy  the  materials  and  make the  articles  at  home."  The  same  remark  seems  to  apply to  laundry-work  and  charing.  The  poor  housewife  has  the power,  if  reason  offers,  to  do  these  things  for  herself.  Consequently, the  demand  for  the  services  of  specialists  at  such tasks  is  exceptionally  elastic.^  For  example,  it  has  been remarked  of  Birmingham :  "  The  washerwomen  are  among the  first  to  suffer  in  any  period  of  trade  depression,  for, as  the  first  economy  in  bad  times  is  to  do  your  own  washing, the  tiny  laundry  with  a  very  local  connection  is  soon emptied."  ^
 
 ^     The  second  condition,  making  for  inelasticity  of  demand,
 
@@ -4303,7 +4331,8 @@ by  railway  companies  are  in  fact  joint  products  in  the  sense defined  
 
 §  4.  Many  writers  of  authority  maintain  that  joint  costs play  a  dominant  part  in  the  industry  of  railway  transportation. They  believe  that  the  transport  of  coal  and  the transport  of  copper  along  a  railway  from  any  point  A  to any  point  B  are  essentially  and  fundamentally  joint  products  ; and  that  the  same  thing  is  true  of  the  transport  from  A to  B  of  commodities  to  be  consumed  at  B  and  the  transport from  A  to  B  of  commodities  to  be  carried  forward  to  C.
 This  argument  is  developed  by  Professor  Taussig  as  follows.
-First,  he  obser\^es :  "  Whenever  a  very  large  fixed  plant  is used,  not  for  a  single  purpose,  but  for  varied  purposes,  the influence  of  joint  cost  asserts  itself."^  Further:  "The  labour which  built  the  railway — or,  to  put  the  same  thing  in  other words,  the  capital  which  is  sunk  in  it — seems  equally  to aid  in  carrying  on  every  item  of  traflBc.  .  .  .  Not  only  the fixed  capital  of  a  railway,  but  a  very  large  part,  in  fact  much the  largest  part,  of  the  operating  expenses,  represents  outlay, not  separate  for  each  item  of  traffic,  but  common  to  the whole  of  it  or  to  great  groups  of  it."^  The  existence  of a  large  mass  of  common  supplementary  costs  is  not,  in Professor  Taussig's  view,  by  itself  sufficient  to  bring  joint supply  into  action.  For  that  it  is  essential  that  the  plant be  used  for  varied  jmrposes.  Thus,  he  writes :  "  Where  a large  plant  is  used  for  producing  one  homogeneous  commodity — say  steel  rails  or  plain  cotton  cloth — the  peculiar  effects of  joint  cost  cannot,  of  course,  appear." '  Further,  he  is willing  to  admit  that  the  transport  of  tons  of  different  things and  the  transport  of  the  same  thing  for  different  purposes from  A  to  B  do  constitute,  in  one  sense,  a  single  homogeneous commodity,  on  precisely  the  same  footing  as  plain  cotton cloth.  The  fact  that  some  "  carrying  of  tons "  is  sold  to copper  merchants  and  some  to  coal  merchants  does  not  imply that  two  different  services  are  being  provided,  any  more  than the  fact  that  some  plain  cotton  cloth  is  sold  to  one  purchaser
+First,  he  obser\^es :  "  Whenever  a  very  large  fixed  plant  is used,  not  for  a  single  purpose,  but  for  varied  purposes,  the influence  of  joint  cost  asserts  itself."^  Further:  "The  labour which  built  the  railway — or,  to  put  the  same  thing  in  other words,  the  capital  which  is  sunk  in  it — seems  equally  to aid  in  carrying  on  every  item  of  traflBc.  .  .  .  Not  only  the fixed  capital  of  a  railway,  but  a  very  large  part,  in  fact  much the  largest  part,  of  the  operating  expenses,  represents  outlay, not  separate  for  each  item  of  traffic,  but  common  to  the whole  of  it  or  to  great  groups  of  it."^  The  existence  of a  large  mass  of  common  supplementary  costs  is  not,  in
+Professor  Taussig's  view,  by  itself  sufficient  to  bring  joint supply  into  action.  For  that  it  is  essential  that  the  plant be  used  for  varied  jmrposes.  Thus,  he  writes :  "  Where  a large  plant  is  used  for  producing  one  homogeneous  commodity — say  steel  rails  or  plain  cotton  cloth — the  peculiar  effects of  joint  cost  cannot,  of  course,  appear." '  Further,  he  is willing  to  admit  that  the  transport  of  tons  of  different  things and  the  transport  of  the  same  thing  for  different  purposes from  A  to  B  do  constitute,  in  one  sense,  a  single  homogeneous commodity,  on  precisely  the  same  footing  as  plain  cotton cloth.  The  fact  that  some  "  carrying  of  tons "  is  sold  to copper  merchants  and  some  to  coal  merchants  does  not  imply that  two  different  services  are  being  provided,  any  more  than the  fact  that  some  plain  cotton  cloth  is  sold  to  one  purchaser
 
 *  Frinciples  of  Economics,  vol.  i.  p.  221.     Cf.  also  vol.  ii.  p.  369,
 
@@ -4417,7 +4446,8 @@ Again,  in  England,   and    still   more   markedly    in    Belgium,*
 
 cH.  XV  SPECIAL  PKOBLEM  OF  EAILWAY  RATES    269
 
-railway  companies  charge  specially  low  rates  for  workmen's tickets.  This  procedure  is  exactly  analogous  to  that  of those  London  shopkeepers,  who  charge  to  customers  with "  good  addresses "  prices  different  from  those  charged  to others,  and  of  the  Cambridge  boatmen  who  used  to  charge  a collective  customer  of  five  persons  5s.  for  the  hire  of  a  boat for  an  afternoon,  while  to  a  single  person  they  would  let  the same  boat  for  one  shilling.  A  classification  based  on  indices of  wealth  alone  is,  however,  somewhat  crude,  since  people of  the  same  wealth  will  desire  a  given  journey  with  very different  intensities  on  different  occasions.  In  recognition of  this  fact,  railway  companies  have  constructed  a  variety of  cross-groupings,  based  on  such  incidents  as  the  degree  of comfort  or  of  speed  with  which,  or  the  hour  at  which,  journeys are  undertaken,  or  the  presumed  purpose  which  these  journeys serve.  Thus,  the  fares  for  first-class  accommodation,  or  for conveyance  by  certain  express  trains,  are  made  to  exceed  those for  inferior  accommodation  or  lower  speed  by  more  than  the difference  in  the  cost  of  providing  these  different  sorts  of service  ;  ^  and  specially  low  fares  are  sometimes  charged  for journeys  made  in  the  early  morning."  In  like  manner, attempts  are  made  to  separate  holiday  journeys,  of  presumed low  demand,  from  necessary  business  journeys,  by  the  supply, on  special  terms,  of  tourist,  week-end  and  excursion  tickets.
+railway  companies  charge  specially  low  rates  for  workmen's tickets.  This  procedure  is  exactly  analogous  to  that  of those  London  shopkeepers,  who  charge  to  customers  with
+"  good  addresses "  prices  different  from  those  charged  to others,  and  of  the  Cambridge  boatmen  who  used  to  charge  a collective  customer  of  five  persons  5s.  for  the  hire  of  a  boat for  an  afternoon,  while  to  a  single  person  they  would  let  the same  boat  for  one  shilling.  A  classification  based  on  indices of  wealth  alone  is,  however,  somewhat  crude,  since  people of  the  same  wealth  will  desire  a  given  journey  with  very different  intensities  on  different  occasions.  In  recognition of  this  fact,  railway  companies  have  constructed  a  variety of  cross-groupings,  based  on  such  incidents  as  the  degree  of comfort  or  of  speed  with  which,  or  the  hour  at  which,  journeys are  undertaken,  or  the  presumed  purpose  which  these  journeys serve.  Thus,  the  fares  for  first-class  accommodation,  or  for conveyance  by  certain  express  trains,  are  made  to  exceed  those for  inferior  accommodation  or  lower  speed  by  more  than  the difference  in  the  cost  of  providing  these  different  sorts  of service  ;  ^  and  specially  low  fares  are  sometimes  charged  for journeys  made  in  the  early  morning."  In  like  manner, attempts  are  made  to  separate  holiday  journeys,  of  presumed low  demand,  from  necessary  business  journeys,  by  the  supply, on  special  terms,  of  tourist,  week-end  and  excursion  tickets.
 
 In  goods  traffic,  railway  companies  find  the  value  of service  principle  most  nearly  satisfied  by  a  classification  based, in  the  main,  upon  the  relative  value  of  the  different  commodities claiming  transport,  the  presumption  being  that most  of  the  demands  for  the  transport  of  a  more  valuable group  of  goods  yield  demand  prices  higher  than  most  of the  demands  for  the  transport  of  a  less  valuable  group.
 The  reason  for  this  presumption  is  as  follows.  The  demand price  for  the  transport  of  any  n^^  unit  of  any  commodity from  A  to  B  is  measured  by  the  excess  of  the  price  of that  commodity  in  B  over  its  price  in  A,  which  would  prevail
@@ -4444,7 +4474,8 @@ J
 
 cH.xv  SPECIAL  PEOBLEAI  OF  EAILWAY  EATES    271
 
-with  goods  service,  a  classification  based  exclusively  on  the value  of  the  commodities  transported  is  necessarily  somewhat crude.  In  consequence  of  this,  cross-groupings  based  upon other  incidents  have  also  been  employed.  Thus,  within  each group  of  commodities  of  given  value  transported  from  A  to  B, a  subdivision  may  be  made  between  those  which  B  can  easily make  for  itself  or  obtain  elsewhere  than  from  A,  and  those which  it  cannot  so  make  or  obtain ;  and  a  higher  rate  may  be charged  to  the  latter  group.  Again,  within  a  homogeneous group  made  up  of  units  of  the  same  commodity,  sub-groups are  constructed.  For  example,  vegetables  imported  from Germany  to  England  during  the  weeks  before  the  English crop  is  ready  used  to  be  charged  more  than  vegetables imported  from  Germany  to  England  after  this  crop  had appeared ;  and  the  same  thing  is  true  of  vegetables  sent  from the  south  to  the  north  of  France.^  Sometimes,  again,  an attempt  is  made  to  charge  different  rates  for  the  transport of  the  same  thing  according  to  the  use  to  which  it  is  to  be put — bricks  for  building,  paving  bricks  and  fire  bricks  being put  in  different  classes.  It  should  be  observed,  however, that  the  United  States  Interstate  Commerce  Commission has  declined  to  recognise  the  validity  of  a  classification  on this  basis.^  More  important  is  the  subdivision  according to  ultimate  place  of  destination.  Thus,  commodities  sent from  A  to  B,  to  be  consumed  at  B,  are  placed  in  a  different group,  and  charged,  for  that  act  of  transport,  a  different  rate, from  commodities  sent  from  A  to  B  to  be  forwarded  from B  to  C.  The  reason  is  that  different  parts  of  the  world do  not  differ  in  nature  in  proportion  as  they  differ  in  distance.
+with  goods  service,  a  classification  based  exclusively  on  the value  of  the  commodities  transported  is  necessarily  somewhat crude.  In  consequence  of  this,  cross-groupings  based  upon other  incidents  have  also  been  employed.  Thus,  within  each group  of  commodities  of  given  value  transported  from  A  to  B, a  subdivision  may  be  made  between  those  which  B  can  easily make  for  itself  or  obtain  elsewhere  than  from  A,  and  those which  it  cannot  so  make  or  obtain ;  and  a  higher  rate  may  be charged  to  the  latter  group.  Again,  within  a  homogeneous group  made  up  of  units  of  the  same  commodity,  sub-groups are  constructed.  For  example,  vegetables  imported  from
+Germany  to  England  during  the  weeks  before  the  English crop  is  ready  used  to  be  charged  more  than  vegetables imported  from  Germany  to  England  after  this  crop  had appeared ;  and  the  same  thing  is  true  of  vegetables  sent  from the  south  to  the  north  of  France.^  Sometimes,  again,  an attempt  is  made  to  charge  different  rates  for  the  transport of  the  same  thing  according  to  the  use  to  which  it  is  to  be put — bricks  for  building,  paving  bricks  and  fire  bricks  being put  in  different  classes.  It  should  be  observed,  however, that  the  United  States  Interstate  Commerce  Commission has  declined  to  recognise  the  validity  of  a  classification  on this  basis.^  More  important  is  the  subdivision  according to  ultimate  place  of  destination.  Thus,  commodities  sent from  A  to  B,  to  be  consumed  at  B,  are  placed  in  a  different group,  and  charged,  for  that  act  of  transport,  a  different  rate, from  commodities  sent  from  A  to  B  to  be  forwarded  from B  to  C.  The  reason  is  that  different  parts  of  the  world do  not  differ  in  nature  in  proportion  as  they  differ  in  distance.
 There  is  not  much  ground  for  expecting  a  priori  that  the costs  of  producing  a  given  commodity  in  B  will  differ  from the  cost  in  A  to  a  greater  extent  if  A  is  500,  than  if  it  is 100,  miles  away.  Consequently,  the  demand  for  any  r^ mile's  worth  of  carriage  is  probably  less  in  long  transports of  goods  than  in  short  transports.  This  consideration  applies with  especial  force  to  articles  of  food  and  raw  material,  which
 '  are    physically    adapted    to    growth    over    a    wide    range    of
 
@@ -4485,7 +4516,8 @@ CH.  XV  SPECIAL  PEOBLEM  OF  KAILWAY  KATES    275
 
 argument,  that  they  are  typical  of  the  whole  railway  world, and  suppose  themselves,  therefore,  to  have  proved  that  the value  of  service  principle  ought  to  be  followed  in  the  determination of  all  railway  rates.  Such  an  unargued  inference  is, plainly,  illegitimate.  A  careful  inquiry  is  necessary  concerning the  range  over  which  conditions,  justifying  the  value of  serNace  principle,  are  likely  to  extend  in  practice.
 
-§  9.  From  an  analytical  point  of  view,  the  situation  is simple.  As  explained  in  the  preceding  chapter,  in  order  that monopoly  plus  ideal  discrimination  may  create  an  output where  simple  competition  fails  to  do  so — I  take  the  simplest case,  in  which  the  demand  in  one  market  is  independent  of the  price  in  the  other — certain  relations  which  were  there described  between  the  general  conditions  of  demand  and nf  supply  must  exist.  The  conditions  enabling  monopoly Im  discrimination  of  the  third  degree  to  lead  to  this  result are  less  precise.  Circumstances,  in  which  ideal  discrimination would  only  just  succeed,  will  not,  in  general,  enable  discrimination of  the  third  degree  to  succeed.  We  may  conclude, roughly,  however,  that  discrimination  of  the  third  degree win  have  a  good  chance  of  succeeding — a  chance  that  is better,  the  more  numerous  are  the  markets  between  which discrimination  is  made,  and  the  more  satisfactory,  from  the monopolist's  standpoint,  is  their  constitution — when  the conditions  are  such  that  ideal  discrimination  would  succeed with  a  wide  margin.  Our  problem  is  to  determine  how  far this  state  of  things  is  likely  to  occur  in  practice.
+§  9.  From  an  analytical  point  of  view,  the  situation  is simple.  As  explained  in  the  preceding  chapter,  in  order  that monopoly  plus  ideal  discrimination  may  create  an  output where  simple  competition  fails  to  do  so — I  take  the  simplest case,  in  which  the  demand  in  one  market  is  independent  of the  price  in  the  other — certain  relations  which  were  there described  between  the  general  conditions  of  demand  and nf  supply  must  exist.  The  conditions  enabling  monopoly
+Im  discrimination  of  the  third  degree  to  lead  to  this  result are  less  precise.  Circumstances,  in  which  ideal  discrimination would  only  just  succeed,  will  not,  in  general,  enable  discrimination of  the  third  degree  to  succeed.  We  may  conclude, roughly,  however,  that  discrimination  of  the  third  degree win  have  a  good  chance  of  succeeding — a  chance  that  is better,  the  more  numerous  are  the  markets  between  which discrimination  is  made,  and  the  more  satisfactory,  from  the monopolist's  standpoint,  is  their  constitution — when  the conditions  are  such  that  ideal  discrimination  would  succeed with  a  wide  margin.  Our  problem  is  to  determine  how  far this  state  of  things  is  likely  to  occur  in  practice.
 
 First :  it  has  been  shown  that  the  likelihood  of  this  is greatest  in  forms  of  investment  in  which  the  law  of  increasing returns  acts  strongly.  Among  railways  there  is  ground  for believing  that,  at  all  events  until  considerable  development has  been  reached,  this  condition  is  generally  satisfied.  The reason  is  that  the  fixed  plant  of  a  railway  cannot,  in  practice, be  so  made  as  to  be  capable  of  effecting  less  than  a  certain considerable  minimum  of  transportation.  The  aggregate costs  of  arranging  for  rail  transport  for  one  ounce  per  week are  very  nearly  as  great  as  those  of  arranging  for  the transport  of  many  thousand  tons.  For  the  same  he^vy
 expenditure    must    be    undertaken    for    surveying    and    legal
@@ -4603,7 +4635,8 @@ S  2.  Now,  the  essence  of  a  Purchasers'  Association, whether  it  is  for
 ing  alike  to  monopoly  and  to  simple  competition.  This preliminary  abstract  statement  does  not,  however,  solve  our problem.  It  is  not  enough  to  know  that,  if  other  things  are equal,  Purchasers'  Associations  will  advantage  the  national dividend.  Before  we  can  infer  anything  from  this  about the  effect  of  these  Associations  in  actual  life,  we  need  to inquire  how  they  compare  with  ordinary  commercial  businesses in  crude  economic  efficiency;  for  it  is  clear  that  any advantages,  which  a  Purchasers'  Association  may  possess  in price  policy,  are  liable  to  be  outweighed  if  it  is  inefficient  on the  productive  side.
 
 83.  As  a  prelude  to  this  task,  it  is  desirable  to  guard
-against  certain  confusions.  First  and  most  obviously,  we need  to  rule  out  all  appeals  to  the  superior  efficiency,  in certain  fields,  of  Purchasers'  Associations,  as  compared  with the  members  of  these  Associations  operating  as  isolated individuals.  It  is  easy  to  point  to  services,  which  many persons  need  in  small  individual  lots,  but  which  can  be produced  much  more  economically  in  large  lots.  An  obvious example  is  the  service  of  marketing  agricultural  products of  variable  quality  produced  in  small  quantities  by  small farmers.  For  economical  selling  requires  careful  grading of  qualities  and  a  fairly  continuous  supply  of  each  grade ;  and small  farmers,  who  attempt  individually  to  market  their butter  or  their  eggs,  are  not  operating  on  a  large  enough  scale to  meet  these  requirements  satisfactorily.  Thus,  Mr.  Ptider Haggard  writes  of  Denmark:  "In  1882  what  was  called 'peasant  butter'  fetched  33  per  cent  less  than  first-class butter  made  on  the  big  farms,  but  in  1894  the  co-operative butter,  which,  of  course,  for  the  most  part  comes  from  the peasant  farms,  took  more  medals  and  prizes  than  that  from the  great  farms,  and  what  used  to  be  called  second  and  third class  butter  ceased  to  exist  as  a  Danish  commodity  of commerce."  ^  The  fact,  however,  that,  for  this  kind  of  reason, the  manufacture  of  butter,  the  curing  of  bacon,  and  the marketing  of  eggs  "  afford  a  splendid  openiug  for  the  application of  co-operative  principles,"  is  irrelevant  to  the  present issue,  since  these  things  also  afford  a  splendid  opening  for  the
+against  certain  confusions.  First  and  most  obviously,  we need  to  rule  out  all  appeals  to  the  superior  efficiency,  in certain  fields,  of  Purchasers'  Associations,  as  compared  with the  members  of  these  Associations  operating  as  isolated individuals.  It  is  easy  to  point  to  services,  which  many persons  need  in  small  individual  lots,  but  which  can  be produced  much  more  economically  in  large  lots.  An  obvious example  is  the  service  of  marketing  agricultural  products of  variable  quality  produced  in  small  quantities  by  small farmers.  For  economical  selling  requires  careful  grading of  qualities  and  a  fairly  continuous  supply  of  each  grade ;  and small  farmers,  who  attempt  individually  to  market  their butter  or  their  eggs,  are  not  operating  on  a  large  enough  scale to  meet  these  requirements  satisfactorily.  Thus,  Mr.  Ptider Haggard  writes  of  Denmark:  "In  1882  what  was  called
+'peasant  butter'  fetched  33  per  cent  less  than  first-class butter  made  on  the  big  farms,  but  in  1894  the  co-operative butter,  which,  of  course,  for  the  most  part  comes  from  the peasant  farms,  took  more  medals  and  prizes  than  that  from the  great  farms,  and  what  used  to  be  called  second  and  third class  butter  ceased  to  exist  as  a  Danish  commodity  of commerce."  ^  The  fact,  however,  that,  for  this  kind  of  reason, the  manufacture  of  butter,  the  curing  of  bacon,  and  the marketing  of  eggs  "  afford  a  splendid  openiug  for  the  application of  co-operative  principles,"  is  irrelevant  to  the  present issue,  since  these  things  also  afford  a  splendid  opening  for  the
 
 1  Rural  Denmark,  pp.  195-6.
 
@@ -4624,7 +4657,8 @@ taken    up.     Even  from   their   own  point  of  view,  "  retailers
 
 as  a  body  kept  far  more  shops  than  was  necessary,  spent far  too  much  trouble  and  money  in  attracting  a  few  customers, and  then  in  taking  care  that  those  few  customers  paid  them in  the  long  run — the  very  long  run — for  those  goods  which they  had  bought  on  credit,  or,  in  other  words,  had  borrowed ; and  for  all  this  they  had  to  charge.  .  .  .  Eetail  trade  was the  one  accessible  business — Dr.  Marshall  was  probably  not thinking  of  house-keeping  and  domestic  cooking  as  a  business — in  which  there  were  great  economies  to  be  effected."  ^ This  view  of  the  matter  is  fortified  by  Professor  Pareto's observation,  that  retail  shops  were  easily  ousted  by  the competition,  not  only  of  socUUs  co-opdratives,  but  also  of  les grands  magasins}  A  comparison  between  retail  trading,  as it  stood  when  our  consumers'  stores  came  into  being,  and these  stores  cannot,  therefore,  be  accepted  with  confidence  as a  conclusive  test  of  the  relative  merits  of  the  industrial forms  they  represent.  It  is  like  a  comparison  between  a member  of  one  race  whom  there  is  some  reason  to  suspect of  being  less  healthy  than  the  average  of  his  compatriots  and a  thoroughly  sound  member  of  another.  No  great  weight, therefore,  can  reasonably  be  attached  to  historical  examples, and  we  are  driven  forward  to  an  analytical  study .^
 
-8  4.  In  attempting,  from  this  point  of  view,  to  estimate the  economic  efficiency  of  Purchasers'  Associations,  we  may observe,  first,  that  these  Associations  are,  in  structure,  a form  of  Joint  Stock  Company.  Like  any  other  Joint Stock  Company,  a  Purchasers'  Association  is  owned  by  shareholders, and  is  controlled  by  a  manager  under  the  supervision of  a  committee  elected  from  among  the  shareholders.  The alternatives  to  it  are  the  private  business  and  the  ordinary commercial  company.  In  attempting  to  compare  its  economic efficiency  with  theirs,  we  naturally  look  to  the  organisation
+8  4.  In  attempting,  from  this  point  of  view,  to  estimate the  economic  efficiency  of  Purchasers'  Associations,  we  may observe,  first,  that  these  Associations  are,  in  structure,  a form  of  Joint  Stock  Company.  Like  any  other  Joint
+Stock  Company,  a  Purchasers'  Association  is  owned  by  shareholders, and  is  controlled  by  a  manager  under  the  supervision of  a  committee  elected  from  among  the  shareholders.  The alternatives  to  it  are  the  private  business  and  the  ordinary commercial  company.  In  attempting  to  compare  its  economic efficiency  with  theirs,  we  naturally  look  to  the  organisation
 of    the     management.     Under    this     head    the     Purchasers'
 
 *  Marshall,  hvaugural  Address  to  the  Co-operative  Congress,  1889,  p.  8.
@@ -4647,7 +4681,8 @@ large  individual  interest,  it  appears  that  he  sometimes  acts  on  behalf
 288  ECONOMICS  OF  WELFAKE  pt.  n
 
 possible  for  the  Societies,  by  making  "  loyalty  "  within  limits a  condition  of  membership,  in  great  measure  to  restrain  such action  without  resort  to  advertisement.  When  they  provide the  service  of  retailing  or  of  granting  credit,  the  enforcement of  loyalty  by  rule  is,  indeed,  impracticable,  and  is  not  attempted ; but  even  here  loyalty  will  in  fact  be  largely  maintained  through the  members'  sense  of  proprietary  interest  in  their  own  shop.
-Among  non-members,  no  doubt,  when  it  is  desired  to  extend the  range  of  any  Association's  business,  advertisement  of one  sort  or  another  may  be  necessary.  The  Purchasers' Association,  however,  has  a  considerable  advantage  over  an ordinary  Joint  Stock  Company,  because  it  is  able  to  offer  to those  who  join  it,  not  only  cheap  goods,  but  also  a  certain sense  of  part  ownership  in  an  important  corporate  institution.
+Among  non-members,  no  doubt,  when  it  is  desired  to  extend the  range  of  any  Association's  business,  advertisement  of one  sort  or  another  may  be  necessary.  The  Purchasers'
+Association,  however,  has  a  considerable  advantage  over  an ordinary  Joint  Stock  Company,  because  it  is  able  to  offer  to those  who  join  it,  not  only  cheap  goods,  but  also  a  certain sense  of  part  ownership  in  an  important  corporate  institution.
 Such  advertisement  as  it  does  undertake,  therefore,  is  likely  to prove  more  effective,  and  less  of  it  is  needed  to  achieve  a given  result.  By  so  much  its  efficiency  is,  ceteris  paribus, greater  than  that  of  its  rivals.
 
 Thirdly,  there  is  another  way,  besides  the  saving  of advertisement  costs,  in  which  the  "  loyalty  "  referred  to  in  the preceding  paragraph  makes  for  economy.  It  enables  the  work of  a  co-operative  concern  to  be  conducted  steadily  without those  large  fluctuations,  to  which  private  concerns  are  often subject  and  the  presence  of  which  inevitably  involves  cost.
@@ -4668,7 +4703,8 @@ Fifthly,  when  in  any  field  of  industry  there  is  an  element of  bilater
 
 290  ECONOMICS  OF  WELFARE  vr.  n
 
-not  money,  after  the  manner  described  in  Chapter  VI.  §§  13-15, in  attempts  to  get  the  better  of  one  another.  When  a Purchasers'  Association  exists,  this  class  of  expenditure  is likely  to  be  reduced.  In  co-operative  retail  stores,  as  Dr.
+not  money,  after  the  manner  described  in  Chapter  VI.  §§  13-15, in  attempts  to  get  the  better  of  one  another.  When  a
+Purchasers'  Association  exists,  this  class  of  expenditure  is likely  to  be  reduced.  In  co-operative  retail  stores,  as  Dr.
 Marshall  has  observed,  the  proprietors,  since  they  are  also  the customers,  have  no  inducement  to  adulterate  their  goods,  and costly  precautions  to  prevent  such  adulteration  are  therefore unnecessary.^  The  gain  is  no  less  clear  in  societies  providing for  their  members  the  services  of  insurance  and  the  retailing of  loans.  The  insurance  contract  is  conditional  on  some  event happening  to  the  buyer ;  the  loan  contract  is  conditional  on the  buyer's  promise  to  repay.  In  the  one  case,  the  buyer may  gain  at  the  seller's  expense  by  simulating,  or  even  by voluntarily  bringing  about,  the  event  provided  against ;  in  the other,  he  may  gain  by  deliberately  breaking,  or  by  so  acting as  to  render  himself  unable  to  perform,  his  promise.  Now,  it is,  of  course,  true  that  individual  buyers  are  able  to  gain  by this  class  of  conduct,  not  only  when  the  relation  of  identity between  buyers  and  sellers  collectively  does  not  exist,  but  also when  it  does  exist.  The  point,  however,  is  this.  Under  the Joint  Stock  form  of  industrial  organisation  the  fraudulent  or quasi-fraudulent  conduct  of  one  buyer  does  not  matter  to  the other  buyers,  and  can,  therefore,  only  be  guarded  against  by  an elaborate  and  continuous  system  of  inspection.  Under  the Purchasers'  Association  form,  however,  the  other  buyers  are directly  injured  by  such  conduct,  and  are,  therefore,  interested to  prevent  it.  If,  then,  the  Purchasers'  Association  consists of  neighbours,  all  will,  incidentally  and  in  the  course  of  the ordinary  conduct  of  life,  constitute  themselves  voluntary  and unpaid  inspectors  of  each.  In  this  way  small  local  Purchasers' Associations  for  the  supply  of  insurance  or  the  retailing  of  loans are,  in  effect,  free  from  a  substantial  part,  not  merely  of  the nominal,  but  also  of  the  real,  costs  that  Joint- Stock  Companies, attempting  to  furnish  these  services,  would  be  compelled  to  bear.
 In  so  far  as  people  are  less  willing — apart  altogether  from  the prospect  of  success — to  try  to  defraud  a  Mutual  Association  than a  commercial  company,  the  gain  under  this  head  is  increased. §  5.  The  various  advantages  that  have  been  enumerated  above
 
@@ -4685,9 +4721,11 @@ neighbours.      No  doubt,  encouragement  may  be  given  to  them
 
 292  ECONOMICS  OF  WELFARE  pt.  n
 
-by  State  action.  Thus,  in  Canada  "in  1897  the  Dominion Department  of  Agriculture  established  a  system  by  means  of which  loans  were  made  to  farmers  who  undertook  to  organise themselves  into  Butter  and  Cheese  Manufacturing  Associations and  to  send  their  produce  to  Co-operative  Creameries  equipped by  means  of  the  loans.  The  Department  undertook  to organise  the  management  of  these  creameries,  and  to  manufacture and  sell  the  butter  for  a  fixed  charge  of  four  cents (2d.)  per  lb.,  an  additional  charge  of  one  cent  per  lb.  being made  for  the  amortisation  of  the  loans."  ^  But  this  device  is obviously  of  limited  scope.  Moreover,  there  are  a  number  of very  important  sorts  of  work  to  which  the  Purchasers' Association  form  of  organisation  is  plainly  unsuited.  Whenever a  large  speculative  element  is  present,  whenever,  in  other words,  much  uncertainty  has  to  be  borne,  this  factor  of  production will  not  be  readily  forthcoming  from  organised purchasers.  For,  if  capital  has  to  be  ventured  at  a  hazard,  the people  who  venture  it  will  expect  to  exercise  control  and  to harvest  the  profits  more  or  less  in  proportion  to  their  venture.
+by  State  action.  Thus,  in  Canada  "in  1897  the  Dominion Department  of  Agriculture  established  a  system  by  means  of which  loans  were  made  to  farmers  who  undertook  to  organise themselves  into  Butter  and  Cheese  Manufacturing  Associations and  to  send  their  produce  to  Co-operative  Creameries  equipped by  means  of  the  loans.  The  Department  undertook  to organise  the  management  of  these  creameries,  and  to  manufacture and  sell  the  butter  for  a  fixed  charge  of  four  cents (2d.)  per  lb.,  an  additional  charge  of  one  cent  per  lb.  being made  for  the  amortisation  of  the  loans."  ^  But  this  device  is obviously  of  limited  scope.  Moreover,  there  are  a  number  of very  important  sorts  of  work  to  which  the  Purchasers'
+Association  form  of  organisation  is  plainly  unsuited.  Whenever a  large  speculative  element  is  present,  whenever,  in  other words,  much  uncertainty  has  to  be  borne,  this  factor  of  production will  not  be  readily  forthcoming  from  organised purchasers.  For,  if  capital  has  to  be  ventured  at  a  hazard,  the people  who  venture  it  will  expect  to  exercise  control  and  to harvest  the  profits  more  or  less  in  proportion  to  their  venture.
 Associations  that  raise  capital  at  fixed  interest  and  distribute surplus  in  accordance,  not  with  investment,  but  with  purchases, do  not  enable  them  to  do  this.  The  graded  machinery  of debentures,  preference  shares  and  ordinary  shares  furnished  by joint-stock  companies  is  much  more  satisfactory.  In  risky undertakings,  therefore.  Purchasers'  Associations  will  not  work.
-Nor  will  they  work  as  regards  commodities  and  services  for which  economy  demands  centralised  production,  but  of  which the  purchasers  are  spread  over  wide  areas.  The  idea,  for instance,  that  the  services  now  rendered  by  the  cotton  industry could  be  provided  satisfactorily  by  any  arrangement  of Purchasers'  Associations  is  plainly  fantastic.  We  conclude, therefore,  that,  though  the  Purchasers'  Association,  as  a  means of  overcoming  the  evils  of  ordinary  competitive  and  ordinary monopolistic  industry,  has,  undoubtedly,  an  important  part  to play,  the  field  open  to  it  is  limited  in  extent,  and  the  study of  further  remedies  is,  therefore,  still  required.^
+Nor  will  they  work  as  regards  commodities  and  services  for which  economy  demands  centralised  production,  but  of  which the  purchasers  are  spread  over  wide  areas.  The  idea,  for instance,  that  the  services  now  rendered  by  the  cotton  industry could  be  provided  satisfactorily  by  any  arrangement  of
+Purchasers'  Associations  is  plainly  fantastic.  We  conclude, therefore,  that,  though  the  Purchasers'  Association,  as  a  means of  overcoming  the  evils  of  ordinary  competitive  and  ordinary monopolistic  industry,  has,  undoubtedly,  an  important  part  to play,  the  field  open  to  it  is  limited  in  extent,  and  the  study of  further  remedies  is,  therefore,  still  required.^
 
 1  Mavor,  Report  on  the  Canadian  North-West,  p.  44.
 
@@ -4767,7 +4805,8 @@ PUBLIC  CONTROL  OF  MONOPOLY
 
 CH.  XVIII      PUBLIC  CONTEOL  OF  MONOPOLY  301
 
-departments  where  monopolistic  power  is  liable  to  be  introduced through  the  development  of  industrial  combinations, it  is  open  to  the  State,  if  it  chooses,  to  aim  at  preventing monopoly  power  from  arising,  or,  if  it  has  arisen,  at  destr6ying it.  The  original  Federal  Anti-Trust  Law  (1890)  of  the United  States,  commonly  known  as  the  Sherman  Act,  was overtly  directed  against  actions  "in  restraint  of  trade  or commerce  among  the  several  States,"  but  was  interpreted  in the  earlier  decisions  of  the  Supreme  Court  as  an  Act  banning all  combinations  large  enough  to  possess  a  substantial  element of  monopolistic  power.  Thus,  Justice  Harlan's  judgment  in the  jSorthern  Securities  Case,  1904,  asserted  that  "  to  vitiate  a combination,  such  as  the  Act  of  Congress  condemns,  it  need not  be  shown  that  the  combination  in  fact  results,  or  will result,  in  a  total  suppression  of  trade  or  in  a  complete monopoly,  but  it  is  only  essential  to  show  that  by  its  necessary operation  it  tends  to  restrain  interstate  or  international  trade or  commerce,  or  tends  to  create  a  monopoly  in  such  trade  or commerce  and  to  deprive  the  public  of  the  advantages  that flow  from  free  competition."^  The  Clayton  Law  of  1914, while  making  no  further  provision  as  regards  combinations that  had  already  been  formed,  follows  the  line  of  this  interpretation as  regards  the  formation  of  new  combinations  in  the future.  It  lays  it  down,  not  only  that  no  person  shall  be a  director  of  more  than  one  large  bank  or  large  corporation,
+departments  where  monopolistic  power  is  liable  to  be  introduced through  the  development  of  industrial  combinations, it  is  open  to  the  State,  if  it  chooses,  to  aim  at  preventing monopoly  power  from  arising,  or,  if  it  has  arisen,  at  destr6ying it.  The  original  Federal  Anti-Trust  Law  (1890)  of  the
+United  States,  commonly  known  as  the  Sherman  Act,  was overtly  directed  against  actions  "in  restraint  of  trade  or commerce  among  the  several  States,"  but  was  interpreted  in the  earlier  decisions  of  the  Supreme  Court  as  an  Act  banning all  combinations  large  enough  to  possess  a  substantial  element of  monopolistic  power.  Thus,  Justice  Harlan's  judgment  in the  jSorthern  Securities  Case,  1904,  asserted  that  "  to  vitiate  a combination,  such  as  the  Act  of  Congress  condemns,  it  need not  be  shown  that  the  combination  in  fact  results,  or  will result,  in  a  total  suppression  of  trade  or  in  a  complete monopoly,  but  it  is  only  essential  to  show  that  by  its  necessary operation  it  tends  to  restrain  interstate  or  international  trade or  commerce,  or  tends  to  create  a  monopoly  in  such  trade  or commerce  and  to  deprive  the  public  of  the  advantages  that flow  from  free  competition."^  The  Clayton  Law  of  1914, while  making  no  further  provision  as  regards  combinations that  had  already  been  formed,  follows  the  line  of  this  interpretation as  regards  the  formation  of  new  combinations  in  the future.  It  lays  it  down,  not  only  that  no  person  shall  be a  director  of  more  than  one  large  bank  or  large  corporation,
 but    also    that    no    corporation    shall    acquire    (acquirements
 
 Iready    made    are    not   affected)  the   whole   or   part  of  the
@@ -4792,7 +4831,8 @@ Iforms — possibly    of   forms    which,    as    would    happen    if    an
 
 302  ECONOMICS  OF  WELFAEE  pt.  n
 
-informal  price-fixing  agreement  took  the  place  of  a  complete amalgamation,  sacrifice  the  merits,  without  getting  rid  of the  demerits,  of  those  which  preceded  them.  The  declaration of  the  Supreme  Court  of  the  United  States,  that  the  granting of  a  power  of  attorney  to  common  trustees  by  a  number of  companies  was  ultra  vires,  led,  in  some  industries,  to  the purchase  of  a  majority  of  stock  in  each  of  the  companies  by  • the  said  trustees,  and,  in  others,  to  the  substitution  of a  holding  company  for  a  Trust.  Governmental  attacks on  holding  companies  can  easily  be  met  either  by  complete consolidation,  if  this  is  not  also  made  illegal,  or  by dissolution  into  separate  companies,  each  subject  to  the same  controlling  interest.  The  Austrian  law  against  Kartels likely  to  injure  the  revenue  abolished  Kartels  possessed  of a  central  office ;  but  only  with  the  result  of  substituting informal  understandings.  A  recent  British  Committee  on Eailway  Agreements  and  Amalgamations  sums  up  the  situation thus :  "  While  Parliament  may  enact  that  this  must  be done  and  that  must  be  prohibited,  past  experience  shows  that even  Parliament  appears  to  be  powerless  to  prevent  two  parties, either  by  agreement  or  without  formal  agreement,  from abstaining  from  a  course  of  action,  namely,  active  competition, that  neither  party  desires  to  take.  Parliament  can,  of  course, refuse  to  sanction  Bills  authorising  the  amalgamation  or working  union  of  two  or  more  railway  companies,  and  may provide  that  certain  classes  of  agreement  shall  be  invalid or  even  illegal.  But  it  cannot  prevent  railway  companies [and,  of  course,  the  same  thing  is  true  of  industrial  companies] coming  to  understandings  with  each  other  to  adopt  a  common course  of  action,  or  to  cease  from  active  competition."  ^  The recent  policy  of  the  United  States  Government  and  Courts, in  forcing  the  dissolution  of  monopolistic  companies  into  their constituent  parts  and  providing  at  the  same  time  various regulations  to  prevent  these  becoming  subject  to  a  common control,  may,  indeed,  for  a  time  be  more  effective,  and,  even though  it  does  not  succeed  in  stimulating  real  competition
+informal  price-fixing  agreement  took  the  place  of  a  complete amalgamation,  sacrifice  the  merits,  without  getting  rid  of the  demerits,  of  those  which  preceded  them.  The  declaration of  the  Supreme  Court  of  the  United  States,  that  the  granting of  a  power  of  attorney  to  common  trustees  by  a  number of  companies  was  ultra  vires,  led,  in  some  industries,  to  the purchase  of  a  majority  of  stock  in  each  of  the  companies  by  • the  said  trustees,  and,  in  others,  to  the  substitution  of a  holding  company  for  a  Trust.  Governmental  attacks on  holding  companies  can  easily  be  met  either  by  complete consolidation,  if  this  is  not  also  made  illegal,  or  by dissolution  into  separate  companies,  each  subject  to  the same  controlling  interest.  The  Austrian  law  against  Kartels likely  to  injure  the  revenue  abolished  Kartels  possessed  of a  central  office ;  but  only  with  the  result  of  substituting informal  understandings.  A  recent  British  Committee  on
+Eailway  Agreements  and  Amalgamations  sums  up  the  situation thus :  "  While  Parliament  may  enact  that  this  must  be done  and  that  must  be  prohibited,  past  experience  shows  that even  Parliament  appears  to  be  powerless  to  prevent  two  parties, either  by  agreement  or  without  formal  agreement,  from abstaining  from  a  course  of  action,  namely,  active  competition, that  neither  party  desires  to  take.  Parliament  can,  of  course, refuse  to  sanction  Bills  authorising  the  amalgamation  or working  union  of  two  or  more  railway  companies,  and  may provide  that  certain  classes  of  agreement  shall  be  invalid or  even  illegal.  But  it  cannot  prevent  railway  companies [and,  of  course,  the  same  thing  is  true  of  industrial  companies] coming  to  understandings  with  each  other  to  adopt  a  common course  of  action,  or  to  cease  from  active  competition."  ^  The recent  policy  of  the  United  States  Government  and  Courts, in  forcing  the  dissolution  of  monopolistic  companies  into  their constituent  parts  and  providing  at  the  same  time  various regulations  to  prevent  these  becoming  subject  to  a  common control,  may,  indeed,  for  a  time  be  more  effective,  and,  even though  it  does  not  succeed  in  stimulating  real  competition
 among  men  formerly   colleagues,  yet   may,  by   its   harassing
 
 '  Departmental   Committee  on   Railway  Agreements  and  Amalgamations,
@@ -4913,7 +4953,8 @@ Conference  and  in  all  the  Conferences  engaged  in  the  trade with  India 
 
 Thirdly,  a  boycott  can  be  forced  when  the  intermediary, whom  a  monopolist  wishes  to  use  as  his  instrument,  is,  not a  manufacturer  or  a  wholesaler  purchasing  that  rival's  goods, but  a  railway  company  conveying  them.  When  an  alternative route  for  his  own  goods  is  available,  the  monopolist,  by threatening  the  railway  with  the  withdrawal  of  his  custom, is  sometimes  in  a  position  to  compel  it  to  charge  differential rates  against  his  rival.  In  the  boycott  engineered  by  the Oil  Trust  it  is  even  asserted  that  the  railways  were  compelled to  hand  over  a  part  of  the  extra  charges  levied  on  their rivals  to  the  executive  of  the  Trust.^  A  boycott  of  this  kind may  also  be  operated  through  banks,  pressure  being  exerted upon  them  to  refuse  loans  to  a  rival  producer.
 
-§  6.  Attempts  to  prevent  the  use  of  cut-throat  competition, i.e.  destructive  dumping,  by  legal  enactment  are  confronted with  the  difficulty  of  evasion.  The  American  Industrial Commission  recommended  that  "cutting  prices  in  any  locality
+§  6.  Attempts  to  prevent  the  use  of  cut-throat  competition, i.e.  destructive  dumping,  by  legal  enactment  are  confronted with  the  difficulty  of  evasion.  The  American  Industrial
+Commission  recommended  that  "cutting  prices  in  any  locality
 below,  those  which    prevail    generally,    for    the    purpose    of
 
 ^  RoyaZ  Oommission  on  Shipping  Rings,  Report,  pp.  29-30.
@@ -4943,7 +4984,8 @@ cH.xvni       PUBLIC  CONTEOL  OF  MONOPOLY  315
 
 paid  for  them.  The  main  point  for  our  present  purpose is  that,  when,  as  in  the  conditions  which  this  legislation contemplates,  destructive  dumping  is  attempted  by  interlocal price  discriminations,  the  task  of  preventing  it  is  relatively easy,  because  there  is  something  definite  to  go  on.  When, however,  as,  in  domestic  trade,  often  happens,  we  have  to  do with  cuts  made  on  cdl  sales  of  a  particular  line  of  goods,  the offence  is  not  definite ;  for,  clearly,  not  all  cuts  are  destructive dumping,  and  it  is  difficult  to  distinguish  among  them  the innocent  from  the  guilty.  One  authoritative  writer  proposes as  a  test  that,  "  if  the  price  of  the  particular  grade  of  goods were  first  put  down  and  then  put  up  again,  and  if  rivals  were crushed  in  the  interval,  this  would  be  evidence  that  the purpose  of  the  cut  was  illegitimate."  ^  Such  a  test  has  been attempted  in  the  American  Mann-Elkins  Eailway  Law  of  1910, which  provides  that,  "  when  a  railway  reduces  rates  between competitive  points,  it  shall  not  be  permitted  to  increase  the rates  on  the  cessation  of  the  competition,  unless  it  can  satisfy the  Commission  that  the  conditions  are  changed  otherwise than  by  the  mere  elimination  of  water  competition."  ^  There is  a  similar  provision  in  the  American  Shipping  Act  of  1916 as  regards  shipping  charges  in  interstate  trade.^  But  this test  cannot  be  pushed  very  vigorously  ;  for,  if  it  were,  any firm,  which  lowered  prices  in  a  time  of  depression  or  for purposes  of  experiment,  might  find  itself  precluded  from afterwards  raising  them  again,  if,  meanwhile,  any  other  firm in  the  same  line  had  failed.
 
-Similar  difficulties  stand  in  the  way  of  effective  legislation against  boycotts.  It  is  true  that  such  legislation  has  been widely  attempted.  The  United  States  (under  the  Clayton Law),  Australia,  and  New  Zealand  all  prohibit,  under  penalty, any  person  from  making  the  act  of  sale,  or  the  terms  of  sale, of  anything  conditional  on  the  buyer  not  using  or  dealing  in the  goods  of  any  competitor.  On  similar  lines  the  United States  Federal  Kevenue  Law  of  September  1916  "imposes  a
+Similar  difficulties  stand  in  the  way  of  effective  legislation against  boycotts.  It  is  true  that  such  legislation  has  been widely  attempted.  The  United  States  (under  the  Clayton
+Law),  Australia,  and  New  Zealand  all  prohibit,  under  penalty, any  person  from  making  the  act  of  sale,  or  the  terms  of  sale, of  anything  conditional  on  the  buyer  not  using  or  dealing  in the  goods  of  any  competitor.  On  similar  lines  the  United States  Federal  Kevenue  Law  of  September  1916  "imposes  a
 double  duty  upon   goods  imported  under  agreement  that  the
 
 1  Clark,  The  Control  of  Trusts,  p.  69.
@@ -5222,7 +5264,8 @@ English    Acts    of   Parliament    dealing    with    gas   companies.
 
 336  ECONOMICS  OF  WELFARE  pt.  ii
 
-One  Act,  for  example,  fixes  a  standard  price  of  Ss.  9d.  per thousand  cubic  feet,  and  provides  that,  for  every  penny put  on  or  off  that  price,  the  company  may,  when  there  are reductions,  and  must,  when  there  are  increases,  move  the dividend  up  or  down  a  quarter  per  cent.  Another  illustration is  furnished  by  the  Act  governing  the  Lancashire  Power Company  which  furnishes  electricity  in  bulk.  This  Act "  provides  for  a  dividend  of  8  per  cent  and  an  additional 1*25  per  cent  reduction  in  price  for  every  0*25  per  cent increase  of  dividend  above  8  per  cent,  in  respect  of  every 5  per  cent  charged  below  the  maximum  price  allowed  by the  Act."  ^  Sliding  scales  of  this  kind,  like  sliding  scales of  wages,  are,  of  course,  provided,  not  as  a  substitute  for, but  as  a  complement  to,  a  system  of  periodic  revision  of the  licence  terms ;  for,  if  they  were  treated  as  permanent arrangements,  all  improvements  and  discoveries  that  reduced cost  of  production,  whether  made  by  the  concerns  themselves or  by  others,  would  steadily  and  continually  enhance  profits.
+One  Act,  for  example,  fixes  a  standard  price  of  Ss.  9d.  per thousand  cubic  feet,  and  provides  that,  for  every  penny put  on  or  off  that  price,  the  company  may,  when  there  are reductions,  and  must,  when  there  are  increases,  move  the dividend  up  or  down  a  quarter  per  cent.  Another  illustration is  furnished  by  the  Act  governing  the  Lancashire  Power Company  which  furnishes  electricity  in  bulk.  This  Act
+"  provides  for  a  dividend  of  8  per  cent  and  an  additional 1*25  per  cent  reduction  in  price  for  every  0*25  per  cent increase  of  dividend  above  8  per  cent,  in  respect  of  every 5  per  cent  charged  below  the  maximum  price  allowed  by the  Act."  ^  Sliding  scales  of  this  kind,  like  sliding  scales of  wages,  are,  of  course,  provided,  not  as  a  substitute  for, but  as  a  complement  to,  a  system  of  periodic  revision  of the  licence  terms ;  for,  if  they  were  treated  as  permanent arrangements,  all  improvements  and  discoveries  that  reduced cost  of  production,  whether  made  by  the  concerns  themselves or  by  others,  would  steadily  and  continually  enhance  profits.
 They  are  not  easily  organised  for  new  companies,  because  the appropriate  standards  of  price  and  dividend  cannot  be  determined till  some  experience  has  been  gained  of  the  working of  a  concern.  But  it  is  feasible,  and  is  in  fact  the  practice of  the  Board  of  Trade  in  dealing  with  gas  companies,  to fix  a  simple  maximum  price  at  first  and  to  reserve  power  to substitute  a  sliding  scale  after  the  lapse  of  a  certain  interval.^ An  important  objection  to  these  scale  arrangements  is  that they  are  liable  to  push  prices  up,  not  only  when  the  costs of  raw  materials  and  labour  rise,  but  equally  when  the profits  of  a  company  are  reduced  by  incompetent  management. This  characteristic  represents  a  lapse  from  the  ideal of  simple  competition  and  pro  tanto  weakens  the  inducement towards  enterprising  management — unless,  indeed,  as  sometimes happens,  the  manager's  salary,  or  a  part  of  it,  is  also made  dependent  on  the  scale.  But,  in  spite  of  these  difficulties, sliding  scales,  when  carefully  constructed,  may  be expected  to  make  possible  a  nearer  approach  to  the  system  of
 
 1  H.  Meyer,  Municipal  Ownership  in  Oreat  Britain,  p.  281.
@@ -5354,7 +5397,8 @@ The  defence  of  this  proposition  rests  on  the  following reasons.  First, 
 
 350  ECONOMICS  OF  WELFARE  pt.  n
 
-from  persons  above  this  average.  As  Leroy  Beaulieu  well writes :  "  A  man  of  initiative  will  always  find,  among  the  forty million  inhabitants  of  a  country,  some  audacious  persons  who will  believe  in  him,  will  follow  him,  will  make  their  fortunes with  him  or  will  ruin  themselves  with  him.  He  would  waste his  time  in  trying  to  convince  those  hierarchical  bureaus  which are  the  heavy  and  necessary  thought-organs  and  action-organs of  a  State."  ^  It  follows  that,  in  general,  while  the  hope  of gain  operates  more  strongly  on  private  enterprise  than  on  the public  authority,  the  fear  of  loss  operates  more  strongly  on the  public  authority.  This  implies  that  a  public  authority  will be  less  willing  than  a  private  concern  to  take  risks,  or,  to  put it  technically,  to  provide  the  factor  uncertainty-bearing.  A good  illustration  of  this  tendency  is  afforded  by  the  conduct  of the  British  Government  in  regard  to  the  working  of  the  telephone trunk  lines  after  they  had  been  taken  over  by  the Post  Office  in  1892.  "The  Treasury  compelled  the  Post Office  to  adopt  the  policy  of  refusing  to  make  any  extensions of  doubtful  prospect,  unless  private  persons,  or  the  local authority  interested,  should  guarantee  *  a  specific  revenue  per year,  fixed  with  reference  to  the  estimated  cost  of  working and  maintaining  a  given  mileage  of  trunk-line  wire.' "  ^  The opinion  of  Sir  George  Gibb  may  be  cited  in  evidence  that  this proceeding  is  representative  of  the  general  attitude  of  public authorities.  He  writes  :  "  Whatever  may  be  thought  as  to  the respective  merits  of  private  and  public  ownership,  it  cannot  be denied  that  private  enterprise  does  take  more  risk  than  any government  is  likely  to  do  except  under  pressure  of  military necessities."  ^  Dr.  Marshall  brings  out  very  clearly  the  effect upon  inventions  implied  in  this  unwillingness  of  public  bodies to  bear  uncertainty :  "  It  is  notorious  that,  though  departments of  central  and  municipal  governments  employ  many  thousands of  highly-paid  servants  in  engineering  and  other  progressive industries,  very  few  inventions  of  any  importance  are  made  by^ them ;  and  nearly  all  of  these  few  are  the  work  of  men  like Sir  W.  H.  Preece,  who  had  been  thoroughly  trained  in  free
+from  persons  above  this  average.  As  Leroy  Beaulieu  well writes :  "  A  man  of  initiative  will  always  find,  among  the  forty million  inhabitants  of  a  country,  some  audacious  persons  who will  believe  in  him,  will  follow  him,  will  make  their  fortunes with  him  or  will  ruin  themselves  with  him.  He  would  waste his  time  in  trying  to  convince  those  hierarchical  bureaus  which are  the  heavy  and  necessary  thought-organs  and  action-organs of  a  State."  ^  It  follows  that,  in  general,  while  the  hope  of gain  operates  more  strongly  on  private  enterprise  than  on  the public  authority,  the  fear  of  loss  operates  more  strongly  on the  public  authority.  This  implies  that  a  public  authority  will be  less  willing  than  a  private  concern  to  take  risks,  or,  to  put it  technically,  to  provide  the  factor  uncertainty-bearing.  A good  illustration  of  this  tendency  is  afforded  by  the  conduct  of the  British  Government  in  regard  to  the  working  of  the  telephone trunk  lines  after  they  had  been  taken  over  by  the Post  Office  in  1892.  "The  Treasury  compelled  the  Post
+Office  to  adopt  the  policy  of  refusing  to  make  any  extensions of  doubtful  prospect,  unless  private  persons,  or  the  local authority  interested,  should  guarantee  *  a  specific  revenue  per year,  fixed  with  reference  to  the  estimated  cost  of  working and  maintaining  a  given  mileage  of  trunk-line  wire.' "  ^  The opinion  of  Sir  George  Gibb  may  be  cited  in  evidence  that  this proceeding  is  representative  of  the  general  attitude  of  public authorities.  He  writes  :  "  Whatever  may  be  thought  as  to  the respective  merits  of  private  and  public  ownership,  it  cannot  be denied  that  private  enterprise  does  take  more  risk  than  any government  is  likely  to  do  except  under  pressure  of  military necessities."  ^  Dr.  Marshall  brings  out  very  clearly  the  effect upon  inventions  implied  in  this  unwillingness  of  public  bodies to  bear  uncertainty :  "  It  is  notorious  that,  though  departments of  central  and  municipal  governments  employ  many  thousands of  highly-paid  servants  in  engineering  and  other  progressive industries,  very  few  inventions  of  any  importance  are  made  by^ them ;  and  nearly  all  of  these  few  are  the  work  of  men  like Sir  W.  H.  Preece,  who  had  been  thoroughly  trained  in  free
 
 ^  L'Etat  modcme,  pp.  56,  208.
 
@@ -5439,7 +5483,8 @@ possession  of  that  right.      It  is  natural,  therefore,  to  say  that
 
 358  ECONOMICS  OF  WELFAEE  pt.  n
 
-the  price  paid  ought  not  to  be  the  market  value  as  it  actually is,  but  the  market  value  as  it  would  be  if  this  anti-social right  were  eliminated.  But  here  the  considerations  set out  at  the  end  of  the  last  chapter  give  us  pause.  Some concession  must,  it  would  seem,  be  made  in  the  interests of  recent  purchasers  who  have  acquired  shares  in  the  concern in  good  faith  at  the  high  existing  values.  How  large  this concession  should  be  cannot,  of  course,  be  laid  down  in general  terms.  In  each  separate  instance  a  detailed  review will  have  to  be  made  of  all  relevant  circumstances,  including "  legitimate  expectations  "  that  have  been  created,  and  on  this foundation  common  sense  must  be  invoked  to  furnish  a "  reasonable "  compromise.  When  the  purchase  price  is settled,  payment  will,  of  course,  in  general  be  made  by an  issue  of  government,  or  municipal,  or  "  public  authority  " {e.g.  Port  of  London  Authority)  stock  bearing  fixed  interest, and  not  by  an  actual  transfer  of  cash.
+the  price  paid  ought  not  to  be  the  market  value  as  it  actually is,  but  the  market  value  as  it  would  be  if  this  anti-social right  were  eliminated.  But  here  the  considerations  set out  at  the  end  of  the  last  chapter  give  us  pause.  Some concession  must,  it  would  seem,  be  made  in  the  interests of  recent  purchasers  who  have  acquired  shares  in  the  concern in  good  faith  at  the  high  existing  values.  How  large  this concession  should  be  cannot,  of  course,  be  laid  down  in general  terms.  In  each  separate  instance  a  detailed  review will  have  to  be  made  of  all  relevant  circumstances,  including "  legitimate  expectations  "  that  have  been  created,  and  on  this foundation  common  sense  must  be  invoked  to  furnish  a
+"  reasonable "  compromise.  When  the  purchase  price  is settled,  payment  will,  of  course,  in  general  be  made  by an  issue  of  government,  or  municipal,  or  "  public  authority  " {e.g.  Port  of  London  Authority)  stock  bearing  fixed  interest, and  not  by  an  actual  transfer  of  cash.
 
 §  10.  This  question  of  the  purchase  price  leads  on  to a  very  important  consideration  with  which  this  Part  may suitably  close.  At  first  sight  it  might  seem  that,  if  the public  has  to  pay  the  full  market  value  for  a  monopolistic concern,  which  is  charging  exorbitant  prices  for  its  products, no  national  advantage  can  possibly  result.  The  monopolist simply  takes  in  a  lump  sum  what  otherwise  he  would  have got  in  an  annual  tribute.  This  way  of  looking  at  the matter  is,  however,  mistaken.  The  evil  of  monopoly  is  not merely,  or  even  mainly,  that  it  enables  one  set  of  people  to mulct  another  set.  It  is  that  it  causes  resources  to  be  held back  from  a  form  of  investment  in  which  the  value  of  the marginal  social  net  product  is  larger  than  it  is  elsewhere, and  thereby  contracts  the  national  dividend.  To  do  away with  this  monopolistic  policy  will  increase  production  and  so benefit  the  country  as  a  whole,  in  spite  of  the  fact  that, in  order  to  do  away  with  it,  one  part  of  the  community  has to  pay  a  fine  to  another  part.  From  the  standpoint  of  the national  dividend,  therefore,  it  is  greatly  preferable  that  the Government  should  pay  the  ransom  demanded  by  the monopolist,  write  off  part  of  the  purchase  price,  and  then operate  the  concern  on  terms  that  would  have  yielded  normal
 
@@ -5595,7 +5640,8 @@ CH.  Ill  VOLUNTAEY  AEEANGEMENTS  375
 the  conciliatory,  as  distinguished  from  the  litigious,  character of  negotiations,  is  often  still  further  emphasised  by  an  arrangement, in  accordance  with  which  the  chairman  (a  representative employer)  and  vice-chairman  (a  representative  workman)  sit side  by  side  at  the  Board,  thus  securing  opportunities  for conference  at  critical  points  in  the  discussion.^
 
 A  second  inference  is  that  the  Board  should  not  be  allowed to  pronounce  upon  any  matter  by  the  vote  of  a  bare  majority.
-When  the  solidarity  of  both  of  the  two  sides  is  complete,  there is,  of  course,  little  prospect  that  any  vote  will  be  given,  which  is not  either  unanimous  or  equally  divided.  But,  when  organisation is  less  perfect,  there  is  always  the  possibility  of  defection  on the  part  of  one  or  two  representatives  of  either  party.  To allow  the  result  of  the  discussion  to  be  determined  by  such  an incident  is  to  court  grave  danger.  So  much  dissatisfaction might  be  aroused  that  the  whole  conciliatoiy  machinery  would be  immediately  overturned.  It  is  true  that  these  difficulties do  not  seem  to  have  been  experienced  in  this  country,  and that,  in  a  number  of  instances,  the  rules  provide  for  a  bare majority  vote,  subject,  of  course,  to  the  condition  that,  if  equal numbers  of  employers  and  employed  happen  to  be  present, only  equal  numbers  shall  have  the  opportunity  of  voting.  In the  United  States,  however,  where,  owing  to  the  weakness of  the  Unions,  there  is  a  greater  probability  of  cross- voting, things  have  worked  out  differently.  Thus,  Mr.  Durand, Secretary  of  the  Industrial  Commission,  asserts,  both  that the  bare  majority  method  will  not  work,  and  also  that  decision by  unanimous  agreement  has  become  the  ordinary  practice."
+When  the  solidarity  of  both  of  the  two  sides  is  complete,  there is,  of  course,  little  prospect  that  any  vote  will  be  given,  which  is not  either  unanimous  or  equally  divided.  But,  when  organisation is  less  perfect,  there  is  always  the  possibility  of  defection  on the  part  of  one  or  two  representatives  of  either  party.  To allow  the  result  of  the  discussion  to  be  determined  by  such  an incident  is  to  court  grave  danger.  So  much  dissatisfaction might  be  aroused  that  the  whole  conciliatoiy  machinery  would be  immediately  overturned.  It  is  true  that  these  difficulties do  not  seem  to  have  been  experienced  in  this  country,  and that,  in  a  number  of  instances,  the  rules  provide  for  a  bare majority  vote,  subject,  of  course,  to  the  condition  that,  if  equal numbers  of  employers  and  employed  happen  to  be  present, only  equal  numbers  shall  have  the  opportunity  of  voting.  In the  United  States,  however,  where,  owing  to  the  weakness of  the  Unions,  there  is  a  greater  probability  of  cross- voting, things  have  worked  out  differently.  Thus,  Mr.  Durand,
+Secretary  of  the  Industrial  Commission,  asserts,  both  that the  bare  majority  method  will  not  work,  and  also  that  decision by  unanimous  agreement  has  become  the  ordinary  practice."
 
 Thirdly  and  lastly,  it  will  not,  as  a  rule,  be  desirable  for the  meetings  of  the  Board  to  be  conducted,  like  those  of  the American  interstate  bituminous  coal  conferences,  in  public.
 It  may,  indeed,  be  held  that  such  a  system  has  educative advantages ;  but,  on  the  other  hand,  the  policy  of  deliberation in  camera,  which  is  usual  in  England,  may  be  expected  to
@@ -5619,7 +5665,8 @@ to    it    till    conferences    have    failed    and    no    other    resor
 
 cH.  in  VOLUNTAEY  AEEANGEMENTS  377
 
-is  left.^  Hence,  in  general  questions,  even  when  there is  an  arbitration  agreement  in  reserve,  it  is  well  to  enforce delay,  in  the  hope  that  the  greater  coolness  of  an  adjourned discussion  may  bring  about  a  settlement.  The  Federated Districts  Coal  Board  realises  this  so  fully  that,  when  they fail  to  agree,  a  second  meeting  is  held  of  which  twenty-one days'  notice  must  be  given.  At  this  meeting  the  neutral chairman  is  present,  but  he  only  exercises  his  casting  vote after  another  effort  has  been  made  to  bring  about  a  settlement acceptable  to  both  sides.
+is  left.^  Hence,  in  general  questions,  even  when  there is  an  arbitration  agreement  in  reserve,  it  is  well  to  enforce delay,  in  the  hope  that  the  greater  coolness  of  an  adjourned discussion  may  bring  about  a  settlement.  The  Federated
+Districts  Coal  Board  realises  this  so  fully  that,  when  they fail  to  agree,  a  second  meeting  is  held  of  which  twenty-one days'  notice  must  be  given.  At  this  meeting  the  neutral chairman  is  present,  but  he  only  exercises  his  casting  vote after  another  effort  has  been  made  to  bring  about  a  settlement acceptable  to  both  sides.
 
 Granted,  however,  that  arbitration  is  a  pis  oiler,  the question  still  remains  whether  provision  should  be  made for  resort  to  it  in  the  last  instance.  The  argument  in favour  of  incorporating  a  clause  to  this  effect  in  industrial agreements  is  drawn  from  the  obvious  direct  advantages derivable  therefrom.  In  the  absence  of  such  a  provision, differences  may  entail  strikes  and  lock-outs,  with  all  the material  loss  and  mutual  irritation  which  these  involve.
 And,  even  if  a  modus  vivendi  upon  the  immediate  issue  be found,  we  can  never  be  certain  that  the  controversy  will pass  away  without  incidentally .  destroying  the  established conciliatory  system."  If,  however,  the  means  of  securing an  arbitrator  are  provided  beforehand,  both  sides  have guarded  themselves,  in  a  calm  moment,  against  a  possible future  access  of  passion  and  excitement.  Their  policy  is similar  to  that  of  a  person  who,  unable  to  trust  his  will to  be  sober,  goes  voluntarily  into  an  inebriate  home.  The vis  inertiae  is  thrown  upon  the  side  of  peace,  since  there is  no  escape  from  an  amicable  solution  except  the  strong step  of  withdrawal  from  the  Board.
@@ -5728,7 +5775,8 @@ CHAPTER    IV
 
 MEDIATION
 
-§  1.  The  experience  of  the  United  Kingdom  and  of  the United  States  affords  abundant  proof  that  purely  voluntary arrangements  entered  into  by  employers  and  workpeople,  when worked  in  a  friendly  spirit,  can  do  a  great  deal  towards  promoting industrial  peace.  But  these  arrangements  are  not adequate  to  prevent  strikes  or  lock-outs  in  all  circumstances.
+§  1.  The  experience  of  the  United  Kingdom  and  of  the
+United  States  affords  abundant  proof  that  purely  voluntary arrangements  entered  into  by  employers  and  workpeople,  when worked  in  a  friendly  spirit,  can  do  a  great  deal  towards  promoting industrial  peace.  But  these  arrangements  are  not adequate  to  prevent  strikes  or  lock-outs  in  all  circumstances.
 Purely  conciliatory  schemes  may  be  broken  into  by  war  even during  the  period  of  their  currency ;  and  schemes  in  which  provision is  made  for  arbitration  may  fail  to  be  renewed  when this  period  comes  to  an  end.  On  occasions  of  this  kind,  when voluntary  machinery  within  an  industry  is  lacking  or  threatens to  prove  inadequate,  something  further  is  necessary  if  industrial war  is  to  be  averted.  The  solution  which  naturally suggests  itself  is  that  of  friendly  mediation.  In  behaK  of this  the  general  argument  is  strong  and  straightforward.
 When  once  a  difference  has  become  accentuated,  and,  still more,  when  it  has  developed  into  an  open  conflict,  both  sides are  apt  to  be  striving  for  the  "  mastery,"  as  well  as  for  the particular  object  in  dispute.  They  stand  to  lose  dignity  as well  as  money,  and,  consequently,  their  obstinacy  will  be  much greater  than  the  material  point  alone  can  justify.  Not only  is  this,  as  a  matter  of  fact,  so,  but  it  is  frequently  known to  be  so  by  the  parties  themselves.  They  will  often  have considered  some  matter  worth  the  chance  of  a  rupture,  but not  worth  the  certainty  of  one.  Hence,  when  the  rupture actually  arrives,  all  that  may  be  needed  is  some  device  for facilitating  withdrawal,  without  undue  loss  of  dignity,  from
 a  position  assumed  for  purposes  of  bluff.     Even  if,  in  the
@@ -5774,7 +5822,8 @@ CHAPTEK   V
 COERCIYE   INTERVENTION
 
 §  1.  Just  as  differences  may  prove  too  hard  for  voluntary conciliation  schemes,  so  too  they  may  defy  the  efforts  of mediators.  The  possibility,  or  rather,  except  in  the  developed industries  of  countries  which  have  reached  a  high  stage  of industrial  peace,  the  frequent  occurrence  of  these  intractable controversies  makes  it  necessary  to  inquire  whether,  and  how far,  resort  should  be  had  to  the  coercive  powers  of  the  State.
-Intervention  of  this  kind  may  take  place  in  four  principal ways.  Of  these  the  simplest  and  mildest  merely  makes  provision for  disputants  to  enter  the  net  of  compulsory  adjudication whenever  both  of  them  wish  to  do  so.  Examples are  fairly  numerous.  In  New  South  Wales  the  Industrial Arbitration  Act  of  1901  empowered  any  industrial  union to  make  an  agreement  relatively  to  any  industrial  matter  with another  union  or  with  an  employer,  which,  "  if  made  for  a specified  term  not  exceeding  three  years,  and,  if  a  copy  be filed  with  the  registrar,  will  be  binding  on  the  parties  thereto and  on  every  person  while  he  is  a  member  of  any  union which  is  a  party  to  the  agreement " ;  and  declares  "  that  any such  agreement,  as  between  the  parties  bound  by  the  same, shall  have  the  same  effect,  and  may  be  enforced  in  the  same way,  as  an  award  of  the  Court  of  Arbitration."^  The  New Zealand  law  makes  industrial  agreements  enforceable  in  the same  way  as  awards  of  the  national  Court  of  Arbitration.
+Intervention  of  this  kind  may  take  place  in  four  principal ways.  Of  these  the  simplest  and  mildest  merely  makes  provision for  disputants  to  enter  the  net  of  compulsory  adjudication whenever  both  of  them  wish  to  do  so.  Examples are  fairly  numerous.  In  New  South  Wales  the  Industrial
+Arbitration  Act  of  1901  empowered  any  industrial  union to  make  an  agreement  relatively  to  any  industrial  matter  with another  union  or  with  an  employer,  which,  "  if  made  for  a specified  term  not  exceeding  three  years,  and,  if  a  copy  be filed  with  the  registrar,  will  be  binding  on  the  parties  thereto and  on  every  person  while  he  is  a  member  of  any  union which  is  a  party  to  the  agreement " ;  and  declares  "  that  any such  agreement,  as  between  the  parties  bound  by  the  same, shall  have  the  same  effect,  and  may  be  enforced  in  the  same way,  as  an  award  of  the  Court  of  Arbitration."^  The  New Zealand  law  makes  industrial  agreements  enforceable  in  the same  way  as  awards  of  the  national  Court  of  Arbitration.
 Mr.  Mundella's  abortive  English  Act  of  1872,  the  Massachusetts provision  that,  when  both  parties  refer  a  difference to  the  State  Board,  the  decision  automatically  becomes  binding, »  Labour  GazdU,  Feb.  1902,  p.  39.
 391
 
@@ -5828,7 +5877,8 @@ considerations  of  weight  may  be  advanced.  In  the  first  place, State  ac
 
 OH.  V  COERCIVE  INTEEVENTION  395
 
-competent  to  provide.  Thirdly,  it  may  be  urged  that,  where the  workpeople's  organisation  is  powerful,  extension  by authority  is  superfluous,  because  private  enterprise  is suflSicient  to  ensure  it.  The  employers  are  anxious  to  have recalcitrant  competitors  brought  into  line,  and  the  workpeople are  no  less  anxious  to  help  them.  Hence,  "  Trade  Unions assist  employers'  associations  to  coerce  employers  into  submission to  an  agreement  which  they  have  not  signed,"  and "collective  bargaining  thus  extends  over  a  much  larger  field than  Trade  Unionism."  ^  The  United  States  Industrial  Commission found,  for  example,  that  in  Illinois  the  United Mine  Workers'  Society  is  expected  to  strike  or  threaten  to strike  in  order  to  bring  recalcitrant  employers  to  terms  and that  in  practice  it  is  generally  successful  in  securing  this result.^  This  last  consideration,  however,  is  obviously  not relevant  to  industries  in  which  the  workpeople's  organisation is  weak.  On  the  whole,  in  spite  of  the  possible  risks  to consumers  and  of  the  practical  difiSculties  set  out  above,  and  in spite  also  of  the  danger  that  "  the  extension  of  the  benefits  of organisation  to  the  unorganised  may  tend  to  perpetuate  the class  of  non-union  hangers-on  of  labour,  and  unfederated hangers-on  of  capitalists,  men  who  reap  the  benefit  of organisation  but  refuse  to  pay  their  share,"  ^  it  would  seem that  opinion  in  this  country  is  moving  in  favour  of  this strictly  limited  form  of  coercive  State  intervention.  Definite support  was  given  to  it  in  the  Report  of  the  Industrial Council  (1912),  subject  to  the  condition  that  the  Board  of Trade  should  not  entertain  any  application  for  the  extension of  an  agreement,  unless  such  application  was  received  from both  the  parties  to  the  agreement.
+competent  to  provide.  Thirdly,  it  may  be  urged  that,  where the  workpeople's  organisation  is  powerful,  extension  by authority  is  superfluous,  because  private  enterprise  is suflSicient  to  ensure  it.  The  employers  are  anxious  to  have recalcitrant  competitors  brought  into  line,  and  the  workpeople are  no  less  anxious  to  help  them.  Hence,  "  Trade  Unions assist  employers'  associations  to  coerce  employers  into  submission to  an  agreement  which  they  have  not  signed,"  and "collective  bargaining  thus  extends  over  a  much  larger  field than  Trade  Unionism."  ^  The  United  States  Industrial  Commission found,  for  example,  that  in  Illinois  the  United
+Mine  Workers'  Society  is  expected  to  strike  or  threaten  to strike  in  order  to  bring  recalcitrant  employers  to  terms  and that  in  practice  it  is  generally  successful  in  securing  this result.^  This  last  consideration,  however,  is  obviously  not relevant  to  industries  in  which  the  workpeople's  organisation is  weak.  On  the  whole,  in  spite  of  the  possible  risks  to consumers  and  of  the  practical  difiSculties  set  out  above,  and  in spite  also  of  the  danger  that  "  the  extension  of  the  benefits  of organisation  to  the  unorganised  may  tend  to  perpetuate  the class  of  non-union  hangers-on  of  labour,  and  unfederated hangers-on  of  capitalists,  men  who  reap  the  benefit  of organisation  but  refuse  to  pay  their  share,"  ^  it  would  seem that  opinion  in  this  country  is  moving  in  favour  of  this strictly  limited  form  of  coercive  State  intervention.  Definite support  was  given  to  it  in  the  Report  of  the  Industrial Council  (1912),  subject  to  the  condition  that  the  Board  of Trade  should  not  entertain  any  application  for  the  extension of  an  agreement,  unless  such  application  was  received  from both  the  parties  to  the  agreement.
 
 §  3.  The  third  way  of  State  intervention  is  by  laws  compelling industrial  differences  to  be  referred  to  some  tribunal before  any  strike  or  lock-out  in  the  industries  covered  by  the law  is  permitted.  This  system  is  best  illustrated  by  the Canadian  Industrial  Disputes  Investigation  Act  of  1907.
 This  Act  is  not  of  general  application,  but  refers  exclusively
@@ -6202,7 +6252,8 @@ minimum.     In  Wellington  the  percentage  receiving  more  than
 
 432  ECONOMICS  OF  WELFARE  pt.  m
 
-the  minimum  was  57,  in  Christchurch  47,  and  in  Dunedin 46."  ^  The  same  point  is  illustrated  in  a  rough  way  by  the policy  of  certain  American  unions,  which  enter  into  agreements with  employers  concerning  both  a  standard  and  a minimum  wage.  In  the  Norfolk  and  Western  Eailway  shops in  Roanoke  the  minimum  wage  was  20  cents,  while  the standard  rate  was  that  received  by  the  largest  number  of  men in  the  shop,  namely,  24  cents  per  hour.  Again,  in  an  agreement made  in  1903  between  the  "  Soo "  Railway  and  the International  Association  of  Machinists,  "  it  is  stipulated  that in  the  machine  shops  of  the  railway  company  the  minimum rate  shall  be  30  cents  per  hour,  and  the  standard  rate  34^ cents  per  hour."  ^  The  whole  matter  is  well  summed  up  by the  Reporter  to  the  United  States  Bureau  of  Labour  in  1915:
+the  minimum  was  57,  in  Christchurch  47,  and  in  Dunedin 46."  ^  The  same  point  is  illustrated  in  a  rough  way  by  the policy  of  certain  American  unions,  which  enter  into  agreements with  employers  concerning  both  a  standard  and  a minimum  wage.  In  the  Norfolk  and  Western  Eailway  shops in  Roanoke  the  minimum  wage  was  20  cents,  while  the standard  rate  was  that  received  by  the  largest  number  of  men in  the  shop,  namely,  24  cents  per  hour.  Again,  in  an  agreement made  in  1903  between  the  "  Soo "  Railway  and  the
+International  Association  of  Machinists,  "  it  is  stipulated  that in  the  machine  shops  of  the  railway  company  the  minimum rate  shall  be  30  cents  per  hour,  and  the  standard  rate  34^ cents  per  hour."  ^  The  whole  matter  is  well  summed  up  by the  Reporter  to  the  United  States  Bureau  of  Labour  in  1915:
 "  Employers  have  frequently  said  to  me  that  they  believed there  was  a  tendency  in  that  direction — i.e.  for  the  minimum to  become  the  maximum — but  they  have  seldom  been  able to  furnish  evidence  to  that  effect  from  their  own  establishments. At  times  I  have  found  on  enquiry  that  not  a  single man  in  their  own  plants  was  receiving  the  minimum  wage.
 The  employers'  opinion  seems  to  be  more  the  result  of a  priori  reasoning  than  the  result  of  experience.  Nor  on  reflection is  it  easy  to  see  why  the  minimum  should  become  the maximum.  .  .  .  There  seems  to  be  no  reason  why  under  this system  there  should  not  be  the  same  competition  among  employers as  under  the  old  system  to  secure  the  most  efficient and  highly  skilled  workmen,  and  there  is  no  reason  why  such men  should  not  get  wages  based  on  their  superior  efficiency.
 Victorian  statistics  on  this  point  are  lacking,  but  in  New Zealand,  where  minimum  wages  are  fixed  by  the  arbitration
@@ -6357,7 +6408,8 @@ But  premium  plans  do  not  give  any  pledge  that  this  will  be. done ;  t
 
 there,  as  it  has  already  been  overcome  in  the  textile  industries and  in  coal-mining.
 
-§  10.  The  cutting  or  nibbling  of  rates  may  be  attempted by  an  employer  either  quite  honestly,  when  experience  has shown  that  a  particular  rate  was  fixed  too  high  relatively to  rates  generally,  or  dishonestly  in  pure  exploitation.  It  is plain  that  the  first  sort  of  cutting  ought,  in  any  satisfactory system,  to  be  provided  for,  just  as  provision  should  also  be made  for  raising  rates  which  have  accidentally  been  set  too low.  Elaborate  precautions  should  be  taken  to  ensure  that both  these  sorts  of  error  occur  very  rarely,  but,  when  they  do occur,  machinery  for  correcting  them  should  be  available.  If the  machinery  is  regarded  with  confidence  by  the  workpeople, the  fear  of  this  class  of  cut  will  do  little  harm.  Exploitation cuts,  on  the  other  hand,  must  be  absolutely  prevented.  With piece-wages  settled  by  individual  bargaining  between  separate wage-earners  and  their  employers,  neither  of  these  things  can be  done.  Furthermore,  when  a  bad  employer,  under  this arrangement,  succeeds  in  "  nibbling "  the  rate,  his  success makes  it  difficult  for  his  competitors  to  refrain  from  following his  example,  and  is  apt,  therefore,  to  start  a  cumulative movement.  But  it  is  not  necessary  that  piece-rates  should be  fixed  by  individual  bargaining.  In  this  fact  the  solution of  the  problem  may  be  found.  For  collective  bargaining furnishes  a  guarantee  against  the  kind  of  nibbling  which is  really  exploitation  and  also  makes  it  easy  to  provide machinery  —  whether  joint-committees  or  jointly  appointed rate-fixers — to  adjust  particular  rates,  in  the  original  fixing of  which  a  mistake  has  been  made.  In  this  connection  it  is interesting  to  note  that  the  rapid  extension  of  piece-work  in the  engineering  trade,  which  took  place  during  the  war — it was  no  doubt  facilitated  by  the  greater  uniformity  of  products which  was  required — "  led  to  a  great  variety  of  forms  of collective  bargaining.  In  some  establishments  a  new  pieceprice  is  submitted  to  the  Works  Committee  before  it  is discussed  with  the  individual  workman.  In  others  an Appeals  Committee  has  been  instituted  to  consider  and  bring forward  complaints  against  piece-prices  or  premium  bonus
+§  10.  The  cutting  or  nibbling  of  rates  may  be  attempted by  an  employer  either  quite  honestly,  when  experience  has shown  that  a  particular  rate  was  fixed  too  high  relatively to  rates  generally,  or  dishonestly  in  pure  exploitation.  It  is plain  that  the  first  sort  of  cutting  ought,  in  any  satisfactory system,  to  be  provided  for,  just  as  provision  should  also  be made  for  raising  rates  which  have  accidentally  been  set  too low.  Elaborate  precautions  should  be  taken  to  ensure  that both  these  sorts  of  error  occur  very  rarely,  but,  when  they  do occur,  machinery  for  correcting  them  should  be  available.  If the  machinery  is  regarded  with  confidence  by  the  workpeople, the  fear  of  this  class  of  cut  will  do  little  harm.  Exploitation cuts,  on  the  other  hand,  must  be  absolutely  prevented.  With piece-wages  settled  by  individual  bargaining  between  separate wage-earners  and  their  employers,  neither  of  these  things  can be  done.  Furthermore,  when  a  bad  employer,  under  this arrangement,  succeeds  in  "  nibbling "  the  rate,  his  success makes  it  difficult  for  his  competitors  to  refrain  from  following his  example,  and  is  apt,  therefore,  to  start  a  cumulative movement.  But  it  is  not  necessary  that  piece-rates  should be  fixed  by  individual  bargaining.  In  this  fact  the  solution of  the  problem  may  be  found.  For  collective  bargaining furnishes  a  guarantee  against  the  kind  of  nibbling  which is  really  exploitation  and  also  makes  it  easy  to  provide machinery  —  whether  joint-committees  or  jointly  appointed rate-fixers — to  adjust  particular  rates,  in  the  original  fixing of  which  a  mistake  has  been  made.  In  this  connection  it  is interesting  to  note  that  the  rapid  extension  of  piece-work  in the  engineering  trade,  which  took  place  during  the  war — it was  no  doubt  facilitated  by  the  greater  uniformity  of  products which  was  required — "  led  to  a  great  variety  of  forms  of collective  bargaining.  In  some  establishments  a  new  pieceprice  is  submitted  to  the  Works  Committee  before  it  is discussed  with  the  individual  workman.  In  others  an
+Appeals  Committee  has  been  instituted  to  consider  and  bring forward  complaints  against  piece-prices  or  premium  bonus
 times   fixed    by    the    management.       In    others    again  .  .  .
 
 CH.  VIII         METHODS  OF  EEMUNEEATION  441
@@ -6410,7 +6462,8 @@ marked  off  along  Ox,  and  the  demand  and  supply  prices  (in  terma  of  
 
 Since  every  increase  of  exertion  on  the  part  of  workpeople  enables  employers to  finish  any  given  job  more  quickly,  and  so  to  start  their  machinery  upon  some
 
-other  job,  the  demand  curve  DD' will  slope  upwards  towards  the right.  Since,  if  a  man  is  at  work at  all,  neither  public  opinion  nor his  own  comfort  will  allow  him  to do  absolutely  nothing,  the  supply curve  SS'  will  start  at  a  point some  distance  along  Ox,  and, thereafter,  will  slope  upward  somewhat steeply.  Let  it  cut  DD'  in P.  Through  P  draw  PM  jierpendicular  to  Ox,  and  PR  perpendicular to  Oy.  Then,  apart from  possible  injurious  reactions on  efficiency  that  are  not  here considered,  the  amount  of  exertion by  a  typical  workman,  which  is most  advantageous  to  the  national dividend  and  economic  welfare,  is measured  by  OM,  and  the  corresponding amount  of  his  output by  the  rectangle  OMPR.  If  the  wage  paid  to  him  is  wholly  independent  of  his exertions  and  consequent  output,  the  amount  of  his  exertions  will  approximate to  OS,  and  his  output  to  OSCJK.  An  amount  of  exertion  OM,  and  consequent output  OMPR,  can  be  obtained  eitJier  by  the  offer  of  a  rate  (in  product)  PM for  each  unit  of  exertion  (which  means  each  PM  units  of  output)  ;  or  by  the offer  of  an  aggregate  wage  (in  product) — per  day  or  whatever  the  time-unit  may be — equal  to  OMPR,  conditional  upon  the  man  producing  OMPR  units  of  output, any  failure  to  reach  this  standard  involving  the  payment  of  a  considerably lower  wage.
+other  job,  the  demand  curve  DD' will  slope  upwards  towards  the right.  Since,  if  a  man  is  at  work at  all,  neither  public  opinion  nor his  own  comfort  will  allow  him  to do  absolutely  nothing,  the  supply curve  SS'  will  start  at  a  point some  distance  along  Ox,  and, thereafter,  will  slope  upward  somewhat steeply.  Let  it  cut  DD'  in
+P.  Through  P  draw  PM  jierpendicular  to  Ox,  and  PR  perpendicular to  Oy.  Then,  apart from  possible  injurious  reactions on  efficiency  that  are  not  here considered,  the  amount  of  exertion by  a  typical  workman,  which  is most  advantageous  to  the  national dividend  and  economic  welfare,  is measured  by  OM,  and  the  corresponding amount  of  his  output by  the  rectangle  OMPR.  If  the  wage  paid  to  him  is  wholly  independent  of  his exertions  and  consequent  output,  the  amount  of  his  exertions  will  approximate to  OS,  and  his  output  to  OSCJK.  An  amount  of  exertion  OM,  and  consequent output  OMPR,  can  be  obtained  eitJier  by  the  offer  of  a  rate  (in  product)  PM for  each  unit  of  exertion  (which  means  each  PM  units  of  output)  ;  or  by  the offer  of  an  aggregate  wage  (in  product) — per  day  or  whatever  the  time-unit  may be — equal  to  OMPR,  conditional  upon  the  man  producing  OMPR  units  of  output, any  failure  to  reach  this  standard  involving  the  payment  of  a  considerably lower  wage.
 
 CH.  VIII  METHODS  OF  EEMUNEEATION  445
 
@@ -6573,7 +6626,8 @@ They  discuss,  but  do  not  definitely  recommend ,  rules  prohibiting  emplo
 458  ECONOMICS  OF  WELFARE  pt.  m
 
 account  of  the  development  of  these  methods  in  the  London building  trades  :  "  That  system  of  mutual  assistance  in  getting jobs,  which  a  man  and  his  mates  render  to  one  another,  is extended  and  carried  out  in  a  more  systematic  manner  by means  of  the  vacant  books  of  the  trade  unions.  Each  man,  as he  becomes  unemployed,  writes  his  name  in  the  vacant  book  at the  local  branch  office  or  meeting-place ;  and  then  every  other member  of  the  branch — and  branches  ordinarily  number  from 20  up  to  400  or  500 — is  looking  for  a  job  for  him,  or,  to  be more  exact,  all  members  of  the  branch  are  on  the  look-out  for vacancies  to  clear  the  vacant  book.  Obligations  are  imposed on  all  members  to  inform  the  branch  secretary  when  men  are wanted  anywhere;  and,  whilst  in  some  unions — for  instance, the  Amalgamated  Carpenters  and  Joiners — a  small  sum, generally  6d.  per  member,  is  given  to  any  one  who  will  take unemployed  men  off  the  books,  a  heavy  fine  is  imposed  on any  one  known  to  be  giving  preference  to  non-union  men.
-The  usual  thing  is  to  inform  the  secretary  where  men  are,  or are  likely  to  be,  wanted,  and  the  latter  is  bound  to  inform  outof-work  members  where  best  to  look  for  jobs."  ^  In  England since  1893  still  further  information  of  this  kind,  in  a  more widely  accessible  form,  has  been  furnished  officially  through the  Labour  Gazette.  At  the  present  time  the  Employment Exchanges  also  act  as  powerful  informing  agencies.  They extend  the  inquiry  work  carried  on  by  trade  unions,  and "  enable  the  workman  to  ascertain,  by  calling  at  an  office  in his  own  neighbourhood,  what  enquiries  have  been  made  for his  own  kind  of  labour  all  over  London."  ^  When  the  Exchanges of  different  towns  are  inter-connected,  the  workman  is brought  into  contact  with  a  still  wider  range  of  information.
+The  usual  thing  is  to  inform  the  secretary  where  men  are,  or are  likely  to  be,  wanted,  and  the  latter  is  bound  to  inform  outof-work  members  where  best  to  look  for  jobs."  ^  In  England since  1893  still  further  information  of  this  kind,  in  a  more widely  accessible  form,  has  been  furnished  officially  through the  Labour  Gazette.  At  the  present  time  the  Employment
+Exchanges  also  act  as  powerful  informing  agencies.  They extend  the  inquiry  work  carried  on  by  trade  unions,  and "  enable  the  workman  to  ascertain,  by  calling  at  an  office  in his  own  neighbourhood,  what  enquiries  have  been  made  for his  own  kind  of  labour  all  over  London."  ^  When  the  Exchanges of  different  towns  are  inter-connected,  the  workman  is brought  into  contact  with  a  still  wider  range  of  information.
 Thus,  in  Germany :  "  In  order  to  ensure  the  mobility  of labour,  it  is  considered  to  be  of  importance  that  the  agencies for  obtaining  employment  in  the  different  parts  of  the  German Empire  should  be  linked  up  by  a  system  of  inter-communication. This  system  is  provided  by  the  Federations  of  Labour Registries.  ...  In  the  Grand  Duchy  of  Baden  all  are  tele-
 phonically    in    communication,    and    want    or   superfluity   of
 
@@ -6602,7 +6656,8 @@ This  evidently  involves  the  overcoming  of  considerable  friction. §  8.  
 
 CH.  IX  DISTEIBUTION  OF  LABOUK  461
 
-simply  allow  each  side  to  post  up  in  the  Exchange  a  statement that  a  stoppage  of  work  exists  in  such  and  such  an  establishment ;  that  they  should  be  wholly  separated  from  charitable relief — association  with  such  relief  both  keeps  away  the  best men  from  fear  of  injuring  their  reputation  as  workers  and makes  employers  unwilling  to  apply  to  the  Exchanges ;  that they  should  be  given  prestige  by  municipal  or  State  authorisation, and  should  be  advertised  further,  so  far  as  practicable, by  being  made  the  exclusive  agency  for  the  engagement  of workpeople  employed  by  public  authorities.  The  question whether  fees  should  be  charged  to  the  workpeople  making use  of  them  is  debatable.  The  French  law  of  1904  forbids even  private  Exchanges  to  make  such  a  charge.  But  the Transvaal  Indigency  Commission  points  out  that  "  the  charging of  fees  is  by  far  the  most  effective  method  of  keeping  away those  who  are  not  really  in  search  of  work  " ;  ^  and,  if  such persons  are  driven  off,  the  Exchanges  will  undoubtedly  prove more  attractive  to  employers.  It  is,  further,  open  to  the State,  if  it  chooses,  to  increase  the  proportion  of  vacancies that  are  filled  through  Exchanges  by  some  form  of  legal suasion.  A  step  in  this  direction  would  be  taken  if  the registration  at  an  Exchange  of  all  workpeople  out  of  employment were  made  obligatory ;  for,  if  that  were  done,  the inducement  to  employers  to  resort  to  these  centres  of  engagement would  be  increased.  Such  a  step  is  suggested  by  the Poor  Law  Commissioners  in  these  terms :  "  We  think  that, if,  as  will  be  proposed  subsequently,  the  State  contributes to  the  unemployed  benefit  paid  to  each  trade  unionist,  the State  might  well  make  it  a  condition  of  such  payment  that the  trade  unionist,  when  out  of  work,  should,  register  his name  and  report  himself  to  the  local  Labour  Exchange,  in addition  (if  it  is  so  desired)  to  entering  his  name  in  the vacant  book  of  his  imion.  If  the  State  supports  and encourages  the  trade  unions,  it  seems  only  reasonable  that the  trade  unions  should  assist  the  State  by  supporting  the national  and  nationally  needed  Labour  Exchanges."  ^  A more  drastic  arrangement  would  be  to  provide  by  law  that
+simply  allow  each  side  to  post  up  in  the  Exchange  a  statement that  a  stoppage  of  work  exists  in  such  and  such  an  establishment ;  that  they  should  be  wholly  separated  from  charitable relief — association  with  such  relief  both  keeps  away  the  best men  from  fear  of  injuring  their  reputation  as  workers  and makes  employers  unwilling  to  apply  to  the  Exchanges ;  that they  should  be  given  prestige  by  municipal  or  State  authorisation, and  should  be  advertised  further,  so  far  as  practicable, by  being  made  the  exclusive  agency  for  the  engagement  of workpeople  employed  by  public  authorities.  The  question whether  fees  should  be  charged  to  the  workpeople  making use  of  them  is  debatable.  The  French  law  of  1904  forbids even  private  Exchanges  to  make  such  a  charge.  But  the
+Transvaal  Indigency  Commission  points  out  that  "  the  charging of  fees  is  by  far  the  most  effective  method  of  keeping  away those  who  are  not  really  in  search  of  work  " ;  ^  and,  if  such persons  are  driven  off,  the  Exchanges  will  undoubtedly  prove more  attractive  to  employers.  It  is,  further,  open  to  the State,  if  it  chooses,  to  increase  the  proportion  of  vacancies that  are  filled  through  Exchanges  by  some  form  of  legal suasion.  A  step  in  this  direction  would  be  taken  if  the registration  at  an  Exchange  of  all  workpeople  out  of  employment were  made  obligatory ;  for,  if  that  were  done,  the inducement  to  employers  to  resort  to  these  centres  of  engagement would  be  increased.  Such  a  step  is  suggested  by  the Poor  Law  Commissioners  in  these  terms :  "  We  think  that, if,  as  will  be  proposed  subsequently,  the  State  contributes to  the  unemployed  benefit  paid  to  each  trade  unionist,  the State  might  well  make  it  a  condition  of  such  payment  that the  trade  unionist,  when  out  of  work,  should,  register  his name  and  report  himself  to  the  local  Labour  Exchange,  in addition  (if  it  is  so  desired)  to  entering  his  name  in  the vacant  book  of  his  imion.  If  the  State  supports  and encourages  the  trade  unions,  it  seems  only  reasonable  that the  trade  unions  should  assist  the  State  by  supporting  the national  and  nationally  needed  Labour  Exchanges."  ^  A more  drastic  arrangement  would  be  to  provide  by  law  that
 
 *  Report  of  the  TruTisvaal  Indigency  Commission,  p.  135.
 2  Royal  Commission  on  the  Poor  Laws,  Majority  Report,  p.  403.
@@ -6610,7 +6665,8 @@ simply  allow  each  side  to  post  up  in  the  Exchange  a  statement that  a
 462  ECOlSrOMICS  OF  WELFAEE  pt.  m
 
 employers  and  workmen  should  never  enter  into  a  contract  of work  without  reference  to  an  Exchange,  This  plan,  which already  rules  in  England  for  sailors  in  the  mercantile  marine, was  at  one  time  recommended  for  general  adoption  by  Mr.
-Beveridge.  Fearing  that  the  effectiveness  of  the  Exchanges might  be  weakened  by  lack  of  support  from  employers,  he boldly  claimed  complete  compulsion.  "  If  the  thing  cannot be  done  voluntarily,  it  will  have  to  be  done,  and  will  be  done, compulsorily.  A  new  clause  in  the  Factory  Code,  e.g.  that no  man  should  be  engaged  for  less  than  a  week  or  a  month, unless  he  were  taken  from  a  recognised  Labour  Exchange, would  be  a  legitimate  and  unobjectionable  extension  of  the accepted  principle  that  the  State  may  and  must  proscribe conditions  of  employment  which  are  disastrous  to  the  souls and  bodies  of  its  citizens."  ^  The  British  National  Insurance Act,  without  going  so  far  as  this,  offers  the  inducement  of what  is,  in  effect,  a  slightly  reduced  charge  for  the  insurance of  their  workmen  both  against  sickness  and,  where  this  form of  insurance  is  provided,  against  unemployment,  to  those employers  who  engage  their  workpeople  through  Employment Exchanges.^  All  these  devices,  in  so  far  as  they  foster  a more  extended  use  of  the  Exchanges,  tend,  other  things  being equal,  to  break  down  ignorance  of  the  conditions  of  the demand  for  labour,  hence  to  lessen  unemployment,  and  hence to  increase  the  national  dividend.  It  must  be  observed, however,  that  the  extent  to  which  they  do  this,  and,  therefore, the  benefit  to  be  expected  from  their  introduction,  is  likely  to be  smaller  in  a  country  already  provided  with  a  widelyextended  system  of  trade  unions  than  in  one  where  unionism is  comparatively  little  developed.  This  point  is  brought  out  by the  fact  that,  while  in  G-ermany,  before  the  war,  the  Employment Exchanges  were  as  effective  in  finding  places  for  skilled men  as  for  unskilled  men,  in  the  United  Kingdom  their success  was  confined  in  the  main,  at  all  events  as  regards  the finding  of  work  in  the  immediate  neighbourhood,  to  the  latter class,  among  whom  no  strong  union  organisation  existed.^
+Beveridge.  Fearing  that  the  effectiveness  of  the  Exchanges might  be  weakened  by  lack  of  support  from  employers,  he boldly  claimed  complete  compulsion.  "  If  the  thing  cannot be  done  voluntarily,  it  will  have  to  be  done,  and  will  be  done, compulsorily.  A  new  clause  in  the  Factory  Code,  e.g.  that no  man  should  be  engaged  for  less  than  a  week  or  a  month, unless  he  were  taken  from  a  recognised  Labour  Exchange, would  be  a  legitimate  and  unobjectionable  extension  of  the accepted  principle  that  the  State  may  and  must  proscribe conditions  of  employment  which  are  disastrous  to  the  souls and  bodies  of  its  citizens."  ^  The  British  National  Insurance Act,  without  going  so  far  as  this,  offers  the  inducement  of what  is,  in  effect,  a  slightly  reduced  charge  for  the  insurance of  their  workmen  both  against  sickness  and,  where  this  form of  insurance  is  provided,  against  unemployment,  to  those employers  who  engage  their  workpeople  through  Employment
+Exchanges.^  All  these  devices,  in  so  far  as  they  foster  a more  extended  use  of  the  Exchanges,  tend,  other  things  being equal,  to  break  down  ignorance  of  the  conditions  of  the demand  for  labour,  hence  to  lessen  unemployment,  and  hence to  increase  the  national  dividend.  It  must  be  observed, however,  that  the  extent  to  which  they  do  this,  and,  therefore, the  benefit  to  be  expected  from  their  introduction,  is  likely  to be  smaller  in  a  country  already  provided  with  a  widelyextended  system  of  trade  unions  than  in  one  where  unionism is  comparatively  little  developed.  This  point  is  brought  out  by the  fact  that,  while  in  G-ermany,  before  the  war,  the  Employment Exchanges  were  as  effective  in  finding  places  for  skilled men  as  for  unskilled  men,  in  the  United  Kingdom  their success  was  confined  in  the  main,  at  all  events  as  regards  the finding  of  work  in  the  immediate  neighbourhood,  to  the  latter class,  among  whom  no  strong  union  organisation  existed.^
 
 1  Beveridge,  Contemporary  Review,  April  1908,  p.  392.
 
@@ -6654,7 +6710,8 @@ in  fact  occurs.     Cf.  C.  K.  Hobson,  The  Export  of  Capital,  pp.  29-3
 
 466  ECONOMICS  OF  WELFAEE  pt.  m
 
-small  number  of  elementary  parts,  when  combined  in  different ways,  make  up  nearly  all  the  wholes.  Consequently,  the  range of  movements  open  to  workmen  helping  to  produce  any  given article,  while  "  narrowed  as  regards  the  power  of  interchange among  themselves  is,  as  a  rule,  widened  as  regards  the  power of  interchange  with  those  performing  corresponding  processes of  other  trades."  ^  As  M.  de  Eousiers  well  observes  :  "  More and  more  the  constantly  developing  applications  of  machinery are  approximating  the  type  of  the  mechanic  to  that  of  the shop  assistant.  The  shop  assistant  passes  readily  from  one kind  of  commerce  to  another,  from  drapery  to  provisions,  from fancy  goods  to  furniture,  so  much  so  that,  at  the  present  time, retail  shopkeeping,  in  the  hands  of  men  of  superior  ability,  is no  longer  confined  to  one  or  another  single  branch,  but  takes on  the  form  of  the  large  general  store.  Manufacture  cannot yet  pretend  to  so  large  a  range,  but,  just  as  an  assistant  passes easily  from  one  counter  to  another,  so  the  workman  passes easily  from  the  supervision  of  one  machine  to  the  supervision of  another  machine,  from  the  loom  to  bootmaking,  from  papermaking  to  spinning,  and  so  forth."  ^  In  like  manner,  the  same persons,  at  different  times,  may  be  found  at  match-box  making, hopping,  step-cleaning  and  hawking;  and  the  Poor  Law Commissioners'  investigators  "  found  a  tailoress  working at  bookbinding,  a  jam  girl  at  screws,  and  a  machinist giving  pianoforte  lessons  at  Is.  an  hour."^  In  these  developments there  is  evidence  of  great  versatility.  Specialised technical  skill  is  coming  to  play  a  smaller  part  in  industrial operations,  relatively  to  general  capacity,  than  it used  to  do ;  and  this  means  that  the  costs  of  the  new training  required  to  enable  a  workman  to  move  from  one occupation  to  another  are  becoming  smaller.  It  should  be added  that,  in  so  far  as  people's  estimate  of  the  cost  of  new training  is  greater  than  the  actual  cost,  it  is  the  estimated cost  that  is  relevant  to  mobility;  and,  therefore,  if  they  come to  realise  that  the  estimate  has  been  excessive,  mobility  is
+small  number  of  elementary  parts,  when  combined  in  different ways,  make  up  nearly  all  the  wholes.  Consequently,  the  range of  movements  open  to  workmen  helping  to  produce  any  given article,  while  "  narrowed  as  regards  the  power  of  interchange among  themselves  is,  as  a  rule,  widened  as  regards  the  power of  interchange  with  those  performing  corresponding  processes of  other  trades."  ^  As  M.  de  Eousiers  well  observes  :  "  More and  more  the  constantly  developing  applications  of  machinery are  approximating  the  type  of  the  mechanic  to  that  of  the shop  assistant.  The  shop  assistant  passes  readily  from  one kind  of  commerce  to  another,  from  drapery  to  provisions,  from fancy  goods  to  furniture,  so  much  so  that,  at  the  present  time, retail  shopkeeping,  in  the  hands  of  men  of  superior  ability,  is no  longer  confined  to  one  or  another  single  branch,  but  takes on  the  form  of  the  large  general  store.  Manufacture  cannot yet  pretend  to  so  large  a  range,  but,  just  as  an  assistant  passes easily  from  one  counter  to  another,  so  the  workman  passes easily  from  the  supervision  of  one  machine  to  the  supervision of  another  machine,  from  the  loom  to  bootmaking,  from  papermaking  to  spinning,  and  so  forth."  ^  In  like  manner,  the  same persons,  at  different  times,  may  be  found  at  match-box  making, hopping,  step-cleaning  and  hawking;  and  the  Poor  Law
+Commissioners'  investigators  "  found  a  tailoress  working at  bookbinding,  a  jam  girl  at  screws,  and  a  machinist giving  pianoforte  lessons  at  Is.  an  hour."^  In  these  developments there  is  evidence  of  great  versatility.  Specialised technical  skill  is  coming  to  play  a  smaller  part  in  industrial operations,  relatively  to  general  capacity,  than  it used  to  do ;  and  this  means  that  the  costs  of  the  new training  required  to  enable  a  workman  to  move  from  one occupation  to  another  are  becoming  smaller.  It  should  be added  that,  in  so  far  as  people's  estimate  of  the  cost  of  new training  is  greater  than  the  actual  cost,  it  is  the  estimated cost  that  is  relevant  to  mobility;  and,  therefore,  if  they  come to  realise  that  the  estimate  has  been  excessive,  mobility  is
 
 *  Llewellyn  Smith,  The  MoMUty  of  Labour,  p.  19.
 
@@ -6724,7 +6781,8 @@ interest  that  women  should  be  employed  exclusively  instead  of them.  Wom
 
 cH.  IX  DISTKIBTJTION  OF  LABOUK  473
 
-costs  of  movement  or  tradition,  this  does  not  necessarily happen.  For,  as  was  pointed  out  in  Part  II.  Chapter  III., increased  freedom  to  move  may,  when  knowledge  is  imperfect, lead  to  movement  in  the  wrong  direction.  Thus,  it  is  sometimes an  open  question  whether  a  mere  cheapening  of  the costs  of  travel  to  workpeople,  unaccompanied  by  any  other change,  will  have  a  beneficial  effect ;  though,  of  course,  it  is never  an  open  question  whether  cheapening,  coupled  with intelligent  direction  to  specific  vacancies,  will  have  such an  effect.  That  this  point  is  now  winning  general  recognition is  suggested  by  the  fact  that,  in  England,  travelling benefit,  originally  paid  out  by  Trade  Unions  indiscriminately to  all  members  in  search  of  work,  is  now  mainly  used  to enable  selected  members  to  reach  places  in  which  work  has actually  been  found  for  them ;  by  tl^e  fact  that  the  British Labour  Exchanges  Act  contains  a  clause  permitting  the Exchanges,  subject  to  the  approval  of  the  Treasury,  to authorise  advances,  by  way  of  loan,  towards  the  expenses of  workpeople  travelling  to  definite  situations ;  and  finally, by  the  fact  that,  in  Grermany,  the  Exchanges  provide  cheap railway  tickets,  not  to  work-seekers  in  general,  but  to  those only  for  whom  they  have  found  definite  situations.^  The difficulty  thus  exemplified  is  an  important  one.  There would,  however,  be  no  dispute  among  economists  that,  with the  organisation  of  knowledge  concerning  industrial  conditions developed  to  the  point  at  which  it  stands  in  modern  civilised States,  a  reduction  in  the  costs  of  movement,  or  a  breach  in traditions  of  exclusion,  would,  on  the  whole  and  in  general, cause  the  distribution  of  labour  to  approach  more  closely towards  the  ideal.  In  so  far  as  it  has  this  effect,  it  must also  increase  the  national  dividend."
+costs  of  movement  or  tradition,  this  does  not  necessarily happen.  For,  as  was  pointed  out  in  Part  II.  Chapter  III., increased  freedom  to  move  may,  when  knowledge  is  imperfect, lead  to  movement  in  the  wrong  direction.  Thus,  it  is  sometimes an  open  question  whether  a  mere  cheapening  of  the costs  of  travel  to  workpeople,  unaccompanied  by  any  other change,  will  have  a  beneficial  effect ;  though,  of  course,  it  is never  an  open  question  whether  cheapening,  coupled  with intelligent  direction  to  specific  vacancies,  will  have  such an  effect.  That  this  point  is  now  winning  general  recognition is  suggested  by  the  fact  that,  in  England,  travelling benefit,  originally  paid  out  by  Trade  Unions  indiscriminately to  all  members  in  search  of  work,  is  now  mainly  used  to enable  selected  members  to  reach  places  in  which  work  has actually  been  found  for  them ;  by  tl^e  fact  that  the  British Labour  Exchanges  Act  contains  a  clause  permitting  the
+Exchanges,  subject  to  the  approval  of  the  Treasury,  to authorise  advances,  by  way  of  loan,  towards  the  expenses of  workpeople  travelling  to  definite  situations ;  and  finally, by  the  fact  that,  in  Grermany,  the  Exchanges  provide  cheap railway  tickets,  not  to  work-seekers  in  general,  but  to  those only  for  whom  they  have  found  definite  situations.^  The difficulty  thus  exemplified  is  an  important  one.  There would,  however,  be  no  dispute  among  economists  that,  with the  organisation  of  knowledge  concerning  industrial  conditions developed  to  the  point  at  which  it  stands  in  modern  civilised States,  a  reduction  in  the  costs  of  movement,  or  a  breach  in traditions  of  exclusion,  would,  on  the  whole  and  in  general, cause  the  distribution  of  labour  to  approach  more  closely towards  the  ideal.  In  so  far  as  it  has  this  effect,  it  must also  increase  the  national  dividend."
 
 '  Report  of  the  RoycU  Commission  on  the  Poor  Laicg,  p.  401.
 
@@ -6853,7 +6911,8 @@ Evidence,  Q,  4541,  et  seq.
 
 during  the  slack  seasons  (subject  to  certain  explanations),  and we  urge  upon  our  members  throughout  the  country  to  carry these  principles  into  effect."  ^  But,  broadly  speaking,  the inconvenience  of  this  method  has  not  permitted  it  to  be adopted  at  all  widely.
 
-§  6.  The  general  result  is  that,  in  the  main  part  of industry,  depressions  are  met  by  either  the  short  time  method or  the  dismissal  method,  or  a  mixture  of  the  two.  Professor Chapman  gives  some  interesting  figures  to  illustrate  the  varying degrees  in  which  different  textile  industries,  all  employing the  same  (namely  the  piece  wage)  form  of  wage  payment, have  adopted  the  two  methods  respectively.  Between November  1907  and  November  1908  it  appears  that,  in  the cotton  industry,  among  the  firms  investigated,  a  13 '3  contraction of  output  was  met,  to  the  extent  of  5  per  cent  by reduction  of  staff,  and  to  the  extent  of  8*3  per  cent  by  short time ;  whereas,  in  the  silk  industry,  an  8*1  per  cent  contraction of  output  led  to  a  6*2  per  cent  reduction  of  staff  and  2*1  per cent  short  time.^  As  is  well  known,  the  method  of  short  time is  dominant  in  coal-mining,  where  it  is  carried  out  by  a  reduction, in  times  of  depression,  in  the  number  of  shifts  worked per  week ;  and  the  method  of  dismissal  in  the  building,  shipbuilding and  engineering  trades.^
+§  6.  The  general  result  is  that,  in  the  main  part  of industry,  depressions  are  met  by  either  the  short  time  method or  the  dismissal  method,  or  a  mixture  of  the  two.  Professor Chapman  gives  some  interesting  figures  to  illustrate  the  varying degrees  in  which  different  textile  industries,  all  employing the  same  (namely  the  piece  wage)  form  of  wage  payment, have  adopted  the  two  methods  respectively.  Between
+November  1907  and  November  1908  it  appears  that,  in  the cotton  industry,  among  the  firms  investigated,  a  13 '3  contraction of  output  was  met,  to  the  extent  of  5  per  cent  by reduction  of  staff,  and  to  the  extent  of  8*3  per  cent  by  short time ;  whereas,  in  the  silk  industry,  an  8*1  per  cent  contraction of  output  led  to  a  6*2  per  cent  reduction  of  staff  and  2*1  per cent  short  time.^  As  is  well  known,  the  method  of  short  time is  dominant  in  coal-mining,  where  it  is  carried  out  by  a  reduction, in  times  of  depression,  in  the  number  of  shifts  worked per  week ;  and  the  method  of  dismissal  in  the  building,  shipbuilding and  engineering  trades.^
 
 §  7.  Prima  facie  it  would  seem  that,  from  the  standpoint
 
@@ -7092,7 +7151,8 @@ i  measures  rendered  impracticable  by  the  chaotic  character  of  the proce
 
 496  ECONOMICS  OF  WELFAEE  pt.  in
 
-That  great  two-handed  engine  at  the  door Stands  ready  to  strike  once  and  strike  no  more.
+That  great  two-handed  engine  at  the  door
+Stands  ready  to  strike  once  and  strike  no  more.
 
 This  form  of  sanction  is  the  most  powerful  of  all  that  are available.^  Of  course,  neither  it  nor  any  of  the  other  sanctions is  absolute  and  compelling  in  all  circumstances.  Critics  can easily  show  that,  when  employers  are  extraordinarily  obstinate, interference  to  raise  wages  cannot  be  successfully  carried  out.
 But  this  fact  is  not  relevant  to  the  practical  issue.  When it  is  asked  how  people  can  be  compelled  to  continue  in  a particular  industry  at  a  loss,  the  answer  is  that  they  cannot be  so  compelled.  But,  as  was  indicated  in  the  chapter  dealing with  compulsory  arbitration,  to  prove  that  a  law  will  sometimes fail  in  its  purpose  is  a  very  different  thing  from  proving  that it  is  futile.  It  is  not  impossible  for  murderers  and  incendiaries both  to  break  the  law  and  to  escape  the  penalty.  Judges  may order  a  mother  to  deliver  up  her  child  to  the  custody  of  such and  such  a  person ;  but,  if  she  chooses  to  disappear,  or,  in  the last  resort,  to  destroy  either  the  child  or  herself,  they  cannot compel  her  to  obey.  Nobody,  however,  cites  these  obvious facts  as  evidence  that  the  general  body  of  our  laws  is  without powerful  sanctions.  In  like  manner,  nobody  ought  to  cite  the fact  that  the  sanctions  to  authoritative  decisions  about  wages are  imperfect  as  evidence  that  they  are  non-existent.^  They are  real  and  potent.  "With  their  help  interference  to  raise wages  can  be  made  operative  in  practice.
@@ -7268,7 +7328,11 @@ competition  prevailed  everywhere,  the  wage  rate  paid  by  any
 ^  This  point,  and  the  general  relation  of  the  discussion  that  follows  to  the analysis  of  Chapter  VI.,  can  be  most  easily  understood  by  the  help  of  a  diagram.
 Let  DD'  be  the  employers'  demand  curve  for  labour  and  SS'  the  workers'  supply
 
-curve  in  the  district  under  review.  Let PM  be  the  wage  that  would  result  from free  competition  and  is  equal  to  the  general rate  of  wages  for  workpeople  of  the  grade concerned  ;  QM"  the  wage  most  profitable to  the  workpeople  if  they  were  combined  ; and  RM'  the  wage  most  profitable  to  the employers.  Then  the  range  of  indeterminateness  described  in  Chapter  VL  is constituted  by  all  rates  between  QM"  and EM'.  There  is  necessarily  exploitation if  the  employers  succeed  in  paying  any wage  less  than  PM.  Let  us  suppose that  they  succeed  in  paying  a  wage RM'.  It  follows  that,  if  they  obtain an  amount  of  labour  represented  by OM',  then  the  measure  of  tinfaimess  in the  wage  is  the  excess  of  PM  over  RM', but  the  measure  of  exploitoiion  is  the  excess  of  KM'  over  RM'.  If  the  workpeople succeeded  in  establishing  a  wage  larger  than  PM,  the  exchange  index would  necessarily  fall  on  the  demand  curve  to  the  left  of  P,  say  at  the  point  Q, and  we  might  speak  of  an  exploitation  of  employers  by  workpeople  measured by  the  excess  of  QM"  over  FM".
+curve  in  the  district  under  review.  Let
+PM  be  the  wage  that  would  result  from free  competition  and  is  equal  to  the  general rate  of  wages  for  workpeople  of  the  grade concerned  ;  QM"  the  wage  most  profitable to  the  workpeople  if  they  were  combined  ; and  RM'  the  wage  most  profitable  to  the employers.  Then  the  range  of  indeterminateness  described  in  Chapter  VL  is constituted  by  all  rates  between  QM"  and
+EM'.  There  is  necessarily  exploitation if  the  employers  succeed  in  paying  any wage  less  than  PM.  Let  us  suppose that  they  succeed  in  paying  a  wage
+RM'.  It  follows  that,  if  they  obtain an  amount  of  labour  represented  by
+OM',  then  the  measure  of  tinfaimess  in the  wage  is  the  excess  of  PM  over  RM', but  the  measure  of  exploitoiion  is  the  excess  of  KM'  over  RM'.  If  the  workpeople succeeded  in  establishing  a  wage  larger  than  PM,  the  exchange  index would  necessarily  fall  on  the  demand  curve  to  the  left  of  P,  say  at  the  point  Q, and  we  might  speak  of  an  exploitation  of  employers  by  workpeople  measured by  the  excess  of  QM"  over  FM".
 
 I
 
@@ -7330,7 +7394,8 @@ not   at   the   outset   in    favour   of  the   Act,   are   pleased   and
 518  ECONOMICS  OF  WELFAEE  pt.  m
 
 astonished."  ^  With  this  passage  may  be  compared  a  kindred observation  of  Mr.  Hunter's :  "  Through  cheap  labour,  manufacturers are  often  able  to  retain  and  perpetuate  methods of  manufacture  which  are  unnecessary  and  antiquated.
-Mechanical  ingenuity  and  inventive  skill  are  enabled  to  lie dormant,  because  the  labour  of  women  and  children  is  cheap and  plentiful."  If  the  cheap  labour  were  excluded,  "a thousand  devices  latent  in  inventive  brains  would  quickly make  good  any  momentary  loss."  ^  Other  writers  emphasise the  same  point.  Miss  Black  argues  :  "  Low-priced  labour  is  a great  obstacle  to  improvement.  It  discourages  invention  and removes  or  prevents  the  growth  of  a  great  stimulus  to  progress and  efficiency.  ...  It  has  been  shown  over  and  over  again that,  when  employers  are  prevented  from  developing  their business  along  the  lines  of  cheap  labour  or  bad  conditions, they  proceed  to  develop  it  along  the  lines  of  improved  methods, and  that  the  improved  methods  tend  both  to  increased  output and  to  greater  cheapness."  ^  In  like  manner,  Mr.  Eowntree believes  factory  equipment  and  so  forth  to  be  worse  in Belgium  than  in  England.  As  the  employer,  he  writes, "  finds  ready  to  his  hand  a  large  supply  of  badly  organised labour  willing  to  work  very  long  hours  for  exceedingly  low wages,  he  naturally  takes  the  line  of  least  resistance,  and makes  use  of  this  instead  of  striving  after  improved  methods and  investing  in  labour-saving  machinery."  *  Care  must, indeed,  be  taken  to  avoid  confusion  in  this  matter.  When workpeople  are  paid  the  full  value  of  their  marginal  net product,  no  less  than  when  they  are  exploited,  employers  are likely  to  introduce  a  larger  amount  of  machinery,  the  more expensive  is  hand  labour.  It  might,  therefore,  seem  at  first sight  that  the  forcing  up  of  exploited  and  of  unexploited wage  rates  is  on  all  fours.  But  this  is  not  really  so.  For the  forcing-up  of  unexploited  wage  rates  causes  employers  to resort  to  machinery  as  a  second-best  alternative  to  the  labour which  they  are  compelled  to  forgo ;  whereas  the  forcing  up  of exploited  wages  leaves  the  quantity  of  labour  which  it  pays
+Mechanical  ingenuity  and  inventive  skill  are  enabled  to  lie dormant,  because  the  labour  of  women  and  children  is  cheap and  plentiful."  If  the  cheap  labour  were  excluded,  "a thousand  devices  latent  in  inventive  brains  would  quickly make  good  any  momentary  loss."  ^  Other  writers  emphasise the  same  point.  Miss  Black  argues  :  "  Low-priced  labour  is  a great  obstacle  to  improvement.  It  discourages  invention  and removes  or  prevents  the  growth  of  a  great  stimulus  to  progress and  efficiency.  ...  It  has  been  shown  over  and  over  again that,  when  employers  are  prevented  from  developing  their business  along  the  lines  of  cheap  labour  or  bad  conditions, they  proceed  to  develop  it  along  the  lines  of  improved  methods, and  that  the  improved  methods  tend  both  to  increased  output and  to  greater  cheapness."  ^  In  like  manner,  Mr.  Eowntree believes  factory  equipment  and  so  forth  to  be  worse  in Belgium  than  in  England.  As  the  employer,  he  writes,
+"  finds  ready  to  his  hand  a  large  supply  of  badly  organised labour  willing  to  work  very  long  hours  for  exceedingly  low wages,  he  naturally  takes  the  line  of  least  resistance,  and makes  use  of  this  instead  of  striving  after  improved  methods and  investing  in  labour-saving  machinery."  *  Care  must, indeed,  be  taken  to  avoid  confusion  in  this  matter.  When workpeople  are  paid  the  full  value  of  their  marginal  net product,  no  less  than  when  they  are  exploited,  employers  are likely  to  introduce  a  larger  amount  of  machinery,  the  more expensive  is  hand  labour.  It  might,  therefore,  seem  at  first sight  that  the  forcing  up  of  exploited  and  of  unexploited wage  rates  is  on  all  fours.  But  this  is  not  really  so.  For the  forcing-up  of  unexploited  wage  rates  causes  employers  to resort  to  machinery  as  a  second-best  alternative  to  the  labour which  they  are  compelled  to  forgo ;  whereas  the  forcing  up  of exploited  wages  leaves  the  quantity  of  labour  which  it  pays
 
 1  Iiidustrial  Unrest  and  the  Living  Wage,  p.  165.
 
@@ -7573,7 +7638,8 @@ is  itself  partly  determined  by  the  wage  that  is  paid  to  the people  w
 
 CHAPTEK  XV
 
-LNTERFERKNCE  TO  RAISE  WAGES  IN  .PLACES  AND  OCCUPATIONS WHEKE  THET  ABE  ALBEADT  FAIB
+LNTERFERKNCE  TO  RAISE  WAGES  IN  .PLACES  AND  OCCUPATIONS
+WHEKE  THET  ABE  ALBEADT  FAIB
 
 ^  1.  Up  to  this  point  attention  has  been  confined  to  the  effects of  interference  designed  to  force  up  wages  in  places  and occupations  where  they  are  unfairly  low  to  a  rate  equivalent  to that  paid  for  similar  labour  elsewhere.  It  is  sometimes  claimed, however,  that  wages  which  are  low  and  fair,  as  well  as  those which  are  low  and  unfair,  may  often  be  forced  up  with advantage  to  the  national  dividend.  We  have  now  to  inquire how  far  and  in  what  circumstances  this  claim  is  valid.
 
@@ -7679,7 +7745,8 @@ making  industries  points  in  the  same  direction.^     These  things
 
 cH.  XVI         WAGE  EATES  AND  EFFICIENCY  549
 
-give  ground  for  hope,  but  they  do  not  enable  us  to  formulate any  precise  conclusions.  We  are  thus  in  the  end  thrown back  on  the  vague  guess-work  called  common  sense.  This suggests  that  the  reaction  will  be  most  marked  among  workpeople who  are  exceedingly  poor,  and  in  whom,  therefore, there  is  large  scope  for  physical  improvement  through  better food,  clothing  and  house  accommodation ;  that  it  will  vary with  the  age  of  the  people  affected  and  with  their  previous condition ;  that  it  is  more  likely  to  occur  where  employment is  fairly  regular,  so  that  a  definite  standard  of  life  can  be built  up,  than  it  is  among  people  whose  employment  is "  casual "  and  intermittent ;  and  that  the  longer  the  improved payment  lasts,  the  greater  is  the  chance  that  efi&ciency will  benefit  to  an  appreciable  extent.
+give  ground  for  hope,  but  they  do  not  enable  us  to  formulate any  precise  conclusions.  We  are  thus  in  the  end  thrown back  on  the  vague  guess-work  called  common  sense.  This suggests  that  the  reaction  will  be  most  marked  among  workpeople who  are  exceedingly  poor,  and  in  whom,  therefore, there  is  large  scope  for  physical  improvement  through  better food,  clothing  and  house  accommodation ;  that  it  will  vary with  the  age  of  the  people  affected  and  with  their  previous condition ;  that  it  is  more  likely  to  occur  where  employment is  fairly  regular,  so  that  a  definite  standard  of  life  can  be built  up,  than  it  is  among  people  whose  employment  is
+"  casual "  and  intermittent ;  and  that  the  longer  the  improved payment  lasts,  the  greater  is  the  chance  that  efi&ciency will  benefit  to  an  appreciable  extent.
 
 ^  3.  In  industries  and  places  where  wages  are  low,  because low-grade  workpeople  are  being  "exploited"  by  employers  and paid  less  than  they  are  worth,  there  is  no  reason  to  expect  that the  forcing  of  the  wage  rate  up  to  a  fair  level  will  cause  any  of the  people  affected  to  lose  their  jobs  for  any  length  of  time ; for  it  will  not  pay  employers  to  dispense  with  their  services.
 Consequently,  all  that  has  to  be  considered  is  the  direct  effect upon  the  eflBciency  of  the  people  who  actually  receive  the better  wage.  It  is,  therefore,  practically  certain  that  there will  be  some  net  benefit  to  the  national  dividend.  Moreover, there  is  reason  to  expect  that  this  benefit  will  be  cumulative.
@@ -7818,7 +7885,8 @@ before    the    war    in    a    Report    of    the    British     Board    o
 
 562  ECONOMICS  OF  WELFAEE  pt.  m
 
-Trade,  between  conditions  here  and  in  Germany.  "  Trade Union  standard  rates  of  wages  do  not  prevail  in  Germany to  the  same  extent  as  in  Great  Britain.  In  consequence workpeople  have  greater  liberty  in  accepting  work  at wages  lower  than  those  at  which  they  have  previously been  employed,  especially  in  bad  times.  A  more  speedy return  to  employment  of  some  kind  and  a  consequent  reduction in  the  percentage  of  trade  union  members  unemployed results  from  this."  ^  The  general  result  is  that  in  bad  times more  work  is  done  under  the  plastic  than  under  the  rigid form  of  wage  system.
+Trade,  between  conditions  here  and  in  Germany.  "  Trade
+Union  standard  rates  of  wages  do  not  prevail  in  Germany to  the  same  extent  as  in  Great  Britain.  In  consequence workpeople  have  greater  liberty  in  accepting  work  at wages  lower  than  those  at  which  they  have  previously been  employed,  especially  in  bad  times.  A  more  speedy return  to  employment  of  some  kind  and  a  consequent  reduction in  the  percentage  of  trade  union  members  unemployed results  from  this."  ^  The  general  result  is  that  in  bad  times more  work  is  done  under  the  plastic  than  under  the  rigid form  of  wage  system.
 
 From  a  combination  of  these  results  it  follows  that,  over good  and  bad  times  together,  a  wage  system  fluctuating  on both  sides  of  the  mean  level  in  accordance  with  temporary movements  of  the  demand  for  labour  means  more  work  and, therefore,  a  larger  national  dividend  than  one  permanently fixed  at  that  level.  This  gain  arises  directly  out  of  superior adjustment  between  demand  and  supply.  It  is  the  fruit  of improved  organisation,  and  is  similar  to  the  gain  produced by  improved  machinery.  It  is  not  retained  for  long  as  an exclusive  possession  of  the  industry  which  first  secures  it, but  is  distributed  over  the  community  as  a  whole,  with  the result  that  a  new  general  equilibrium  is  established  somewhat more  advantageous  than  the  old.  The  interest  of  the national  dividend  thus  requires  that  the  wage  should  not  stand at  the  mean  level  for  periods  as  long  as  two  years,  but  should undergo  short-period  oscillations  about  this  level,  in  such wise  as  always  to  make  the  demand  for  labour  and  the  supply of  it  equal.
 
@@ -7830,7 +7898,8 @@ cH.xvni    FIXED  &  FLUCTUATmG  WAGE  EATES    563
 
 and  considerable  alterations."  ^  If  this  is  true,  it  follows that  the  direct  advantages  of  a  wage  rate  fluctuating  with fluctuations  of  demand  may  be  more  than  counteracted  by indirect  disadvantages.  For,  though  the  national  dividend will,  indeed,  be  enhanced  for  the  moment,  it  may  ultimately be  diminished,  in  a  more  than  corresponding  degree,  through the  injury  done  to  the  quality  of  some  of  the  nation's workers.
 
-In  examining  this  argument  we  at  once  observe  that the  term  "  wages "  ought  to  be  deleted  in  favour  of  the term  "  earnings."  It  is  stability  of  earnings  that  enables  a well-devised  standard  of  life  to  be  built  up,  and  not  stability of  wages.  Hence,  if,  for  the  moment,  questions  connected  with distribution  between  different  individuals  are  left  out  of account,  we  may  put  aside,  as  unaffected  by  Professor Chapman's  argument,  all  occupations  in  which  the  earnings are  not  liable  to  be  pushed  to  so  low  a  point  under  a fluctuating  wage  as  they  are  under  a  fixed  wage.  The occupations  thus  excluded  comprise  all  those  in  which  the elasticity  of  the  demand  for  labour  is  greater  than  unity.  It may,  indeed,  be  objected  that,  though,  in  these  occupations, the  workpeople  collectively  earn  more  in  bad  times  under  the fluctuating  system,  yet  the  particular  workpeople,  who  are  so skilful  as  to  command  employment  always,  earn  less,  and  that it  is  stability  in  their  earnings  rather  than  in  those  of  others that  is  of  especial  importance.  Since,  however,  these  superior workpeople  are  presumably  better  off  than  their  less  skilful fellows,  this  latter  statement  is  highly  disputable.  For  there can  be  little  doubt  that  fluctuations  in  the  income  of  a  poor man  cause  more  suffering,  and,  hence,  more  loss  of  productive efficiency,  than  fluctuations  of  the  same  size  in  that  of  a  rich man  of  similar  temperament.  Hence,  the  rejoinder  fails,  and it  follows  that,  where  the  elasticity  of  the  relevant  part  of  the demand  for  labour  is  greater  than  unity.  Professor  Chapman's argument  is  of  no  force  against  a  fluctuating  wage.
+In  examining  this  argument  we  at  once  observe  that the  term  "  wages "  ought  to  be  deleted  in  favour  of  the term  "  earnings."  It  is  stability  of  earnings  that  enables  a well-devised  standard  of  life  to  be  built  up,  and  not  stability of  wages.  Hence,  if,  for  the  moment,  questions  connected  with distribution  between  different  individuals  are  left  out  of account,  we  may  put  aside,  as  unaffected  by  Professor
+Chapman's  argument,  all  occupations  in  which  the  earnings are  not  liable  to  be  pushed  to  so  low  a  point  under  a fluctuating  wage  as  they  are  under  a  fixed  wage.  The occupations  thus  excluded  comprise  all  those  in  which  the elasticity  of  the  demand  for  labour  is  greater  than  unity.  It may,  indeed,  be  objected  that,  though,  in  these  occupations, the  workpeople  collectively  earn  more  in  bad  times  under  the fluctuating  system,  yet  the  particular  workpeople,  who  are  so skilful  as  to  command  employment  always,  earn  less,  and  that it  is  stability  in  their  earnings  rather  than  in  those  of  others that  is  of  especial  importance.  Since,  however,  these  superior workpeople  are  presumably  better  off  than  their  less  skilful fellows,  this  latter  statement  is  highly  disputable.  For  there can  be  little  doubt  that  fluctuations  in  the  income  of  a  poor man  cause  more  suffering,  and,  hence,  more  loss  of  productive efficiency,  than  fluctuations  of  the  same  size  in  that  of  a  rich man  of  similar  temperament.  Hence,  the  rejoinder  fails,  and it  follows  that,  where  the  elasticity  of  the  relevant  part  of  the demand  for  labour  is  greater  than  unity.  Professor  Chapman's argument  is  of  no  force  against  a  fluctuating  wage.
 
 In  occupations  where  the  demand,  from  a  short-period point  of  view,  is  highly  inelastic,  the  result  may  be  different.
 In  these  conditions,  the  total  earnings  of  the  workpeople  will
@@ -8074,7 +8143,8 @@ Thus,  if  coal  rose  50  per  cent  while  general  prices  rose 20  per  cent
 ment  or  award,  to  be  based,  not  exclusively  upon  the  variations of  price  or  some  other  mechanical  index,  but  also  upon any  other  relevant  considerations  that  may  present  themselves.
 There  are  several  examples  of  this  type  of  settlement.  In the  Scottish  coal  agreement  of  1902,  the  relevant  portion  of which  remained  unchanged  till  1907,  it  was  provided  "  that  the net  average  realised  value  of  coal  at  the  pit  bank  for  the  time being,  taken  in  conjunction  with  the  state  of  the  trade  and  the prospects  thereof,  is  to  be  considered  in  fixing  miners'  wages between  the  minimum  and  the  maximum  for  the  time  being, and  that,  in  current  ordinary  circumstances,  a  rise  or  fall  of
 6|-  per  cent  in  wages  on  1888  basis  for  each  4i^d.  per  ton  of
-rise  or  fall  in  the  value  of  coal  is  reasonable."  ^  In  like manner,  in  the  agreement  entered  into  in  the  Federated Districts  in  1906,  it  was  provided  that  "alterations  in  the selling  price  of  coal  shall  not  be  the  sole  factor  for  the  decision of  the  Board,  but  one  factor  only,  and  either  side  shall  be entitled  to  bring  forward  any  reasons  why,  notwithstanding  an alteration  in  the  selling  price,  there  should  be  no  alteration made  in  the  rate  of  wages."  ^  Even  under  this  type  of arrangement  wage  rates  are  not  perfectly  plastic ;  for,  as  was explained  previously,  perfect  plasticity  involves  fluctuations from  moment  to  moment  instead  of  at  intervals  of  two  or three  months.  Evidently,  however,  schemes  fashioned  on  the model  of  the  Scottish  and  the  Federated  Districts  agreements carry  with  them  a  greater  measure  of  plasticity  than  is  to  be found  in  sliding  scale  agreements,  and,  therefore,  a  fortiori, than  is  to  be  found  in  fixed  wage  agreements.  Moreover,  they have  the  great  advantage  that  they  enable  allowance  to  be made  for  fluctuations  in  the  supply  of  labour  in  the  industries they  cover  as  well  as  for  fluctuations  in  the  demand  for  it.
+rise  or  fall  in  the  value  of  coal  is  reasonable."  ^  In  like manner,  in  the  agreement  entered  into  in  the  Federated
+Districts  in  1906,  it  was  provided  that  "alterations  in  the selling  price  of  coal  shall  not  be  the  sole  factor  for  the  decision of  the  Board,  but  one  factor  only,  and  either  side  shall  be entitled  to  bring  forward  any  reasons  why,  notwithstanding  an alteration  in  the  selling  price,  there  should  be  no  alteration made  in  the  rate  of  wages."  ^  Even  under  this  type  of arrangement  wage  rates  are  not  perfectly  plastic ;  for,  as  was explained  previously,  perfect  plasticity  involves  fluctuations from  moment  to  moment  instead  of  at  intervals  of  two  or three  months.  Evidently,  however,  schemes  fashioned  on  the model  of  the  Scottish  and  the  Federated  Districts  agreements carry  with  them  a  greater  measure  of  plasticity  than  is  to  be found  in  sliding  scale  agreements,  and,  therefore,  a  fortiori, than  is  to  be  found  in  fixed  wage  agreements.  Moreover,  they have  the  great  advantage  that  they  enable  allowance  to  be made  for  fluctuations  in  the  supply  of  labour  in  the  industries they  cover  as  well  as  for  fluctuations  in  the  demand  for  it.
 Under  these  schemes  reasoned  and  agreed  action,  instead  of automatic  action,  is  required  every  two  or  three  months.  The successful  introduction  of  them  is,  therefore,  only  practicable  in industries  where  cordial  relations  prevail  between  employers and  employed.
 
 '  Report  on  Collective  Agreements  [Cd.  5366],  1910,  p.  32. 2  "ibid.  p.  27.
@@ -8339,7 +8409,9 @@ CHAPTER  IV
 
 TAXES  ON  THE  PUBLIC  VALUE  OF  LAND
 
-§  1.  A  TAXABLE  object,  which,  from  the  point  of  view  of  the national  dividend,  is  closely  analogous  to  windfalls,  is  that part  of  the  annual,  or  of  the  capital,  value  of  real  property which  is  not  due  to  the  efforts  or  investments  of  owners or  occupiers.  In  this  country,  apart  from  the  small "  undeveloped  land  "  duty  of  the  1909  Budget,  no  resort  has been  had  to  this  taxable  object.  In  New  Zealand  and  the Australian  colonies,  however,  it  has  for  many  years  played  an important  part  both  in  local  and  in  national  finance ;  and  the municipalities  of  Western  Canada  have  made  considerable  use of  it  for  local  purposes.  "  In  Queensland  practically  all  the local  revenue  is  raised  from  this  source.  All  rates,  general, special,  and  separate,  are  levied  on  the  unimproved  value."  ^  In South  Australia  a  special  national  tax  on  unimproved  land values  has  existed  since  1884.  One  halfpenny  in  the  £  is levied  on  all  unimproved  (capital)  values ;  an  extra  halfpenny on  unimproved  values  exceeding  £5000  ;  and  an  absentee tax,  amounting  to  20  per  cent  on  absentee  owners.^  In New  South  Wales :  "  The  land  tax  of  the  State  is  levied on  unimproved  value  at  the  rate  of  Id.  in  the  £.  A  sum  of £240  is  allowed  by  way  of  exemption,  and,  when  the  unimproved value  is  in  excess  of  that  sum,  a  reduction  equal  to  the exemption  is  made ;  but,  when  several  blocks  of  land  within the  State  are  held  by  a  person  or  company,  only  one  amount
+§  1.  A  TAXABLE  object,  which,  from  the  point  of  view  of  the national  dividend,  is  closely  analogous  to  windfalls,  is  that part  of  the  annual,  or  of  the  capital,  value  of  real  property which  is  not  due  to  the  efforts  or  investments  of  owners or  occupiers.  In  this  country,  apart  from  the  small
+"  undeveloped  land  "  duty  of  the  1909  Budget,  no  resort  has been  had  to  this  taxable  object.  In  New  Zealand  and  the Australian  colonies,  however,  it  has  for  many  years  played  an important  part  both  in  local  and  in  national  finance ;  and  the municipalities  of  Western  Canada  have  made  considerable  use of  it  for  local  purposes.  "  In  Queensland  practically  all  the local  revenue  is  raised  from  this  source.  All  rates,  general, special,  and  separate,  are  levied  on  the  unimproved  value."  ^  In South  Australia  a  special  national  tax  on  unimproved  land values  has  existed  since  1884.  One  halfpenny  in  the  £  is levied  on  all  unimproved  (capital)  values ;  an  extra  halfpenny on  unimproved  values  exceeding  £5000  ;  and  an  absentee tax,  amounting  to  20  per  cent  on  absentee  owners.^  In
+New  South  Wales :  "  The  land  tax  of  the  State  is  levied on  unimproved  value  at  the  rate  of  Id.  in  the  £.  A  sum  of £240  is  allowed  by  way  of  exemption,  and,  when  the  unimproved value  is  in  excess  of  that  sum,  a  reduction  equal  to  the exemption  is  made ;  but,  when  several  blocks  of  land  within the  State  are  held  by  a  person  or  company,  only  one  amount
 of  £240   may  be   deducted   from  the  aggregate   unimproved
 
 *  Scheftel,  The  Taxatim  of  Land  Value,  1916,  p.  49.
@@ -8386,7 +8458,8 @@ Campbell  observes :  "  It  has  been  argued  that  public  works done  by  sm
 
 CH.  IV      TAXES  ON  PUBLIC  VALUE  OF  LAND        613
 
-part  of  the  annual  value  of  land  its  '  public  value,'  while  that part  of  its  value  which  can  be  traced  to  the  work  and  outlay of  its  individual  holder  may  be  called  its  '  private  value.' " ' Public  value  capitalised  corresponds  to  the  unimproved  (capital) value,  and  private  value  capitalised  to  the  improvement (capital)  value  of  the  Australasian  laws.
+part  of  the  annual  value  of  land  its  '  public  value,'  while  that part  of  its  value  which  can  be  traced  to  the  work  and  outlay of  its  individual  holder  may  be  called  its  '  private  value.' " ' Public  value  capitalised  corresponds  to  the  unimproved  (capital) value,  and  private  value  capitalised  to  the  improvement
+(capital)  value  of  the  Australasian  laws.
 
 §  4.   It  is   easily  seen  that  taxes  assessed  on  the  public
 value  of  laud,  whether  annual  or  capitalised,  will,  like  taxes  on
@@ -8492,7 +8565,8 @@ cH.  V    TAXES  ON  CONSUMABLE  COMMODITIES     617
 
 expenditure  tax  does  not  cause  any  injury  to  the  national dividend  by  creating  inequality  among  the  values  of  the marginal  net  products  of  resources  employed  in  different uses.  So  far  as  that  aspect  of  things  is  concerned  no  harm is  done.
 
-§  2.  In  fact,  however,  a  general  expenditure  tax,  operated through  equal  ad  valorem  duties  on  aU  consumable  goods  and  i^ services,  is  not  practical  politics.  It  is  ruled  out  of  court  by  two fatal  objections.  The  first  is  an  objection  of  technique — the  ^ practical  difficulty,  to  say  nothing  of  the  enormous  cost,  of  collecting equal  ad  valorem  duties  on  all  commodities  and  services purchased  for  consumption  throughout  the  country.  To  collect them  through  shopkeepers,  though  it  may  be  worth  trying  in the  special  emergency  of  a  great  war,  gives  such  an  open  invitation to  fraud  that  an  army  of  inspectors  would  be  needed  to combat  it.  And  to  collect  them  otherwise  than  through  shopkeepers is  even  less  feasible.  For,  besides  the  difficulty  of securing  the  due  payment  of  the  tax  on  such  objects  as  the services  of  professional  musicians,  doctors,  teachers,  and  so forth,  it  would  be  necessary  to  set  up  a  system  of  production in  bond  for  all  consumable  articles  made  at  home  !  Even  for  ^ imported  articles  an  ad  valorem  system  is  exceedingly  difficult to  work  on  the  side  of  valuation.  The  customs  duties  of  the United  States  and  Canada  are,  indeed,  arranged  on  this system,  but  the  task  of  safeguarding  it  against  fraud  and evasion  has  proved  so  exacting  that  Germany,  after  trial, abandoned  it,  and  France,  Belgium,  Italy,  Austria,  and Russia  all  fought  shy  of  it.^  Nor  is  there  any  way  round the  difficulty.  Owing  to  the  innumerable  grades  of  quality  in many  commodities  it  is  not  feasible  to  get  a  common  ad valorem  rate  by  means  of  scales  of  specific  duties.  Each specific  rate  is  bound  to  cover  more  than  one  quality,  and, whenever  this  happens,  the  higher  quality  will  get  off  with  a lower  proportionate  tax.  The  second  objection  is  of  another  ^ class.  If  the  technical  difficulties  could  be  got  over,  and  it were  found  practicable  to  set  up  a  system  of  equal  ad  valorem, duties  on  all  consumable  goods  and  services  purchased  in  the country,  we  should,  indeed,  have  a  general  expenditure  tax.
+§  2.  In  fact,  however,  a  general  expenditure  tax,  operated through  equal  ad  valorem  duties  on  aU  consumable  goods  and  i^ services,  is  not  practical  politics.  It  is  ruled  out  of  court  by  two fatal  objections.  The  first  is  an  objection  of  technique — the  ^ practical  difficulty,  to  say  nothing  of  the  enormous  cost,  of  collecting equal  ad  valorem  duties  on  all  commodities  and  services purchased  for  consumption  throughout  the  country.  To  collect them  through  shopkeepers,  though  it  may  be  worth  trying  in the  special  emergency  of  a  great  war,  gives  such  an  open  invitation to  fraud  that  an  army  of  inspectors  would  be  needed  to combat  it.  And  to  collect  them  otherwise  than  through  shopkeepers is  even  less  feasible.  For,  besides  the  difficulty  of securing  the  due  payment  of  the  tax  on  such  objects  as  the services  of  professional  musicians,  doctors,  teachers,  and  so forth,  it  would  be  necessary  to  set  up  a  system  of  production in  bond  for  all  consumable  articles  made  at  home  !  Even  for  ^ imported  articles  an  ad  valorem  system  is  exceedingly  difficult to  work  on  the  side  of  valuation.  The  customs  duties  of  the United  States  and  Canada  are,  indeed,  arranged  on  this system,  but  the  task  of  safeguarding  it  against  fraud  and evasion  has  proved  so  exacting  that  Germany,  after  trial, abandoned  it,  and  France,  Belgium,  Italy,  Austria,  and
+Russia  all  fought  shy  of  it.^  Nor  is  there  any  way  round the  difficulty.  Owing  to  the  innumerable  grades  of  quality  in many  commodities  it  is  not  feasible  to  get  a  common  ad valorem  rate  by  means  of  scales  of  specific  duties.  Each specific  rate  is  bound  to  cover  more  than  one  quality,  and, whenever  this  happens,  the  higher  quality  will  get  off  with  a lower  proportionate  tax.  The  second  objection  is  of  another  ^ class.  If  the  technical  difficulties  could  be  got  over,  and  it were  found  practicable  to  set  up  a  system  of  equal  ad  valorem, duties  on  all  consumable  goods  and  services  purchased  in  the country,  we  should,  indeed,  have  a  general  expenditure  tax.
 
 '  Cf.  Higginson,  Tariffs  at  Work,  Chapter  iii.
 
@@ -8511,7 +8585,8 @@ taxation,  it  may  be  expected,  therefore,  that  the  choice  made
 "•'  among  them  and  the  rates  imposed  on  one  or  another  of  them will  be  determined,  not  so  much  by  a  general  plan  as  by detailed  considerations  of  technical  convenience  and  revenue needs.  Some  commodities  will  be  taxed  and  others  left exempt,  and  among  those  that  are  taxed  the  rates  of  taxation will  vary.  Generally  speaking,  since  mass -goods  are  more convenient  and  more  economical  objects  of  taxation  than  goods purchased  in  small  quantities,  and  since  the  method  of  specific
 duties   involves  lower  rates  on  the  finer  qualities  of  goods  in
 
-"^  each  general  class,  taxes  on  consumable  commodities  are  likely, as  a  whole,  to  take  a  much  larger  proportion  of  income  from the  poor  than  from  the  rich.  According  to  Mr.  Herbert Samuel's  estimate,  in  1918—19  British  indirect  taxes  took  on the  average  13'8  per  cent  from  a  £100  income  and  only  0"1
+"^  each  general  class,  taxes  on  consumable  commodities  are  likely, as  a  whole,  to  take  a  much  larger  proportion  of  income  from the  poor  than  from  the  rich.  According  to  Mr.  Herbert
+Samuel's  estimate,  in  1918—19  British  indirect  taxes  took  on the  average  13'8  per  cent  from  a  £100  income  and  only  0"1
 
 cfl.  V    TAXES  ON  CONSUMABLE  COMMODITIES     619
 
@@ -9053,7 +9128,8 @@ cH.  X  FINANCE  BY  BANK  CEEDITS  673
 
 banks,  for  their  services  as  tax-collectors,  achieve  both  these things.
 
-^  9.  I  shall  not  here  inquire  how  far  this  obviously objectionable  arrangement  could  have  been  avoided  by  a Government  more  careful  in  expenditure  and  more  courageous in  taxation.  That  question  touches  the  competence  of  particular politicians,  and  not  the  general  principles  of  finance.  It  is,  however, desirable  that  something  should  be  said  of  the  aftermath of  problems  in  the  monetary  sphere,  which  the  financial  methods adopted  during  the  war  left  behind  it  at  its  close.  So  long  as the  war  continued,  the  activities  of  enemy  submarines  and  the refusal  of  the  Government  to  insure  gold  for  export  made it  possible  for  certain  foreign  exchanges  to  stand  much  below the  ordinary  export  specie  point  without  any  export  of  gold taking  place.  Moreover,  the  most  important  exchange,  that with  the  United  States  of  America,  was  deliberately  "  pegged  " and  held  up  by  the  G^)vernment  through  sales  abroad  of  foreign securities  collected  for  the  purpose,  through  the  issue  in America  of  British  Government  loans  on  extremely  favourable terms,  and,  after  the  entry  of  the  United  States  into  the  war, through  credits  granted  by  the  American  Government  to  the British  Government.  When  the  war  ceased,  the  protection  to our  gold  hitherto  provided  by  the  submarines  was  automatically withdrawn,  and  shortly  afterwards  the  pegging  of  the  exchanges — a  process  necessarily  involving  the  continual  piling  up  of further  foreign  debt — was  also  dropped.  In  these  conditions the  heavy  adverse  balance  of  immediate  indebtedness,  resulting from  our  large  need  for  imported  materials  and  the  loans  we were  still  making  to  some  of  our  allies,  at  a  time  when  our export  industries  were  still  disorganised,  threatened  to  bring about  a  tremendous  foreign  drain  of  gold.  "We  might  have  lost practically  all  our  gold,  and  yet,  in  view  of  our  imperative need  for  imports,  equilibrium  might  not  have  been  brought about.  In  these  circumstances  it  was  decided  (in  March  1919) to  make  the  export  of  gold  by  private  persons  illegal.  This regulation,  coupled  with  the  already  established  war-time regulation  against  the  melting  of  sovereigns,  opened  the  way, in  spite  of  the  legal  convertibility  of  currency  notes  into sovereigns  on  demand,  for  a  specific  depreciation  of  these  notes
+^  9.  I  shall  not  here  inquire  how  far  this  obviously objectionable  arrangement  could  have  been  avoided  by  a
+Government  more  careful  in  expenditure  and  more  courageous in  taxation.  That  question  touches  the  competence  of  particular politicians,  and  not  the  general  principles  of  finance.  It  is,  however, desirable  that  something  should  be  said  of  the  aftermath of  problems  in  the  monetary  sphere,  which  the  financial  methods adopted  during  the  war  left  behind  it  at  its  close.  So  long  as the  war  continued,  the  activities  of  enemy  submarines  and  the refusal  of  the  Government  to  insure  gold  for  export  made it  possible  for  certain  foreign  exchanges  to  stand  much  below the  ordinary  export  specie  point  without  any  export  of  gold taking  place.  Moreover,  the  most  important  exchange,  that with  the  United  States  of  America,  was  deliberately  "  pegged  " and  held  up  by  the  G^)vernment  through  sales  abroad  of  foreign securities  collected  for  the  purpose,  through  the  issue  in America  of  British  Government  loans  on  extremely  favourable terms,  and,  after  the  entry  of  the  United  States  into  the  war, through  credits  granted  by  the  American  Government  to  the British  Government.  When  the  war  ceased,  the  protection  to our  gold  hitherto  provided  by  the  submarines  was  automatically withdrawn,  and  shortly  afterwards  the  pegging  of  the  exchanges — a  process  necessarily  involving  the  continual  piling  up  of further  foreign  debt — was  also  dropped.  In  these  conditions the  heavy  adverse  balance  of  immediate  indebtedness,  resulting from  our  large  need  for  imported  materials  and  the  loans  we were  still  making  to  some  of  our  allies,  at  a  time  when  our export  industries  were  still  disorganised,  threatened  to  bring about  a  tremendous  foreign  drain  of  gold.  "We  might  have  lost practically  all  our  gold,  and  yet,  in  view  of  our  imperative need  for  imports,  equilibrium  might  not  have  been  brought about.  In  these  circumstances  it  was  decided  (in  March  1919) to  make  the  export  of  gold  by  private  persons  illegal.  This regulation,  coupled  with  the  already  established  war-time regulation  against  the  melting  of  sovereigns,  opened  the  way, in  spite  of  the  legal  convertibility  of  currency  notes  into sovereigns  on  demand,  for  a  specific  depreciation  of  these  notes
 
 2  X
 
@@ -9070,7 +9146,8 @@ i
 
 cH.  X  FINANCE  BY  BANK  CKEDITS  675
 
-heavy  foreign  drain  does  set  in,  the  discount  rate  will  be immediately  forced  up  and  credits  contracted.  There  can  be full  assurance  that  this  will  be  done  only  if  the  practice  of selling  new  currency  notes  on  request  to  bankers  in  exchange for  balances  held  by  them  at  the  Bank  of  England  is  definitely abandoned.  An  important  step  in  this  direction  was  taken in  December  1919,  when  the  Chancellor  of  the  Exchequer, by  Treasury  Minute,  fixed  the  maximum  fiduciary  issue  of Treasury  notes  in  1920  at  320  millions.  The  policy  thus inaugurated  implies,  if  it  is  to  be  successfully  maintained,  that the  authorities  are  prepared,  at  need,  to  face  a  substantial rise  both  in  the  Bank  rate  and  in  the  rates  offered  for Treasury  bills.  For,  if  they  are  not  prepared  to  do  this, conditions  may  arise  in  which  bank  loans  to  industry  become so  large  that  new  currency  has  to  be  created  to  support  the high  prices  caused  thereby,  while  at  the  same  time  the Government  finds  itself  unable  to  renew  its  Treasury  bills, and  so  is  forced  to  apply  for  further  Ways  and  Means Advances  from  the  Bank  of  England,  thus  still  further expanding  credits,  forcing  up  prices,  and  enlarging  the  need for  currency  in  the  pockets  of  the  people.
+heavy  foreign  drain  does  set  in,  the  discount  rate  will  be immediately  forced  up  and  credits  contracted.  There  can  be full  assurance  that  this  will  be  done  only  if  the  practice  of selling  new  currency  notes  on  request  to  bankers  in  exchange for  balances  held  by  them  at  the  Bank  of  England  is  definitely abandoned.  An  important  step  in  this  direction  was  taken in  December  1919,  when  the  Chancellor  of  the  Exchequer, by  Treasury  Minute,  fixed  the  maximum  fiduciary  issue  of Treasury  notes  in  1920  at  320  millions.  The  policy  thus inaugurated  implies,  if  it  is  to  be  successfully  maintained,  that the  authorities  are  prepared,  at  need,  to  face  a  substantial rise  both  in  the  Bank  rate  and  in  the  rates  offered  for Treasury  bills.  For,  if  they  are  not  prepared  to  do  this, conditions  may  arise  in  which  bank  loans  to  industry  become so  large  that  new  currency  has  to  be  created  to  support  the high  prices  caused  thereby,  while  at  the  same  time  the Government  finds  itself  unable  to  renew  its  Treasury  bills, and  so  is  forced  to  apply  for  further  Ways  and  Means
+Advances  from  the  Bank  of  England,  thus  still  further expanding  credits,  forcing  up  prices,  and  enlarging  the  need for  currency  in  the  pockets  of  the  people.
 
 §  11.  Assuming  that  an  effective  gold  standard  is  restored,
 
@@ -9351,7 +9428,8 @@ special  levy  there  is  the  difficulty  that  a  man  who  was a  bachelor  a
 
 PART  V
 
-THE  DISTRIBUTION  OF  THE  NATIONAL DIVIDEND
+THE  DISTRIBUTION  OF  THE  NATIONAL
+DIVIDEND
 
 889
 
@@ -9467,7 +9545,8 @@ CH.II  PARETO'S  LAW  697
 determined  by  the  facts  of  bequest  and  inheritance,  the particular  form  which  is  found  to  be  dominant  in  current  con-i ditions  cannot  possibly  be  necessary,  except  upon  the  assump-l tion  that  the  general  scheme  of  inheritance  now  generally  id vogue  is  maintained.  An  alleged  law,  then,  that  should  speak of  any  form  as  necessary  in  an  absolute  sense,  runs  counter  to apparently  irrefutable  reasoning.^
 
 §  4.  The  statistics  adduced  by  Professor  Pareto  do  not provide  a  basis  for  any  counter-argument  For,  as  a  matter  of logic,  it  is  plain  that,  if  all  the  different  groups  to  which  his statistics  refer  possess  any  common  characteristic  in  addition to  the  fact  that  they  are  all  in  receipt  of  income,  no  general inference  about  income  distribution,  that  is  based  upon  them, can  be  extended  to  groups  not  possessing  these  characteristics.
-And,  in  fact,  all  these  groups  are  communities  enjoying  the general  type  of  inheritance  laws  common  to  modern  Europe,^ It  follows  at  once  that  no  inference  can  be  drawn  as  to  how the  form  of  the  income  distribution  would  be  affected  if  these laws  were  abolished  or  fundamentally  changed-  In  his Manuale  di  ^onomia  politica,  published  some  years  after  the Cours,  Professor  Pareto  himself  explicitly  recognises  this.
+And,  in  fact,  all  these  groups  are  communities  enjoying  the general  type  of  inheritance  laws  common  to  modern  Europe,^ It  follows  at  once  that  no  inference  can  be  drawn  as  to  how the  form  of  the  income  distribution  would  be  affected  if  these laws  were  abolished  or  fundamentally  changed-  In  his
+Manuale  di  ^onomia  politica,  published  some  years  after  the Cours,  Professor  Pareto  himself  explicitly  recognises  this.
 He  writes :  "  We  cannot  assert  that  the  form  of  the  curve would  not  change  if  the  social  constitution  were  to  change radically ;  if,  for  example,  collectivism  were  to  take  the  place of  the  system  of  private  property."  ^
 
 §  5.  Nor  is  it  necessary  to  imagine  so  large  a  change  as the  destruction  of  inheritance  laws,  in  order  that  the  form  ofl
@@ -9860,7 +9939,8 @@ It  is  thought  that  workpeople  will  be  injured  if  an  inventionJ causes 
 
 718  ECONOMICS  OF  WELFAEE  pt.  v
 
-shop  where  the  same  goods  are  made  by  hand.  It  is  this that  one  perceives  in  the  first  instance.  What  one  only perceives  later,  by  dint  of  study,  is  that  the  goods  made economically  by  machinery,  being  sold,  in  general,  at  a lower  price,  often  find  such  a  number  of  new  purchasers !  that  the  increased  production,  thus  made  necessary,  provides I  employment  for  a  greater  number  of  workpeople  than  were employed  before  the  machinery  was  introduced."  ^  Again, I  the  Poor  Law  Commissioners  are  gratified  to  find  among manufacturers  a  remarkable  consensus  of  opinion  concerning the  effects  of  improvements  in  machinery.  They  believe  that such  improvements  "  do  temporarily  reduce  the  demand  for labour  within  the  department  where  such  changes  occur ; that  the  displacement  does  not,  as  a  rule,  reduce  the  labour employed  in  each  producing  unit,  the  workers  dispensed  with being  readily  absorbed  within  the  same  business — particularly in  shipbuilding,  where  changes  are  slowly  introduced  and affect  only  a  few  men  at  a  time— and  that  the  final  result is  that  more  labour  is  required  instead  of  less."  ^  Now,  I am  not  concerned  to  deny  the  empirical  part  of  these  conclusions. I  do  not  dispute  the  Poor  Law  Commissioners' assertion  that  the  conditions  necessary  to  secure  that  increased employment  in  any  sphere  will  ultimately  result  from  an invention  in  that  sphere  are,  as  a  matter  of  practice,  usually fulfilled.  I  do  dispute,  however,  the  very  widespread  opinion that  these  facts  are  directly  relevant  to  the  question  whether inventions  and  improvements  are  beneficial  allies  or  injurious foes  to  the  fortunes  of  labour,  and  so  of  the  poor  as  a  whole.
+shop  where  the  same  goods  are  made  by  hand.  It  is  this that  one  perceives  in  the  first  instance.  What  one  only perceives  later,  by  dint  of  study,  is  that  the  goods  made economically  by  machinery,  being  sold,  in  general,  at  a lower  price,  often  find  such  a  number  of  new  purchasers !  that  the  increased  production,  thus  made  necessary,  provides I  employment  for  a  greater  number  of  workpeople  than  were employed  before  the  machinery  was  introduced."  ^  Again,
+I  the  Poor  Law  Commissioners  are  gratified  to  find  among manufacturers  a  remarkable  consensus  of  opinion  concerning the  effects  of  improvements  in  machinery.  They  believe  that such  improvements  "  do  temporarily  reduce  the  demand  for labour  within  the  department  where  such  changes  occur ; that  the  displacement  does  not,  as  a  rule,  reduce  the  labour employed  in  each  producing  unit,  the  workers  dispensed  with being  readily  absorbed  within  the  same  business — particularly in  shipbuilding,  where  changes  are  slowly  introduced  and affect  only  a  few  men  at  a  time— and  that  the  final  result is  that  more  labour  is  required  instead  of  less."  ^  Now,  I am  not  concerned  to  deny  the  empirical  part  of  these  conclusions. I  do  not  dispute  the  Poor  Law  Commissioners' assertion  that  the  conditions  necessary  to  secure  that  increased employment  in  any  sphere  will  ultimately  result  from  an invention  in  that  sphere  are,  as  a  matter  of  practice,  usually fulfilled.  I  do  dispute,  however,  the  very  widespread  opinion that  these  facts  are  directly  relevant  to  the  question  whether inventions  and  improvements  are  beneficial  allies  or  injurious foes  to  the  fortunes  of  labour,  and  so  of  the  poor  as  a  whole.
 To  elucidate  that  issue  a  different  and  more  far-reaching analysis  is  necessary.
 
 §  3.  Every   invention   or  improvement    either   facilitates
@@ -10159,7 +10239,8 @@ the  consumption  of  the  country  as  a  whole,  and  an  almost negligible  c
 
 CHAPTER  VII
 
-DIRECT  TRANSFERENCES  FROM  THE  RELATIVELY  RICH TO  THE  RELATIVELY  POOR
+DIRECT  TRANSFERENCES  FROM  THE  RELATIVELY  RICH
+TO  THE  RELATIVELY  POOR
 
 •
 
@@ -10299,7 +10380,8 @@ chapter  xii.,  would  allow.     (Cf.  ibid.  p.  182.)
 756  ECONOMICS  OF  WELFAEE  pt.  v
 
 as  to  her  earnings  is  made  at  her  first  application  and  rarely afterwards.  .  .  .  One  officer  put  the  common  practice  into  a few  words :  '  We  never  bother  about  what  the  women  earn.
-We  know  they  never  earn  ten  shillings.  They  can  always find  room  for  half-a-crown.'  It  follows  that,  in  unions  where minute  inquiry  is  the  exception — that  is  to  say,  in  most unions — the  pauper  worker  is  not  discouraged  from  working up  to  her  full  capacity."^  The  French  law  of  1893 concerning  sick  relief  is  of  kindred  character.  It  provides that  in  every  commune  there  shall  be  drawn  up  periodically a  list  of  persons  who,  if  they  become  sick,  will  be entitled  to  assistance,  the  persons  on  the  list  being  placed there  on  the  ground  that  they  have  not  the  capacity to  make  provision  against  sickness  for  themselves.  Yet again,  the  same  principle  is  embodied  in  the  English system  of  exacting  payment  (whether  through  recoverable loans  or  otherwise)  from  persons  adjudged  capable  of  making some  contribution,  to  whom  medical  aid  has  been  given,  or whose  children  have  been  fed  by  public  authority.  A  charge is  made,  based,  not  on  what  the  actual  service  rendered  to  the poor  man  has  cost,  but  on  an  estimate  of  the  provision,  which, apart  from  the  hope  of  outside  help,  he  might  have  been expected  to  make.  Thus,  Circular  552  of  the  Board  of Education  urges  that,  when  the  parents  cannot  pay  the  full cost  of  meals  provided  for  their  children,  "  it  is  better  that they  should  pay  what  their  means  permit,  rather  than  that
+We  know  they  never  earn  ten  shillings.  They  can  always find  room  for  half-a-crown.'  It  follows  that,  in  unions  where minute  inquiry  is  the  exception — that  is  to  say,  in  most unions — the  pauper  worker  is  not  discouraged  from  working up  to  her  full  capacity."^  The  French  law  of  1893 concerning  sick  relief  is  of  kindred  character.  It  provides that  in  every  commune  there  shall  be  drawn  up  periodically a  list  of  persons  who,  if  they  become  sick,  will  be entitled  to  assistance,  the  persons  on  the  list  being  placed there  on  the  ground  that  they  have  not  the  capacity to  make  provision  against  sickness  for  themselves.  Yet again,  the  same  principle  is  embodied  in  the  English system  of  exacting  payment  (whether  through  recoverable loans  or  otherwise)  from  persons  adjudged  capable  of  making some  contribution,  to  whom  medical  aid  has  been  given,  or whose  children  have  been  fed  by  public  authority.  A  charge is  made,  based,  not  on  what  the  actual  service  rendered  to  the poor  man  has  cost,  but  on  an  estimate  of  the  provision,  which, apart  from  the  hope  of  outside  help,  he  might  have  been expected  to  make.  Thus,  Circular  552  of  the  Board  of
+Education  urges  that,  when  the  parents  cannot  pay  the  full cost  of  meals  provided  for  their  children,  "  it  is  better  that they  should  pay  what  their  means  permit,  rather  than  that
 meals  should  be  given  free  of  cost."  ^     In  other  words,  an
 
 ^  Report  to  the  Poor  Law  Commission  by  Miss  Williams  and  Mr.  Jones, Appendix,  vol.  xvii.  p.  334.
@@ -10412,7 +10494,8 @@ cH.ix  TRANSFERENCES  TO  THE  POOR  765
 ment,  the  plea  that  he  is  a  victim  of  misfortune  and  not  of laziness  may  be  provisionally  accepted.  Tliis  test  is,  indeed, not  easily  applicable  to  casual  trades  where  workpeople continually  alternate  between  work  and  idleness ;  for  in  these trades  a  man  might  be  prepared  to  accept  work  for  a  day  or  so, whenever  it  was  ojffered  through  an  employment  exchange,  and yet  might  deliberately  spend  a  much  longer  period  out  of  work than  there  was  any  need  for  him  to  do.  This  difficulty  must be  recognised ;  and  it  must  be  admitted,  further,  that  in  the exceptional  period  of  free  insurance  granted  by  the  British Government  after  the  armistice  of  November  1918,  a  number of  persons  obtaiued  unemployment  donation,  who  might,  had they  wished,  have  been  employed.  But,  in  spite  of  this,  there can  be  no  doubt  that  the  development  of  employment exchanges  has  made  it  possible,  over  a  wide  field,  to  distinguish directly  those  who  cannot,  from  those  who  will  not,  find  work.
 Consequently,  since  the  former  class  can  be  withdrawn altogether  from  the  range  of  deterrent  conditions,  it  is  now feasible  so  to  stiffen  up  the  conditions  against  the  latter  class — people  who  are  in  need  because  they  loill  not  work  with reasonable  continuity  in  private  industry — as  to  make  them really  effective.
 
-§  11.  Some  guidance  as  to  the  form  that  deterrence  should take  can  be  obtained  from  English  Poor  Law  experience.  It is  clearly  suggested,  for  example,  that  some  degree  of  enforced labour  is  an  essential  ingredient.  The  importance  of  this element  is  well  illustrated  in  some  of  the  evidence  given  before the  Royal  Commission  of  1832.  Thus,  one  witness,  in  a Memorandum  on  Liverpool,  stated :  "  The  introduction  of labour  thinned  the  house  very  much ;  it  was  sometimes difficult  to  procure  a  sufficient  supply  of  junk,  which  was generally  obtained  from  Plymouth ;  when  the  supply  was known  to  be  scanty,  paupers  flocked  in ;  but  the  sight  of a  load  of  junk  before  the  door  would  deter  them  for  any  length of  time."  ^  In  the  same  spirit,  the  Comptroller  of  the  Accounts for  the  township  of  Salford,  stated :  "  Finding  work  for  those who  applied  for  relief  in  consequence  of  being  short  or  out  of work  has  had  a  very  good  effect,  especially  when  the  work
+§  11.  Some  guidance  as  to  the  form  that  deterrence  should take  can  be  obtained  from  English  Poor  Law  experience.  It is  clearly  suggested,  for  example,  that  some  degree  of  enforced labour  is  an  essential  ingredient.  The  importance  of  this element  is  well  illustrated  in  some  of  the  evidence  given  before the  Royal  Commission  of  1832.  Thus,  one  witness,  in  a
+Memorandum  on  Liverpool,  stated :  "  The  introduction  of labour  thinned  the  house  very  much ;  it  was  sometimes difficult  to  procure  a  sufficient  supply  of  junk,  which  was generally  obtained  from  Plymouth ;  when  the  supply  was known  to  be  scanty,  paupers  flocked  in ;  but  the  sight  of a  load  of  junk  before  the  door  would  deter  them  for  any  length of  time."  ^  In  the  same  spirit,  the  Comptroller  of  the  Accounts for  the  township  of  Salford,  stated :  "  Finding  work  for  those who  applied  for  relief  in  consequence  of  being  short  or  out  of work  has  had  a  very  good  effect,  especially  when  the  work
 
 ^  Beport  of  the  Poor  Law  Commission  of  1832,  p.  161.
 
@@ -10470,7 +10553,8 @@ compel    sales    to    selected    poor    persons    to    be    made    at  
 
 770  ECONOMICS  OF  WELFAEE  pt.  v
 
-loss,  and  can  arrange  for  this  loss  to  be  made  good  through charges  to  other  persons  higher  than  would  otherwise have  been  permitted.  This  plan  is  adopted  under  a  number of  Tramway  Acts,  where  provision  is  made  for  a  convenient service  of  workmen's  cars  at  specially  low  fares.  Thus,  "  a recent  report  of  the  Highway  Committee  of  the  London County  Council  estimates  that  the  loss  involved  by  running the  workmen's  car  service  is  £65,932  per  annum."  ^  The same  policy  is  illustrated  in  another  connection  by  the  practice of  the  municipality  of  Wiesbaden,  where  gas  supplied  by means  of  prepayment  meters — a  more  expensive  method  of supply — is  charged  for  at  the  same  rate  as  gas  supplied  by ordinary  meters  to  all  persons  the  annual  rent  of  whose  house is  less  than  400  marks.^  It  should  be  noted  that  this  method is  not  necessarily  confined  to  commodities  and  services  produced under  conditions  of  monopoly.  Provided  that  the goods  are,  or  can  be  made,  non-transferable,  it  is  open  to public  authorities  to  fix  a  charge  at  which  anybody  undertaking a  named  business  or  profession  must  sell  whatever quantity  of  service  is  demanded  by  persons  in  a  given  category.
+loss,  and  can  arrange  for  this  loss  to  be  made  good  through charges  to  other  persons  higher  than  would  otherwise have  been  permitted.  This  plan  is  adopted  under  a  number of  Tramway  Acts,  where  provision  is  made  for  a  convenient service  of  workmen's  cars  at  specially  low  fares.  Thus,  "  a recent  report  of  the  Highway  Committee  of  the  London
+County  Council  estimates  that  the  loss  involved  by  running the  workmen's  car  service  is  £65,932  per  annum."  ^  The same  policy  is  illustrated  in  another  connection  by  the  practice of  the  municipality  of  Wiesbaden,  where  gas  supplied  by means  of  prepayment  meters — a  more  expensive  method  of supply — is  charged  for  at  the  same  rate  as  gas  supplied  by ordinary  meters  to  all  persons  the  annual  rent  of  whose  house is  less  than  400  marks.^  It  should  be  noted  that  this  method is  not  necessarily  confined  to  commodities  and  services  produced under  conditions  of  monopoly.  Provided  that  the goods  are,  or  can  be  made,  non-transferable,  it  is  open  to public  authorities  to  fix  a  charge  at  which  anybody  undertaking a  named  business  or  profession  must  sell  whatever quantity  of  service  is  demanded  by  persons  in  a  given  category.
 The  result  will  be  to  limit  the  number  of  persons  entering that  business  or  profession,  till  the  expectation  of  earnings therefrom — derived  jointly  from  sales  to  the  poor  and  to  other persons  for  whose  purchases  the  charges  are  fixed  by  the normal  play  of  demand  and  supply — becomes  about  equal  to that  ruling  in  other  businesses  or  professions  of  a  similar difficulty  and  disagreeableness  and  involving  an  equally expensive  training.  This,  of  course,  implies  that  the  low charges  made  to  the  favoured  category  of  persons  are  associated with  charges  to  other  categories  higher  than  would have  prevailed  if  the  low  charges  had  not  been  enforced.
 
 8  2.  To  all  these  methods  it  has  been  objected  generally that  they  necessarily  benefit  unequally  different  poor  persons whose  circumstances  are  substantially  similar.  Professor Knoop  writes,  for  example:  "  It  is  difficult  to  see  why  artisans, mechanics  and  day  labourers  who  travel  in  the  early  morning should  receive  privileges  which  men  and  women  serving in  shops,  clerks  and  others,  who  are  no  better  off  financially, ^  Knoop,  Principles  of  Mimicipal  Trading,  p.  266.  ^  Ibid.  p.  213.
@@ -10644,7 +10728,9 @@ and  linen,   at    the    time   of   the   industrial   revolution,  were
 associated  with  the  ordinary  routine  of  peasant  life,  but  the treatment  of  cotton  was  not  so  associated.  "  Everywhere  a professional  employment,  not  a  by-product,  those  who  followed it  did  so  for  gain."  ^  The  result  was  that  improvements developed  and  spread  much  more  rapidly  in  cotton  manufacture than  in  the  other  textiles.  It  is  plain  that  the  conditions under  which  the  art  of  spending  money  is  conducted  are  on  a par  with  those  prevailing  in  domestic,  and  not  with  those prevailing  in  professional,  employments.  It  follows  that the  main  stimulus  making  for  competence  and  the  power of  wise  choice  between  different  ways  of  using  resources  is lacking.  Thus,  Professor  Mitchell  writes :  "  The  limitations  of the  family  life  effectually  debar  us  from  making  full  use  of  our domestic  brains.  The  trained  intelligence  and  the  conquering capacity  of  the  highly  efhcient  housewife  cannot  be  applied  to the  congenial  task  of  setting  to  rights  the  disordered  households of  her  inefficient  neighbours.  These  neighbours,  and even  the  husbands  of  these  neighbours,  are  prone  to  regard critical  commentaries  upon  their  slack  methods,  however pertinent  and  constructive  in  character,  as  meddlesome  interferences. And  the  woman  with  a  consuming  passion  for  good management  cannot  compel  her  less  progressive  sisters  to  adopt her  system  against  their  wills,  as  an  enterprising  advertis"fer may  whip  his  reluctant  rivals  into  line.  For  the  masterful housewife  cannot  win  away  the  husbands  of  slack  managers,  as the  masterful  merchant  can  win  away  the  customers  of  the less  able.  What  ability  in  spending  money  is  developed among  scattered  individuals  we  dam  up  within  the  walls  of the  single  household."  ^  The  inevitable  consequence  is  that among  all  classes,  and  among  the  poor  along  with  the  others, there  is  a  very  great  amount  of  ignorance  concerning  the comparative  (marginal)  advantages  of  different  ways  of  spending money.  Consequently,  it  is  idle  to  expect  that  resources transferred  to  poor  persons  in  the  form  of  general  purchasing power  will  be  employed  by  them  exclusively  in  the  openings
 that    are    likely    to    yield    the    largest    return   of   efficiency.
 
-^  Of.  Clapham,  Cambridge  Modern  History,  vol.  x.  p.  753. 2  "The  Backward  Art  of  Spending  Money,"  American  Economic  Review, No.  2,  p.  274.
+^  Of.  Clapham,  Cambridge  Modern  History,  vol.  x.  p.  753.
+2  "The  Backward  Art  of  Spending  Money,"  American  Economic  Review,
+No.  2,  p.  274.
 
 CH.  XI  THE  FACT  OF  TRANSFERENCES  785
 
@@ -10935,7 +11021,8 @@ CH.  m       CONVEESION  OF   UNUSED  SAVINGS         811
 
 §  3.  We  may  get  nearer  to  reality  by  supposing  that, alongside  of  Eobinson  Crusoe  on  his  island,  there  exist  a number  of  men,  who  normally  produce — perhaps  with  a  little help  from  Eobinson's  charity — enough  to  maintain  themselves alive,  but  who  ordinarily  possess  a  good  deal  of  unemployed labour  power.  As  before,  Robinson  saves,  in  the  sense  of accumulating  a  mass  of  consumable  goods.  When  he  has been  doing  this  for  some  years,  it  occurs  to  him  to  entice  his neighbours'  unused  labour  power  into  activity  by  the  offer  of some  of  his  accumulated  goods  in  return  for  the  manufacture of  certain  productive  instruments.  If  he  does  this,  his  savings are,  as  before,  converted  into  productive  capital.  On  this occasion,  however,  the  conversion  means,  not  that  industrial effort  has  been  diverted  from  making  consumables  to  making instrumental  goods,  but  that  new  industrial  effort  destined to  the  production  of  instrumental  goods  has  been  called  into play.  This  is  what  we  might  suppose  to  happen  in  the  actual world,  so  far  as  the  real  wages  paid  to  workpeople,  whose activity  in  instrumental  trades  is  increased  in  times  of  boom, are  drawn  from  goods  piled  up  in  shops  and  stores  during  the preceding  period  of  quietness.
 
-§  4.  If  this  account  gave  a  true  picture  of  the  facts,  the inference  drawn  in  the  theories  of  Lescure  and  Tugan Baranowsky  would  be  largely  justified.  For,  •  the  larger  the volume  of  consumable  goods  in  store  becomes,  the  more  willing Eobinson  Crusoe — our  representative  of  the  controller  of industry — will  be  to  "  convert  "  a  given  quantity  of  them  into productive  capital.  The  store  is  useful  to  him  because  it constitutes  an  insurance  against  disaster  in  the  event  of  bad harvests  or  of  a  sudden  need  to  pay  off  debts.  Consequently, when  the  store  is  small,  the  expectation  of  profit,  which  will  be needed  to  induce  him  to  convert  a  given  amount  of  it  into productive  capital,  will  be  larger  than  it  is  when  the  store  is large.  Hence,  an  expansion  in  the  store  of  savings  would be  a  true  cause  of  a  boom  in  the  amount  of  labour  that  is  hired to  make  productive  instruments ;  and  the  using  up  of  the  store of  savings  would  be  a  true  cause  of  a  check  to  this  boom.  So soon  as  the  accumulated  savings  of  the  past  have  been  "  used
+§  4.  If  this  account  gave  a  true  picture  of  the  facts,  the inference  drawn  in  the  theories  of  Lescure  and  Tugan
+Baranowsky  would  be  largely  justified.  For,  •  the  larger  the volume  of  consumable  goods  in  store  becomes,  the  more  willing Eobinson  Crusoe — our  representative  of  the  controller  of industry — will  be  to  "  convert  "  a  given  quantity  of  them  into productive  capital.  The  store  is  useful  to  him  because  it constitutes  an  insurance  against  disaster  in  the  event  of  bad harvests  or  of  a  sudden  need  to  pay  off  debts.  Consequently, when  the  store  is  small,  the  expectation  of  profit,  which  will  be needed  to  induce  him  to  convert  a  given  amount  of  it  into productive  capital,  will  be  larger  than  it  is  when  the  store  is large.  Hence,  an  expansion  in  the  store  of  savings  would be  a  true  cause  of  a  boom  in  the  amount  of  labour  that  is  hired to  make  productive  instruments ;  and  the  using  up  of  the  store of  savings  would  be  a  true  cause  of  a  check  to  this  boom.  So soon  as  the  accumulated  savings  of  the  past  have  been  "  used
 up "   by  conversion  into   fixed  capital — railways    and    so    on
 
 812  ECONOMICS  OF  WELFARE  pt.  vi
@@ -10991,7 +11078,8 @@ cH.iii        CONVERSION  OF  UNUSED  SAVINGS        815
 
 take  place  during  periods  of  depression,  but  the  stocks  that are  left  over  at  the  end  of  the  preceding  booms,  if  the  scanty evidence  which  is  available  may  be  trusted,  are  dissipated rather  than  increased.
 
-§  8.  The  result  of  this  analysis  is  not  doubtful  The passage  from  the  end  of  a  depression  to  the  beginning  of a  boom  may,  if  we  will,  be  compared  to  the  discharge  of a  piston,  but  the  pressure  behind  the  piston  is  no  larger when  the  passage  is  being  made  than  it  is  at  any  other time ;  on  the  contrary,  the  strongest  pressure  (in  the sense  of  masses  of  unused  savings)  is  present  when  the piston  is  beginning  to  return  to  its  starting  point.  It is,  therefore,  plain  that  accumulation  of  unused  savings cannot  rightly  be  regarded  even  as  a  proximate  cause  of booms,  or  the  using  up  of  these  unused  savings  as  even  a proximate  cause  of  depressions.  Nor  is  this  alL  For,  even if  it  were  established  that  accimiulation  and  discharge  of savings  took  place  in  the  way  that  the  theory  under  discussion supposes,  we  should  still  be  very  far  from  an  "  explanation  " of  industrial  fluctuations.  It  would  stiU  be  necessary  to  ask why  savings  are  accumulated  gradually  and  then  suddenly discharged  in  bulk,  instead  of  being  utilised  in  production  as and  when  they  are  made ;  and,  why  the  periods  of  industrial depression  and  boom,  which,  on  this  theory,  must  coincide with  the  periods  of  accumulation  and  discharge,  cover  the intervals  of  time  that  they  do  cover  rather  than  any  other intervals.  A  theory  that  left  these  fundamental  questions unanswered  could  not,  in  any  event,  be  accepted  as  an "  explanation."  ^
+§  8.  The  result  of  this  analysis  is  not  doubtful  The passage  from  the  end  of  a  depression  to  the  beginning  of a  boom  may,  if  we  will,  be  compared  to  the  discharge  of a  piston,  but  the  pressure  behind  the  piston  is  no  larger when  the  passage  is  being  made  than  it  is  at  any  other time ;  on  the  contrary,  the  strongest  pressure  (in  the sense  of  masses  of  unused  savings)  is  present  when  the piston  is  beginning  to  return  to  its  starting  point.  It is,  therefore,  plain  that  accumulation  of  unused  savings cannot  rightly  be  regarded  even  as  a  proximate  cause  of booms,  or  the  using  up  of  these  unused  savings  as  even  a proximate  cause  of  depressions.  Nor  is  this  alL  For,  even if  it  were  established  that  accimiulation  and  discharge  of savings  took  place  in  the  way  that  the  theory  under  discussion supposes,  we  should  still  be  very  far  from  an  "  explanation  " of  industrial  fluctuations.  It  would  stiU  be  necessary  to  ask why  savings  are  accumulated  gradually  and  then  suddenly discharged  in  bulk,  instead  of  being  utilised  in  production  as and  when  they  are  made ;  and,  why  the  periods  of  industrial depression  and  boom,  which,  on  this  theory,  must  coincide with  the  periods  of  accumulation  and  discharge,  cover  the intervals  of  time  that  they  do  cover  rather  than  any  other intervals.  A  theory  that  left  these  fundamental  questions unanswered  could  not,  in  any  event,  be  accepted  as  an
+"  explanation."  ^
 
 1  The  separation  between  changes  in  real  capital  and  changes  in  the purchasing  power  of  the  business  community,  which  has  been  stressed  in  this chapter,  must  not,  of  course,  be  treated  as  absolute.  When  purchasing  power is  given  to  the  business  community,  whether  by  the  creation  of  bank  credits  in their  favour  or  in  any  other  way,  the  primary  effect  is  merely  to  transfer command  over  the  productive  power  of  the  country.  But,  if  the  business  community is  more  willing  than  those  from  whom  the  transference  is,  in  effect,  made, to  cause  that  productive  power  to  be  exercised,  a  secondary  effect  is  that  more real  capital  is  created.  So  far  as  this  happens,  the  creation  of  bank  credits  in favour  of  business  men  is  not,  indeed,  itself  a  creation  of  capital,  but  it  is a  proceeding  by  which  the  creation  of  capital  is  facilitated.  It  has,  or  may have,  the  same  sort  of  effect  as  the  transference  of  the  command  of  an  army from  a  lethargic  to  an  active  generaL  This  consideration  does  not,  however, affect  the  argument  of  the  text.
 
@@ -11143,7 +11231,8 @@ World's  Crop.
 
 or  Decrease compared  with
 
-Crop  of  British Empire.
+Crop  of  British
+Empire.
 
 or  Decrease compared  with
 
@@ -11426,7 +11515,8 @@ Finally,  even  if  a  true  monopoly  is  formed  for  a  time,  it  may presen
 
 tends  to  spread  and  grow,  as  a  result  of  reactions  between different  parts  of  the  business  community.  This  comes  about through  two  principal  influences.  First,  experience  suggests that,  apart  altogether  from  the  financial  ties  by  which  different business  men  are  bound  together,  there  exists  among  them  a certain  measure  of  psychological  interdependence.  A  change of  tone  in  one  part  of  the  business  world  diffuses  itself,  in  a quite  unreasoning  manner,  over  other  and  wholly  disconnected parts.  An  expansion  of  business  confidence  "  propagates itself  by  that  sympathetic  and  epidemic  excitement  which  so largely  sways  communities  of  men."  ^  There  comes  into  play a  quasi-hypnotic  system  of  mutual  suggestion :
 
-One  with  another,  soul  with  soul They  kindle  fire  from  fire.
+One  with  another,  soul  with  soul
+They  kindle  fire  from  fire.
 
 "  Perhaps  the  buoyancy  of  a  grocer  gives  a  lumber  dealer no  adequate  reason  for  altering  his  conservative  attitude towards  the  business  projects  upon  which  he  must  pass.  Yet, in  despite  of  logic,  he  will  be  the  readier  to  buy  if  his  acquaintances in  any  line  of  trade  have  become  aggressively confident  of  the  future.  The  fundamental  conditions  affecting his  own  business  may  remain  the  same ;  but  his  conduct  is altered  because  he  sees  the  old  facts  in  a  new  emotional perspective."  ^  This  tendency  is  the  more  marked  in  so  far as  business  men  are  congregated  in  close  physical  proximity to  one  another  in  the  business  sections  of  large  cities.^ Secondly,  as  was  explained  at  the  beginning  of  this  chapter, an  error  of  optimism  on  the  part  of  one  group  of  business men  itself  creates  a  justification  for  some  improved  expectation on  the  part  of  other  groups.  For  the  group  primarily  affected has  more  product  to  sell,  which  means,  in  effect,  that  it  offers a  higher  real  demand  for  the  goods  of  other  groups.  The real  increment  of  prosperity  thus  given  to  these  others stimulates  in  them  a  spirit  of  optimism,  and  makes  it  more probable  than  it  would  otherwise  be  that  they  too  will  lean unduly  to  the  sunnier  side  of  doubt.  The  fact  that  A's
 erroneous    optimism    is    a    ground    of   some    small   justified
@@ -11468,7 +11558,8 @@ themselves.     Gradually,  as  no  disaster  happens  to  them,  other
 
 844  ECONOMICS  OF  WELFAEE  pt.  vi
 
-less  bold  spirits  follow  their  example ;  then  others  and  yet others.  They  are  further  encouraged  by  the  fact,  noted  by Professor  Mitchell,  that,  during  the  preceding  period  of depression,  there  has  probably  been  an  accumulation  of "  technical  improvements  of  which  new  plants  can  take advantage,  and  therefore  the  greater  becomes  the  inducement  to invest  in  new  equipment."  ^  Advance  thus  takes  place  all  along the  line.  "  There  is,  of  course,  no  formal  agreement  between the  different  trades  to  begin  again  to  work  full  time,  and  so make  a  market  for  each  other's  wares.  But  the  revival  of industry  comes  about  through  the  gradual  and  often  simultaneous growth  of  confidence  among  various  trades ;  it  begins as  soon  as  traders  think  that  prices  will  not  continue  to  fall ; and,  with  a  revival  of  industry,  prices  rise."  ^  The  firstcomers  make  an  addition  to  industrial  energy  that  is  really needed  to  correct  the  error  that  has  hitherto  prevailed.
+less  bold  spirits  follow  their  example ;  then  others  and  yet others.  They  are  further  encouraged  by  the  fact,  noted  by Professor  Mitchell,  that,  during  the  preceding  period  of depression,  there  has  probably  been  an  accumulation  of
+"  technical  improvements  of  which  new  plants  can  take advantage,  and  therefore  the  greater  becomes  the  inducement  to invest  in  new  equipment."  ^  Advance  thus  takes  place  all  along the  line.  "  There  is,  of  course,  no  formal  agreement  between the  different  trades  to  begin  again  to  work  full  time,  and  so make  a  market  for  each  other's  wares.  But  the  revival  of industry  comes  about  through  the  gradual  and  often  simultaneous growth  of  confidence  among  various  trades ;  it  begins as  soon  as  traders  think  that  prices  will  not  continue  to  fall ; and,  with  a  revival  of  industry,  prices  rise."  ^  The  firstcomers  make  an  addition  to  industrial  energy  that  is  really needed  to  correct  the  error  that  has  hitherto  prevailed.
 Perhaps  those  who  come  in  and  expand  their  business  directly after  the  beginnings  of  revival  are  also  in  this  class.  The  first year  or  two,  say,  is  taken  up  with  a  wholly  justified  expansion.
 But,  after  the  first  year  or  two,  further  expansion  represents, not  a  correction  of  the  past  error,  but  the  creation  of  a  new one,  and,  thereafter,  any  further  expansion  represents  a  growth of  unjustified  optimism.  The  turn  of  the  tide  from  ebb  to flow  is  a  slow  and  gradual  process.  Cautiously  and  hesitatingly the  first  steps  on  the  return  journey  towards  the correct  route  are  taken  ;  some  time  elapses  before  the  route is  reached ;  when  it  is  reached  it  is  passed,  and  a  new  false track  on  the  opposite  side  is  entered  upon,  down  which industry  runs  at  an  accelerating  pace,  until  once  more  the presence  of  an  error  of  optimism  is  revealed  and,  on  revelation, destroyed.  An  error  of  pessimism  is  then  again  generated  in the  way  we  have  described,  and  presently,  when  it  in  turn  has died,  a  new  wave  of  optimism  begins  to  gather  on  the  same pattern  as  before.
 
@@ -11685,7 +11776,8 @@ in  the  main  to  this  process  of  funding.     (Cf.  Mitchell,  Business  Cy
 
 x^ix  FINANCIAL  CEISES  867
 
-upon  its  creditors.  This  danger  can  be  partly  mitigated  by the  embodiment  in  the  bankruptcy  laws  of  stringent  provisions against  various  forms  of  fraud  and  sharp  practice.  In Grermany  an  attempt  is  made  to  do  more  than  this.  As  soon as  the  balance  sheet  of  a  company  (the  balance  sheet  must  take account  of  depreciation  of  capital)  shows  an  excess  of  liabilities over  assets,  compulsory  winding-up  is  required  and  enforced  by penalties.  English  law,  of  course,  allows  a  company  to  continue in  business  till  it  actually  becomes  bankrupt.
+upon  its  creditors.  This  danger  can  be  partly  mitigated  by the  embodiment  in  the  bankruptcy  laws  of  stringent  provisions against  various  forms  of  fraud  and  sharp  practice.  In
+Grermany  an  attempt  is  made  to  do  more  than  this.  As  soon as  the  balance  sheet  of  a  company  (the  balance  sheet  must  take account  of  depreciation  of  capital)  shows  an  excess  of  liabilities over  assets,  compulsory  winding-up  is  required  and  enforced  by penalties.  English  law,  of  course,  allows  a  company  to  continue in  business  till  it  actually  becomes  bankrupt.
 
 §  3.  The  above  influences  go  far  to  determine  over  how  wide a  range,  at  any  given  turning-point  of  confidence,  business failures  will  be  threatened.  They  do  not,  however,  by  themselves determine  what  proportion  of  the  threatened  failures shall  actually  occur.  This  is  settled  principally  by  the capacity  and  willingness  of  the  country's  banking-system  to save  houses  which  are  really  sound — in  the  sense  that  their assets  are  more  than  sufficient  to  cover  their  liabilities — but which  cannot  at  the  moment  secure  sufficient  money  to  meet obligations  immediately  payable  in  that  form.  For,  of  course, on  these  occasions  it  is  money,  and  money  only,  that  is  wanted.
 Commodities  and  securities  are  both  useless  for  the  purpose.
@@ -11705,7 +11797,8 @@ First,  that  these  loans  should  only  be  made  at  a  very  high  rate of  
 CH.IX  FINANCIAL  JCEISES  869
 
 should  be  made  on  all  good  banking  securities,  and  as  largely as  the  public  ask  for  them."  ^  The  policy  thus  recommended has  become  a  recognised  part  of  Bank  of  England  practice.
-It  necessarily  exercises  a  powerful  effect  in  lessening  the "  detonation "  of  financial  crises.  It  may,  therefore,  be credited  with  considerable  influence  in  restricting  the  amplitude of  confidence  waves,  and,  therewith,  of  industrial  fluctuations. §  5.  It  should  be  added  that  this  policy  carries  with  it  an important  practical  corollary.  In  view  of  the  danger  that  a domestic  panic  may  be  associated  with  a  large  foreign  drain, it  is  imperative  that,  in  a  country  where  an  effective  gold standard  is  operating,  the  gold  reserve  of  that  country's  banking system  shall  be  sufficient,  not  merely  to  meet  any  probable demand  upon  it,  but  to  leave  such  a  margin  that  no  serious fear  of  its  exhaustion  will  ever  arise.  This  is  a  necessary insurance  against  very  severe  panic.  How  large  the  reserve ought  to  be  in  relation  to  normal  liabUities  will,  of  course,  be different  in  different  circumstances.  Under  a  one-reserve system  it  is  not,  of  course,  necessary  to  hold  so  much  as  under a  many-reserve  system,  where  aU  the  banks  are  independent ; for  the  maximum  aggregate  drain  that  is  likely  to  occur  at any  one  time  is  much  smaller  than  the  sum  of  the  maximum separate  drains  that  occur  at  different  times.  Again,  the banks  of  a  country  where  the  proportion  of  bullion  reserve  is low  may  atone  for  this  deficiency  by  a  large  net  holding  of foreign  bills  of  exchange  payable  in  gold  and  approaching maturity,"  or  by  a  large  holding  of  first-class  securities with  an  international  market,  or  even  by  a  great  undocumented power  to  borrow  bullion  from  abroad.  The  United Kingdom  before  the  war  was  strong  in  all  these  respects.
+It  necessarily  exercises  a  powerful  effect  in  lessening  the "  detonation "  of  financial  crises.  It  may,  therefore,  be credited  with  considerable  influence  in  restricting  the  amplitude of  confidence  waves,  and,  therewith,  of  industrial  fluctuations. §  5.  It  should  be  added  that  this  policy  carries  with  it  an important  practical  corollary.  In  view  of  the  danger  that  a domestic  panic  may  be  associated  with  a  large  foreign  drain, it  is  imperative  that,  in  a  country  where  an  effective  gold standard  is  operating,  the  gold  reserve  of  that  country's  banking system  shall  be  sufficient,  not  merely  to  meet  any  probable demand  upon  it,  but  to  leave  such  a  margin  that  no  serious fear  of  its  exhaustion  will  ever  arise.  This  is  a  necessary insurance  against  very  severe  panic.  How  large  the  reserve ought  to  be  in  relation  to  normal  liabUities  will,  of  course,  be different  in  different  circumstances.  Under  a  one-reserve system  it  is  not,  of  course,  necessary  to  hold  so  much  as  under a  many-reserve  system,  where  aU  the  banks  are  independent ; for  the  maximum  aggregate  drain  that  is  likely  to  occur  at any  one  time  is  much  smaller  than  the  sum  of  the  maximum separate  drains  that  occur  at  different  times.  Again,  the banks  of  a  country  where  the  proportion  of  bullion  reserve  is low  may  atone  for  this  deficiency  by  a  large  net  holding  of foreign  bills  of  exchange  payable  in  gold  and  approaching maturity,"  or  by  a  large  holding  of  first-class  securities with  an  international  market,  or  even  by  a  great  undocumented power  to  borrow  bullion  from  abroad.  The  United
+Kingdom  before  the  war  was  strong  in  all  these  respects.
 Not   only   were   we    large    lenders    both    in    the    short    and
 
 I  Lombard  Street,  p.  199.
@@ -11724,7 +11817,8 @@ Moreover,  the  tradition  of  a  free  market  for  gold  in  London, besides  
 
 cH.  IX  FINANCIAL  CEISES  871
 
-gold  in  the  banking  department  of  the  Bank  of  England  and the  aggregate  liabilities  of  the  banking  system  of  the  country was  dangerously  low.  When  an  effective  gold  standard  is re-established  and  London  again  becomes  a  free  market  for gold,  the  question  of  the  size  of  the  reserve  will  resume  its  old importance.  The  relevant  considerations  will,  however,  be  somewhat different  from  what  they  used  to  be.  If  we  become  less important  lenders  in  the  short  loan  market  to  foreigners,  the need  for  a  large  reserve  will  be,  pro  tanto,  increased.  If certain  foreign  countries,  which  formerly  had  gold  standards, go  permanently  on  to  an  inconvertible  paper  basis,  there  will  be fewer  competitors  with  us  for  gold  in  times  of  crisis.  We  may, therefore,  be  able  to  reckon  more  confidently  on  getting  gold for  emergencies  when  we  want  it,  and  we  may  not  need  so large  a  permanent  store.  On  the  other  hand,  if  we  decide  to continue  the  circulation  of  notes  instead  of  sovereigns,  we shall,  of  course,  need  to  keep  in  the  central  reserve  a  substantial gold  backing  for  these  notes,  as  well  as  for  those  in the  ordinary  banking  reserve.  As  was  indicated  in  Part  IV, Chapter  X.,  the  Committee  on  Currency  and  the  Foreign Exchanges  tentatively  looked  forward  to  an  aggregate  central reserve  in  the  neighbourhood  of  150  millions  as  probably appropriate  to  our  post-war  normal  condition.  Plainly,  however, no  final  judgment  on  this  issue  can  be  formed  now ; and  plainly  also,  in  a  matter  of  this  kind,  security  is  a  more important  consideration  than  economy.
+gold  in  the  banking  department  of  the  Bank  of  England  and the  aggregate  liabilities  of  the  banking  system  of  the  country was  dangerously  low.  When  an  effective  gold  standard  is re-established  and  London  again  becomes  a  free  market  for gold,  the  question  of  the  size  of  the  reserve  will  resume  its  old importance.  The  relevant  considerations  will,  however,  be  somewhat different  from  what  they  used  to  be.  If  we  become  less important  lenders  in  the  short  loan  market  to  foreigners,  the need  for  a  large  reserve  will  be,  pro  tanto,  increased.  If certain  foreign  countries,  which  formerly  had  gold  standards, go  permanently  on  to  an  inconvertible  paper  basis,  there  will  be fewer  competitors  with  us  for  gold  in  times  of  crisis.  We  may, therefore,  be  able  to  reckon  more  confidently  on  getting  gold for  emergencies  when  we  want  it,  and  we  may  not  need  so large  a  permanent  store.  On  the  other  hand,  if  we  decide  to continue  the  circulation  of  notes  instead  of  sovereigns,  we shall,  of  course,  need  to  keep  in  the  central  reserve  a  substantial gold  backing  for  these  notes,  as  well  as  for  those  in the  ordinary  banking  reserve.  As  was  indicated  in  Part  IV, Chapter  X.,  the  Committee  on  Currency  and  the  Foreign
+Exchanges  tentatively  looked  forward  to  an  aggregate  central reserve  in  the  neighbourhood  of  150  millions  as  probably appropriate  to  our  post-war  normal  condition.  Plainly,  however, no  final  judgment  on  this  issue  can  be  formed  now ; and  plainly  also,  in  a  matter  of  this  kind,  security  is  a  more important  consideration  than  economy.
 
 §  6.  In  countries  where  the  cheque  system  is  little  developed a  large  expansion  of  bank  loans  cannot  practically  be accomplished  except  with  the  help  of  an  expansion  in  the  note issue.  Consequently,  the  normal  treatment  of  a  crisis  must involve  such  an  expansion.  This  is  probably  an  adequate defence  for  the  elastic  system  of  note  issue  established  in Germany.  The  loans  required  even  in  a  quite  ordinary  crisis could  not  be  provided  otherwise.  In  this  country,  however, where  bankers,  as  a  rule,  lend  by  crediting  their  customers with  deposits  on  which  cheques  may  be  drawn,  the  position  is quite  different,  and  there  is,  in  the  ordinary  course,  no  need  to allow  any  extra  issue  of  notes.  It  may  happen,  however,  in  the absence,  or  sometimes  in  spite  of,  a  wise  banking  policy,  that
 
@@ -11848,7 +11942,8 @@ cH.  II     PHILANTHROPIC  AND  STATE  ACTION        883
 sort  of  pressure  is  given  by  Mr.  Schloss  thus :  "  In  Lancashire, if  workmen  are  ordered  to  cease  work  owing  to  a  furnace being  put  out  on  account  of  depression  of  trade,  the  agreement provides  that  an  additional  furnace  shall  not  be  started within  three  months,  unless  half-wages  are  paid  to  these  men for  the  time  which  they  have  lost  through  the  stoppage."  ^ An  example  of  the  latter  sort  of  pressure  is  afforded  by enactments  limiting  the  extent  to  which  systematic  overtime is  permitted.  In  either  case  some  steadying  effect  upon  the aggregate  demand  for  labour  is  almost  certain  to  be  exercised.
 
 §  5.  I  pass  to  the  dovetailing  of  consumers'  demands.
-Boards  of  Guardians  in  ordering  stores,  the  Board  of Adndralty  in  ordering  ships,  the  War  Office  in  calling  up portions  of  the  Special  Keserve  for  training,  and  Municipalities in  carrying  through  certain  kinds  of  occasional  work — such  as the  making  of  road  surfaces — exercise  a  demand,  which  necessarily operates,  not  smoothly  and  continuously,  but,  as  it  were, in  fairly  large  occasional  jets.  To  a  certain  extent  the  public authorities  concerned  are  free  to  choose  at  what  times  these separate  intermittent  masses  of  demand  shall  be  brought  into play.  No  doubt,  in  some  circumstances,  the  moment  of  their incidence  is  practically  dictated  by  influences  which  it  is impossible  to  resist  When  a  war  threatens,  for  example, there  can  be  no  question  of  allowing  care  for  the  steadiness of  employment  to  affect  the  time  at  which  the  Admiralty  orders ships.  Often,  however,  it  makes  very  little  difference,  either to  public  convenience  or  to  the  public  purse,  in  what  way  the time-incidence  of  these  irregular  demands  is  arranged.  When this  is  so,  it  is  open  to  public  authorities  considerably  to lessen  the  fluctuating  character  of  the  demand  for  labour  by dovetailing  irregular  public,  or  publicly  manipulated,  demands into  the  interstices  of  the  demands  of  private  industry.
+Boards  of  Guardians  in  ordering  stores,  the  Board  of
+Adndralty  in  ordering  ships,  the  War  Office  in  calling  up portions  of  the  Special  Keserve  for  training,  and  Municipalities in  carrying  through  certain  kinds  of  occasional  work — such  as the  making  of  road  surfaces — exercise  a  demand,  which  necessarily operates,  not  smoothly  and  continuously,  but,  as  it  were, in  fairly  large  occasional  jets.  To  a  certain  extent  the  public authorities  concerned  are  free  to  choose  at  what  times  these separate  intermittent  masses  of  demand  shall  be  brought  into play.  No  doubt,  in  some  circumstances,  the  moment  of  their incidence  is  practically  dictated  by  influences  which  it  is impossible  to  resist  When  a  war  threatens,  for  example, there  can  be  no  question  of  allowing  care  for  the  steadiness of  employment  to  affect  the  time  at  which  the  Admiralty  orders ships.  Often,  however,  it  makes  very  little  difference,  either to  public  convenience  or  to  the  public  purse,  in  what  way  the time-incidence  of  these  irregular  demands  is  arranged.  When this  is  so,  it  is  open  to  public  authorities  considerably  to lessen  the  fluctuating  character  of  the  demand  for  labour  by dovetailing  irregular  public,  or  publicly  manipulated,  demands into  the  interstices  of  the  demands  of  private  industry.
 Municipalities  may  build  schools,  or  give  orders  for  building them,  when  private  building  work  is  dull.  The  War  Office may  arrange  for  the  periods  of  service  of  the  Special  Reserve to  vary  in  different  localities,  in  such  wise  that  they  shall
 everywhere  occur  in  slack  seasons.*    On  the  same  plan,  educa-
 
@@ -11857,7 +11952,8 @@ everywhere  occur  in  slack  seasons.*    On  the  same  plan,  educa-
 
 884  ECONOMICS  OF  WELFAEE  pt.  vi
 
-tional  authorities  may  enforce  attendance  at  training  schools upon  all  youths  up  to  some  defined  age  during  periods  of unemployment.  "  Up  to  a  given  age — say  19 — [a  youth  out of  employment]  should  return  [to  the  training  school]  during any  period  of  unemployment,  and  develop  the  knowledge  and faculties  gained  in  his  previous  work.  As  soon  as  he  becomes unemployed,  it  should,  therefore,  be  the  duty  of  the  employer, under  penalty,  to  advise  the  head  of  the  training  school  of  the fact,  possibly  through  the  medium  of  the  local  Labour Exchange.  It  would  forthwith  become  compulsory  for  the boy  to  re-enter  the  training  school  until  he  was  again  able  to bring  a  certificate  that  he  had  secured  employment."  ^  A policy  on  these  general  lines  is  clearly  implied  in  a  "  Circular concerning  the  Organisation  of  the  Provision  of  Employment," issued  by  the  Prussian  Minister  of  Commerce  in  1904,  and quoted  in  Mr.  Schloss's  Eeport  on  foreign  methods  of  dealing with  the  Unemployed.  The  Circular  runs :  "  We  further request  you  to  have  the  goodness  to  direct  your  attention to  those  measures,  which  are  calculated  to  prevent  the occurrence  of  want  of  work  on  a  wide  scale  or  to  mitigate its  effects  when  it  is  unavoidable.  Not  only  the  State,  but also  the  provinces,  districts  and  communes,  in  their  capacity as  employers,  are  bound  to  do  their  utmost  to  counteract  the evil  in  question  by  paying  general  and  methodical  attention  to the  suitable  distribution  and  regulation  of  the  works  to  be carried  out  for  their  account.  In  almost  every  industrial establishment  of  importance  there  are  tasks,  which  do  not absolutely  need  to  be  performed  at  a  fixed  time ;  just  so  in every  State  and  communal  administration  there  are  works,  for the  allotment  of  which  the  time  may,  within  certain  limits, be  freely  chosen  according  to  circumstances.  If  all  public administrations,  in  making  their  arrangements,  would  take timely  care  to  choose  for  such  works  times  in  which  want of  employment  is  to  be  expected,  if,  especially,  works  in  which unemployed  people  of  all  kinds,  including,  in  particular, unskilled  labourers,  can  be  made  use  of,  were  reserved  for such  times  of  threatening  want  of  employment  as  have  almost regularly  recurred  of  late  in  winter  in  the  larger  towns  and
+tional  authorities  may  enforce  attendance  at  training  schools upon  all  youths  up  to  some  defined  age  during  periods  of unemployment.  "  Up  to  a  given  age — say  19 — [a  youth  out of  employment]  should  return  [to  the  training  school]  during any  period  of  unemployment,  and  develop  the  knowledge  and faculties  gained  in  his  previous  work.  As  soon  as  he  becomes unemployed,  it  should,  therefore,  be  the  duty  of  the  employer, under  penalty,  to  advise  the  head  of  the  training  school  of  the fact,  possibly  through  the  medium  of  the  local  Labour
+Exchange.  It  would  forthwith  become  compulsory  for  the boy  to  re-enter  the  training  school  until  he  was  again  able  to bring  a  certificate  that  he  had  secured  employment."  ^  A policy  on  these  general  lines  is  clearly  implied  in  a  "  Circular concerning  the  Organisation  of  the  Provision  of  Employment," issued  by  the  Prussian  Minister  of  Commerce  in  1904,  and quoted  in  Mr.  Schloss's  Eeport  on  foreign  methods  of  dealing with  the  Unemployed.  The  Circular  runs :  "  We  further request  you  to  have  the  goodness  to  direct  your  attention to  those  measures,  which  are  calculated  to  prevent  the occurrence  of  want  of  work  on  a  wide  scale  or  to  mitigate its  effects  when  it  is  unavoidable.  Not  only  the  State,  but also  the  provinces,  districts  and  communes,  in  their  capacity as  employers,  are  bound  to  do  their  utmost  to  counteract  the evil  in  question  by  paying  general  and  methodical  attention  to the  suitable  distribution  and  regulation  of  the  works  to  be carried  out  for  their  account.  In  almost  every  industrial establishment  of  importance  there  are  tasks,  which  do  not absolutely  need  to  be  performed  at  a  fixed  time ;  just  so  in every  State  and  communal  administration  there  are  works,  for the  allotment  of  which  the  time  may,  within  certain  limits, be  freely  chosen  according  to  circumstances.  If  all  public administrations,  in  making  their  arrangements,  would  take timely  care  to  choose  for  such  works  times  in  which  want of  employment  is  to  be  expected,  if,  especially,  works  in  which unemployed  people  of  all  kinds,  including,  in  particular, unskilled  labourers,  can  be  made  use  of,  were  reserved  for such  times  of  threatening  want  of  employment  as  have  almost regularly  recurred  of  late  in  winter  in  the  larger  towns  and
 *  Rowntree,  UnemploymerU,  p.  21.
 
 CH.  XI     PHILANTHEOPIC  AND  STATE  ACTION       885
@@ -12142,7 +12238,8 @@ Broadly  speaking,  two  forms  of  spur  are  available,  bounty  and compulsio
 cH.  XIII  INSURANCE  903
 
 probable  outcome  of  the  plan."  ^  It  is  clear  that  this  sort  of difficulty  could  be  partially  mitigated  by  supervising  aid  from State  officers — though,  no  doubt,  the  local  societies  might  not always  welcome  very  heartily  such  advice  as  was  offijred.
-A  second  stage  of  bounty  is  reached  when  the  Government provides  an  institution  through  which  insurances  can  be entered  into,  thus  affording  to  insurers  a  guarantee  against fraud  or  insolvency.  In  France,  for  example,  there  is  a  Caisse nationale  des  retraites  pour  la  vieillesse,  which,  besides  offering facilities  for  individual  insurance,  also  offers  them  for  collective insurance.^  In  like  manner,  the  Massachusetts  Savings  Bank Insurance  Act  of  1907  and  the  Canadian  Government Annuities  Act  of  1908  both  provide  for  the  sale  of  insurance or  annuities  at  low  rates  under  a  government  guarantee.^  A third  stage  of  bounty  is  reached  when  the  State  contributes  a subsidy  in  money.  This  subsidy  may  be  small  and  conceived on  the  pattern  set  out  by  M.  Andrifford  in  his  Report  on  the Proposed  French  Law  on  Mutual  Insurance  Societies  in  1889.
+A  second  stage  of  bounty  is  reached  when  the  Government provides  an  institution  through  which  insurances  can  be entered  into,  thus  affording  to  insurers  a  guarantee  against fraud  or  insolvency.  In  France,  for  example,  there  is  a  Caisse nationale  des  retraites  pour  la  vieillesse,  which,  besides  offering facilities  for  individual  insurance,  also  offers  them  for  collective insurance.^  In  like  manner,  the  Massachusetts  Savings  Bank Insurance  Act  of  1907  and  the  Canadian  Government
+Annuities  Act  of  1908  both  provide  for  the  sale  of  insurance or  annuities  at  low  rates  under  a  government  guarantee.^  A third  stage  of  bounty  is  reached  when  the  State  contributes  a subsidy  in  money.  This  subsidy  may  be  small  and  conceived on  the  pattern  set  out  by  M.  Andrifford  in  his  Report  on  the Proposed  French  Law  on  Mutual  Insurance  Societies  in  1889.
 He  wrote :  "  To  be  truly  useful,  the  subsidy  of  the  State  ought to  be  restricted  to  certain  limits,  and  its  true  purpose  preserved.
 This  purpose  is  to  provoke  saving  and  providence,  to  encourage the  indifferent  to  afiiliate  themselves  with  mutual  aid  societies, to  persuade  the  societies  themselves  to  enter  the  field  of old-age  insurance,  and,  possibly,  to  come  to  the  aid  of  the societies  at  the  moment  of  their  organisation,  or  in  times  of emergency  or  distress  resulting  from  epidemics  or  other  great misfortunes."  *  An  example  of  this  type  of  subsidy  is  that furnished  in  England  by  the  exemption  from  income  tax  up to  a  certain  figure  of  that  part  of  income  which  is  spent  on premiums  on  life  insurance  policies.  Finally,  the  most advanced  stage  of  bounty  is  reached  when  the  money  subsidy granted  is  large.  This  is  so  with  many  of  the  contributions made  to  insurance  against  unemployment  by  towns  that  have
 adopted  the  Ghent  system.^     Such  subsidies  have  amounted
@@ -12236,7 +12333,8 @@ and  general  sickness,  that  do  not  vary  to  any  significant  extent in  d
 
 APPENDICES
 
-I.  UNCERTAINTY- BEARING  AS  A  FACTOR  OF  PRO-DUCTION.
+I.  UNCERTAINTY- BEARING  AS  A  FACTOR  OF  PRO-
+DUCTION.
 
 II.  THE      MEASUREMENT     OF     ELASTICITIES     OF
 DEMAND.
@@ -12596,7 +12694,8 @@ A  DIAGEAMMATIC  ANALYSIS
 character  of  increasing  retui'ns  to  the  supply  schedule  of  the  two constituents  jointly.  It  is  thus  seen  that  the  apparent  conflict between  mathematical  analysis  and  experience,  which  has  sometimes perplexed  the  treatment  of  increasing  returns,  may  be resolved  even  without  reference  to  the  time  element,  if  the assumptions  from  which  the  mathematical  analysis  starts  are brought  more  neariy  into  conformity  with  the  facts.
 
 §  12.  For  the  present  purpose  it  is  not  necessary  to  follow  this line  of  thought  further.  Let  it  be  supposed  that  we  have  to  do with  a  unified  source  of  demand  and  with  two  sources  of  supply which  are  entirely  independent,  so  that  the  aggregate  supply  curve is  made  up  by  a  simple  addition  of  their  separate  supply  curves.
-The  problem  could,  indeed,  be  treated  equally  well  if  the  kind  of dependence  considered  in  the  preceding  section  were  postulated;  but the  exposition  would  be  more  complicated.  Construct  two  supply curves  SS^  and  o-cr^,  each  accompanied by  their  corresponding curves  of  marginal  supply  prices SS2  and  aa-^ ;  and  let  the  diagram be  completed  as  in  the  annexed figure.  Let  the  demand  be  such that  OM  and  Om  are  the  quantities purchased  from  the  two  sources at  a  price  PM,  which,  of  course,  is equal  to  pm.  The  difference  between the  supply  price  and  the marginal  supply  price  in  the  two sources  is  then  represented,  in  the one  by  QP,  in  the  other  by  qp.  QP  is  such  that  the  area  QFP  is equal  to  the  area  SFK  :  and  qp  is  such  that  the  area  of  qHp  is  equal to  the  area  o-HK.  If,  therefore,  the  curves  are  straight  lines,  QP  is equal  to  SK  and  qp  to  o-K.  Hence,  QP  is  equal  to  qp,  if,  and  only if,  the  points  S  and  o-  coincide.  Furthermore,  if  the  curves  are  not straight  lines  but  are  of  precisely  similar  shape,  QP  is  equal  to  qp, if,  and  only  if,  the  points  S  and  o-  coincide.  If  the  two  curves  are not  of  precisely  similar  shape,  there  will,  in  general,  be  some  one value  of  So-,  and  one  only,  that  will  make  QP  and  qp  equal.  It follows  that  equality  between  these  two  magnitudes  is  exceedingly improbable.  That  is  to  say,  when  a  market  draws  any  commodity from  several  sources,  or  regions,  of  supply,  in  which  production  does not  obey  the  law  of  constant  returns,  it  will  generally  happen,  not only  that  the  marginal  supply  price  in  each  source  will  differ  from the  supply  price,  but  also  that  the  amount  of  this  difl"erence  will vary  in  extent  from  one  source  to  another.  It  follows  that,  in general,  no  single  rate  of  tax  or  bounty  could  so  change  the  actual
+The  problem  could,  indeed,  be  treated  equally  well  if  the  kind  of dependence  considered  in  the  preceding  section  were  postulated;  but the  exposition  would  be  more  complicated.  Construct  two  supply curves  SS^  and  o-cr^,  each  accompanied by  their  corresponding curves  of  marginal  supply  prices
+SS2  and  aa-^ ;  and  let  the  diagram be  completed  as  in  the  annexed figure.  Let  the  demand  be  such that  OM  and  Om  are  the  quantities purchased  from  the  two  sources at  a  price  PM,  which,  of  course,  is equal  to  pm.  The  difference  between the  supply  price  and  the marginal  supply  price  in  the  two sources  is  then  represented,  in  the one  by  QP,  in  the  other  by  qp.  QP  is  such  that  the  area  QFP  is equal  to  the  area  SFK  :  and  qp  is  such  that  the  area  of  qHp  is  equal to  the  area  o-HK.  If,  therefore,  the  curves  are  straight  lines,  QP  is equal  to  SK  and  qp  to  o-K.  Hence,  QP  is  equal  to  qp,  if,  and  only if,  the  points  S  and  o-  coincide.  Furthermore,  if  the  curves  are  not straight  lines  but  are  of  precisely  similar  shape,  QP  is  equal  to  qp, if,  and  only  if,  the  points  S  and  o-  coincide.  If  the  two  curves  are not  of  precisely  similar  shape,  there  will,  in  general,  be  some  one value  of  So-,  and  one  only,  that  will  make  QP  and  qp  equal.  It follows  that  equality  between  these  two  magnitudes  is  exceedingly improbable.  That  is  to  say,  when  a  market  draws  any  commodity from  several  sources,  or  regions,  of  supply,  in  which  production  does not  obey  the  law  of  constant  returns,  it  will  generally  happen,  not only  that  the  marginal  supply  price  in  each  source  will  differ  from the  supply  price,  but  also  that  the  amount  of  this  difl"erence  will vary  in  extent  from  one  source  to  another.  It  follows  that,  in general,  no  single  rate  of  tax  or  bounty  could  so  change  the  actual
 
 Fig.  5.
 
@@ -12643,7 +12742,8 @@ AP,  e,S,       •   T,  •
 
 Therefore,  the  price  rises  more  when  both  sources  are  taxed,  if
 
-We  know  that R  =
+We  know  that
+R  =
 
 -h^iY  •\s,  +  .^3-^(Si  +  S,)  P|
 
@@ -12762,8 +12862,11 @@ terminateness  lies  between  nothing  and  some  ascertainable  quantity, which
 
 SIMPLE   MONOPOLY
 
-§  17.  For  the  treatment  of  simple  monopoly  a  similar  diagram may  be  employed.  We  again  assume,  for  simplicity,  that  the demand  curve  and  the  curve  of  marginal  demand  prices  are identical.  As  before,  OM  represents the  ideal  output  and  OM' the  output  that  would  come  about under  simple  competition.  The output  under  simple  monopoly will  be  measured  by  OM",  where OM"  is  such  that  the  rectangle Q"FHK  is  a  maximum.  A  study  of the  accompanying  Fig.  7  enables us  to  reach  the  following  results.
-Under  constant  returns  and  increasing returns,  since  OM'  cannot be  greater  than  OM,  and OM"  must  be  less  than  OM',  OM"  must  diverge  from  OM  further than  OM'  diverges  from  it.  Under  diminishing  returns, however,  OM'  is  necessarily  greater  than  OM,  and,  therefore, OM"  may  diverge  from  OM  less  far  than  OM'  diverges from  it.  The  conditions  under  which  this  possibility  will be  realised  can  be  determined  without  great  difficulty  in the  simple  case  where  all  the  curves  involved  are  straight lines.  As  already  indicated,  OM"  must  then  be  equal  to  onehalf  of  OM'.  It  is  easily  seen  that  OM  must  be  greater  than one-half  of  OM';  since  it  would  be  equal  to  one-half  of  OM'  if  DD' were  a  horizontal  line.  Hence,  it  is  impossible  for  OM"  to  have a  value  greater  than  OM.  The  condition  that  OM"  shall  fall  short of  OM  by  a  smaller  amount  than  that  by  which  OM'  exceeds  OM
+§  17.  For  the  treatment  of  simple  monopoly  a  similar  diagram may  be  employed.  We  again  assume,  for  simplicity,  that  the demand  curve  and  the  curve  of  marginal  demand  prices  are identical.  As  before,  OM  represents the  ideal  output  and  OM' the  output  that  would  come  about under  simple  competition.  The output  under  simple  monopoly will  be  measured  by  OM",  where
+OM"  is  such  that  the  rectangle
+Q"FHK  is  a  maximum.  A  study  of the  accompanying  Fig.  7  enables us  to  reach  the  following  results.
+Under  constant  returns  and  increasing returns,  since  OM'  cannot be  greater  than  OM,  and
+OM"  must  be  less  than  OM',  OM"  must  diverge  from  OM  further than  OM'  diverges  from  it.  Under  diminishing  returns, however,  OM'  is  necessarily  greater  than  OM,  and,  therefore, OM"  may  diverge  from  OM  less  far  than  OM'  diverges from  it.  The  conditions  under  which  this  possibility  will be  realised  can  be  determined  without  great  difficulty  in the  simple  case  where  all  the  curves  involved  are  straight lines.  As  already  indicated,  OM"  must  then  be  equal  to  onehalf  of  OM'.  It  is  easily  seen  that  OM  must  be  greater  than one-half  of  OM';  since  it  would  be  equal  to  one-half  of  OM'  if  DD' were  a  horizontal  line.  Hence,  it  is  impossible  for  OM"  to  have a  value  greater  than  OM.  The  condition  that  OM"  shall  fall  short of  OM  by  a  smaller  amount  than  that  by  which  OM'  exceeds  OM
 is    equivalent    to   the   condition    that    M"M    shall    be    less    than
 
 948
@@ -12814,7 +12917,10 @@ discrimination  carried  so  far  as  to  permit  of  a  different  price  being
 §  22.  Hitherto  it  has  been  assumed  that  the  point  D  lies  above
 the  point  S.     Let  us  now  consider  an  industry  in  which  D  lies  below
 
-S.  If  DD'  lies  throughout below  both  SSj  and SSg,  it  is  obvious  that  no output  can  occur  under monopoly  plus  ideal  discrimination, just  as  none can  occur  under  simple competition ;  whereas,  if DD'  passes  through  both SSj  and  SSg  once,  it  must also  pass  through  them both  a  second  time,  and the  conditions  are  substantially equivalent  to
+S.  If  DD'  lies  throughout below  both  SSj  and
+SSg,  it  is  obvious  that  no output  can  occur  under monopoly  plus  ideal  discrimination, just  as  none can  occur  under  simple competition ;  whereas,  if
+DD'  passes  through  both
+SSj  and  SSg  once,  it  must also  pass  through  them both  a  second  time,  and the  conditions  are  substantially equivalent  to
 Fig.  12.  those    discussed    in    the
 
 preceding  section,  except that  there  may  be  diflBculty  in  getting  the  industry  started.  It  may happen,  however,  in  some  industries  of  increasing  returns,  that  DD' passes  through  SSg,  but  does  not  pass  through  SSj.  Let  DD' cut  SSg  in  K  and  Q.  Then,  under  conditions  of  simple  competition, no  output  can  occur.  Under  conditions  of  monopoly  plus ideal  discrimination,  however,  provided  that  the  area  RQ  is  greater than  the  area  DRS,  an  output  OM  will  yield  aggregate  receipts in  excess  of  aggregate  costs  and  will,  therefore,  be  forthcoming.
@@ -12907,7 +13013,10 @@ A  DIAGRAMMATIC  ANALYSIS
 
 in  fact  pay  to  the  danger  of  "  spoiling  th«  market/'  ^  the aasumption  is  unreal,  that  the  short  period  supply  cunre represents  the  prime  costs  of  successive  units  of  production.
 It  is  evident  that  DD'  and  SS'  and  S^S^'  intersect  at  one  point P.  Through  P  draw  PM  and  PR  parallel  to  the  axes  of  Y  and X  respectively.  Then  PRSj  represents  normal  returns  to  supplementary costs,  and  is  equal to  the  average  of  the  producers' surpluses  (from  a  short period  point  of  view)  that result  from  the  various  positions assumed  by  the  demand schedule  from  time  to  time.
-Let  DjDj'  represent  the  short period  demand  curve  at  any one  moment,  and  let  it  cut S^S/  in  Q.  Through  Q  draw QM'  parallel  to  PM.  Then QM'  represents  the  price proper  to  simple  competition
+Let  DjDj'  represent  the  short period  demand  curve  at  any one  moment,  and  let  it  cut
+S^S/  in  Q.  Through  Q  draw
+QM'  parallel  to  PM.  Then
+QM'  represents  the  price proper  to  simple  competition
 corresponding   to    this   short
 
 period  demand.  For  a  given  variation  of  D^Dj'  from  DD',  the variation  of  QM'  from  QM  is  greater,  the  steeper  is  SjS^'.  But PRSj  represents  normal  returns  to  supplementary  costs,  and PMOSj'  normal  returns  to  prime  costs.  Therefore  S^Sj'  is  steeper the  more  important  is  the  relative  part  played  by  supplementary costs.  It  follows  that,  under  competitive  conditions,  the  variations of  price  which  correspond  to  given  variations  of  demand  are  greater in  any  industry,  the  larger  is  the  part  played  by  supplementary costs  relatively  to  prime  costs.
@@ -12985,7 +13094,8 @@ Afforestation  and   unemployment,   886,
 891
 Aftalion,  M.,  on  variations  in  prodnc-
 
-tion,  800  n.,  802,  806,  828,  835 Age  distribution  and  costs  of  movement,
+tion,  800  n.,  802,  806,  828,  835
+Age  distribution  and  costs  of  movement,
 
 463-4
 Agricultural  Holdings  Acts,  154-7
@@ -13128,7 +13238,8 @@ Berlin  Tramways  concession,  152
 Besse,  M,,  on  wages  in  agriculture,  427-
 428
 
-Beveridge,  Sir  W. :  on  dock  labour  system, 459 ;  on  drunkenness  and  unemployment, 484  n.  ;  on  earnings compared  with  prospects,  498  ;  on Labour  Exchanges,  462,  897  ;  on pauperism,  483  ;  on  unions  and standard  rates,  429
+Beveridge,  Sir  W. :  on  dock  labour  system, 459 ;  on  drunkenness  and  unemployment, 484  n.  ;  on  earnings compared  with  prospects,  498  ;  on
+Labour  Exchanges,  462,  897  ;  on pauperism,  483  ;  on  unions  and standard  rates,  429
 
 Bickerdike,  Mr.,  on  railway  rate  system, 278  w.
 
@@ -13227,13 +13338,17 @@ INDEX
 scientific  management,  186  -  8  ;
 standardisation,  184-5
 
-Butter :  price  control,  204 ;  trade  in Denmark  and  France,  284,  285
+Butter :  price  control,  204 ;  trade  in
+Denmark  and  France,  284,  285
 
 Butterworth,  Mr.,  Memorandom  to  Railway Conference,  174
 
-•Ca'  canny,"  583-4 Cadbury,  Mr.,  on  piece- wages,  445  n.
+•Ca'  canny,"  583-4
+Cadbury,  Mr.,  on  piece- wages,  445  n.
 Cadbury,   Messrs.,  and  employees'  wel-
-fare, 749 Caillaux,  M.,  on  income  t&x,  625 Campbell,  Mr.  G.  F.  C,  on  land  value
+fare, 749
+Caillaux,  M.,  on  income  t&x,  625
+Campbell,  Mr.  G.  F.  C,  on  land  value
 
 taxation,  610-12
 Canada  :   agriculttire,  State-encouraged,,
@@ -13246,7 +13361,8 @@ surance  by   Government   in,    903  ;
 land  value  tax  in,  609
 Cannan,   Professor ;   on  economics,  11  ;
 on  limitations  of  self-interest,  112  ;
-on  women's  labour,  471,  525 Capital :  definition  of,  99-100,  703 determination  of,  327-9 inventions  and,  716,  719,  723-4 investment  abroad  of,  465  n.,  707-9  ;
+on  women's  labour,  471,  525
+Capital :  definition  of,  99-100,  703 determination  of,  327-9 inventions  and,  716,  719,  723-4 investment  abroad  of,  465  n.,  707-9  ;
 owing   to   labour  legislation,    794  ;
 owing  to  taxation,  627 labour  supply  and,  711-12 loans  to  Grovemment  and,  646,  647,
 
@@ -13263,7 +13379,9 @@ levy  on   basis  of,    680,   681,   682;
 valuation  for  levy  on,  683-5 ;  graduation of  levy,  686-8 transferences  and,  774,  776-7 units  of,  their  size  and  complexity,
 
 140-148
-valuation  of,  683-5 Capital-saving  inventions,  719-20 Carnegie,  Mr.,  642,  901
+valuation  of,  683-5
+Capital-saving  inventions,  719-20
+Carnegie,  Mr.,  642,  901
 Carver,     Professor,     38/i.,    49  n.  ;     on
 death    duties,     642  ;    on    unit    of
 waiting,  142  n.
@@ -13319,7 +13437,8 @@ Commodities  of  changing  character,  81
 
 Commons,  I'rofessor,  on  municipal electric  lighting,  352
 
-Company  promotion :  by  banks,  135- 138 ;  by  professionals,  132-6 ;  in Germany,  135,  178  n.
+Company  promotion :  by  banks,  135- 138 ;  by  professionals,  132-6 ;  in
+Germany,  135,  178  n.
 
 Compensation  :  for  land  improvements, 154-7,  159  ;  for  unemployment, 487  n.
 
@@ -13442,7 +13561,8 @@ Dawson,    Mr.  :    on   Germany,    old   and
 
 modern,    13  ;    on   overcrowding   in
 
-Germany,  170 Dearie,  Mr.,  on  London  building  trades,
+Germany,  170
+Dearie,  Mr.,  on  London  building  trades,
 
 457,  498
 Death  duties,  597-8,  640,  641-4  ;  special
@@ -13514,7 +13634,8 @@ of  third  degree,  244,  246-7 ;  output and  marginal  trade  and  individual
 
 net    product    under,    249-54,    275,
 276  ;  and  railway  rates,  273, 275-9  ;
-simple  competition  and,  251-3,  254, 273,  275-9  ;  value  of  service  principle =,  256 Disharmony  between  national  dividend and  earnings  of  labour,  691-2,  694  ; inventions  and,  721,  724  ;  rationing
+simple  competition  and,  251-3,  254, 273,  275-9  ;  value  of  service  principle =,  256
+Disharmony  between  national  dividend and  earnings  of  labour,  691-2,  694  ; inventions  and,  721,  724  ;  rationing
 and,    738,   741  ;    supply  of  capital
 and    labour    and,    700,    707,    709 ;
 transferences  of  resources  and,  743  ;
@@ -13522,7 +13643,8 @@ uneconomically    high    wages    and,
 734-5,  736
 Dismissal  during  industrial   depression,
 478-81,     482 ;     disadvantages     of
-method,  479-80,  482-5  ;  trades  subject to,  480,  481,  482 Distress  Committees,  891  n.
+method,  479-80,  482-5  ;  trades  subject to,  480,  481,  482
+Distress  Committees,  891  n.
 Distribution  of  labour,  446-7 artificial  restrictions  on,  469-72 costs  of  movement  and,  447,  463-9,
 
 472,  473,  474-6,  486,  508-9
@@ -13543,7 +13665,9 @@ Distribution   of  taxes  and   loans,   654  ;
 between  people  of  equal  and  diff^erent
 wealth,  658-60  ;     between  present
 and    future,    654-8,    662 ;    in   war
-finance,  660-64 Dockers'  romance,  503 Docks,  system  of  employment  at,  459  «.,
+finance,  660-64
+Dockers'  romance,  503
+Docks,  system  of  employment  at,  459  «.,
 
 500
 Domestic  servants,  infertility  o^  62-3
@@ -13553,10 +13677,14 @@ Drunkenness  and  unemployment,  484
 Dumping,  623
 Dumping,  destructive,  308-9  ;  legislation
 
-against,  312-15 Dunraven,  Lord,  on  Irish  age  distribution, 463  n.
+against,  312-15
+Dunraven,  Lord,  on  Irish  age  distribu-
+tion, 463  n.
 Duopoly,  resources  devoted  to  production
 
-under,  232 Durand,  Professor  :  on  anti-trust  legislation, 303,  307  «.,  338  ;  on  conciliation arrangements,  375 Durham  Wages'  Board,  382
+under,  232
+Durand,  Professor  :  on  anti-trust  legislation, 303,  307  «.,  338  ;  on  conciliation arrangements,  375
+Durham  Wages'  Board,  382
 
 960
 
@@ -13615,7 +13743,8 @@ Eminent  domain  and  State  intervention,
 294-5
 Employers :
 
-associations  of,  176,  228-31,  513-14 demand  for  labour  regulated  by,  881-3 Employment  Exchanges  and,  460-62 and  engagement  of  labour,  501,  502 exploitation  by,  511-26,  537 and  female  labour,  471,  521,  523-5
+associations  of,  176,  228-31,  513-14 demand  for  labour  regulated  by,  881-3
+Employment  Exchanges  and,  460-62 and  engagement  of  labour,  501,  502 exploitation  by,  511-26,  537 and  female  labour,  471,  521,  523-5
 fluctuations   of   demand   and,    571-6,
 
 579,  580  ;  seasonal,  467-8,  479 hours  of  labour  and,  414,  415,  416-18,
@@ -13643,7 +13772,9 @@ Endowment  of  motherhood,  754,  761
 Engagement  of  labour,  methods  of,  497-
 
 504,  510-11,  731
-Engineering :  dismissal  method  in,  480, 481,  482  ;  fluctuations  in,  577,  806  ; unemployment  in,  577 English  land  system,  154-6,  157,  159 Environment :  and  economic  satisfactions,
+Engineering :  dismissal  method  in,  480, 481,  482  ;  fluctuations  in,  577,  806  ; unemployment  in,  577
+English  land  system,  154-6,  157,  159
+Environment :  and  economic  satisfactions,
 14-18  ;  and  heredity,    95,   98-101,
 102,  104
 Equality  of  returns,  126-30
@@ -13757,9 +13888,12 @@ Free  play  of  self-interest  and  equality  of returns,  125-6,  129
 
 Friendly  Societies,  896,  905,  909
 
-Fry,  Sir  Edward,  380 Fundholders  and  taxation,  626  n.
+Fry,  Sir  Edward,  380
+Fundholders  and  taxation,  626  n.
 
-Galton,  Sir  Francis,  on  heredity,  93 Gannt  wage  system,  442 Gas  companies,  municipal :  area  of  supply, 354  ;  and  electric  supply,  164,  166, 167,  347  ;  sliding  scale  of  rates  ofi
+Galton,  Sir  Francis,  on  heredity,  93
+Gannt  wage  system,  442
+Gas  companies,  municipal :  area  of  supply, 354  ;  and  electric  supply,  164,  166, 167,  347  ;  sliding  scale  of  rates  ofi
 335-6
 Grerm  cells  and  heredity,  96-7
 Grermany :    agricultural    policy    against
@@ -13818,7 +13952,10 @@ ECONOMICS  OF  WELFAEE
 Goldmark,  Miss,  on  overtime  in  canneries,
 
 420  w.
-Goodwill :  compensation  for,  157  ;  valuation of,  329,  330 Goschen,  Lord,  on  Baring  crisis,  870 Gould,  Jay,  telegraph  line  monopoly  of,
+Goodwill :  compensation  for,  157  ;  valua-
+tion of,  329,  330
+Goschen,  Lord,  on  Baring  crisis,  870
+Gould,  Jay,  telegraph  line  monopoly  of,
 
 309
 Government :  see  also  under  State
@@ -13844,7 +13981,8 @@ control  of  supply  by,  211-17,  738 finance,  590-92  ;  by  bank  credits,  
 667-77  ;  currency  notes  and,   665,
 666,  670,  671-2,  673,  675,  676-7,
 872  ;  loans  and  taxes  and,  645-53.
-See  Taxation Graduation  of  taxation,  602  n.,  618,  626- 627,  636-9,  641  ;  special  levy  and,
+See  Taxation
+Graduation  of  taxation,  602  n.,  618,  626- 627,  636-9,  641  ;  special  levy  and,
 686-8
 Greek  Government  and  currant-growing,
 
@@ -13895,14 +14033,16 @@ Hunter,  Mr.,  on  cheap  labour  and  inventions, 518
 
 Immigration :  inducements  to,  63-4,  794  ;
 national  minimum  and,  795-6  ;  railway rates  for  immigrants,  268 ; restrictions  on,  necessary,  796 ; wages  and,  705,  747  n.
-Imports,  taxes  on,  617,  621-3 Improvements  :
+Imports,  taxes  on,  617,  621-3
+Improvements  :
 
 in  industrial  conditions,  international,
 793-5
 
 in  land :  compensation  for,  154-7, 159  ;  rent  and,  710  n.  ;  taxation  of land  values  and,  609-12
 
-in  methods  of  production  :  classes  of, 719-21  ;  consumption  by  poor  and, 721-3  ;  labour  and,  716-19,  721-3, 724  ;  marginal  social  net  product and,  163-6 Income  :  aggregate  national,  792-3  ;  distribution of,  54-7,  59,  693-700  ; distribution  among  factors  of  production, 701-3
+in  methods  of  production  :  classes  of, 719-21  ;  consumption  by  poor  and, 721-3  ;  labour  and,  716-19,  721-3, 724  ;  marginal  social  net  product and,  163-6
+Income  :  aggregate  national,  792-3  ;  distribution of,  54-7,  59,  693-700  ; distribution  among  factors  of  production, 701-3
 
 industrial  fluctuations  and,  803
 
@@ -13913,7 +14053,8 @@ money,  and  national  dividend,  40-
 
 national  minimum  standard  of  real, 788-9  ;  determination  of  level  of, 789-93  ;  foreign  competitors  and, 793-5  ;  immigration  and,  795-6
 
-special  levy  and,  680-81,  682 Income-getting  power,  799-800,  801
+special  levy  and,  680-81,  682
+Income-getting  power,  799-800,  801
 
 INDEX
 
@@ -13985,7 +14126,8 @@ Industrial  organisation :  earnings  and, 532-4  ;  labour  unrest  and,  16-17
 
 Industrial  remuneration  :  efficiency  and,
 428-33,  527,  547-52,  555,  563,  564,
-567  n.,  789  n.  ;  output  basis  for, 424-8  ;  piece-wages,  435-41,  444-5  ; premium  plans,  437-40 ;  task-wages, 441-3  ;  time -wages,  428-34.  See Wages
+567  n.,  789  n.  ;  output  basis  for, 424-8  ;  piece-wages,  435-41,  444-5  ; premium  plans,  437-40 ;  task-wages, 441-3  ;  time -wages,  428-34.  See
+Wages
 
 Industrial  research,  222-3
 
@@ -14010,7 +14152,9 @@ In&nt  mortality,  102-3
 
 ECONOMICS  OF  WELFARE
 
-Inflation,  definition  of,  665-6 Inheritance  laws,  696-8 Insurance,  452-3,  894-5,  897-8,  900-902 ;
+Inflation,  definition  of,  665-6
+Inheritance  laws,  696-8
+Insurance,  452-3,  894-5,  897-8,  900-902 ;
 accident,     452,     453,     904,     908 ;
 national,  452  w.,  453,  897,  907-11  ;
 sickness,    452,    895-6,    904,    906  ;
@@ -14028,14 +14172,16 @@ International   and    industrial    disputes,
 International  labour  legislation,  794-5
 Interpretation   differences   in   industrial
 
-disputes,  370-71 Intoxicants,  social  net  product  of  trade
+disputes,  370-71
+Intoxicants,  social  net  product  of  trade
 
 in,  162,  168
 Inventions :    classified,    719-21  ;    condi-
 tions favouring,   98  n.,    364  ;    con-
 sumption by  poor  and,  721-3  ;  and industrial  fluctuations,  827-30,  845-
 846  ;    labour   and,    716-19,    721-3,
-724,  827  ;  labour  troubles  stimulate, 364  ;  public  operation  unfavourable to,  348-51 Inverse  probability  principle,  83  w.
+724,  827  ;  labour  troubles  stimulate, 364  ;  public  operation  unfavourable to,  348-51
+Inverse  probability  principle,  83  w.
 Investment :    competition   and :    mono-
 polistic, 233  ;  simple,  233,  248 deception  and,  178-9 distance  of  returns  and,  26-9,  140-41 foreign,  169,  627  n.,  707-9,  711 franchise  revisions  and,  333,  334 in  the  poor,  774,  775-7,  781,  782-6 limited  liability  and,  144  n.,  App.  I.
 
@@ -14048,7 +14194,8 @@ uncertainty-bearing    in,    142,    143-5,
 146-7,  App.  I.  915-24 waiting  in,  142,  143-5,  146
 Ireland  :    age   distribution   in,    463  n.  ;
 agricultural  associations  in,  289,  291 ;
-land  tenure  in,  150,  154,  155,  158 Iron  production  :  harvest  variations  and,
+land  tenure  in,  150,  154,  155,  158
+Iron  production  :  harvest  variations  and,
 
 818,  846-7,  848  ;  wages  in,  394
 Italy :    income    tax,    633  n.  ;    People's
@@ -14134,7 +14281,9 @@ labour  by,  499  ;    money  advances
 by,    473 ;     supervision    of    unem-
 ployed and  discrimination  by,  764-
 765,  768,  896-7
-Labour  QazetU,  458 Labour  legislation,  international,  794-5 Labour  Ministry  as  mediator,  386,  389,
+Labour  QazetU,  458
+Labour  legislation,  international,  794-5
+Labour  Ministry  as  mediator,  386,  389,
 
 390
 Land  taxation,  624  ;  improved  and  un-
@@ -14143,8 +14292,10 @@ crements on  value  and,  603-4,  605- 608  ;  public  value  and,  609-15
 Land  tenure :    improvement   compensa-
 tion,   150-51,   153-9 ;    security   of,
 157-9
-Large-scale  management,  220-24 Lassalle  quoted,  49  n.
-Lazard,  M.,  on  unemployment,  572 League  of  Nations,  408,  409
+Large-scale  management,  220-24
+Lassalle  quoted,  49  n.
+Lazard,  M.,  on  unemployment,  572
+League  of  Nations,  408,  409
 Leasing   of  industries  by   Government,
 
 339
@@ -14154,14 +14305,17 @@ Lehfeldt,     Professor,    on    elasticity    of
 wheat  demand,  App.  II.  926
 Leisure  :    a   quasi  -  commodity,    57  M.  ;
 
-national  dividend  and,  413,  417 Leroy-Beaulieu :  on  birth-rate  in  rich districts,  63  n. ;  on  insecurity  of emplo3rment,  484  ;  on  inventions and  consumption  by  poor,  722 ;
+national  dividend  and,  413,  417
+Leroy-Beaulieu :  on  birth-rate  in  rich districts,  63  n. ;  on  insecurity  of emplo3rment,  484  ;  on  inventions and  consumption  by  poor,  722 ;
 Lassalle    quoted    by,    49  n.  ;     on
 
 private  enterprise  and  public,  350  ;
 
-on  use  of  increased  resources,  61 Lescnre,  M.,  on  savings,  809-10,  811
+on  use  of  increased  resources,  61
+Lescnre,  M.,  on  savings,  809-10,  811
 Levasseur,    M.,  on  machinery  and  em-
-ployment, 717 Levy,  Dr.,  on  demand  for  raw  materials,
+ployment, 717
+Levy,  Dr.,  on  demand  for  raw  materials,
 
 228
 LiabUity,  limited  and  unlimited,  144  ».,
@@ -14234,7 +14388,8 @@ labour  and  :   consumption  of,  721-3  ;
 emplorment  o^  164  «.,  518,  717-19, 726-8' wage  increases  and,  518,  726-7,  728
 Mahaim,    Dr.,    on    Belgian    workmen's
 
-tickets  system,  279  n.,  475 Making  for  stock,  421,  573-6,  881-2
+tickets  system,  279  n.,  475
+Making  for  stock,  421,  573-6,  881-2
 
 966
 
@@ -14260,7 +14415,8 @@ fair  wages  and  value  of,  equal,  505,
 538
 unfair  wages  and  values  of,  unequal ;
 in  particular  places,  505-11,  517  ;
-owing  to  exploitation,  511-16,  518, 519,  537  ;  owing  to  restricted labour  supply,  537 Marginal  net  products  of  resources,  114,
+owing  to  exploitation,  511-16,  518, 519,  537  ;  owing  to  restricted labour  supply,  537
+Marginal  net  products  of  resources,  114,
 
 115
 Marginal  social  net  product  of  resources,
@@ -14272,7 +14428,8 @@ under     competition,     monopolistic,
 under  competition,  simple :  investment in  improvements  and,  150- 159  ;  uncompensated  services  and
 uncharged   disservices   and,   159-
 168  ;    State  encouragements  and
-restraints  and,  168-71 under  monopoly,  bilateral,  175-6  ; bargaining  and,  176-7  ;  deception and,  177-9 Marginal  trade  net  product  of  resources,
+restraints  and,  168-71 under  monopoly,  bilateral,  175-6  ; bargaining  and,  176-7  ;  deception and,  177-9
+Marginal  trade  net  product  of  resources,
 149
 and  individual  net  product :  bounties and,  122,  193-4,  196,  475  ;  diagrammatic analysis  of,  App.  III. 937-53  ;  diminishing  returns  and, 193,  233,  236  ;  increasing  returns and,  120,  121,  191-2  ;  insurance
 devices    and,     452  -  3  ;     national
@@ -14429,7 +14586,9 @@ Munsterberg,  Professor  :  fitness  tests  by, 449,  450  m.  ;  on  monotony, 
 
 Mutations  in  physical  world  and  world of  ideas,  98  n.
 
-Nasmyth,  Mr.,  on  benefits  of  strikes,  364 National  debt,  589,  590,  656 National  dividend  :  definition  of,  30-36, 42,  69,  72  n.,  625 ;  evaluation  of,
+Nasmyth,  Mr.,  on  benefits  of  strikes,  364
+National  debt,  589,  590,  656
+National  dividend  :  definition  of,  30-36, 42,  69,  72  n.,  625 ;  evaluation  of,
 36-41
 
 average  volume  of,  and  economic  welfare, 42-52,  64,  69.  77 «..  101, 107,  195  ;  share  of  poor  in,  52-64, 101,  107,  691-2;  variability  of.
@@ -14528,7 +14687,8 @@ National  minimum  standard  of  real income,  788-9 ;  foreign  countries and, 
 
 National  minimum  time- wage,  £53-8
 
-National  Telephone  Company  and  Post Office,  152  n.,  325,  347,  350
+National  Telephone  Company  and  Post
+Office,  152  n.,  325,  347,  350
 
 Net  output,  36
 
@@ -14558,7 +14718,8 @@ Organisation,  industrial :    earnings  and,
 
 17  ;   scientific  management,  186-8  ;
 
-standardisation,  184-6 Output :  ascertainment  of,  426-8
+standardisation,  184-6
+Output :  ascertainment  of,  426-8
 
 bounties  or  taxes  and,  diagrammatic
 
@@ -14594,7 +14755,9 @@ III.  949-52
 price  regulation  and,  321-2 quality  of,  measured,  427 wages  and,  424-8,  800 ;  piece-wages,
 435-41,    444-5,    560  n.  ;    premium
 plans,  437-40  ;  task-wages,  441-3  ;
-time-wages,  428-34 Out-relief,  785 Overtime,  419-23,  883
+time-wages,  428-34
+Out-relief,  785
+Overtime,  419-23,  883
 
 Paish,  Sir  (Jeorge,  on  foreign  investments,
 708
@@ -14650,7 +14813,8 @@ Plunkett,  Sir  Horace :  on  Agricultural
 Organisation  Societies,  170,  289  ;  on
 English  administration  of  Ireland,  10
 
-Poincai-e,  M.,  on  science,  7 Poor:
+Poincai-e,  M.,  on  science,  7
+Poor:
 
 birth-rate  among,  56  n.,  59,  62,  104-
 
@@ -14666,24 +14830,32 @@ investment  in,  774,  775-7,  781,  782-
 national  dividend,  share  accruing  to,
 42-3,  52-64,  101,  107,  691-2,  693,
 694,  700
-prices,  falling,  and,  722 rationing  and,  738,  740-41 State  aid  to,  557,  735-7,  743,  752 taxation  and,  594,  595,  618 transferences  of  wealth  from  rich  to : possibility  of,  742-7 bounties  on  consumption  as,  769-72
+prices,  falling,  and,  722 rationing  and,  738,  740-41
+State  aid  to,  557,  735-7,  743,  752 taxation  and,  594,  595,  618 transferences  of  wealth  from  rich  to : possibility  of,  742-7 bounties  on  consumption  as,  769-72
 coercive,  751  ;    voluntary,  748-51,
 
 785-786
 national  dividend  and  expectation  of, 743,  747,  748,  751  ;  and  different types  of,  752-68 national  dividend  and  fact  of,  52-3, 68,  773-4  ;  incurable  classes  and,
 774-5  ;    investment   in   training,
 health,  and  welfare  and,  773-81  ;
-purchasing  power  and,  782-6 wage-earners  and,  702 war  and,  662-4 Poor  Law :  child  training  under,  780  ;
+purchasing  power  and,  782-6 wage-earners  and,  702 war  and,  662-4
+Poor  Law :  child  training  under,  780  ;
 deterrents  under,    765-8 ;    medical
 treatment  under,  778-9  ;  relief,  use
 made   of,   785  ;   subsidy,  effect  of,
 745-7,  752
 Population  and  distribution  of  national
 
-income,  58-63 Post  Office  :  insurance  by,  902  ;  National
+income,  58-63
+Post  Office  :  insurance  by,  902  ;  National
 Telephone    Company  and,    152  n.,
 325,  347,  350
-Posterity  and  repayment  of  loans,  655 Potato  price  control,  204,  205 Pottery  industry,  women  in,  525 Poultry  trade,  Heathtield,  104-5 Poverty :  inefficiency  and,  104-5 ;  pauperism and,  483
+Posterity  and  repayment  of  loans,  655
+Potato  price  control,  204,  205
+Pottery  industry,  women  in,  525
+Poultry  trade,  Heathtield,  104-5
+Poverty :  inefficiency  and,  104-5 ;  pauper-
+ism and,  483
 Poverty   line   and    child   welfare,    779,
 
 782
@@ -14691,8 +14863,11 @@ Prato,  Professor,  on  immigration,  705  n.
 Preference  method  of  engaging  labour,
 
 499,.500,  501,  502,  510,  731,  736
-Premium  plans,  437-40 Price,  Mr.  L.  L.,  and  industrial  negotiations, 369,  583  n.
-Price  regulation  bv  State,  209-10,  338, App.  IIL  948-9
+Premium  plans,  437-40
+Price,  Mr.  L.  L.,  and  industrial  negotia-
+tions, 369,  583  n.
+Price  regulation  bv  State,  209-10,  338,
+App.  IIL  948-9
 anti-monopolistic,    323-4  ;   difficulties
 
 970
@@ -14707,16 +14882,20 @@ system,  332-4  ;   sanction  for,  324-
 interests     and,     337  -  8  ;     involves
 expense,  338
 war-time,    197-9,    322-3,    602,    738,
-739,  769  ;  difficulties  and  expedients of,  199-207  ;  national  dividend  and, 207-9,  738  ;  rationing  and,  738-42 Prices  :  business  confidence  and,  852-3,
+739,  769  ;  difficulties  and  expedients of,  199-207  ;  national  dividend  and, 207-9,  738  ;  rationing  and,  738-42
+Prices  :  business  confidence  and,  852-3,
 855,  856,  857
 comparison    of :     diflSculties,    80-81  ;
 index  numbers  and,  81,  84  m.,  88-9 elasticity  of  demand  and,  App.  II.  925 falling,  and  poor,  722 monopolies  and,  838-9 plan  for  studying,  859-64 variations  of :  compared,  80-81,  82-3,
 87,    88-9  ;     monetary   system   and
 checks  to,  856-64 wage  rates  and,  578-80,  581,  582,  583,
 584-5
-Pringle  and  Jackson  Report,  54 Printing  trade  :  inventions  cause  unemployment in,  717;  piece-rates  in,  530 Priority  certificates,  213
+Pringle  and  Jackson  Report,  54
+Printing  trade  :  inventions  cause  unemployment in,  717;  piece-rates  in,  530
+Priority  certificates,  213
 Privileged    class    method    of    engaging
-labour,  499,  500,  502,  510-11,  731 Production  :
+labour,  499,  500,  502,  510-11,  731
+Production  :
 
 factors  of,  703-4  ;  diminishing  returns
 to,    704,    710  w.  ;     distribution    of
@@ -14726,13 +14905,17 @@ uncertainty-bearing,  App.  I.  915-24
 fluctuations    in :      constructional    in-
 dustries    and,     806-8  ;     industrial
 depression  and,  800,  801,  802,  803  ;
-unused  savings  and,  809-10 national  dividend  and,  43-4,  47 standardised,  184-5 Profiteering,  198,  202,  209-10,  661,  662 Profits  index  to  wages,  582-4
+unused  savings  and,  809-10 national  dividend  and,  43-4,  47 standardised,  184-5
+Profiteering,  198,  202,  209-10,  661,  662
+Profits  index  to  wages,  582-4
 Promotion   and    financing    of    industry,
 
 132-8,  146-7
 Property  :  distribution  of,  683  ;  taxation
 of,    624-5,  635,  640-44  ;   valuation
-of,  684-5 Psychological  tests  of  aptitude,  449-50 Psychology,  4
+of,  684-5
+Psychological  tests  of  aptitude,  449-50
+Psychology,  4
 
 business,  and  industrial  fluctuations, 831-3,  854-5  ;  optimistic  error,
 833-43,  844,  851-2,  854,  856,  860,
@@ -14756,7 +14939,8 @@ Purchasing  power :  accumulation  of,
 812  ;  poor  and  transference  of,  782-
 786
 
-Quality  of  output,  measurement  of,  427 Queensland,  land  value  tax  in,  609
+Quality  of  output,  measurement  of,  427
+Queensland,  land  value  tax  in,  609
 
 Rae  on  conditions  favourable  to  inventions, 98  n.
 
@@ -14800,13 +14984,16 @@ Rent :  fair.  158-9  ;  true,  612,  710  n.
 Revenue  and  expenditure.  Government,
 
 589,  590-92,  645
-Rew,  Sir  R.  H.,  on  agricultural  organisation, 285 Rhondda,  Lord,  on  coal  output  fluctuations, 800 Ricardo  and  currency  stability,  858
+Rew,  Sir  R.  H.,  on  agricultural  organisation, 285
+Rhondda,  Lord,  on  coal  output  fluctuations, 800
+Ricardo  and  currency  stability,  858
 Rich :   birth-rate  among,   61-3,   105-6  ;
 discrimination   against,  56,  268-9  ;
 rationing    and,     739,     740,     741 ;
 taxation  and,  594,  595-6,  618,  628,
 632,  650,   660,   662-4  ;   variabUity
-of  consumption  by,  67-8 Rich  and  poor  :  biology  and  distribution
+of  consumption  by,  67-8
+Rich  and  poor  :  biology  and  distribution
 of    national     dividend    between,
 104-6 ;  position  of,  during  war,
 661-2 ;   relative  satisfactions  of,
@@ -14819,28 +15006,39 @@ different  types  of,  752-68 national  dividend  and  fact  of,  52-3,
 68,  773-4  ;  '  incurables '  and,  774-    j
 775 ;     investment     in     training,    }
 health,  and  welfare  and,  773-81  ;
-purchasing  power  and,  782-6 voluntarj",  748-51,  785-6 Riesser  on  German  paper  wealth,  145 Rignano,  Signor :  on  death  duties,  642-
+purchasing  power  and,  782-6 voluntarj",  748-51,  785-6
+Riesser  on  German  paper  wealth,  145
+Rignano,  Signor :  on  death  duties,  642-
 
-644  ;  on  satisfactions,  48 Road  maintenance  charges,  168
+644  ;  on  satisfactions,  48
+Road  maintenance  charges,  168
 Robertson,    Mr.  :    on   fashions   and   in-
 dustrial   fluctuations,     804  n.  ;    on
 gestation   period,  828  ;   on  harvest
-variations,  820,  821  n.,  826 Rosebery,  Lord,  as  mediator,  387 Rotation  method  of  meeting  depression,
+variations,  820,  821  n.,  826
+Rosebery,  Lord,  as  mediator,  387
+Rotation  method  of  meeting  depression,
 
 478,  481
 Rothschild  fortunes,  foundation  of,  178  n.
 Rousier,  M.  de,  on  range  of  workmen's
 
-movements,  466 Rowan  premium  plan,  438 Rowntree,  Mr.,  on  cheap  labour  and  inventions, 518 Rural  co-operation,  Raiflfeisen,  16  «.
+movements,  466
+Rowan  premium  plan,  438
+Rowntree,  Mr.,  on  cheap  labour  and  in-
+ventions, 518
+Rural  co-operation,  Raiflfeisen,  16  «.
 Russell,  Bertrand,  on  pure  and  realistic
 
 mathematics,  5
 Russia,    price    regulation    by    combines
 forbidden  in,  324
 
-Samuel,  Mr.  Herbert,  on  taxation,  618 Sargent-Florence  on  checking  quality  of
+Samuel,  Mr.  Herbert,  on  taxation,  618
+Sargent-Florence  on  checking  quality  of
 
-output,  427 Satisfactions  :  desires  and,  23-9
+output,  427
+Satisfactions  :  desires  and,  23-9
 
 dissatisfactions  and  :  environment  and, 14-18;  national  dividend  and,  43;
 
@@ -14979,7 +15177,8 @@ control   of    industry   by,    28,    208-9,
 
 State  {contd.) —
 
-control  of  monopoly  by :  compared  with Trust  -  breaking,  301  -  7  ;  clubbing competition  prevented  under,  308- 17  ;  interference  with  terms  of  sale and,  319-38;  sanctions  and  penalties under,  324-6
+control  of  monopoly  by :  compared  with
+Trust  -  breaking,  301  -  7  ;  clubbing competition  prevented  under,  308- 17  ;  interference  with  terms  of  sale and,  319-38;  sanctions  and  penalties under,  324-6
 
 control  of  prices  by,  197-210,  338,  738-
 
@@ -15017,7 +15216,8 @@ insurance  and  :  bounties  on,  453,  902-
 
 903,  905,  906-7  ;   compulsory,  452,
 
-904,  905,  906-7  ;  free,  453,  910-11 "  interference  with  money  and  banking" by,  666
+904,  905,  906-7  ;  free,  453,  910-11
+"  interference  with  money  and  banking" by,  666
 
 minimum  standard  of  real  income  and, 788-9  ;  immigration  and,  795-6  ; international  policy  and,  793-5 ; level  of,  791-3
 
@@ -15050,7 +15250,8 @@ INDEX
 
 973
 
-Stoppages  of  work,  363-6,  370.  See Industrial  disputes
+Stoppages  of  work,  363-6,  370.  See
+Industrial  disputes
 
 Storage  and  making  for  stock,  574
 
@@ -15081,7 +15282,8 @@ Task  wages,  441-3
 Taste,  changes  in,  and  economic  welfare,
 
 49-51,  70-71,  238,  804  n.
-Taussig,  Professor :  on  average  life  of machinery,  37  ;  on  immigration  and wages,  705  n.  ;  on  joint  supply  and railway  rates,  263  -  4,  265  ;  on maximum  prices,  208  n.  ;  on  monopoly control,  330 Taxation,  589-92
+Taussig,  Professor :  on  average  life  of machinery,  37  ;  on  immigration  and wages,  705  n.  ;  on  joint  supply  and railway  rates,  263  -  4,  265  ;  on maximum  prices,  208  n.  ;  on  monopoly control,  330
+Taxation,  589-92
 
 as  coercive  transference,  751 on  consumable  commodities  :  general, 616-18,  619  ;  particular,  618-23,
 637-8
@@ -15109,23 +15311,30 @@ and  fact  of,  591,  593-9 tax  on  commodities  and,  616,  619- 620,  621,  6
 616-17,625.627-30;   income  tax
 and,  624,  625,  627,629-32,  634-5, 636,  638-9  ;  land  value  tax  and, 609,  613,  615  ;  property  tax  and, 641  ;  special  levy  and,  678-9 output  and,  App.  III.  938,  941-2
 prices  and,  App.  III.   942-5  ;  regula-
-tion of,  and,  198-9 on  property,  624-5,  635,  640-44 special  levy,  678-88 war-time,  666 on  windfalls,  600-608 Taylor,  Mr.,  on  improvement  compensation, 154 Taylor  system  of  scientific  management, 187,  188  ;  task-wage  method,  442, 443  n.
+tion of,  and,  198-9 on  property,  624-5,  635,  640-44 special  levy,  678-88 war-time,  666 on  windfalls,  600-608
+Taylor,  Mr.,  on  improvement  compensation, 154
+Taylor  system  of  scientific  management, 187,  188  ;  task-wage  method,  442, 443  n.
 Tenancy  contracts  and  trade  net  prodnct,
 
 150-51,  153-6
 Tenants'    improvements  :    compensation
 for,  154-7,  159  ;  rent  and,  710  n.  ;
-taxation  of  land  values  and,  609-12 Tenure,  security  of,  157-9 Textile  industries  :  depression  in,  482  ;
+taxation  of  land  values  and,  609-12
+Tenure,  security  of,  157-9
+Textile  industries  :  depression  in,  482  ;
 inventions   and    unemployment   in,
 717
 Thomson,  Professor  J.  A.,  on  heredity,
 
 97,  104
-Thrift  among  workpeople,  900-901 Time- wages :  dismissal  method  and,  480, 481  ;  eflBciency  and,  428-34,  552  ;
+Thrift  among  workpeople,  900-901
+Time- wages :  dismissal  method  and,  480, 481  ;  eflBciency  and,  428-34,  552  ;
 fair,  534-6  ;   minimum,  533,  534  ;
 national  minimum,  553-8;    output
 and,  428-34,  436  n.
-Town-planning,  161,  170-71 Town  Tenants  (Ireland),  Act,  155,  157 Trade  Boards,  wage  regulation  by,  491,
+Town-planning,  161,  170-71
+Town  Tenants  (Ireland),  Act,  155,  157
+Trade  Boards,  wage  regulation  by,  491,
 
 492-3,  494,  495,  517,  540
 Trade  Unions :  coercive  extension  of agreements  and,  395  ;  demarcation rules  of,  469-70  ;  dismissal  method disliked  by,  480  ;  industrial  disputes and,  367,  368  ;  Labour  Exchanges and,  461  ;  mobility  of labour  restricted  by,  469  -  70 ; standard  wage-rates  and,  176,  429- 432,  491,  533,  562  ;  unemployment insurance  and,  754  n.,  894  ».,  895- 896,  898  -  9,  906  ;  women  and,
@@ -15142,7 +15351,8 @@ Training  :  agricultural,  778  ;  industrial,
 Training    schools    and    unemployment,
 
 884
-Tramways  Act,  British,  331 Transferability  :  of  units  of  commodity, 240-42,  244-5  ;  of  units  of  demand,
+Tramways  Act,  British,  331
+Transferability  :  of  units  of  commodity, 240-42,  244-5  ;  of  units  of  demand,
 242-3,  244-5
 Transferences  from  rich  to  poor  :
 bounties  on  consumption  as,  769-72 coercive,  751 conditional,  752-4 differential,  760-65,  768 expectation  of,  and  national  dividend, 743,  747,  748,  751  ;  different  types of,  752-68 fact  of,  and  national  dividend,  52-3, 68,  773-4  ;  ' incurables '  and,  774-5  ; investment  in  training,  health,  and
@@ -15150,11 +15360,14 @@ welfare    and,    773-81  ;    purchasing
 power  and,  782-6 neutral,  754-60,  771-2 as  purchasing  power,  782-6 voluntary,  748-51,  785-6
 Transport :   costs  of,   and  movement  of
 labour,  465,  472-6  ;  improved,  74  ;
-simple  competition  and,  257-62  {see Railway  rates)  ;  strike,  393
+simple  competition  and,  257-62  {see
+Railway  rates)  ;  strike,  393
 Transvaal    Indigency    Commission ;    on
 Labour  Exchanges,  461  ;  on  unemployment, 434,  485,  879,  880
 Tredgold,    Dr.,    on    fertility    of   feeble-
-minded, 93 Truck  Acts,  455-6 Trusts,  228-31,  303,  838-9
+minded, 93
+Truck  Acts,  455-6
+Trusts,  228-31,  303,  838-9
 
 control    over  monopolistic  power   of,
 301,    312-17,    325,    337-8  ;    direct
@@ -15192,7 +15405,9 @@ short-time  versus,  478-87
 
 State,  municipal,  and  philanthropic action  to  relieve,  878-88
 
-wide  markets  and,  572-3 United  Kingdom  :  aggregate  national  income of,  792 ;  arbitration  in,  376, 400 United  States  :  anti-trust  legislation  in,
+wide  markets  and,  572-3
+United  Kingdom  :  aggregate  national  income of,  792 ;  arbitration  in,  376, 400
+United  States  :  anti-trust  legislation  in,
 301,  302-3,  312-13,  314-15,  325  ;
 bank  panics  in,  872,  874-5 ;  coal strike  in,  364  n.
 
@@ -15220,7 +15435,11 @@ trusts  and  cut-throat  competition  in,
 wages  in :  immigration  and,  705, 747  n. ;  minimum  wage,  432,  554  ; unions  and  standard  wage,  431,  432
 
 women's  labour   conditions   regulated
-in,  490  w.,  494,  495 Units  of  business,  size  of,  353-6 Unskilled  labourers  and  paupers,  763-4 Utah,  minimum  wage  in,  554 Utility  and  desiredness,  23
+in,  490  w.,  494,  495
+Units  of  business,  size  of,  353-6
+Unskilled  labourers  and  paupers,  763-4
+Utah,  minimum  wage  in,  554
+Utility  and  desiredness,  23
 
 Vagrancy,  767
 
@@ -15250,7 +15469,8 @@ Viaci,  Professor,  on  measnring  elasticity of  demand,  App.  II.  928  n.
 
 Wage-earners  :  income  of^  55,  57  n.,  59  ;
 numbers    of,    702-3 ;    produce    for
-wage-earners,  733-4 Wages :
+wage-earners,  733-4
+Wages :
 
 contracts  and  full  information,  455-6
 
@@ -15321,12 +15541,16 @@ time -wages  :   dismissal   method   and,
 national  minimum,  553-8 ;  output under,  428-34,  436  n.
 Truck  Acts  and,  455-6 unfair,  506,  506-7  ;  causes  of,  508-11  ; exploitation  and,  511-16,  517-19  ; national  dividend  and  interference to  raise,  505,  507,  508-11,  516-19,
 524-6,    549-50,    555;    women's
-labour  and,  519-26 Waiting,  a  factor  of  capital,  142-3,  343, 701,  703 ;  distinct  from  uncertainty-
+labour  and,  519-26
+Waiting,  a  factor  of  capital,  142-3,  343, 701,  703 ;  distinct  from  uncertainty-
 bearing,    145,    146,    147,    App.    L
 915-16,    917,     919,     920;     labour
 co-operant     with,     706-7 ;     public
-departments  and,  343 Walker,  Mr.,  on  Kartels,  304  m.
-Walsh,  Mr.,  on  dock  labour,  503 War :  banking  panics  and,  872  «.,  875  n. ; economic  welfare  and,  19
+departments  and,  343
+Walker,  Mr.,  on  Kartels,  304  m.
+Walsh,  Mr.,  on  dock  labour,  503
+War :  banking  panics  and,  872  «.,  875  n. ;
+economic  welfare  and,  19
 finance,    648,    651,    654  ;    by    bank
 credits,   665,   667-77  ;   debts,  673,
 678  n.,  791-2  ;  currency  notes  and,
@@ -15352,7 +15576,8 @@ War  (contd.) — savings,  902
 State  control  and  :  of  industry,  208-9,
 293-4  ;    of  prices,   197-210,   322-3,
 738-40,  769  ;  of  supply,  211-16 supply  control  during,  211-16 transference  of  money  by,  88 women's  labour  and,  32  w.,  471,  522  n.
-Washington,  minimum  wage  in,  554 Wasting  assets,  633
+Washington,  minimum  wage  in,  554
+Wasting  assets,  633
 
 Water  supply  :  area  of,  353,  354  ;  municipal, 27  n.
 Watkins,  Mr.,   on    distribution  of  pro-
@@ -15368,14 +15593,25 @@ modified  by  manner  of  earning  and spending  income,  14-18
 economic.     »See  Economic  welfare
 Welfare    work    by    employers,     16-17,
 
-426  m.,  748-9 Wellington,  N.Z.,  standard  rates  in,  431 Westcott,  Bishop,  as  mediator,  387 Western  Australia  :  compulsory  arbitration in,  399  ;  living  wage  in,  541 Wheat :  crops,  817,  824  ;  periodicity  of,
+426  m.,  748-9
+Wellington,  N.Z.,  standard  rates  in,  431
+Westcott,  Bishop,  as  mediator,  387
+Western  Australia  :  compulsory  arbitra-
+tion in,  399  ;  living  wage  in,  541
+Wheat :  crops,  817,  824  ;  periodicity  of,
 825-6
 price  "control :  United  Kingdom,  201  ;
-United  States,  211 Whetham,  Mr.,  on  physics,  7
+United  States,  211
+Whetham,  Mr.,  on  physics,  7
 
-and  Mrs.  Whetham,  on  heredity,  92 Whitley  Scheme,  373-6 Widows,  aid  to,  755,  789 Williams,  Mr.,  as  arbitrator,  381 Wilson,  Mr.,  on  germ-cells,  96
+and  Mrs.  Whetham,  on  heredity,  92
+Whitley  Scheme,  373-6
+Widows,  aid  to,  755,  789
+Williams,  Mr.,  as  arbitrator,  381
+Wilson,  Mr.,  on  germ-cells,  96
 Windfalls,     600 ;    during    war,    601-2  ;
-increments  and,  603-8  ;  integral  and partial,  601
+increments  and,  603-8  ;  integral  and
+partial,  601
 
 Windfalls  (contd.)—
 
@@ -15435,6 +15671,7 @@ HB     Pigou,  Arthur  Cecil
 
 P6
 
-PLEASE  DO  NOT  REMOVE CARDS  OR  SLIPS  FROM  THIS  POCKET
+PLEASE  DO  NOT  REMOVE
+CARDS  OR  SLIPS  FROM  THIS  POCKET
 
 UNIVERSITY  OF  TORONTO  LIBRARY

@@ -30,7 +30,8 @@ WEALTH.
 BY M. TURGOT,
 .
 
-COMPTROLLER GENERAL OF THE FINANCES OF FRANCE,
+COMPTROLLER GENERAL OF THE FINANCES OF
+FRANCE,
 
 IN 1774, 1775, AND 1776.
 
@@ -41,7 +42,8 @@ TRANSLATED FROM THE FRENCH, _
 
 KXKK—g— — ä: lü—̃ññ᷑ ä— ?P — ——ẽ—ẽẽ — © THIS E88AY MAY BE CONSIDERED AS THE CBRM OF THE TREA-„% TiSE ON THE WEALTH OF NATIONS, WRITTEN BY THE _
 
-CELEBRATED 8MITH.” a Condercet's Life of Turgot.
+CELEBRATED 8MITH.” a
+Condercet's Life of Turgot.
 
 LONDON:
 
@@ -58,15 +60,20 @@ ROYAL EXCHANGE.
 
 8 *
 
-M. TURGOT, we Author of this Eſſay, who, for three years held the important office, of Intendant or Comptroller of the finances of FRANCE, was, without exception, one of the firſt political characters which the preſent century has produced; In the various employments of Maſter of Requeſts, Intendant of the province of Liſmoges, Miniſter of the French marine, and Comptroller General of the finances of France, he laboured aſſiduouſly to benefit his country. This, however, is his leaſt eulogium: his writings entitle him to a higher praiſe; and he there ſhines in the revered  charafter 'of a friend of mankind.
+M. TURGOT, we Author of this Eſſay, who, for three years held the important office, of Intendant or
+Comptroller of the finances of FRANCE, was, without exception, one of the firſt political characters which the preſent century has produced; In the various employments of Maſter of Requeſts, Intendant of the province of Liſmoges, Miniſter of the French marine, and Comptroller General of the finances of France, he laboured aſſiduouſly to benefit his country. This, however, is his leaſt eulogium: his writings entitle him to a higher praiſe; and he there ſhines in the revered  charafter
+'of a friend of mankind.
 
-An author who ſends into the world detached pieces 'will feldom have the good fortune to reach that degree of celebrity which attends a more voluminous compilers although his works may at the ſame time poſſeſs a greater degree of intrinſic merit. Such has been the fate of M. Turgot: his writings, being in detached pieces, are little known beyond the limits of his own country; nor even there have his countrymen paid the tribute due to his excellent productions, by collecting and publiſhing them together.
+An author who ſends into the world detached pieces
+'will feldom have the good fortune to reach that degree of celebrity which attends a more voluminous compilers although his works may at the ſame time poſſeſs a greater degree of intrinſic merit. Such has been the fate of M. Turgot: his writings, being in detached pieces, are little known beyond the limits of his own country; nor even there have his countrymen paid the tribute due to his excellent productions, by collecting and publiſhing them together.
 
 His
 
 ü)
 
-His Eſſays on the Commerce of Grain, on Loans, on Mines and Quarries, the preambles to the arrets iſſued during his adminiſtration, and the various important articles in the Encyclopedæa on Etymology, Exiſtence, Expanſibility, Fair, and Foundation, are all pieces of great merit; but in no one does his capacious mind ſhine forth with greater luſtre than in the work, of which a tranſlation 1s now offered to the public; a work, on the foundation of which was formed, one of the moſt approved and juſtly celebrated treatiſes in the Engliſh language, Dr. Adam Smith's Eſſay on the Wealth of
+His Eſſays on the Commerce of Grain, on Loans, on
+Mines and Quarries, the preambles to the arrets iſſued during his adminiſtration, and the various important articles in the Encyclopedæa on Etymology, Exiſtence,
+Expanſibility, Fair, and Foundation, are all pieces of great merit; but in no one does his capacious mind ſhine forth with greater luſtre than in the work, of which a tranſlation 1s now offered to the public; a work, on the foundation of which was formed, one of the moſt approved and juſtly celebrated treatiſes in the Engliſh language, Dr. Adam Smith's Eſſay on the Wealth of
 
 Nations.
 
@@ -90,7 +97,8 @@ $ 1. The impoſſibility of the exiſtence of Commerce upon the ſuppoſition of
 
 | b4 the land was divided among all the inhabitants
 of a country, ſo that each of them poſſeſſed - preciſely the quantity neceſſary for his ſupport, and nothing more; it is evident that all of them being equal, no one would work for another.
-Neither would any of them poſſeſs wherewith ro pay another for his labour, for each perſon B having
+Neither would any of them poſſeſs wherewith ro pay another for his labour, for each perſon
+B having
 
 i
 
@@ -117,7 +125,8 @@ $ 3- The productions of the earth require long and difficult preparations, befor
 to ſupply the wants of men.
 B 2 The
 
-$ & ) The productions which the earth ſupplies to ſa-
+$ & )
+The productions which the earth ſupplies to ſa-
 
 tisfy the different wants of man, will not, for the moſt part, adminiſter to thoſe wants, in the ſtate nature affords them; it is neceſſary they ſhould undergo different operations, and be prepared by art. Wheat muſt be converted into flour, then into bread; hides muſt be dreſſed or tanned ; wool and cotton muſt be ſpun ; filk muſt be taken from the cod; hemp and flax muſt be ſoaked, peeled, ſpun, and wove into different textures; then cut and ſewed together again to make garments, '&c;* If the ſame man who cultives on his own land theſe different articles, and who raiſes them to ſupply his wants, was obliged to perform all the intermediate operations himſelf, it is certain he would ſucceed very badly. The greater part of theſe preparations require care, attention, and a long experience; all which are only to be acquired by progreſſive labour, and that on a great quantity of materials. Let us refer, for example, to the preparation of hides: what labourer can purſue all the particular things neceſſary to thoſe operations, which continue ſeveral months, ſometimes ſeveral years? If he is able to do it, can he do it with a ſingle hide? What a loſs of
 
@@ -189,7 +198,8 @@ merely to what is neceſſary to procure him a ſub.
 
 $ 7. The huſbandman is the only one whoſe induſtry produces more than the wages of his labour. He, therefore, is the only ſource of all Wealth.
 
-The fituation of the huſbandman is materially different. The foil, independent of any other man, or of any agreement, pays him immediately the price of his toil, Nature does not bargain with him, or compel him to content himſelf with what is abſolutely neceſſary, What ſhe grants is neither limited to his wants, nor to a conditional valuation of the price of his day's work. It is a phyſical conſequence of the fertility of the ſoil, and of juſtice, rather than of the difficulty of the means, which he has employed to render the ſoil fruitful, As ſoon as the labour of the huſbandman produces more than ſufficient for his neceſſities, he can, with the exceſs which nature affords him of pure free-
+The fituation of the huſbandman is materially different. The foil, independent of any other man, or of any agreement, pays him immediately the price of his toil, Nature does not bargain with him, or compel him to content himſelf with what is abſolutely neceſſary, What ſhe grants is neither limited to his wants, nor to a conditional valuation of the price of his day's work. It is a phyſical conſequence of the fertility of the ſoil, and of juſtice, rather than of the difficulty of the means, which he has employed to render the ſoil fruitful,
+As ſoon as the labour of the huſbandman produces more than ſufficient for his neceſſities, he can, with the exceſs which nature affords him of pure free-
 
 will beyond the wages of his toil, purchaſe the labour of other members of ſociety, The latter, in ſelling to him, only procures a livelihood; but the huſbandman, beſides his ſubſiſtence, collects an in-
 
@@ -204,7 +214,8 @@ circulation, animates the labours of ſociety ; becauſe he is the only one who�
 
 $ 8. Firſt diviſion of ſociety into two claſſes, the one productive, or the cultivators, the other ſtipendiary, or the artificers.
 
-Here then is the whole ſociety divided, by a neceſſity founded on the nature of things, into two claſſes, both induſtrious, one of which, by its labour, produces, or rather draws from the earth, riches continually renewing, which ſupply the whole fociety with ſubſiſtence, and with materials for all Its wants; while the other is employed in giving to the faid materials ſuch preparations and forms as render them proper for the uſe of man, ſells his labour to the firſt, and receives in return a ſub-ſiſtence. The firſt may be called the an the latter the ſtipendiary claſs,
+Here then is the whole ſociety divided, by a neceſſity founded on the nature of things, into two claſſes, both induſtrious, one of which, by its labour, produces, or rather draws from the earth, riches continually renewing, which ſupply the whole fociety with ſubſiſtence, and with materials for all
+Its wants; while the other is employed in giving to the faid materials ſuch preparations and forms as render them proper for the uſe of man, ſells his labour to the firſt, and receives in return a ſub-ſiſtence. The firſt may be called the an the latter the ſtipendiary claſs,
 
 R
 
@@ -326,7 +337,8 @@ C revenue
 |
 
 ( 18 )
-revenue which ſerves to pay all the different claſſes of artificers, and other ſtipendiaries their ſalaries ; whereas the artificers receive {imply their ſalary, that is to ſay, their part of the productions of the earth, in exchange for their labour, and which does not produce any increaſe. The proprietor en-Joys nothing but by the labour of the cultivator.
+revenue which ſerves to pay all the different claſſes of artificers, and other ſtipendiaries their ſalaries ; whereas the artificers receive {imply their ſalary, that is to ſay, their part of the productions of the earth, in exchange for their labour, and which does not produce any increaſe. The proprietor en-
+Joys nothing but by the labour of the cultivator.
 He receives from him his ſubſiſtence, and wherewith to pay for the labour of the other ſtipendiaries, He has need of the cultivator by the neceſſity ariſing from the phylical order of things, by which neceſſity the earth is not fruitful without labour; but the cultivator has no need of the proprietor but by virtue of human conventions, and of thoſe civil laws which have guaranteed to the firſt cultivators and their heirs, the property in the lands they had occupied, even after they ceaſed to cultivate them, But theſe laws can only
 
 ſecure to the idle man, that part of the produc-
@@ -388,7 +400,8 @@ C 3 their
 
 their labour. But this ſpecies of recompence is confined to mere neceſſaries for their ſubſiſtence.
 
-This abominable cuſtom of ſlavery has formerly been univerſal, and has ſpread over the greateſt part of the globe, The principal objett of the wars carried on by the ancients was, to carry off ſlaves, whom the conquerors either compelled to work for them, or ſold to others. This ſpecies of thieving, and this trade, ſtill continues, attended with all its cruel circumſtances, on the coaſt of Guinea, where the Europeans encourage it by going thither to purchaſe negroes for the cultivation of their American colonies.
+This abominable cuſtom of ſlavery has formerly been univerſal, and has ſpread over the greateſt part of the globe, The principal objett of the wars carried on by the ancients was, to carry off ſlaves, whom the conquerors either compelled to work for them, or ſold to others. This ſpecies of thieving, and this trade, ſtill continues, attended with all its cruel circumſtances, on the coaſt of
+Guinea, where the Europeans encourage it by going thither to purchaſe negroes for the cultivation of their American colonies.
 
 The exceſſive labour to which the greedy maſ- ters force their ſlaves, cauſes many of them to periſh ; and'it becomes neceſſary, to keep up the number requiſite for cultivation, that this trade ſhould ſupply annually a very large number.
 And as war is the prineipal ſource which ſupplies this commerce, it is evident that it can ſubſiſt no longer than the people continue divided into very {mall nations, who are inceſſantly plundering each other, and every diſtri is at continued war
@@ -399,7 +412,8 @@ with
 
 (. 98 }
 
-with its neighbours. Let England, France, and Spain carry on the moſt cruel hoſtilities, the frontiers alone of each ſtate will be the only part invaded, and that in a few places only. All the reſt of the country will be quiet, and the ſmall number of priſoners they could make on either fide, would be but a weak reſource for the cul-
+with its neighbours. Let England, France, and
+Spain carry on the moſt cruel hoſtilities, the frontiers alone of each ſtate will be the only part invaded, and that in a few places only. All the reſt of the country will be quiet, and the ſmall number of priſoners they could make on either fide, would be but a weak reſource for the cul-
 
 tivation of each of the three nations,
 
@@ -476,7 +490,8 @@ Rich and intelligent cultivators, who ſaw to what perfection an active and well
 
 $ 27. The laſt method is the moſt advantageous, but it ſuppoſes the country already rich,
 
-This method of ſecuring lands is the moſt advantageous both to proprietors and cultivators, It is univerſally eſtabliſhed where there are any rich cultivators, in a condition to make the advances neceſſary for the cultivation. And as the rich cultivators are in a ſituation to beſtow more
+This method of ſecuring lands is the moſt advantageous both to proprietors and cultivators,
+It is univerſally eſtabliſhed where there are any rich cultivators, in a condition to make the advances neceſſary for the cultivation. And as the rich cultivators are in a ſituation to beſtow more
 
 labour and manure upan the ground, there re-ſults
 
@@ -484,7 +499,8 @@ labour and manure upan the ground, there re-ſults
 
 ſults from thence a prodigious augmentation in the productions, and in the revenue of the land.
 
-In Picardy, Normandy, the environs of Paris, and in moſt of the provinces in the north of France, the lands are cultivated by farmers; in thoſe of the ſouth, by the metayers. Thus the northern are incompariably richer and better cul-
+In Picardy, Normandy, the environs of Paris, and in moſt of the provinces in the north of
+France, the lands are cultivated by farmers; in thoſe of the ſouth, by the metayers. Thus the northern are incompariably richer and better cul-
 tivated than the ſouthern provinces, |
 
 $ 28. Recapitulation of the ſeveral methods of making lands productive.
@@ -660,7 +676,8 @@ order afterwards to exchange the ſheep for the wine he ſtands in need of.
 
 $ 34- Every merchandize may ſerve as a ſcale or common meaſure, by which to compare the value of any other.
 
-It follows from hence, that in a country where the commerce is very briſk, where there are ma-D 2 ny
+It follows from hence, that in a country where the commerce is very briſk, where there are ma-
+D 2 ny
 
 16
 
@@ -709,7 +726,8 @@ r
 
 (- 89 }
 
-ſheep, but when we want to ſell them, we take care to eſtimate that inequality, and to reckon (for example) two lambs for one ſheep. When it is neceſſary to treat of the relative value of other merchandize, we fix the common value of a ſheep of middling age and quality, as the ſymbol of unity. In this view the enunciation of the value of ſheep, becomes an agreed language, and this word one /heep, in the language of commerce, ſignifies only a certain value, which, in the mind of him who underſtands it, carries the idea not only of a ſheep, but as a certain quantity of every other commodity, which is eſteemed equivalent thereto, and this expreſſion is more applicable to a fictitious and abſtratt value, than to the value of a real ſheep; that if by chance a mortality happens among the ſheep, and that to purchaſe one of them, you mult give double the quantity of corn or wine that was formerly given, we ſhall rather ſay, that one ſheep is worth two ſheep, than change the expreſſion we have been accul-
+ſheep, but when we want to ſell them, we take care to eſtimate that inequality, and to reckon
+(for example) two lambs for one ſheep. When it is neceſſary to treat of the relative value of other merchandize, we fix the common value of a ſheep of middling age and quality, as the ſymbol of unity. In this view the enunciation of the value of ſheep, becomes an agreed language, and this word one /heep, in the language of commerce, ſignifies only a certain value, which, in the mind of him who underſtands it, carries the idea not only of a ſheep, but as a certain quantity of every other commodity, which is eſteemed equivalent thereto, and this expreſſion is more applicable to a fictitious and abſtratt value, than to the value of a real ſheep; that if by chance a mortality happens among the ſheep, and that to purchaſe one of them, you mult give double the quantity of corn or wine that was formerly given, we ſhall rather ſay, that one ſheep is worth two ſheep, than change the expreſſion we have been accul-
 
 tomed to for all other valuations,
 
@@ -826,7 +844,8 @@ property.
 
 $ 39- All merchandize has the two eſſential properties of money, to meaſure and to repreſent all value: end in this ſenſe all merchandize is money.
 
-Theſe two properties of ſerving as a common meaſure of all value, and of being a repreſentative pledge of all other commodities of equal value, comprehend all that conſtitute the efſence and uſe of what is called money: and it follows from the details which I have juſt now given, that all merchandize is, in ſome reſpect, money; and participates more or leſs, according to its particular nature, of theſe two eſſential properties, All is more or leſs proper to ſerve as a common meaſure, in proportion as it is more or lels in general uſe, of a more ſimilar quality, and more eaſy to be divided into aliquot parts. All
+Theſe two properties of ſerving as a common meaſure of all value, and of being a repreſentative pledge of all other commodities of equal value, comprehend all that conſtitute the efſence and uſe of what is called money: and it follows from the details which I have juſt now given, that all merchandize is, in ſome reſpect, money; and participates more or leſs, according to its particular nature, of theſe two eſſential properties,
+All is more or leſs proper to ſerve as a common meaſure, in proportion as it is more or lels in general uſe, of a more ſimilar quality, and more eaſy to be divided into aliquot parts. All
 
 is more or leſs applicable for the purpoſe of a general
 
@@ -926,13 +945,15 @@ It is notorious, that we now give in Europe from fourteen to fifteen ounces of �
 
 ten or eleven ounces.
 
-Again, that at preſent in China, they do not give more than twelve ounces of ſilver for one ounce of gold, ſo that there is a very great advantage in carrying filver to China, to exchange for gold, to bring back to Europe. It is viſible, that, in proceſs of time, this commerce will make gold more common in Europe, and leſs common in China, and that the value of theſe two materials muſt finally come in both places to the ſame pro-
+Again, that at preſent in China, they do not give more than twelve ounces of ſilver for one ounce of gold, ſo that there is a very great advantage in carrying filver to China, to exchange for gold, to bring back to Europe. It is viſible, that, in proceſs of time, this commerce will make gold more common in Europe, and leſs common in
+China, and that the value of theſe two materials muſt finally come in both places to the ſame pro-
 
 portion,
 
 A thouſand different cauſes concur, to fix and to change inceſſantly the comparative value of commodities, either with reſpect to each other, or with reſpett to ſilver. The ſame cauſes conſpire to fix and vary the comparative value, whether in reſpect to the value of each commodity in
 
-particular, or with reſpe& to the totality of the E other
+particular, or with reſpe& to the totality of the
+E other
 
 <A
 
@@ -1310,7 +1331,8 @@ Scholaſtic theologiſts have concluded, that as money itſelf was not prolific,
 
 Nevertheleſs, there are but few reflections neceſſary to expoſe the trifling reaſons that are adduced to condemn the taking of intereſt, A loan of money is a reciprocal contract, free between
 
-both parties, and entered into only by reaſon of G its
+both parties, and entered into only by reaſon of
+G its
 
 „ oy
 
@@ -1365,7 +1387,8 @@ fellow
 
 1
 
-fellow creature in diſtreſs, and who, inſtead of gratuitouſly aſſiſting, ſhould fell him what he needed, would be equally deficient in the duties of chriſ- tianity and of humanity, In ſuch circumſtances, charity does not only require us to lend without intereſt, ſhe orders us to lend, and even to give if neceſſary. To convert the precept of charity into a precept of ſtrict juſtice, is equally repugnant to reaſon, and the ſenſe of the text. Thoſe whom I here attack do not pretend that-it is a duty of zuſtice to lend their money; they muſt be obliged then to confeſs, that the firſt words of the paſſage, mutuum date, contain only a precept of charity.
+fellow creature in diſtreſs, and who, inſtead of gratuitouſly aſſiſting, ſhould fell him what he needed, would be equally deficient in the duties of chriſ- tianity and of humanity, In ſuch circumſtances, charity does not only require us to lend without intereſt, ſhe orders us to lend, and even to give if neceſſary. To convert the precept of charity into a precept of ſtrict juſtice, is equally repugnant to reaſon, and the ſenſe of the text. Thoſe whom
+I here attack do not pretend that-it is a duty of zuſtice to lend their money; they muſt be obliged then to confeſs, that the firſt words of the paſſage, mutuum date, contain only a precept of charity.
 Now I demand why they extend the latter part of this paſſage to a principle of juſtice. What, is the duty of lending not a ſtrict precept, and ſhall its acceſſary only, the conditionof the loan, be made one;
 It would have been ſaid to man, “It is free for you to lend or not to lend, but if you do lend, take care you do not repuire any intereſt for your money, and even when a merchant ſhall require a loan of you for an undertaking, in which he hopes to make a large profit, it will be a crime in you to accept the intereſt he offers you; you muſt abſolutely either lend to him gratuitouſly, or not lend to him at
 
@@ -1466,7 +1489,8 @@ is at five per cent,
 
 $ 80. The price of intereſt depends immediately on the proportion of the demand of the borrowers, with the offer of the lenders, and this proportion depends principally on the quantity of perſonal property, accumulated by an exceſs of revenue and of the annual produce to form capitals, whether theſe capitals exiſt in money or in any other kind of ejfetts having a value in commerce.
 
-The price of ſilver in circulation has no influence but with reſpe& to the quantity of this metal employed in common circulation; but the rate of intereſt is governed by the quantity of property accumulated and laid by to form a capital, It is indifferent whether this property is in metal
+The price of ſilver in circulation has no influence but with reſpe& to the quantity of this metal employed in common circulation; but the rate of intereſt is governed by the quantity of property accumulated and laid by to form a capital,
+It is indifferent whether this property is in metal
 
 or
 
@@ -1502,7 +1526,8 @@ H is
 
 ( 98)
 
-is only people of fortune who run into luxury, and among the rich, the ſenſible part of them confine their expences within their incomes, and pay great attention not to touch their capital. Thoſe who wiſh to become rich are far more numerous in a nation than thoſe which are already ſo, Nov, in the preſent ſtate of things, as all the land is occupied, there is but one way to become rich, it is either to poſſeſs, or to procure in ſome way or other, a revenue or an annual profit above what is abſolutely neceſſary for ſubſiſtence, and to lay up every year in reſerve to form a capital, by means of which they may obtain an increaſe of revenue or annual profit, which will again produce another ſaving, and become capital. There are conſequently a great number of men intereſted and employed in amaſling capitals.
+is only people of fortune who run into luxury, and among the rich, the ſenſible part of them confine their expences within their incomes, and pay great attention not to touch their capital. Thoſe who wiſh to become rich are far more numerous in a nation than thoſe which are already ſo,
+Nov, in the preſent ſtate of things, as all the land is occupied, there is but one way to become rich, it is either to poſſeſs, or to procure in ſome way or other, a revenue or an annual profit above what is abſolutely neceſſary for ſubſiſtence, and to lay up every year in reſerve to form a capital, by means of which they may obtain an increaſe of revenue or annual profit, which will again produce another ſaving, and become capital. There are conſequently a great number of men intereſted and employed in amaſling capitals.
 
 $ 83. Recapitulation of the five different methods of employing capitals.
 
@@ -1610,7 +1635,8 @@ the money increaſes, they will prefer lending
 
 it, to ſetting out in a hazardous manner on enterprizes of agriculture, induſtry, and commerce: and they will be aware of any enterprizes but thoſe that produce, beſides the retribution for their trouble, an emolument by far greater than the rate of the lender's produce. In à word, if the profits, ſpringing from an uſe of money, augment or diminiſh, the capitals are converted by withdrawing them from other employings, or are withdrawn by converting them to other ends, which neceſſarily alters, in each of thoſe employ ments, the proportion of profits on the capital to the annual product. Generally, money converted into property in land, does not bring in ſo much as money on inte-
 
-reſt ; and money on intereſt brings leſs than money H 4 . uſed
+reſt ; and money on intereſt brings leſs than money
+H 4 . uſed
 
 (104)
 
@@ -1655,7 +1681,8 @@ curate that levies the tythe, the ſovereign that levies
 
 610%)
 
-vies the tax: if, ſay I, we ſhould add all theſe ſums, and multiply them by the rate at which lands are ſold, we would have the ſum of all the wealth of a nation in real eſtates. To have the whole of a nation's wealth, the moveable riches ought to be Joined, which conſiſt in the ſum of capitals converted into enterprizes of culture, induſtry, and commerce, which is never loſt ; as all advances, in any kind of undertaking, muſt unceaſingly return to the undertaker, to be unceaſingly converted into enterprizes, which without that could not be continued. It would be a groſs miſtake to confound the immence maſs of moveable riches with the maſs of money that exiſts in a ſtate; the latter is a {mall object in compariſon with the other.
+vies the tax: if, ſay I, we ſhould add all theſe ſums, and multiply them by the rate at which lands are ſold, we would have the ſum of all the wealth of a nation in real eſtates. To have the whole of a nation's wealth, the moveable riches ought to be
+Joined, which conſiſt in the ſum of capitals converted into enterprizes of culture, induſtry, and commerce, which is never loſt ; as all advances, in any kind of undertaking, muſt unceaſingly return to the undertaker, to be unceaſingly converted into enterprizes, which without that could not be continued. It would be a groſs miſtake to confound the immence maſs of moveable riches with the maſs of money that exiſts in a ſtate; the latter is a {mall object in compariſon with the other.
 To convince one's ſelf of this, we need only remember the immenſe quantity of beaſts, utenſils, and ſeed, which conſtitute the advances of agriculture ; the materials, tools, moveables, and merchandiſes of every kind, that fill up the work-houſes, ſhops, and warehouſes of all manufacturers, of all merchants, and of all traders, and it vill be plain, that in the totality of riches either real or moveable of a nation, the ſpecie makes but an inconſiderable part: but all riches and moneybeing continuallyexchangeable,
 
 Bo Bd
@@ -1787,7 +1814,8 @@ was
 
 C 138 ©]
 
-vas deſigned for the ſalary of the cultivator, for Ins profits, for the recovery and intereſt of his advances; and that the other was the part of the proprietor, or the revenue which the proprietor expended at his option, and from whence he contributes to the general expences of the ſtate.
+vas deſigned for the ſalary of the cultivator, for
+Ins profits, for the recovery and intereſt of his advances; and that the other was the part of the proprietor, or the revenue which the proprietor expended at his option, and from whence he contributes to the general expences of the ſtate.
 
 We have demonſtrated, that what the other claſſes of ſociety received, was merely the ſalaries and profits paid, either by the proprietor upon his revenue, or by the agents of the productive claſs, on the part deſtined fo their wants, and which they are obliged to purchaſe of the induſ- trious claſs, Whether theſe profits be now diſ- tributed in wages to the workmen, in profits to undertakers, or in intereſts of advances, they do not change the nature, or augment the ſum of the revenue produced by the productive claſs over and above the price of their labour, in which the induſtrious claſs does not participate, but as far as the price of their Jabour extends.
 
@@ -1822,7 +1850,8 @@ venue; it is evident, that the capitals are derived from the earth as well as th
 
 conſuming it on their wants.
 
-$ 101. Although money is the direct object in ſaving, and it is, if we may call it fo, the firſt Foundation of capitals, yet e money and ſpecie form but an inſenſible part in the total ſum of capitals.
+$ 101. Although money is the direct object in ſaving, and it is, if we may call it fo, the firſt
+Foundation of capitals, yet e money and ſpecie form but an inſenſible part in the total ſum of capitals.
 
 We have ſeen what an inconſiderable part money forms in the total ſum of exiſting capitals, but it makes a very large one in the formation of them. In fact, almoſt all ſavings are only in money ; it is in money that the revenue is paid to the proprietors, that the advances and profits are received by the undertakers of every kind; it is their money which they ſave, and the annual increaſe of capitals happens in money; but all the undertakers make no other uſe of it, than imme-
 

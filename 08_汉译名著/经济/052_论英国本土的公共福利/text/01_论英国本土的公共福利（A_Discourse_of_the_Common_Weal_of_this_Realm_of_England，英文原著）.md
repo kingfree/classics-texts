@@ -96,7 +96,8 @@ AT  THE  UNIVERSITY  PRESS.
 
 NOTE.
 
-WHEN  Miss  Lamond  became  aware  that  she  could not  hope  to  complete  this  book  before  her  death,  I undertook  to  see  it  through  the  press.  She  worked  at  it till  the  last  On  Tuesday  evening,  August  ii,  1891,  she spent  an  hour  or  more  in  reading  the  proofs  with  Mr Lambarde's  MS.  in  Cambridge.  Two  days  later  she travelled  to  her  home  in  Edinburgh,  where  she  died  on the  following  Sunday  morning.
+WHEN  Miss  Lamond  became  aware  that  she  could not  hope  to  complete  this  book  before  her  death,  I undertook  to  see  it  through  the  press.  She  worked  at  it till  the  last  On  Tuesday  evening,  August  ii,  1891,  she spent  an  hour  or  more  in  reading  the  proofs  with  Mr
+Lambarde's  MS.  in  Cambridge.  Two  days  later  she travelled  to  her  home  in  Edinburgh,  where  she  died  on the  following  Sunday  morning.
 
 The  lines  of  Miss  Lamond's  plan  for  the  work  were clearly  laid  down,  but  I  have  felt  a  grave  responsibility in  trying  to  execute  the  remainder  of  a  task  for  which  her critical  taste  and  unwearied  patience  rendered  her  specially fitted.
 
@@ -107,7 +108,9 @@ Bodleian  MS. ;   she  had  also  compared  the  proofs  of  the
 vi  NOTE.
 
 first  dialogue  with  the  Lambarde  MS.  Her  article  in  the English  Historical  Review  (April  1891),  together  with suggestions  for  recasting  it,  supplied  materials  for  the  introduction. Two  or  three  pages  of  the  notes  were  also complete,  but  there  was  a  considerable  quantity  of  material which  required  to  be  entirely  re-arranged.  The  introduction and  notes  do  not  in  all  cases  represent  her  matured opinion ;  on  more  than  one  point  she  hoped  to  be  able  to go  through  the  evidence  again,  though  her  main  conclusions have  already  received  general  acceptance.  (Cossa,  Introduzione,  3*  ed.  p.  198.  Ashley,  Economic  History,  i.  ii.  260.)
-For  cordial  assistance  received,  I  venture  to  express Miss  Lamond's  thanks  as  well  as  my  own;  to  Mr  Lambarde, for  consenting  to  the  long  continued  use  of  the  very interesting  manuscript  which  forms  the  basis  of  the  text, and  to  the  authorities  of  the  Bodleian  for  their  kindness  in giving  her  special  facilities  for  collating  the  MS.  in  their possession;  also  for  assistance  on  special  points  to  Mr J.  D,  Duff,  Fellow  of  Trinity  College ;  to  Professor  Foxwell, Fellow  of  S.  John's  College;  to  Mr  Hubert  Hall,  of the  Record  Office;  to  Miss  E.  A.  McArthur,  of  Girton College;  to  Mr  F.  B.  Smart,  of  King's  College;  to  Professor Sapsworth,  of  Zurich,  and  to  Mr  A.  Rogers,  of  the  University Library.
+For  cordial  assistance  received,  I  venture  to  express
+Miss  Lamond's  thanks  as  well  as  my  own;  to  Mr  Lambarde, for  consenting  to  the  long  continued  use  of  the  very interesting  manuscript  which  forms  the  basis  of  the  text, and  to  the  authorities  of  the  Bodleian  for  their  kindness  in giving  her  special  facilities  for  collating  the  MS.  in  their possession;  also  for  assistance  on  special  points  to  Mr J.  D,  Duff,  Fellow  of  Trinity  College ;  to  Professor  Foxwell, Fellow  of  S.  John's  College;  to  Mr  Hubert  Hall,  of the  Record  Office;  to  Miss  E.  A.  McArthur,  of  Girton
+College;  to  Mr  F.  B.  Smart,  of  King's  College;  to  Professor Sapsworth,  of  Zurich,  and  to  Mr  A.  Rogers,  of  the  University Library.
 
 W.  CUNNINGHAM.
 
@@ -373,7 +376,8 @@ Henry  VIII.  S  and  he  had  busied  himself  in  representing  the decay  of 
 Three  objections  may  be  noted.  John  Hales  does  not  appear to  have  had  any  military  experience,  while  the  Knight  speaks  as if  he  had  (p.  22, 1.  25,  p.  84, 1.  17).  Hales  was  lame*,  and  was distinguished  as  Hales  with  the  club  foot^  Besides  this,  Hales was  not  a  knight";  he  held  a  valuable  office  in  connection  with the  Exchequer,  as  he  was  Clerk  of  the  Hanaper',  but  he  appears never  to  have  received  any  other  rank  than  that  of  Esquire.
 Still  farther,  the  Knight  speaks  of  his  son  (p.  19,  1.  26) ;  but Hales  was  unmarried,  and  his  property  descended  to  his nephew.
 
-ii.  There  are  no  specific  allusions  which  can  enable  us  to identify  the  original  of  the  Doctor  in  the  Dialogue ;  but  there are  not  a  few  general  considerations  which  render  it,  at  least, not  improbable  that  the  character  was  drawn  from  Hugh Latimer,  once  Bishop  of  Worcester.  In  his  well-known  sermons Latimer  touches  on  many  of  the  topics  with  which  the  Doctor deals, — enclosures,  the  debased  coinage,  the  neglect  of  the
+ii.  There  are  no  specific  allusions  which  can  enable  us  to identify  the  original  of  the  Doctor  in  the  Dialogue ;  but  there are  not  a  few  general  considerations  which  render  it,  at  least, not  improbable  that  the  character  was  drawn  from  Hugh
+Latimer,  once  Bishop  of  Worcester.  In  his  well-known  sermons Latimer  touches  on  many  of  the  topics  with  which  the  Doctor deals, — enclosures,  the  debased  coinage,  the  neglect  of  the
 prelates,  and  the  decay  of  the  Universities  are   subjects  on
 
 1  Dugdale,  i.  180.     Compare  p.  39,  1.  9,  below.
@@ -533,7 +537,8 @@ coinage,  but  his  views  appear  to  have  been  opposed  to  those expressed 
 
 VI.     MANUSCRIPTS   AND   EDITIONS.
 
-i.  The  manuscript  which  was  written  for  Mr  William Lambarde,  and  which  still  remains  in  the  possession  of  his
+i.  The  manuscript  which  was  written  for  Mr  William
+Lambarde,  and  which  still  remains  in  the  possession  of  his
 descendants,   possesses  very   special  interest.     It   is   a  small
 
 ^  Strype,  Life  of  Sir  T.  Smith,  p.  36.
@@ -708,11 +713,17 @@ Hales  got  to  work  at  once,  and  on  23  July  1548  he  was able  to  writ
 
 xl  APPENDIX   TO  INTRODUCTION.
 
-'men  onely  bent  or  set  to  do  displeasure  to  some  menn  in 'these  partes.  If  it  might  please  your  grace  that  the  rest 'myght  precede  wee  shoulde  avoide  all  slaunder,  and  the 'thynge  being  don  before  parlament,  all  our  worlde  might  be '  enformed  what  hurte  hath  gotten,  and  what  is  like  to  follow  to  the
+'men  onely  bent  or  set  to  do  displeasure  to  some  menn  in
+'these  partes.  If  it  might  please  your  grace  that  the  rest
+'myght  precede  wee  shoulde  avoide  all  slaunder,  and  the
+'thynge  being  don  before  parlament,  all  our  worlde  might  be
+'  enformed  what  hurte  hath  gotten,  and  what  is  like  to  follow  to  the
 *  Realme  if  it  be  not  in  tyme  resisted.'  (S.  P.  D.  Ed.  VI.,  iv.  33,
 printed  in  P.  Fraser  Ty  tier's  England  under  the  reigns  of  Edward VI.  and  Mary,  I.  113.)
 
-Early  in  August  1548  disturbances  were  reported  from Buckinghamshire ;  for  these  Hales  was  blamed  by  the  Earl  of Warwick.  On  12  August  Hales  wrote  a  long  reply  from Fladbury ;  in  this  letter  he  gives  a  summary  of  the  charge  he had  been  in  the  habit  of  delivering  ;  in  one  or  two  minor  points it  must  have  differed  from  the  charge  printed  by  Strype ;  this letter  has  been  transcribed  and  preserved  in  the  Lansdowne  MS., (f.  321  b)  as  well  as  a  letter  on  the  same  subject  which  was  written by  Somerset  (21  Aug.  1548),  with  Hales'  reply,  25  Aug.  1548 (f.  318  b).
+Early  in  August  1548  disturbances  were  reported  from
+Buckinghamshire ;  for  these  Hales  was  blamed  by  the  Earl  of Warwick.  On  12  August  Hales  wrote  a  long  reply  from
+Fladbury ;  in  this  letter  he  gives  a  summary  of  the  charge  he had  been  in  the  habit  of  delivering  ;  in  one  or  two  minor  points it  must  have  differed  from  the  charge  printed  by  Strype ;  this letter  has  been  transcribed  and  preserved  in  the  Lansdowne  MS., (f.  321  b)  as  well  as  a  letter  on  the  same  subject  which  was  written by  Somerset  (21  Aug.  1548),  with  Hales'  reply,  25  Aug.  1548 (f.  318  b).
 
 During  the  autumn  of  this  year  a  short  paper  was  written  on the  Causes  of  Dearth;  the  original  draft  in  the  Record  Office (S.  P.  D.  Ed.  VI.,  V.  20)  appears  to  be  in  Hales's  hand.  It illustrates  the  dialogue  in  many  ways,  and  is  now  reprinted  from the  original.  The  copy  {lb.  21)  printed  by  Fraser  Tytler  {England I.  367)  presents  some  minor  though  unimportant  differences and  is  misdated.  In  the  following  session  Hales  brought  three bills  into  Parliament  dealing  with  enclosures  and  dearth  ;  he  has himself  described  their  fate  in  his  Defence.  What  appears  to  be a  draft  of  the  first,  on  the  decay  of  tillage.,  is  preserved  in  the Record  Office  (S.  P.  D.  Ed.  VI.,  v.  22).
 
@@ -900,7 +911,8 @@ The  second  they  allowed  and  augmented,  and  sent  downe  to
 APPENDIX  TO  INTRODUCTION.         Ixiii
 
 the  lower  house,  whiche  if  ye  had  there  herde  debated,  and had  seen  howe  it  was  tossed,  and  to  whose  handes  at  length  it was  commytted,  and  howe  it  was  deferred,  if  ye  shulde  haue  seen mens  affections  wonderfullye,  perchaunce  ye  wolde  haue  saied that  the  lambe  had  byn  commytted  to  the  wolfe  to  custodie.
-The  thyrde  bill  was  set  forthe  fyrst  in  the  lower  howse,  and tended  to  this  ende  that  euerye  man  that  kept  in  seuerall pasture  sheape  or  beastes  shulde  keape  for  euery  hundred sheape  that  he  had  aboue  syx  score  two  kyen,  and  for  euery  of these  two  kien  shulde  reare  one  Calf,  and  for  euery  two  kyen that  he  kepithe  besydes,  more  then  tenne,  he  shulde  reare  one calf.  By  this  meanes  I  thought  and  yet  do  beleue,  that  we shulde  not  onlye  haue  plentie  of  beastes,  wherof  ther  is  a wonderfull  great  decaye,  but  also  therby  the  markettes  shulde be  replenysshed  withe  mylke  butter  and  chese,  whiche  is  the commen  and  pryncipall  sustenaunce  of  the  pouertie.  And  on this  durst  I  laye  my  lyfe  that  if  it  had  preceded,  ther  wolde haue  byn  within  fyue  yeares  after  thexecution  therof  suche plentie  of  vitteyll  and  so  good  cheape  as  neuer  was  in  England, and  besydes  a  great  many  good  thynges  ensue  whiche  be  very necessarye  and  profitable  for  the  commen  welthe  of  our Countreie,  whiche  neyther  by  thexecution  of  this  Commyssyon nor  yet  by  any  posytyue  lawe  that  we  haue  as  yet  can  be holpen.  It  is  not  thexecution  of  the  lawes  alredie  made,  albeit it  shall  do  moche  good,  that  shall  restore  the  Realme  to  his parfection,  and  replenysshe  it  with  suche  abundaunce  of  Townes, parysshes,  and  houses,  as  haue  bene  in  the  tyme  of  kynge Edward  the  fyrst,  whiche  the  surueye  of  the  Realme  made then  will  playnlye  declare.  For  the  chief  destruccion  of Townes  and  decaye  of  houses  was  before  the  begynnynge  of the  reigne  of  kynge  henry  the  seuenth.  Ther  must  be  a teynte  that  must  enter  further  into  the  soore,  if  we  mynde  to haue  it  parfectlye  cured,  that  it  shall  not  fester  vnder  neathe.
+The  thyrde  bill  was  set  forthe  fyrst  in  the  lower  howse,  and tended  to  this  ende  that  euerye  man  that  kept  in  seuerall pasture  sheape  or  beastes  shulde  keape  for  euery  hundred sheape  that  he  had  aboue  syx  score  two  kyen,  and  for  euery  of these  two  kien  shulde  reare  one  Calf,  and  for  euery  two  kyen that  he  kepithe  besydes,  more  then  tenne,  he  shulde  reare  one calf.  By  this  meanes  I  thought  and  yet  do  beleue,  that  we shulde  not  onlye  haue  plentie  of  beastes,  wherof  ther  is  a wonderfull  great  decaye,  but  also  therby  the  markettes  shulde be  replenysshed  withe  mylke  butter  and  chese,  whiche  is  the commen  and  pryncipall  sustenaunce  of  the  pouertie.  And  on this  durst  I  laye  my  lyfe  that  if  it  had  preceded,  ther  wolde haue  byn  within  fyue  yeares  after  thexecution  therof  suche plentie  of  vitteyll  and  so  good  cheape  as  neuer  was  in  England, and  besydes  a  great  many  good  thynges  ensue  whiche  be  very necessarye  and  profitable  for  the  commen  welthe  of  our
+Countreie,  whiche  neyther  by  thexecution  of  this  Commyssyon nor  yet  by  any  posytyue  lawe  that  we  haue  as  yet  can  be holpen.  It  is  not  thexecution  of  the  lawes  alredie  made,  albeit it  shall  do  moche  good,  that  shall  restore  the  Realme  to  his parfection,  and  replenysshe  it  with  suche  abundaunce  of  Townes, parysshes,  and  houses,  as  haue  bene  in  the  tyme  of  kynge Edward  the  fyrst,  whiche  the  surueye  of  the  Realme  made then  will  playnlye  declare.  For  the  chief  destruccion  of Townes  and  decaye  of  houses  was  before  the  begynnynge  of the  reigne  of  kynge  henry  the  seuenth.  Ther  must  be  a teynte  that  must  enter  further  into  the  soore,  if  we  mynde  to haue  it  parfectlye  cured,  that  it  shall  not  fester  vnder  neathe.
 It  must  be  a  nother  maner  of  confeccion  that  must  preserue the  Realme  from  the  lyke  plage.  It  maye  not  be  liefull  for euery  man  to  vse  his  owne  as  hym  lysteth,but  euerye  man  must
 vse  that  he  hathe  to  the  most  benefyte  of  his  Countreie.     Ther
 
@@ -1176,7 +1188,8 @@ Whether  yt  made  a  matter  of  what  metall  the  coyne  be
 made.     ib.     [p.  33.]
 What  men  are  most  pynchede  by  the  same  derthe.     22.
 
-[P-  11^ That  the  kynge  hathe  moste  losse  by  this  vnyuersall  derthe.
+[P-  11^
+That  the  kynge  hathe  moste  losse  by  this  vnyuersall  derthe.
 
 ib.    [p.  34.]
 What  dangere  sholde  hit  be  to  the  Realme  yf  the  kynge
@@ -1281,7 +1294,8 @@ That   some    are    to    be    allurede   by   rewardes  and   some
 
 othere  with  streyte  payns  forced  in  a  common  weale.    ib.
 
-[P-  57-] The  lesse  honour  or  proffyte  ys  geven  to  anye  arte  the  lesse
+[P-  57-]
+The  lesse  honour  or  proffyte  ys  geven  to  anye  arte  the  lesse
 
 it  shalbe  frequentyd.     49.     [p.  58.]
 Proffyt  will  make  husbandmen  more  occupyede  and  thereby  [p.  vii]
@@ -1389,7 +1403,8 @@ The  thirde  sorte  bryngithe  in  treasure  and  therefore  most  to
 be  cheryshed.     84.     [p.  92.]
 Mysteryes  doo  enriche  Contreys  that  els  are  barreyn.     85.
 
-[P-  93-] Alyauntes  with  straungers  are  to  be  purchasede  and  kepte.
+[P-  93-]
+Alyauntes  with  straungers  are  to  be  purchasede  and  kepte.
 
 ib.     [p.  94.]
 Whether  gentzdarmes  were  necessarye  here  as  in  Fraunce.
@@ -2576,7 +2591,8 @@ the  time  of  homer.     Also  the  Civill  Lawe  doth  the  same
 
 affirme.  Which  thinge  weare  verie  cumbersome,  and  would [f.  28]  Require  muche  cariadge  of  wares  vp  and  downe,  wheare  now by  the  benifite  of  coine  a  man  maie  by  those  tokens  fetch the  ware  he  lacketh  a  far  of,  with  owt  anie  great  trowble  of Cariadge ;  and  hard  weare  it  readely  to  find  [all  wares],  that  5 the  one  [hath],  might  paie  the  other  of  equall  valew.
 
-Husbandman.  Yf  neither  the  gentleman  nor  I  maie Remedie  this  matter,  at  whose  handes  lieth  it  to  be  holpen at  then  ?
+Husbandman.  Yf  neither  the  gentleman  nor  I  maie
+Remedie  this  matter,  at  whose  handes  lieth  it  to  be  holpen at  then  ?
 
 Doctor.     I  will  tell  youe  my  mynde  therin  herafter.  10
 But  first  let  vs  beate  out  the  cause  of  this  Dearth.     Ther-
@@ -3224,7 +3240,8 @@ of  treasure,   but   also   to   bie  oure  cheife  commodities  in
 
 20  manor  for  nothinge.  It  was  thought  it  should  haue  bene  a meane,  not  onlie  to  bringe  oure  treasure  home,  but  to bringe  much  of  others ;  but  the  [experience  hathe]  so plainlie  declared  the  contrarie,  so  as  it  weare  a  verie dullardes  part  to  be  in  dowbt  therof.
 
-25  Knight.  Forsowth,  such  a  dullard  ame  I  indede,  that can  not  perceave  what  hinderaunce  it  should  be  to  the Realme  to  haue  this  mettall,  more  then  that,  for  oure  coine ; seinge  the  coine  is  but  a  token  to  goe  from  man  to  man.
+25  Knight.  Forsowth,  such  a  dullard  ame  I  indede,  that can  not  perceave  what  hinderaunce  it  should  be  to  the
+Realme  to  haue  this  mettall,  more  then  that,  for  oure  coine ; seinge  the  coine  is  but  a  token  to  goe  from  man  to  man.
 And  sithe  it  is  stricken  with  the  kinges  seall  to  be  currant,
 
 30  [what  makithe  it  the  mattiere]  what  mettall  it  be  of,  yea thoughe  it  be  but  lether  or  paper?
@@ -3667,7 +3684,8 @@ wooie  were  stirrc  the  powcr  commons,  that  be  as  Idle  as b^^soide'  '°
 
 time of  clothes,  so  that  they  can  not  alwayes  25 haue  saile  or  vent;  at  everie  which  time,  yf  the  said clothiars  should  take  occasion  of  commocion,  they  thincke it  weare  better  theare  weare  none  of  theim  in  the  Realme  at all,  and  consequently  that  the  woll  weare  vttered  vnwrought over  sea,  then  to  haue  it  wrought  heare.  3°
 
-Doctor.  So  it  may  seme  them  that  consider  on Inconvenience  and  not  an  other.  Surely  whosoever  hath anie  persons  vnder  his  governaunce,  shall  haue  much  adoe
+Doctor.  So  it  may  seme  them  that  consider  on
+Inconvenience  and  not  an  other.  Surely  whosoever  hath anie  persons  vnder  his  governaunce,  shall  haue  much  adoe
 
 THE  SECONDE  DIALOGE.  89
 
@@ -3887,7 +3905,8 @@ non,  and  of  other  some,  Materiales,  and  for-   -^.
 males  ;  but  all  comethe  to  one  purpose ;  that  is   of  causes  there
 the   efficient   cause  and  principall  cause,  with
 
-10  oute  removeinge  of  which  cause  the  thinge  can  not  be remedied.  And  because  it  was  grafted  in  everie  mans Judgement,  that  the  cause  of  anie  thinge  beinge  taken awaie  the  effecte  is  taken  awaie  with  all,  therfore  men  toke
+10  oute  removeinge  of  which  cause  the  thinge  can  not  be remedied.  And  because  it  was  grafted  in  everie  mans
+Judgement,  that  the  cause  of  anie  thinge  beinge  taken awaie  the  effecte  is  taken  awaie  with  all,  therfore  men  toke
 the   causes   of  these   thinges   that  be  talked   of  withoute
 
 15  iudgement,  not  by  descerninge  the  principall  cause  from  the meane  causes,  but  by  takinge  awaie  of  these  causes  that  be but  secondarie  as  it  weare,  and  so  they  weare  never  the
@@ -3920,7 +3939,8 @@ thing  is  cause  take,  the  raisingc  of  the  prices  of  all  vittailes  at
 that    of  '  the   the   husbandmans   hand   is   the   cause   of   the  25
 thirde.  raysingc  of  the  rent  of  his  Landes ;   and  that
 
-gentlemen  fall  so  muche  to  take  farmes  into  theire  owne handes.  Lest  they  be  driven  to  by  theire  provision  so  deare ; and  that  is  a  greate  cause  againe  that  inclosures  is  more vsed.  For  gentlemen,  havinge  muche  landes  in  theire  30 handes,  and  not  beinge  able  to  welde  all,  and  to  se  it manz/red  in  husbandrie,  (which  requirethe  the  industrie, Labor  and  governaunce  of  a  greate  many  of  persons,)  dothe
+gentlemen  fall  so  muche  to  take  farmes  into  theire  owne handes.  Lest  they  be  driven  to  by  theire  provision  so  deare ; and  that  is  a  greate  cause  againe  that  inclosures  is  more vsed.  For  gentlemen,  havinge  muche  landes  in  theire  30 handes,  and  not  beinge  able  to  welde  all,  and  to  se  it manz/red  in  husbandrie,  (which  requirethe  the  industrie,
+Labor  and  governaunce  of  a  greate  many  of  persons,)  dothe
 
 THE   THIRD  DIALOGE.  loi
 
@@ -4126,7 +4146,8 @@ of  mens  Lyvinges,  rentes,  stipendes,  debtes  and  dewties vsethe  the  name
 
 Knight.  That  I  fele  to  be  true  in  my  selfe,  thoughe  I knowe  not  the  reason  whie ;  for  albeit  I  may  spend  now more  then  I  could  xvj  yeares  agoe,  yet  I  ame  not  able  to kepe  the  like  howse  I  did  then.  15
 
-Doctor.  No  mervaile  it  should  be.  Ye  remember,  I That  the  coyne  trowe,  that  I  sayd  to  day  morninge  vnto  youe, is  the  common  that  the  coine  in  Aristotle  is  called  a  common
+Doctor.  No  mervaile  it  should  be.  Ye  remember,  I
+That  the  coyne  trowe,  that  I  sayd  to  day  morninge  vnto  youe, is  the  common  that  the  coine  in  Aristotle  is  called  a  common
 
 measure.
 
@@ -4548,7 +4569,8 @@ honor  and  cherishe  it ;  that  is,  to  let  theim  haue  honest gaines  ther
 
 THE   THIRD  DIALOGE.  125
 
-Knight.  Nowe  youe  haue  well  declared  youre  opinion in  these  mattiers  of  the  comon  dearthe  and  inclosures;  I praie  youe,  tell  vs  youre  mynde  what  should  be  the  occasion of  this  decaye  of  the  good  townes  of  this 5  Realme,  and  of  all  bridges,  highe  waies,  and  J/y^7"*'  ^^' hospitalles ;  and  how  the  same  may  be  remedied and  releved  againe  ?  For  these  husbandmen  and  dwellers of  the  countrie  finde  not  so  greate  lacke  in  feildes  abroade, but  Citizens  and  burgeses  find  as  muche  with  in  theire  walles.
+Knight.  Nowe  youe  haue  well  declared  youre  opinion in  these  mattiers  of  the  comon  dearthe  and  inclosures;  I praie  youe,  tell  vs  youre  mynde  what  should  be  the  occasion of  this  decaye  of  the  good  townes  of  this
+5  Realme,  and  of  all  bridges,  highe  waies,  and  J/y^7"*'  ^^' hospitalles ;  and  how  the  same  may  be  remedied and  releved  againe  ?  For  these  husbandmen  and  dwellers of  the  countrie  finde  not  so  greate  lacke  in  feildes  abroade, but  Citizens  and  burgeses  find  as  muche  with  in  theire  walles.
 
 10  Doctor.  Sins  I  haue  begon  to  take  vppon  me  to  tell my  fantasies  in  all  these  thinges,  I  will  goe  throughe.  I,  in my  opinion,  thinke  the  goode  occupations  heareto  fore  vsed in  the  saide  townes,  (which  was  occasion  of  theire  wealthe) in  times  past,  and  the  layinge  downe  of  these  occupacions  [f.  74]
 
@@ -4807,7 +4829,8 @@ doe  his  office  for  that  he  hathe  [thebenefite]  of?  ^^"^fi""'"- And  sei
 138  THE   THIRD   DIALOGE.
 
 not,  it  might  be  amended  till  it  be  accompted  a  livinge, and  everie  one  requires  one  whole  mans  charge,  what reason  is  it  that  one  man  should  haue  ij  mens  livinges  and ij  mens  charge,  wheare  he  is  able  to  discharge  but  one?
-Then  to  haue  mo,  and  to  discharge  the  cure  of  never  a  one,  5 it  is  to  far  agaynst  reason.  But  some,  percase,  will  saye, theare  be  some  of  vs  worthie  greater  preferment  then  other, and  one  benifice  weare  to  litle  for  suche  a  one.  Is  theare not  as  manie  degrees  in  the  varietie  of  benifices  as  theare  is [f.  83]  in  mens  qualities  ?  Yes,  for  sothe.  Theare  is  yet  in  this  10 Realme,  (thankes  be  to  god,)  benifices  from  iiij  or  v  thousand markes  to  xx"  markes  a  yeare,  of  sundrie  valewes,  to  indue everie  man  with,  after  his  qualitie  and  degre.  And  if  a meane  benifice  happen  to  fall,  let  everie  man  be  content theare  with,  till  a  better  chaunce.  And  yf  he  be  thought  15 worthie  of  a  better,  let  him  leave  the  worste  and  take  the better ;  for  the  meanest  benifice  is  a  sufficient  livinge  for some  men,  which  should  be  destitute  of  livinge,  yf  that benifice  vppon  benifice  should  be  heaped  to  gether  in greate  mens  handes.  Yea,  I  knowe  men,  that  haue  suche  20 meane  benifices,  be  more  commonly  resident  and  kepe better  hospitalitie  [on]  the  same  then  they  that  haue  greate benifices.  It  is  a  common  proverbe,  it  is  mery  in  hall when  beardes  wagges  all.  Nowe  loke  [throughe]  a  whole Dioces,  ye  shall  not  find  ij  persons  resident  that  may  25 dispend  x''  a  pece,  nor  of  all  the  benifices  in  a  Dioces  the fourthe  person  resident  on  the  same.  What  temporall office  is  so  far  abused,  as  theise  [that]  be  spirituall  and  of greater  charge?  I  praie  god  send  oure  prelates  eies  to  se those  enormities ;  for  it  should  seme  that  they  are  so  30 blinded  that  they  can  not  se  theim.  [And  then  I  doubte not  but,  all  delayes  sett  apart,  they  will  reforme  them],  and  yf they  doe  not,  I  praye  god  send  oure  magistrates  temporall
+Then  to  haue  mo,  and  to  discharge  the  cure  of  never  a  one,  5 it  is  to  far  agaynst  reason.  But  some,  percase,  will  saye, theare  be  some  of  vs  worthie  greater  preferment  then  other, and  one  benifice  weare  to  litle  for  suche  a  one.  Is  theare not  as  manie  degrees  in  the  varietie  of  benifices  as  theare  is [f.  83]  in  mens  qualities  ?  Yes,  for  sothe.  Theare  is  yet  in  this  10 Realme,  (thankes  be  to  god,)  benifices  from  iiij  or  v  thousand markes  to  xx"  markes  a  yeare,  of  sundrie  valewes,  to  indue everie  man  with,  after  his  qualitie  and  degre.  And  if  a meane  benifice  happen  to  fall,  let  everie  man  be  content theare  with,  till  a  better  chaunce.  And  yf  he  be  thought  15 worthie  of  a  better,  let  him  leave  the  worste  and  take  the better ;  for  the  meanest  benifice  is  a  sufficient  livinge  for some  men,  which  should  be  destitute  of  livinge,  yf  that benifice  vppon  benifice  should  be  heaped  to  gether  in greate  mens  handes.  Yea,  I  knowe  men,  that  haue  suche  20 meane  benifices,  be  more  commonly  resident  and  kepe better  hospitalitie  [on]  the  same  then  they  that  haue  greate benifices.  It  is  a  common  proverbe,  it  is  mery  in  hall when  beardes  wagges  all.  Nowe  loke  [throughe]  a  whole
+Dioces,  ye  shall  not  find  ij  persons  resident  that  may  25 dispend  x''  a  pece,  nor  of  all  the  benifices  in  a  Dioces  the fourthe  person  resident  on  the  same.  What  temporall office  is  so  far  abused,  as  theise  [that]  be  spirituall  and  of greater  charge?  I  praie  god  send  oure  prelates  eies  to  se those  enormities ;  for  it  should  seme  that  they  are  so  30 blinded  that  they  can  not  se  theim.  [And  then  I  doubte not  but,  all  delayes  sett  apart,  they  will  reforme  them],  and  yf they  doe  not,  I  praye  god  send  oure  magistrates  temporall
 
 THE    THIRD   DIALOG E.  139
 
@@ -4864,7 +4887,8 @@ Arians  bene  occasion  of?     Did  it  not  de\'ide  and  sever  at
 20  lengthe  all  Asia  and  Africa  from  the  Christian  faithe  ?  Is not  the  Religion,  or  rather  wicked  superstition  of  the  Turke, grafted  on  this  Arians  secte  ?  Did  it  not  take  his  foundation thearof?  As  theare  is  no  division  more  daungerous
 then  that  which   growethe  of  mattiers  of  Religion,   so  it[f.  85*]
 
-25  weare  most  expedient  and  necessarie  to  be  quickly  remedied, which  can  not  be  donne  by  anie  other  waye  but  by  a Synode,  generall  convocation  or  counsaile ;  that  hathe  bene alwaies,  [from]  the  time  of  the  appostles,  who  first  toke  the
+25  weare  most  expedient  and  necessarie  to  be  quickly  remedied, which  can  not  be  donne  by  anie  other  waye  but  by  a
+Synode,  generall  convocation  or  counsaile ;  that  hathe  bene alwaies,  [from]  the  time  of  the  appostles,  who  first  toke  the
 remedie,  even  to  these  dayes,  the  only  waye  to   j^^^^       ^^^.^
 
 30  quiet  and  appease  all  controversies  in  Religion,   scisme    might
@@ -6883,7 +6907,8 @@ Alchemists   117  8
 
 Almaine   116  26
 
-Angel  xiii,  32  28  n.,  79  14  n.,  80 II,  110  I  n.,  Ill  21,  116  10,  118
+Angel  xiii,  32  28  n.,  79  14  n.,  80
+II,  110  I  n.,  Ill  21,  116  10,  118
 
 33
 Apelles  11  24  n.
@@ -7057,7 +7082,8 @@ Clothiers  xii,  xliv,  Ixv,  18  23,
 16,  92  7,  93  5,  127  26,  130
 25  n.
 
-Coin  xiii,  xxi,  32  28  n.,  44  3,  76 5,  78  9,  79  14  n.,  86  32,  87  i8n., 102  I,  103  19,  104  30  n.,  106  16, 25  n.,  108  18,  109  16,  111  16, 116  29,  116  II,  118  14;  alteration of  34  9,  69  16,  80  18,  81  10, 86  16,  99  33,  103  32  n.,  104 4  n.,  119  7  n. ;  counterfeit  xiii, 46  19,  46  20,  78  27,  79  14  n.
+Coin  xiii,  xxi,  32  28  n.,  44  3,  76 5,  78  9,  79  14  n.,  86  32,  87  i8n.,
+102  I,  103  19,  104  30  n.,  106  16, 25  n.,  108  18,  109  16,  111  16, 116  29,  116  II,  118  14;  alteration of  34  9,  69  16,  80  18,  81  10, 86  16,  99  33,  103  32  n.,  104 4  n.,  119  7  n. ;  counterfeit  xiii, 46  19,  46  20,  78  27,  79  14  n.
 
 Coke,  John   16  21  n.,  130  25  n.
 
@@ -7291,7 +7317,8 @@ Haines,  N.   xvi,  18  26  n.
 
 Hales,  Christopher   xxvi
 
-Hales,  John  x,  xv,  xvii,  xviii,  xxv, XXXV,  xxxviii,  xxxix  f. ;  his  Charge xxiv,  xl,  Ivi,  14  30  n.,  48  20  n., 49  22  n.,  60  I  in.,  I7n.,  62  9n.,
+Hales,  John  x,  xv,  xvii,  xviii,  xxv,
+XXXV,  xxxviii,  xxxix  f. ;  his  Charge xxiv,  xl,  Ivi,  14  30  n.,  48  20  n., 49  22  n.,  60  I  in.,  I7n.,  62  9n.,
 22  n.,   57    17  n.;    his  Defence
 
 xxvi,   xxxix,    Hi,    13    2  n. ;    his
@@ -7320,7 +7347,8 @@ Household    19  31,  34  35,  81  28,
 Huntingdonshire   xli
 Husbandman   xxv,  13  8,  27  8,  67
 
-2  n.,  101  7,  122  26,  123  5 Husbandry  27  9,  49  22  n.,  60  6,  89
+2  n.,  101  7,  122  26,  123  5
+Husbandry  27  9,  49  22  n.,  60  6,  89
 
 32,  100  32,  123  33,  see  Plough,
 
@@ -7373,7 +7401,8 @@ Knives  16  33,  64  5,  126  32,  126
 
 Labourers   16  31  n.,  33  33
 
-Lambarde,  W.  ix,  x,  xxvii,  xxviii, XXX,  12  16  n.,  23  16  n.,  17  n., 39  21  n.,  47  33  n.,  48  16  n.,  62 2  n.,  63  2  n.,  4  n.,  73  7  n.,  86 2on.,  92  ion.,  28 n.,  109  28 n.; his  MS.  XXX,  xxxiv,  xxxvi
+Lambarde,  W.  ix,  x,  xxvii,  xxviii,
+XXX,  12  16  n.,  23  16  n.,  17  n., 39  21  n.,  47  33  n.,  48  16  n.,  62 2  n.,  63  2  n.,  4  n.,  73  7  n.,  86 2on.,  92  ion.,  28 n.,  109  28 n.; his  MS.  XXX,  xxxiv,  xxxvi
 
 Lancaster  xxvi
 
@@ -7472,7 +7501,8 @@ Minters   103  32  n.,  107  1,  116  3
 Misteries   89  14
 Monasteries     xviii  n.,    xxii,    xliii,
 
-xlix,  86  10,  see  Abbeys Money  32  13,  73, 103  32  n.,  114  8,
+xlix,  86  10,  see  Abbeys
+Money  32  13,  73, 103  32  n.,  114  8,
 
 116  16,  127  24,  see  Coin,  Paper,
 
@@ -7781,7 +7811,8 @@ Tillage   15  16,  50  5,  63  13,  54  14,
 
 INDEX.
 
-67  27,  120  17,  122  12,  see  Husbandry, Plough
+67  27,  120  17,  122  12,  see  Hus-
+bandry, Plough
 Tin   46  23,  67   10,  68  32,  73  21,
 78   II,   92    10,   112    II,  114  14,
 
@@ -7844,7 +7875,8 @@ Victuallers  92  3,  127  22,  130  18
 Vines   92  31
 Vintners  91  27,  127  18,  130  9
 
-Visitations  133  21  n.,  136  8 Vitruvius  27  22  n.
+Visitations  133  21  n.,  136  8
+Vitruvius  27  22  n.
 
 Wages  16  31  n.,  125  8;  assessment of  57  17  n.,  82  3,  98  33
 
@@ -7916,7 +7948,9 @@ CAMBRIDGE:    PRINTED   BY  C.   J.  CLAY,   M.A.  AND  SONS,  AT    THE   UNIVE
 
 BY  THE  SAME  EDITOR.
 
-WALTER  OF  HENLEY'S  HUSBANDRY,  together with  An  Anonymous  Husbandry,  Seneschaucie, and  Robert  Grosseteste's  Rules;  the  Transcripts, Translations  and  Glossary  by  Elizabeth  Lamond, F.R.HistSoc,  with  an  Introduction  by  W.  Cunningham, D.D.,  F.R.Hist.Soc.  Crown  4to.  pp.  xliv,  171, price  1 5  J.
+WALTER  OF  HENLEY'S  HUSBANDRY,  together with  An  Anonymous  Husbandry,  Seneschaucie, and  Robert  Grosseteste's  Rules;  the  Transcripts,
+Translations  and  Glossary  by  Elizabeth  Lamond,
+F.R.HistSoc,  with  an  Introduction  by  W.  Cunningham, D.D.,  F.R.Hist.Soc.  Crown  4to.  pp.  xliv,  171, price  1 5  J.
 
 Miss  Lamond  has  laid  students  of  English  social  history  under  a heavy  obligation  by  her  scholarly  edition  of  Walter  of  Henley's  treatise on  'Husbandry. '...The  Anglo-French  of  the  originals  presents  no  little difficulty  even  to  those  who  have  a  working  acquaintance  with  old French,  and  Miss  Lamond's  admirably  clear  translation  will  save  a
 world  of  trouble.     It  has  a  pleasant  simplicity  and   yet  antiquarian
@@ -7957,7 +7991,11 @@ LONGMANS,   GREEN   AND   CO.
 
 RECENT   WORKS  ON  ECONOMIC  HISTORY,
 
-THE  GROWTH  OF  ENGLISH  INDUSTRY  AND COMMERCE  DURING  THE  EARLY  AND  MIDDLE AGES.  By  W.  Cunningham,  D.D.,  Tooke  Professor  in King's  College,  London ;  Fellow  and  Lecturer  of  Trinity College,  and  Vicar  of  Great  S.  Mary's,  Cambridge.  Demy
+THE  GROWTH  OF  ENGLISH  INDUSTRY  AND
+COMMERCE  DURING  THE  EARLY  AND  MIDDLE
+AGES.  By  W.  Cunningham,  D.D.,  Tooke  Professor  in
+King's  College,  London ;  Fellow  and  Lecturer  of  Trinity
+College,  and  Vicar  of  Great  S.  Mary's,  Cambridge.  Demy
 8vo.     i6j.
 
 THE  GROWTH  OF  ENGLISH  INDUSTRY  AND
@@ -7970,10 +8008,12 @@ Disney  Professor  of  Archaeology  in  the  University  of
 Cambridge,  and  late  Fellow  of  Gonville  and  Caius  College.
 Demy  8vo.     i  ^s.  net.
 
-A  HISTORY  OF  EPIDEMICS  IN  BRITAIN.  From A.D.  664  to  the  extinction  of  Plague  in  1666.  By  Charles Creighton,  M.D.,  M.A.,  formerly  Demonstrator  of  Ana-
+A  HISTORY  OF  EPIDEMICS  IN  BRITAIN.  From
+A.D.  664  to  the  extinction  of  Plague  in  1666.  By  Charles Creighton,  M.D.,  M.A.,  formerly  Demonstrator  of  Ana-
 tomy in  the  University  of  Cambridge.     Demy  Svo.     \Zs.
 
-MORE'S  UTOPIA.  With  Notes  by  the  Rev.  J.  Rawson LUMBY,  D.D.,  Lady  Margaret  Professor  in  the  University
+MORE'S  UTOPIA.  With  Notes  by  the  Rev.  J.  Rawson
+LUMBY,  D.D.,  Lady  Margaret  Professor  in  the  University
 of  Cambridge.     3^.  dd.
 
 THE  INFLUENCE  AND  DEVELOPMENT  OF

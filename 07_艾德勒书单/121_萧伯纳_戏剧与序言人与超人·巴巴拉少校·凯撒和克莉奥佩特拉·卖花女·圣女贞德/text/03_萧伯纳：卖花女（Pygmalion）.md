@@ -299,7 +299,8 @@ THE FLOWER GIRL [with feeble defiance] I’ve a right to be here if I like, same
 
 THE NOTE TAKER. A woman who utters such depressing and disgusting sounds has no right to be anywhere—no right to live. Remember that you are a human being with a soul and the divine gift of articulate speech: that your native language is the language of Shakespear and Milton and The Bible; and don’t sit there crooning like a bilious pigeon.
 
-THE FLOWER GIRL [quite overwhelmed, and looking up at him in mingled wonder and deprecation without daring to raise her head] Ah—ah—ah—ow—ow—oo!
+THE FLOWER GIRL [quite overwhelmed, and looking up at him in mingled wonder and deprecation without daring to raise her head]
+Ah—ah—ah—ow—ow—oo!
 
 THE NOTE TAKER [whipping out his book] Heavens! what a sound! [He writes; then holds out the book and reads, reproducing her vowels exactly] Ah—ah—ah—ow—ow—ow—oo!
 
@@ -339,7 +340,10 @@ The church clock strikes the second quarter.
 
 HIGGINS [hearing in it the voice of God, rebuking him for his Pharisaic want of charity to the poor girl] A reminder. [He raises his hat solemnly; then throws a handful of money into the basket and follows Pickering].
 
-THE FLOWER GIRL [picking up a half-crown] Ah—ow—ooh! [Picking up a couple of florins] Aaah—ow—ooh! [Picking up several coins] Aaaaaah—ow—ooh! [Picking up a half-sovereign] Aasaaaaaaaaah—ow—ooh!!!
+THE FLOWER GIRL [picking up a half-crown] Ah—ow—ooh! [Picking up a
+couple of florins] Aaah—ow—ooh! [Picking up several coins]
+Aaaaaah—ow—ooh! [Picking up a half-sovereign]
+Aasaaaaaaaaah—ow—ooh!!!
 
 FREDDY [springing out of a taxicab] Got one at last. Hallo! [To the girl] Where are the two ladies that were here?
 

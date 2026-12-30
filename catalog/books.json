@@ -523,7 +523,7 @@
    "t4c0e4c1667",
    "t1b24e979f9"
   ],
-  "chars": 1531060,
+  "chars": 1531061,
   "words": 128,
   "langs": [
    "zh"
@@ -1019,10 +1019,10 @@
    "t260fafd304"
   ],
   "chars": 171,
-  "words": 827898,
+  "words": 827905,
   "langs": [
    "en",
-   "und"
+   "sa"
   ],
   "licenseClasses": [
    "nc",
@@ -1049,7 +1049,7 @@
   "words": 664372,
   "langs": [
    "en",
-   "und"
+   "sa"
   ],
   "licenseClasses": [
    "nc",
@@ -1101,10 +1101,10 @@
    "t2dad48c458"
   ],
   "chars": 2047429,
-  "words": 3440105,
+  "words": 3440111,
   "langs": [
    "en",
-   "und",
+   "pi",
    "zh"
   ],
   "licenseClasses": [
@@ -1132,7 +1132,7 @@
   "words": 533214,
   "langs": [
    "en",
-   "und"
+   "sa"
   ],
   "licenseClasses": [
    "nc",
@@ -1222,8 +1222,7 @@
   "chars": 474111,
   "words": 44410,
   "langs": [
-   "nl",
-   "und",
+   "sa",
    "zh"
   ],
   "licenseClasses": [
@@ -1245,10 +1244,10 @@
    "t46bea4d633"
   ],
   "chars": 31,
-  "words": 1196179,
+  "words": 1198654,
   "langs": [
    "en",
-   "und"
+   "sa"
   ],
   "licenseClasses": [
    "nc",
@@ -1295,7 +1294,7 @@
   "words": 1089026,
   "langs": [
    "en",
-   "und"
+   "sa"
   ],
   "licenseClasses": [
    "nc",
@@ -1338,7 +1337,7 @@
   "words": 4885029,
   "langs": [
    "en",
-   "und"
+   "sa"
   ],
   "licenseClasses": [
    "pd",
@@ -1398,8 +1397,7 @@
   "chars": 109128,
   "words": 17124,
   "langs": [
-   "en",
-   "und",
+   "sa",
    "zh"
   ],
   "licenseClasses": [
@@ -1434,7 +1432,7 @@
   "chars": 76844,
   "words": 1293,
   "langs": [
-   "en",
+   "sa",
    "zh"
   ],
   "licenseClasses": [
@@ -1463,8 +1461,7 @@
   "chars": 167014,
   "words": 13729,
   "langs": [
-   "en",
-   "und",
+   "sa",
    "zh"
   ],
   "licenseClasses": [
@@ -1496,7 +1493,7 @@
   "chars": 3115752,
   "words": 246546,
   "langs": [
-   "und",
+   "sa",
    "zh"
   ],
   "licenseClasses": [
@@ -1517,10 +1514,10 @@
    "t91f0667b54"
   ],
   "chars": 7,
-  "words": 271077,
+  "words": 271081,
   "langs": [
    "en",
-   "und"
+   "sa"
   ],
   "licenseClasses": [
    "nc",
@@ -1543,7 +1540,7 @@
    "tac4dd51ec1"
   ],
   "chars": 52,
-  "words": 240712,
+  "words": 240715,
   "langs": [
    "el",
    "en"
@@ -1593,7 +1590,7 @@
    "tfe6573d4cf"
   ],
   "chars": 34,
-  "words": 527907,
+  "words": 527910,
   "langs": [
    "en"
   ],
@@ -1641,7 +1638,7 @@
   "words": 247791,
   "langs": [
    "en",
-   "nl"
+   "la"
   ],
   "licenseClasses": [
    "pd"
@@ -1669,7 +1666,7 @@
    "de",
    "en",
    "fr",
-   "nl"
+   "la"
   ],
   "licenseClasses": [
    "pd"
@@ -1847,7 +1844,7 @@
    "t48689e7be9"
   ],
   "chars": 55,
-  "words": 650578,
+  "words": 650580,
   "langs": [
    "en"
   ],
@@ -1913,7 +1910,7 @@
    "t4121d9f95a"
   ],
   "chars": 13,
-  "words": 128168,
+  "words": 128174,
   "langs": [
    "en"
   ],
@@ -1959,7 +1956,7 @@
    "te5044f44b4"
   ],
   "chars": 20,
-  "words": 383721,
+  "words": 378917,
   "langs": [
    "en",
    "it"
@@ -2033,7 +2030,7 @@
   "words": 488722,
   "langs": [
    "en",
-   "nl"
+   "la"
   ],
   "licenseClasses": [
    "pd"
@@ -2054,10 +2051,10 @@
    "ta8c26fc81e"
   ],
   "chars": 27,
-  "words": 804876,
+  "words": 804884,
   "langs": [
    "en",
-   "nl"
+   "la"
   ],
   "licenseClasses": [
    "pd"
@@ -2079,7 +2076,7 @@
   "words": 157832,
   "langs": [
    "en",
-   "it"
+   "la"
   ],
   "licenseClasses": [
    "pd"
@@ -2100,7 +2097,7 @@
    "t59627aa89d"
   ],
   "chars": 44,
-  "words": 607994,
+  "words": 607995,
   "langs": [
    "en",
    "fr"
@@ -2177,7 +2174,7 @@
    "t52a7b977b5"
   ],
   "chars": 90,
-  "words": 3385104,
+  "words": 3385117,
   "langs": [
    "en"
   ],
@@ -2198,7 +2195,7 @@
    "t40ca8b740b"
   ],
   "chars": 29,
-  "words": 98282,
+  "words": 98288,
   "langs": [
    "en"
   ],
@@ -2221,7 +2218,7 @@
    "t5265591ec6"
   ],
   "chars": 33,
-  "words": 806991,
+  "words": 806993,
   "langs": [
    "de",
    "en"
@@ -2290,10 +2287,10 @@
    "t5ae602eae2"
   ],
   "chars": 21,
-  "words": 784832,
+  "words": 784836,
   "langs": [
    "en",
-   "nl"
+   "la"
   ],
   "licenseClasses": [
    "pd"
@@ -2385,7 +2382,7 @@
    "t6f9f2409d0"
   ],
   "chars": 13,
-  "words": 240864,
+  "words": 239862,
   "langs": [
    "de",
    "en",
@@ -2458,7 +2455,7 @@
    "t31088e445e"
   ],
   "chars": 44,
-  "words": 1303933,
+  "words": 1303934,
   "langs": [
    "en",
    "es"
@@ -2480,7 +2477,7 @@
    "tc3f9f9057d"
   ],
   "chars": 16,
-  "words": 200934,
+  "words": 200941,
   "langs": [
    "en"
   ],
@@ -2508,7 +2505,7 @@
   "words": 752939,
   "langs": [
    "en",
-   "nl"
+   "la"
   ],
   "licenseClasses": [
    "pd",
@@ -2532,7 +2529,7 @@
    "tf36895ccac"
   ],
   "chars": 86,
-  "words": 655015,
+  "words": 655027,
   "langs": [
    "el",
    "en"
@@ -2592,7 +2589,7 @@
    "tcd336512eb"
   ],
   "chars": 69,
-  "words": 1623737,
+  "words": 1623696,
   "langs": [
    "el",
    "en"
@@ -2618,7 +2615,7 @@
   "words": 158290,
   "langs": [
    "en",
-   "nl"
+   "la"
   ],
   "licenseClasses": [
    "pd"
@@ -2636,7 +2633,7 @@
    "t2f93ed91f3"
   ],
   "chars": 13,
-  "words": 221159,
+  "words": 221170,
   "langs": [
    "de"
   ],
@@ -2796,7 +2793,7 @@
    "t7878b2f4a6"
   ],
   "chars": 22,
-  "words": 277446,
+  "words": 276012,
   "langs": [
    "en"
   ],
@@ -2860,7 +2857,7 @@
    "t4ffeaeabfc"
   ],
   "chars": 299,
-  "words": 2634194,
+  "words": 2627689,
   "langs": [
    "en",
    "fr"
@@ -2884,7 +2881,7 @@
    "ta467aecec0"
   ],
   "chars": 37,
-  "words": 1279028,
+  "words": 1279048,
   "langs": [
    "de",
    "en"
@@ -2957,7 +2954,7 @@
    "tdab6832b42"
   ],
   "chars": 14,
-  "words": 633174,
+  "words": 633192,
   "langs": [
    "ar",
    "fr"
@@ -3023,7 +3020,7 @@
    "t596e253fed"
   ],
   "chars": 0,
-  "words": 95031,
+  "words": 95032,
   "langs": [
    "en"
   ],
@@ -3132,7 +3129,7 @@
    "t6a873c543b"
   ],
   "chars": 3304,
-  "words": 322924,
+  "words": 322951,
   "langs": [
    "en",
    "ja"
@@ -3204,7 +3201,7 @@
    "t032b5b7aa5"
   ],
   "chars": 607435,
-  "words": 414189,
+  "words": 414191,
   "langs": [
    "en",
    "ja"
@@ -3227,7 +3224,7 @@
    "t49eba5479c"
   ],
   "chars": 7,
-  "words": 25131,
+  "words": 25132,
   "langs": [
    "en"
   ],
@@ -3274,7 +3271,7 @@
   "words": 177765,
   "langs": [
    "en",
-   "nl"
+   "la"
   ],
   "licenseClasses": [
    "pd"
@@ -3296,7 +3293,7 @@
   "words": 45874,
   "langs": [
    "en",
-   "nl"
+   "la"
   ],
   "licenseClasses": [
    "pd"
@@ -3817,7 +3814,7 @@
   "words": 482945,
   "langs": [
    "en",
-   "nl"
+   "la"
   ],
   "licenseClasses": [
    "pd"
@@ -4875,7 +4872,7 @@
    "t8768b2263a"
   ],
   "chars": 19,
-  "words": 30558,
+  "words": 30559,
   "langs": [
    "en"
   ],
@@ -4957,7 +4954,7 @@
    "t55955163c0"
   ],
   "chars": 36,
-  "words": 222938,
+  "words": 222939,
   "langs": [
    "fr"
   ],
@@ -5097,7 +5094,7 @@
    "ta3fb6d667e"
   ],
   "chars": 7,
-  "words": 109230,
+  "words": 109235,
   "langs": [
    "en"
   ],
@@ -5137,7 +5134,7 @@
    "t797c96a897"
   ],
   "chars": 18,
-  "words": 42705,
+  "words": 42706,
   "langs": [
    "en"
   ],
@@ -5157,7 +5154,7 @@
    "tdbb77519b2"
   ],
   "chars": 23,
-  "words": 112358,
+  "words": 112368,
   "langs": [
    "en"
   ],
@@ -5258,7 +5255,7 @@
    "t035a8ac6b8"
   ],
   "chars": 34,
-  "words": 450449,
+  "words": 450459,
   "langs": [
    "en"
   ],
@@ -5378,7 +5375,7 @@
    "t29a017f947"
   ],
   "chars": 19,
-  "words": 322554,
+  "words": 322561,
   "langs": [
    "en"
   ],
@@ -5399,7 +5396,7 @@
    "ta12126de01"
   ],
   "chars": 24,
-  "words": 246296,
+  "words": 246306,
   "langs": [
    "en"
   ],
@@ -5439,7 +5436,7 @@
    "td729c9f50f"
   ],
   "chars": 14,
-  "words": 95817,
+  "words": 95818,
   "langs": [
    "en"
   ],
@@ -5459,7 +5456,7 @@
    "t0e87694a7c"
   ],
   "chars": 12,
-  "words": 50412,
+  "words": 50418,
   "langs": [
    "en"
   ],
@@ -5499,7 +5496,7 @@
    "t68c18ea82c"
   ],
   "chars": 12,
-  "words": 237495,
+  "words": 237502,
   "langs": [
    "en"
   ],
@@ -5519,7 +5516,7 @@
    "td1803e7bf9"
   ],
   "chars": 13,
-  "words": 173314,
+  "words": 173319,
   "langs": [
    "de"
   ],
@@ -5539,7 +5536,7 @@
    "t1e00a5bee8"
   ],
   "chars": 17,
-  "words": 20173,
+  "words": 20174,
   "langs": [
    "en"
   ],
@@ -5619,7 +5616,7 @@
    "t508a5bb1e0"
   ],
   "chars": 21,
-  "words": 115717,
+  "words": 115718,
   "langs": [
    "en"
   ],
@@ -5639,7 +5636,7 @@
    "td6a7b20ec3"
   ],
   "chars": 11,
-  "words": 191310,
+  "words": 191312,
   "langs": [
    "de"
   ],
@@ -5679,7 +5676,7 @@
    "t7c6091bd3b"
   ],
   "chars": 13,
-  "words": 73803,
+  "words": 73804,
   "langs": [
    "en"
   ],
@@ -5699,7 +5696,7 @@
    "tb6648d3417"
   ],
   "chars": 11,
-  "words": 372386,
+  "words": 372392,
   "langs": [
    "en"
   ],
@@ -5739,7 +5736,7 @@
    "tdd33e27749"
   ],
   "chars": 15,
-  "words": 132052,
+  "words": 132053,
   "langs": [
    "en"
   ],
@@ -5799,7 +5796,7 @@
    "t73e38e876d"
   ],
   "chars": 11,
-  "words": 178466,
+  "words": 178476,
   "langs": [
    "en"
   ],
@@ -5819,7 +5816,7 @@
    "t1f2c3db5f7"
   ],
   "chars": 11,
-  "words": 131301,
+  "words": 131302,
   "langs": [
    "en"
   ],
@@ -5839,7 +5836,7 @@
    "t19c420fe97"
   ],
   "chars": 10,
-  "words": 103228,
+  "words": 101424,
   "langs": [
    "en"
   ],
@@ -5879,7 +5876,7 @@
    "tb94f843a50"
   ],
   "chars": 17,
-  "words": 180615,
+  "words": 180620,
   "langs": [
    "en"
   ],
@@ -5959,7 +5956,7 @@
    "t0a1f4b7e20"
   ],
   "chars": 12,
-  "words": 56300,
+  "words": 55336,
   "langs": [
    "en"
   ],
@@ -5979,7 +5976,7 @@
    "t97d4e1a0d2"
   ],
   "chars": 14,
-  "words": 126162,
+  "words": 126163,
   "langs": [
    "en"
   ],
@@ -6164,7 +6161,7 @@
   "words": 212542,
   "langs": [
    "en",
-   "nl"
+   "la"
   ],
   "licenseClasses": [
    "pd"
@@ -6398,7 +6395,7 @@
    "tcfcc8a715e"
   ],
   "chars": 5,
-  "words": 216866,
+  "words": 216830,
   "langs": [
    "en"
   ],
@@ -6520,7 +6517,7 @@
   "chars": 11,
   "words": 120587,
   "langs": [
-   "nl"
+   "la"
   ],
   "licenseClasses": [
    "sa"
@@ -6742,7 +6739,7 @@
    "t04432e665b"
   ],
   "chars": 24,
-  "words": 97159,
+  "words": 97170,
   "langs": [
    "fr"
   ],
@@ -6782,7 +6779,7 @@
    "tee713a9a28"
   ],
   "chars": 29,
-  "words": 160326,
+  "words": 160333,
   "langs": [
    "de"
   ],
@@ -6943,7 +6940,7 @@
    "t00502cd13c"
   ],
   "chars": 20,
-  "words": 96606,
+  "words": 96603,
   "langs": [
    "de",
    "en"
@@ -7427,7 +7424,7 @@
    "t9770f4aad5"
   ],
   "chars": 10,
-  "words": 62965,
+  "words": 62964,
   "langs": [
    "en"
   ],
@@ -7783,7 +7780,7 @@
    "t4893fff247"
   ],
   "chars": 16,
-  "words": 74709,
+  "words": 74706,
   "langs": [
    "de"
   ],

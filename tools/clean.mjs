@@ -71,13 +71,16 @@ function findBooks(src) {
 
 function bookConfig(relOut) {
   const disable = new Set(CFG.defaults?.disable || []);
+  const force = new Set(CFG.defaults?.force || []);
   const notes = [];
   for (const b of CFG.books || []) {
     if (!relOut.includes(b.match)) continue;
     for (const op of b.disable || []) disable.add(op);
+    // force：撤销引擎的保守保护（例如已逐行核对过、确认可以重排的印度系转写散文）
+    for (const op of b.force || []) force.add(op);
     if (b.note) notes.push(b.note);
   }
-  return { disable, notes };
+  return { disable, force, notes };
 }
 
 function cleanFile(srcFile, outFile, relOut) {
@@ -96,8 +99,8 @@ function cleanFile(srcFile, outFile, relOut) {
   const { has, fm, body } = splitFM(text);
   const meta = has ? parseFM(fm) : {};
   const { lang, family } = detectLang(body);
-  const ctx = { lang, family, rec: {}, removed: [], warnings: [], emendations: [], full: [] };
-  const { disable, notes } = bookConfig(relOut);
+  const { disable, force, notes } = bookConfig(relOut);
+  const ctx = { lang, family, force, rec: {}, removed: [], warnings: [], emendations: [], full: [] };
   let t = body;
   const verify = [];
   // 不变量校验：每个操作前后「可见字符数」的变化，必须与该操作记录下来的删除/替换逐字对账
@@ -137,7 +140,7 @@ function cleanFile(srcFile, outFile, relOut) {
   const rec = {
     id, path: relOut, src: toSlash(path.relative(SRC, srcFile)),
     srcSha256: srcSha, outSha256: sha256(outBuf), bytes: outBuf.length,
-    lang, family, ops: ctx.rec, verify, removedTotal: ctx.removed.length, removed: ctx.removed,
+    lang, family, force: [...force], ops: ctx.rec, verify, removedTotal: ctx.removed.length, removed: ctx.removed,
     emendations: ctx.emendations, warnings: ctx.warnings, notes, fm: meta,
   };
   if (!DRY) {

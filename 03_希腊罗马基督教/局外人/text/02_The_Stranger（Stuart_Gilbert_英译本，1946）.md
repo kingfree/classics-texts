@@ -17,13 +17,15 @@ src_sha256: "2ac04a7d79107cddd57d47eacc882609d14f1ede0622f437406f85a55e565400"
 
 Albert Camus è THE STRANGER
 
-THE Stranger
+THE
+Stranger
 
 By ALBERT CAMUS
 
 Translated from the French by Stuart Gilbert
 
-VINTAGE BOOKS A Division of Random House
+VINTAGE BOOKS
+A Division of Random House
 
 NEW YORK
 

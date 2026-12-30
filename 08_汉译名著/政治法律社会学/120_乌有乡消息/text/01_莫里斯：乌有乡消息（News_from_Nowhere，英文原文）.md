@@ -29,7 +29,8 @@ AUTHOR OF 'THE EARTHLY PARADISE.'
 _TENTH IMPRESSION_
 
 LONGMANS, GREEN, AND CO.
-39 PATERNOSTER ROW, LONDON NEW YORK, BOMBAY, AND CALCUTTA
+39 PATERNOSTER ROW, LONDON
+NEW YORK, BOMBAY, AND CALCUTTA
 1908
 
 _All rights reserved_
@@ -83,7 +84,8 @@ He said nothing in answer, but seemed rather astonished; and as he now lay just 
 
 As I got in up the steps which he had lowered, and he held out his hand to help me, we went drifting speedily up towards Chiswick; but now he caught up the sculls and brought her head round again, and said--"A short swim, neighbour; but perhaps you find the water cold this morning, after your journey.  Shall I put you ashore at once, or would you like to go down to Putney before breakfast?"
 
-He spoke in a way so unlike what I should have expected from a Hammersmith waterman, that I stared at him, as I answered, "Please to hold her a little; I want to look about me a bit."
+He spoke in a way so unlike what I should have expected from a
+Hammersmith waterman, that I stared at him, as I answered, "Please to hold her a little; I want to look about me a bit."
 
 "All right," he said; "it's no less pretty in its way here than it is off Barn Elms; it's jolly everywhere this time in the morning.  I'm glad you got up early; it's barely five o'clock yet."
 
@@ -566,7 +568,8 @@ As I couldn't explain why, I held my tongue.  Meanwhile Dick, who had been sitti
 
 "But perhaps," said I, "they did not know what the prisons were like."
 
-Dick seemed roused, and even angry.  "More shame for them," said he, "when you and I know it all these years afterwards.  Look you, neighbour, they couldn't fail to know what a disgrace a prison is to the Commonwealth at the best, and that their prisons were a good step on towards being at the worst."
+Dick seemed roused, and even angry.  "More shame for them," said he, "when you and I know it all these years afterwards.  Look you, neighbour, they couldn't fail to know what a disgrace a prison is to the
+Commonwealth at the best, and that their prisons were a good step on towards being at the worst."
 
 Quoth I: "But have you no prisons at all now?"
 
@@ -1263,7 +1266,8 @@ You know that according to the old saw the beetle gets used to living in dung; a
 His estimate of the life of the nineteenth century made me catch my breath a little; and I said feebly, "But the labour-saving machines?"
 
 "Heyday!" quoth he.  "What's that you are saying? the labour-saving machines?  Yes, they were made to 'save labour' (or, to speak more plainly, the lives of men) on one piece of work in order that it might be expended--I will say wasted--on another, probably useless, piece of work.
-Friend, all their devices for cheapening labour simply resulted in increasing the burden of labour.  The appetite of the World-Market grew with what it fed on: the countries within the ring of 'civilisation' (that is, organised misery) were glutted with the abortions of the market, and force and fraud were used unsparingly to 'open up' countries _outside_ that pale.  This process of 'opening up' is a strange one to those who have read the professions of the men of that period and do not understand their practice; and perhaps shows us at its worst the great vice of the nineteenth century, the use of hypocrisy and cant to evade the responsibility of vicarious ferocity.  When the civilised World-Market coveted a country not yet in its clutches, some transparent pretext was found--the suppression of a slavery different from and not so cruel as that of commerce; the pushing of a religion no longer believed in by its promoters; the 'rescue' of some desperado or homicidal madman whose misdeeds had got him into trouble amongst the natives of the 'barbarous' country--any stick, in short, which would beat the dog at all.  Then some bold, unprincipled, ignorant adventurer was found (no difficult task in the days of competition), and he was bribed to 'create a market' by breaking up whatever traditional society there might be in the doomed country, and by destroying whatever leisure or pleasure he found there.  He forced wares on the natives which they did not want, and took their natural products in 'exchange,' as this form of robbery was called, and thereby he 'created new wants,' to supply which (that is, to be allowed to live by their new masters) the hapless, helpless people had to sell themselves into the slavery of hopeless toil so that they might have something wherewith to purchase the nullities of 'civilisation.'
+Friend, all their devices for cheapening labour simply resulted in increasing the burden of labour.  The appetite of the World-Market grew with what it fed on: the countries within the ring of 'civilisation' (that is, organised misery) were glutted with the abortions of the market, and force and fraud were used unsparingly to 'open up' countries _outside_ that pale.  This process of 'opening up' is a strange one to those who have read the professions of the men of that period and do not understand their practice; and perhaps shows us at its worst the great vice of the nineteenth century, the use of hypocrisy and cant to evade the responsibility of vicarious ferocity.  When the civilised
+World-Market coveted a country not yet in its clutches, some transparent pretext was found--the suppression of a slavery different from and not so cruel as that of commerce; the pushing of a religion no longer believed in by its promoters; the 'rescue' of some desperado or homicidal madman whose misdeeds had got him into trouble amongst the natives of the 'barbarous' country--any stick, in short, which would beat the dog at all.  Then some bold, unprincipled, ignorant adventurer was found (no difficult task in the days of competition), and he was bribed to 'create a market' by breaking up whatever traditional society there might be in the doomed country, and by destroying whatever leisure or pleasure he found there.  He forced wares on the natives which they did not want, and took their natural products in 'exchange,' as this form of robbery was called, and thereby he 'created new wants,' to supply which (that is, to be allowed to live by their new masters) the hapless, helpless people had to sell themselves into the slavery of hopeless toil so that they might have something wherewith to purchase the nullities of 'civilisation.'
 
 "Ah," said the old man, pointing to the Museum, "I have read books and papers in there, telling strange stories indeed of the dealings of civilisation (or organised misery) with 'non-civilisation'; from the time when the British Government deliberately sent blankets infected with small-pox as choice gifts to inconvenient tribes of Red-skins, to the time when Africa was infested by a man named Stanley, who--"
 
@@ -1369,7 +1373,8 @@ Said I: "I think what puzzles me most is how it all came about."
 
 "It well may," said he, "so great as the change is.  It would be difficult indeed to tell you the whole story, perhaps impossible: knowledge, discontent, treachery, disappointment, ruin, misery, despair--those who worked for the change because they could see further than other people went through all these phases of suffering; and doubtless all the time the most of men looked on, not knowing what was doing, thinking it all a matter of course, like the rising and setting of the sun--and indeed it was so."
 
-"Tell me one thing, if you can," said I.  "Did the change, the 'revolution' it used to be called, come peacefully?"
+"Tell me one thing, if you can," said I.  "Did the change, the
+'revolution' it used to be called, come peacefully?"
 
 "Peacefully?" said he; "what peace was there amongst those poor confused wretches of the nineteenth century?  It was war from beginning to end: bitter war, till hope and pleasure put an end to it."
 

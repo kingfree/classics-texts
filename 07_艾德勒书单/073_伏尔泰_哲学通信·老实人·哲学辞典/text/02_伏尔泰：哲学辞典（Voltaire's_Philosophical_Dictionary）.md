@@ -15,7 +15,8 @@ src_sha256: "26a627d1a5849331b9faf4113bfb55c73544dfac439cbf93f38ae235fb9e8f12"
 
 # 伏尔泰：哲学辞典（Voltaire's Philosophical Dictionary）
 
-Produced by Juliet Sutherland, Lisa Reigel and the Online Distributed Proofreading Team at http://www.pgdp.net
+Produced by Juliet Sutherland, Lisa Reigel and the Online
+Distributed Proofreading Team at http://www.pgdp.net
 
 [TRANSCRIBER'S NOTE: Greek words in this text have been transliterated and placed between +marks+.]
 
@@ -370,7 +371,8 @@ One must not say therefore that the religion of Numa dishonoured the Deity. For 
 
 The question is then asked whether a nation of atheists can exist; it seems to me that one must distinguish between the nation properly so called, and a society of philosophers above the nation. It is very true that in every country the populace has need of the greatest curb, and that if Bayle had had only five or six hundred peasants to govern, he would not have failed to announce to them the existence of a God, rewarder and revenger. But Bayle would not have spoken of Him to the Epicureans who were rich people, fond of rest, cultivating all the social virtues, and above all friendship, fleeing the embarrassment and danger of public affairs, in fine, leading a comfortable and innocent life. It seems to me that in this way the dispute is finished as regards society and politics.
 
-For entirely savage races, it has been said already that one cannot count them among either the atheists or the theists. Asking them their belief would be like asking them if they are for Aristotle or Democritus: they know nothing; they are not atheists any more than they are Peripatetics.
+For entirely savage races, it has been said already that one cannot count them among either the atheists or the theists. Asking them their belief would be like asking them if they are for Aristotle or
+Democritus: they know nothing; they are not atheists any more than they are Peripatetics.
 
 In this case, I shall answer that the wolves live like this, and that an assembly of cannibal barbarians such as you suppose them is not a society; and I shall always ask you if, when you have lent your money to someone in your society, you want neither your debtor, nor your attorney, nor your judge, to believe in God.
 
@@ -703,13 +705,15 @@ What multiplies books, despite the law of not multiplying beings unnecessarily, 
 
 _BOULEVERD OR BOULEVART_
 
-Boulevart, fortification, rampart. Belgrade is the boulevart of the Ottoman Empire on the Hungarian side. Who would believe that this word originally signified only a game of bowls? The people of Paris played bowls on the grass of the rampart; this grass was called the _verd_, like the grass market. _On boulait sur le verd._ From there it comes that the English, whose language is a copy of ours in almost all the words which are not Saxon, have called the game of bowls "bowling-green," the _verd_ (green) of the game of bowls. We have taken back from them what we had lent them. Following their example, we gave the name of _boulingrins_, without knowing the strength of the word, to the grass-plots we introduced into our gardens.
+Boulevart, fortification, rampart. Belgrade is the boulevart of the Ottoman Empire on the Hungarian side. Who would believe that this word originally signified only a game of bowls? The people of Paris played bowls on the grass of the rampart; this grass was called the _verd_, like the grass market. _On boulait sur le verd._ From there it comes that the English, whose language is a copy of ours in almost all the words which are not Saxon, have called the game of bowls
+"bowling-green," the _verd_ (green) of the game of bowls. We have taken back from them what we had lent them. Following their example, we gave the name of _boulingrins_, without knowing the strength of the word, to the grass-plots we introduced into our gardens.
 
 I once heard two good dames who were going for a walk on the _Bouleverd_, and not on the _Boulevart_. People laughed at them, and wrongly. But in all matters custom carries the day; and everyone who is right against custom is hissed or condemned.
 
 _BOURGES_
 
-Our questions barely turn on geography; but let us be permitted to mark in two words our astonishment about the town of Bourges. The "Dictionnaire de Trevoux" claims that "it is one of the most ancient towns of Europe, that it was the seat of the empire of the Gauls, and gave kings to the Celts."
+Our questions barely turn on geography; but let us be permitted to mark in two words our astonishment about the town of Bourges. The
+"Dictionnaire de Trevoux" claims that "it is one of the most ancient towns of Europe, that it was the seat of the empire of the Gauls, and gave kings to the Celts."
 
 I do not wish to combat the ancientness of any town or any family. But was there ever an empire of the Gauls? Did the Celts have kings? This mania for antiquity is a malady from which one will not be healed so soon. The Gauls, Germany, Scandinavia have nothing that is antique save the land, the trees and the animals. If you want antiquities, go toward Asia, and even then it is very small beer. Man is ancient and monuments new, that is what we have in view in more than one article.
 
@@ -991,7 +995,8 @@ When he had outraged all kings by having his own legitimate king's head cut off,
      Non sunt hi vultus regibus usque truces._
 
 This queen was the first to recognize him as soon as he was protector of the three kingdoms. Almost all the sovereigns of Europe sent their ambassadors _to their brother_ Cromwell, to this bishop's servant, who had just caused a sovereign, their own kin, to perish at the hand of the executioner. They vied with each in soliciting his alliance. Cardinal Mazarin, to please him, drove out of France the two sons of Charles I., the two grandsons of Henry IV., the two first cousins of Louis XIV.
-France conquered Dunkirk for him, and sent him the keys. After his death, Louis XIV. and all his court wore mourning, excepting Mademoiselle, who had the courage to come to the company in a coloured habit, and alone maintained the honour of her race.
+France conquered Dunkirk for him, and sent him the keys. After his death, Louis XIV. and all his court wore mourning, excepting
+Mademoiselle, who had the courage to come to the company in a coloured habit, and alone maintained the honour of her race.
 
 Never was a king more absolute than he was. He said that he had preferred governing under the name of _protector_ rather than under that of _king_, because the English knew the point to which a King of England's prerogative extended, and did not know to what point a protector's might go. That was to understand men, who are governed by opinion, and whose opinion depends on a name. He had conceived a profound scorn for the religion which had served to his fortune. There is a certain anecdote preserved in the house of St. John, which proves sufficiently the little account which Cromwell made of the instrument which had produced such great effects in his hands. He was drinking one day with Ireton, Fleetwood and St. John, great-grandfather of the celebrated Lord Bolingbroke; they wished to uncork a bottle, and the corkscrew fell under the table; they all looked for it and did not find it. Meanwhile a deputation from the Presbyterian churches was waiting in the antechamber, and an usher came to announce them. "Tell them," said Cromwell, "that I have retired, _and that I am seeking the Lord_." It was the expression which the fanatics used when they were saying their prayers. When he had thus dismissed the band of ministers, he said these very words to his confidants: "Those puppies think that we are seeking the Lord, and we are only seeking the corkscrew."
 
@@ -1038,7 +1043,8 @@ Of all the books of the Occident which have come down to us, the most ancient is
 When the magnanimous Hector wishes absolutely to fight the magnanimous Achilles, and with this object starts fleeing with all his might, and three times makes the circuit of the city before fighting, in order to have more vigour; when Homer compares fleet-of-foot Achilles, who pursues him, to a man who sleeps; when Madame Dacier goes into ecstasies of admiration over the art and mighty sense of this passage, then Jupiter wants to save great Hector who has made so many sacrifices to him, and he consults the fates; he weighs the destinies of Hector and Achilles in the balance (Iliad, liv. xxii.): he finds that the Trojan must absolutely be killed by the Greek; he cannot oppose it; and from this moment, Apollo, Hector's guardian genius, is forced to abandon him.
 It is not that Homer is not often prodigal, and particularly in this place, of quite contrary ideas, following the privilege of antiquity; but he is the first in whom one finds the notion of destiny. This notion, therefore, was very much in vogue in his time.
 
-The Pharisees, among the little Jewish people, did not adopt destiny until several centuries later; for these Pharisees themselves, who were the first literates among the Jews, were very new fangled. In Alexandria they mixed a part of the dogmas of the Stoics with the old Jewish ideas. St. Jerome claims even that their sect is not much anterior to the Christian era.
+The Pharisees, among the little Jewish people, did not adopt destiny until several centuries later; for these Pharisees themselves, who were the first literates among the Jews, were very new fangled. In
+Alexandria they mixed a part of the dogmas of the Stoics with the old Jewish ideas. St. Jerome claims even that their sect is not much anterior to the Christian era.
 
 The philosophers never had need either of Homer or the Pharisees to persuade themselves that everything happens through immutable laws, that everything is arranged, that everything is a necessary effect. This is how they argued.
 
@@ -1174,7 +1180,8 @@ One sees in this people's books a crowd of typical emblems which revolt us to-da
 
 In Ezekiel are images which appear to us as licentious and revolting: in those times they were merely natural. There are thirty examples in the "Song of Songs," model of the most chaste union. Remark carefully that these expressions, these images are always quite serious, and that in no book of this distant antiquity will you find the least mockery on the great subject of generation. When lust is condemned it is in definite terms; but never to excite to passion, nor to make the smallest pleasantry. This far-distant antiquity did not have its Martial, its Catullus, or its Petronius.
 
-It results from all the Jewish prophets and from all the Jewish books, as from all the books which instruct us in the usages of the Chaldeans, the Persians, the Phoenicians, the Syrians, the Indians, the Egyptians; it results, I say, that their customs were not ours, that this ancient world in no way resembled our world. Go from Gibraltar to Mequinez merely, the manners are no longer the same; no longer does one find the same ideas; two leagues of sea have changed everything.
+It results from all the Jewish prophets and from all the Jewish books, as from all the books which instruct us in the usages of the Chaldeans, the Persians, the Phoenicians, the Syrians, the Indians, the
+Egyptians; it results, I say, that their customs were not ours, that this ancient world in no way resembled our world. Go from Gibraltar to Mequinez merely, the manners are no longer the same; no longer does one find the same ideas; two leagues of sea have changed everything.
 
 _ON THE ENGLISH THEATRE_
 
@@ -1456,7 +1463,8 @@ Cicero, who doubted everything, did not, however, doubt final causes.
 
 It seems especially difficult for the organs of generation not to be destined to perpetuate the species. This mechanism is very admirable, but the sensation which nature has joined to this mechanism is still more admirable. Epicurus had to avow that pleasure is divine; and that this pleasure is a final cause, by which are ceaselessly produced sentient beings who have not been able to give themselves sensation.
 
-This Epicurus was a great man for his time; he saw what Descartes denied, what Gassendi affirmed, what Newton demonstrated, that there is no movement without space. He conceived the necessity of atoms to serve as constituent parts of invariable species. Those are exceedingly philosophical ideas. Nothing was especially more worthy of respect than the moral system of the true Epicureans; it consisted in the removal to a distance of public matters incompatible with wisdom, and in friendship, without which life is a burden. But as regards the rest of Epicurus' physics, they do not appear any more admissible than Descartes' channelled matter. It is, it seems to me, to stop one's eyes and understanding to maintain that there is no design in nature; and if there is design, there is an intelligent cause, there exists a God.
+This Epicurus was a great man for his time; he saw what Descartes denied, what Gassendi affirmed, what Newton demonstrated, that there is no movement without space. He conceived the necessity of atoms to serve as constituent parts of invariable species. Those are exceedingly philosophical ideas. Nothing was especially more worthy of respect than the moral system of the true Epicureans; it consisted in the removal to a distance of public matters incompatible with wisdom, and in friendship, without which life is a burden. But as regards the rest of Epicurus' physics, they do not appear any more admissible than
+Descartes' channelled matter. It is, it seems to me, to stop one's eyes and understanding to maintain that there is no design in nature; and if there is design, there is an intelligent cause, there exists a God.
 
 People present to us as objections the irregularities of the globe, the volcanoes, the plains of shifting sands, a few small mountains destroyed and others formed by earthquakes, etc. But from the fact that the naves of the wheels of your coach have caught fire, does it ensue that your coach was not made expressly to carry you from one place to another?
 
@@ -1560,7 +1568,8 @@ FOOTNOTES:
 
 _FREE-WILL_
 
-Ever since men have reasoned, the philosophers have obscured this matter: but the theologians have rendered it unintelligible by absurd subtleties about grace. Locke is perhaps the first man to find a thread in this labyrinth; for he is the first who, without having the arrogance of trusting in setting out from a general principle, examined human nature by analysis. For three thousand years people have disputed whether or no the will is free. In the "Essay on the Human Understanding," chapter on "Power," Locke shows first of all that the question is absurd, and that liberty can no more belong to the will than can colour and movement.
+Ever since men have reasoned, the philosophers have obscured this matter: but the theologians have rendered it unintelligible by absurd subtleties about grace. Locke is perhaps the first man to find a thread in this labyrinth; for he is the first who, without having the arrogance of trusting in setting out from a general principle, examined human nature by analysis. For three thousand years people have disputed whether or no the will is free. In the "Essay on the Human
+Understanding," chapter on "Power," Locke shows first of all that the question is absurd, and that liberty can no more belong to the will than can colour and movement.
 
 What is the meaning of this phrase "to be free"? it means "to be able," or assuredly it has no sense. For the will "to be able" is as ridiculous at bottom as to say that the will is yellow or blue, round or square. To will is to wish, and to be free is to be able. Let us note step by step the chain of what passes in us, without obfuscating our minds by any terms of the schools or any antecedent principle.
 
@@ -1606,7 +1615,8 @@ _FRENCH_
 The French language did not begin to have any form until towards the tenth century; it was born from the ruins of Latin and Celtic, mixed with a few Germanic words. This language was first of all the _romanum rusticum_, rustic Roman, and the Germanic language was the court language up to the time of Charles the Bald; Germanic remained the sole language of Germany after the great epoch of the partition of 843.
 Rustic Roman, the Romance language, prevailed in Western France; the people of the country of Vaud, of the Valais, of the Engadine valley, and of a few other cantons, still retain to-day manifest vestiges of this idiom.
 
-At the end of the tenth century French was formed; people wrote in French at the beginning of the eleventh; but this French still retained more of Rustic Roman than the French of to-day. The romance of Philomena, written in the tenth century in rustic Roman, is not in a tongue very different from that of the Norman laws. One still remarks Celtic, Latin and German derivations. The words signifying the parts of the human body, or things of daily use, and which have nothing in common with Latin or German, are in old Gaulish or Celtic, such as _tete_, _jambe_, _sabre_, _pointe_, _aller_, _parler_, _ecouter_, _regarder_, _aboyer_, _crier_, _coutume_, _ensemble_, and many others of this kind.
+At the end of the tenth century French was formed; people wrote in French at the beginning of the eleventh; but this French still retained more of Rustic Roman than the French of to-day. The romance of
+Philomena, written in the tenth century in rustic Roman, is not in a tongue very different from that of the Norman laws. One still remarks Celtic, Latin and German derivations. The words signifying the parts of the human body, or things of daily use, and which have nothing in common with Latin or German, are in old Gaulish or Celtic, such as _tete_, _jambe_, _sabre_, _pointe_, _aller_, _parler_, _ecouter_, _regarder_, _aboyer_, _crier_, _coutume_, _ensemble_, and many others of this kind.
 Most of the terms of war were Frank or German: _Marche_, _halte_, _marechal_, _bivouac_, _reitre_, _lansquenet_. All the rest is Latin; and all the Latin words were abridged, according to the custom and genius of the nations of the north; thus from _palatium_, palais; from _lupus_, loup; from _Auguste_, aout; from _Junius_, juin; from _unctus_, oint; from _purpura_, pourpre; from _pretium_, prix, etc. Hardly were there left any vestiges of the Greek tongue, which had been so long spoken at Marseilles.
 
 In the twelfth century there began to be introduced into the language some of the terms of Aristotle's philosophy; and towards the sixteenth century one expressed by Greek terms all the parts of the human body, their diseases, their remedies; whence the words _cardiaque_, _cephalique_, _podagre_, _apoplectique_, _asthmatique_, _iliaque_, _empyeme_, and so many others. Although the language then enriched itself from the Greek, and although since Charles VIII. it had drawn much aid from Italian already perfected, the French language had not yet taken regular consistence. Francois Ier abolished the ancient custom of pleading, judging, contracting in Latin; custom which bore witness to the barbarism of a language which one did not dare use in public documents, a pernicious custom for citizens whose lot was regulated in a language they did not understand. One was obliged then to cultivate French; but the language was neither noble nor regular. The syntax was left to caprice. The genius for conversation being turned to pleasantries, the language became very fertile in burlesque and naive expressions, and very sterile in noble and harmonious terms: from this it comes that in rhyming dictionaries one finds twenty terms suitable for comic poetry, for one for more exalted use; and it is, further, a reason why Marot never succeeded in a serious style, and why Amyot could render Plutarch's elegance only with naivete.
@@ -1929,7 +1939,8 @@ All three claimed that Joan was not burned at all, and that another woman had be
 
 FOOTNOTES:
 
-[8] Beuchot says: There was at that time in France an Inquisitor-General, named Brother Jean or Jacques le Graverend. His vice-inquisitor or vicar, who took part in Joan's trial, was not called Brother Martin, but Brother Jean Magistri or the Master.
+[8] Beuchot says: There was at that time in France an
+Inquisitor-General, named Brother Jean or Jacques le Graverend. His vice-inquisitor or vicar, who took part in Joan's trial, was not called Brother Martin, but Brother Jean Magistri or the Master.
 
 [9] This is a translation of the Latin of the Sorbonne, made long after.
 
@@ -2514,7 +2525,8 @@ B: It was forbidden to marry one's sister in Rome. It was allowed among the Egyp
 
 A: Conventional law all that, arbitrary customs, fashions that pass: the essential remains always. Show me a country where it was honourable to rob me of the fruit of my toil, to break one's promise, to lie in order to hurt, to calumniate, to assassinate, to poison, to be ungrateful towards a benefactor, to beat one's father and one's mother when they offer you food.
 
-B: Have you forgotten that Jean-Jacques, one of the fathers of the modern Church, has said that "the first man who dared enclose and cultivate a piece of land" was the enemy "of the human race," that he should have been exterminated, and that "the fruits of the earth are for all, and that the land belongs to none"? Have we not already examined together this lovely proposition which is so useful to society (Discourse on Inequality, second part)?
+B: Have you forgotten that Jean-Jacques, one of the fathers of the modern Church, has said that "the first man who dared enclose and cultivate a piece of land" was the enemy "of the human race," that he should have been exterminated, and that "the fruits of the earth are for all, and that the land belongs to none"? Have we not already examined together this lovely proposition which is so useful to society
+(Discourse on Inequality, second part)?
 
 A: Who is this Jean-Jacques? he is certainly not either John the Baptist, nor John the Evangelist, nor James the Greater, nor James the Less[19]; it must be some Hunnish wit who wrote that abominable impertinence or some poor joker _bufo magro_ who wanted to laugh at what the entire world regards as most serious. For instead of going to spoil the land of a wise and industrious neighbour, he had only to imitate him; and every father of a family having followed this example, behold soon a very pretty village formed. The author of this passage seems to me a very unsociable animal.
 
@@ -2800,7 +2812,8 @@ The world is the theatre of moral ill and physical ill; one is only too aware of
 
 The two principles of Zarathustra and Manes, so carefully scrutinized by Bayle, are a still poorer joke. They are, as has been observed already, Moliere's two doctors, one of whom says to the other: "Grant me the emetic, and I will grant you the bleeding." Manichaeism is absurd; and that is why it has had so many supporters.
 
-I admit that I have not been enlightened by all that Bayle says about the Manichaeans and the Paulicians. That is controversy; I would have preferred pure philosophy. Why discuss our mysteries beside Zarathustra's? As soon as you dare to treat of our mysteries, which need only faith and no reasoning, you open precipices for yourself.
+I admit that I have not been enlightened by all that Bayle says about the Manichaeans and the Paulicians. That is controversy; I would have preferred pure philosophy. Why discuss our mysteries beside
+Zarathustra's? As soon as you dare to treat of our mysteries, which need only faith and no reasoning, you open precipices for yourself.
 
 The trash in our scholastic theology has nothing to do with the trash in Zarathustra's reveries.
 
@@ -2991,7 +3004,8 @@ Hardly had he started his major than he was conducted to Saint-Lazare.
 
 When he came out of Saint-Lazare, where he studied much and strengthened his reason, he went to Rome; he asked for a public audience of the Pope, on condition that he was not interrupted in his harangue; and he spoke to the Pope in these terms:
 
-"Holy Father, you are an antichrist and this is how I prove it to Your Holiness. I call antichrist the man who does the contrary to what Christ did and commanded. Now Christ was poor, and you are very rich; he paid tribute, and you exact tribute; he submitted to the powers that were, and you have become a power; he walked on foot, and you go to Castel-Gandolfo in a sumptuous equipage; he ate all that one was so good as to give him, and you want us to eat fish on Friday and Saturday, when we live far from sea and river; he forbade Simon Barjona to use a sword, and you have swords in your service, etc., etc., etc. Therefore in this sense Your Holiness is antichrist. In every other sense I hold you in great veneration, and I ask you for an indulgence _in articulo mortis_."
+"Holy Father, you are an antichrist and this is how I prove it to Your Holiness. I call antichrist the man who does the contrary to what Christ did and commanded. Now Christ was poor, and you are very rich; he paid tribute, and you exact tribute; he submitted to the powers that were, and you have become a power; he walked on foot, and you go to
+Castel-Gandolfo in a sumptuous equipage; he ate all that one was so good as to give him, and you want us to eat fish on Friday and Saturday, when we live far from sea and river; he forbade Simon Barjona to use a sword, and you have swords in your service, etc., etc., etc. Therefore in this sense Your Holiness is antichrist. In every other sense I hold you in great veneration, and I ask you for an indulgence _in articulo mortis_."
 
 My man was put in the Castello St. Angelo.
 
@@ -3177,7 +3191,8 @@ Well, who shall judge the suit? who shall decide between these two fanatics? The
 
 SECTION II
 
-_Sect_ and _error_ are synonymous. You are Peripatetic and I Platonician; we are therefore both wrong; for you combat Plato only because his fantasies have revolted you, and I am alienated from Aristotle only because it seems to me that he does not know what he is talking about. If one or the other had demonstrated the truth, there would be a sect no longer. To declare oneself for the opinion of the one or the other is to take sides in a civil war. There are no sects in mathematics, in experimental physics. A man who examines the relations between a cone and a sphere is not of the sect of Archimedes: he who sees that the square of the hypotenuse of a right-angled triangle is equal to the square of the two other sides is not of the sect of Pythagoras.
+_Sect_ and _error_ are synonymous. You are Peripatetic and I
+Platonician; we are therefore both wrong; for you combat Plato only because his fantasies have revolted you, and I am alienated from Aristotle only because it seems to me that he does not know what he is talking about. If one or the other had demonstrated the truth, there would be a sect no longer. To declare oneself for the opinion of the one or the other is to take sides in a civil war. There are no sects in mathematics, in experimental physics. A man who examines the relations between a cone and a sphere is not of the sect of Archimedes: he who sees that the square of the hypotenuse of a right-angled triangle is equal to the square of the two other sides is not of the sect of Pythagoras.
 
 When you say that the blood circulates, that the air is heavy, that the sun's rays are pencils of seven refrangible rays, you are not either of the sect of Harvey, or the sect of Torricelli, or the sect of Newton; you agree merely with the truth demonstrated by them, and the entire universe will ever be of your opinion.
 
@@ -3215,7 +3230,8 @@ SECTION I
 
 This is a vague, indeterminate term, which expresses an unknown principle of known effects that we feel in us. The word _soul_ corresponds to the Latin _anima_, to the Greek +pneuma+, to the term of which all nations have made use to express what they did not understand any better than we do.
 
-In the proper and literal sense of the Latin and the languages derived from Latin, it signifies _that which animates_. Thus people have spoken of the soul of men, of animals, sometimes of plants, to signify their principal of vegetation and life. In pronouncing this word, people have never had other than a confused idea, as when it is said in Genesis--"And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul; and the soul of animals is in the blood; and kill not my soul, etc."
+In the proper and literal sense of the Latin and the languages derived from Latin, it signifies _that which animates_. Thus people have spoken of the soul of men, of animals, sometimes of plants, to signify their principal of vegetation and life. In pronouncing this word, people have never had other than a confused idea, as when it is said in
+Genesis--"And the Lord God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul; and the soul of animals is in the blood; and kill not my soul, etc."
 
 Thus the soul was generally taken for the origin and the cause of life, for life itself. That is why all known nations long imagined that everything died with the body. If one can disentangle anything in the chaos of ancient histories, it seems that the Egyptians at least were the first to distinguish between the intelligence and the soul: and the Greeks learned from them to distinguish their +nous+, their +pneuma+, their +skia+. The Latins, following their example, distinguish _animus_ and _anima_; and we, finally, have also had our _soul_ and our _understanding_. But is that which is the principle of our life different from that which is the principle of our thoughts? is it the same being? Does that which directs us and gives us sensation and memory resemble that which is in animals the cause of digestion and the cause of their sensations and of their memory?
 
@@ -3288,7 +3304,8 @@ We know what quarrels he had to undergo on account of this opinion which appeare
 
 Locke was not assuredly the only one who had advanced this opinion; it was the opinion of all antiquity, who, regarding the soul as very unrestricted matter, affirmed consequently that matter could feel and think.
 
-It was Gassendi's opinion, as may be seen in his objections to Descartes. "It is true," says Gassendi, "that you know what you think; but you are ignorant of what species of substance you are, you who think. Thus although the operation of thought is known to you, the principle of your essence is hidden from you; and you do not know what is the nature of this substance, one of the operations of which is to think. You are like a blind man who, feeling the heat of the sun and being informed that it is caused by the heat of the sun, thinks he has a clear and distinct idea of this luminary; because if he were asked what the sun was, he could reply that it is a thing which heats, etc."
+It was Gassendi's opinion, as may be seen in his objections to
+Descartes. "It is true," says Gassendi, "that you know what you think; but you are ignorant of what species of substance you are, you who think. Thus although the operation of thought is known to you, the principle of your essence is hidden from you; and you do not know what is the nature of this substance, one of the operations of which is to think. You are like a blind man who, feeling the heat of the sun and being informed that it is caused by the heat of the sun, thinks he has a clear and distinct idea of this luminary; because if he were asked what the sun was, he could reply that it is a thing which heats, etc."
 
 The same Gassendi, in his "Epicurean Philosophy," repeats several times that there is no mathematical evidence of the pure spirituality of the soul.
 
@@ -3338,7 +3355,8 @@ Let us leave to each man the liberty and consolation of seeking himself, and of 
 
 It is good, however, to know, that in 1730 a philosopher[21] suffered a severe enough persecution for having confessed, with Locke, that his understanding was not exercised at every moment of the day and night, just as he did not use his arms and his legs at all moments. Not only did court ignorance persecute him, but the malignant influence of a few so-called men of letters was let loose against him. What in England had produced merely a few philosophical disputes, produced in France the most cowardly atrocities; a Frenchman suffered by Locke.
 
-There have always been in the mud of our literature more than one of these miscreants who have sold their pens, and intrigued against their benefactors even. This remark is rather foreign to the article SOUL; but should one miss an opportunity of dismaying those who make themselves unworthy of the name of men of letters, who prostitute the little mind and conscience they have to a vile self-interest, to a fantastic policy, who betray their friends to flatter fools, who in secret powder the hemlock which the powerful and malicious ignoramus wants to make useful citizens drink?
+There have always been in the mud of our literature more than one of these miscreants who have sold their pens, and intrigued against their benefactors even. This remark is rather foreign to the article
+SOUL; but should one miss an opportunity of dismaying those who make themselves unworthy of the name of men of letters, who prostitute the little mind and conscience they have to a vile self-interest, to a fantastic policy, who betray their friends to flatter fools, who in secret powder the hemlock which the powerful and malicious ignoramus wants to make useful citizens drink?
 
 In short, while we worship God with all our soul, let us confess always our profound ignorance of this soul, of this faculty of feeling and thinking which we possess from His infinite goodness. Let us avow that our feeble reasonings can take nothing away from, or add anything to revelation and faith. Let us conclude in fine that we should use this intelligence, the nature of which is unknown, for perfecting the sciences which are the object of the "Encyclopedia"; just as watchmakers use springs in their watches, without knowing what a spring is.
 
@@ -3362,7 +3380,8 @@ Once again, it seems that the nature of every principle of things is the Creator
 
 Man is an acting, feeling, thinking being: that is all we know of him: it is not given to us to know what makes us feel and think, or what makes us act, or what makes us exist. The acting faculty is as incomprehensible for us as the thinking faculty. The difficulty is less to conceive how a body of mud has feelings and ideas, than to conceive how a being, whatever it be, has ideas and feelings.
 
-Here on one side the soul of Archimedes, on the other the soul of an idiot; are they of the same nature? If their essence is to think, they think always, and independently of the body which cannot act without them. If they think by their own nature, can the species of a soul which cannot do a sum in arithmetic be the same as that which measured the heavens? If it is the organs of the body which made Archimedes think, why is it that my idiot, who has a stronger constitution than Archimedes, who is more vigorous, digests better and performs all his functions better, does not think at all? It is, you say, because his brain is not so good. But you are making a supposition; you do not know at all. No difference has ever been found between healthy brains that have been dissected. It is even very probable that a fool's cerebellum will be in better condition than Archimedes', which has worked prodigiously, and which might be worn out and shrivelled.
+Here on one side the soul of Archimedes, on the other the soul of an idiot; are they of the same nature? If their essence is to think, they think always, and independently of the body which cannot act without them. If they think by their own nature, can the species of a soul which cannot do a sum in arithmetic be the same as that which measured the heavens? If it is the organs of the body which made Archimedes think, why is it that my idiot, who has a stronger constitution than
+Archimedes, who is more vigorous, digests better and performs all his functions better, does not think at all? It is, you say, because his brain is not so good. But you are making a supposition; you do not know at all. No difference has ever been found between healthy brains that have been dissected. It is even very probable that a fool's cerebellum will be in better condition than Archimedes', which has worked prodigiously, and which might be worn out and shrivelled.
 
 Let us conclude therefore what we have already concluded, that we are ignoramuses about all first principles. As regards ignoramuses who pride themselves on their knowledge, they are far inferior to monkeys.
 
@@ -3372,7 +3391,8 @@ SECTION V
 
 OF WARBURTON'S PARADOX ON THE IMMORTALITY OF THE SOUL
 
-Warburton, editor and commentator of Shakespeare and Bishop of Gloucester, making use of English freedom, and abuse of the custom of hurling insults at one's adversaries, has composed four volumes to prove that the immortality of the soul was never announced in the Pentateuch, and to conclude from this same proof that Moses' mission is divine. Here is the precis of his book, which he himself gives, pages 7 and 8 of the first volume.
+Warburton, editor and commentator of Shakespeare and Bishop of
+Gloucester, making use of English freedom, and abuse of the custom of hurling insults at one's adversaries, has composed four volumes to prove that the immortality of the soul was never announced in the Pentateuch, and to conclude from this same proof that Moses' mission is divine. Here is the precis of his book, which he himself gives, pages 7 and 8 of the first volume.
 
 "1. The doctrine of a life to come, of rewards and punishments after death, is necessary to all civil society.
 
@@ -3509,7 +3529,8 @@ To-day one half of Europe thinks that the other half has long been and still is 
 
 It is difficult to mark the limits of superstition. A Frenchman travelling in Italy finds almost everything superstitious, and is hardly mistaken. The Archbishop of Canterbury maintains that the Archbishop of Paris is superstitious; the Presbyterians make the same reproach against His Grace of Canterbury, and are in their turn treated as superstitious by the Quakers, who are the most superstitious of all in the eyes of other Christians.
 
-In Christian societies, therefore, no one agrees as to what superstition is. The sect which seems to be the least attacked by this malady of the intelligence is that which has the fewest rites. But if with few ceremonies it is still strongly attached to an absurd belief, this absurd belief is equivalent alone to all the superstitious practices observed from the time of Simon the magician to that of Father Gauffridi.
+In Christian societies, therefore, no one agrees as to what superstition is. The sect which seems to be the least attacked by this malady of the intelligence is that which has the fewest rites. But if with few ceremonies it is still strongly attached to an absurd belief, this absurd belief is equivalent alone to all the superstitious practices observed from the time of Simon the magician to that of Father
+Gauffridi.
 
 It is therefore clear that it is the fundamentals of the religion of one sect which is considered as superstition by another sect.
 

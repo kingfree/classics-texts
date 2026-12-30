@@ -79,9 +79,11 @@ In the year 1734, during his leisure moments, he translated a treatise of the la
 
 By an unfortunate effect of human imperfection a certain base jealousy has come to be one of the characteristics of men of letters. This feeling incites those who have reputations, to oppose the progress of budding geniuses. This blight often fastens on talents without destroying them, but it sometimes injures them. M. La Mettrie, who was advancing in the career of science at a giant's pace, suffered from this jealousy, and his quick temper made him too susceptible to it.
 
-In Saint Malo, he translated the "Aphorisms" of Boerhaave, the "Materia Medica," the "Chemical Proceedings," the "Chemical Theory," and the "Institutions," by this same author. About the same time, he published an abstract of Sydenham. The young doctor had learned by premature experience, that if he wished to live in peace, it was better to translate than to compose; but it is characteristic of genius to escape from reflection. Counting on himself alone, if I may speak thus, and filled with the knowledge he had gained from his infinitely skilful researches into nature, he wished to communicate to the public the useful discoveries he had made. He published his treatise on smallpox, his "Practical Medicine," and six volumes of commentary on the physiology of Boerhaave. All these works appeared at Paris, although the author had written them at Saint Malo. He joined to the theory of his art an always successful practice, which is no small recommendation for a physician.
+In Saint Malo, he translated the "Aphorisms" of Boerhaave, the
+"Materia Medica," the "Chemical Proceedings," the "Chemical Theory," and the "Institutions," by this same author. About the same time, he published an abstract of Sydenham. The young doctor had learned by premature experience, that if he wished to live in peace, it was better to translate than to compose; but it is characteristic of genius to escape from reflection. Counting on himself alone, if I may speak thus, and filled with the knowledge he had gained from his infinitely skilful researches into nature, he wished to communicate to the public the useful discoveries he had made. He published his treatise on smallpox, his "Practical Medicine," and six volumes of commentary on the physiology of Boerhaave. All these works appeared at Paris, although the author had written them at Saint Malo. He joined to the theory of his art an always successful practice, which is no small recommendation for a physician.
 
-In 1742, La Mettrie came to Paris, led there by the death of M. Hunault, his old teacher. Morand and Sidobre introduced him to the Duke of Gramont, who, a few days after, obtained for him the commission of physician of the guards. He accompanied the Duke to war, and was with him at the battle of Dettingen, at the siege of Freiburg, and at the battle of Fontenoy, where he lost his patron, who was killed by a cannon shot.
+In 1742, La Mettrie came to Paris, led there by the death of
+M. Hunault, his old teacher. Morand and Sidobre introduced him to the Duke of Gramont, who, a few days after, obtained for him the commission of physician of the guards. He accompanied the Duke to war, and was with him at the battle of Dettingen, at the siege of Freiburg, and at the battle of Fontenoy, where he lost his patron, who was killed by a cannon shot.
 
 La Mettrie felt this loss all the more keenly, because it was at the same time the reef on which his fortune was wrecked. This is what happened. During the campaign of Freiburg, La Mettrie had an attack of violent fever. For a philosopher an illness is a school of physiology; he believed that he could clearly see that thought is but a consequence of the organization of the machine, and that the disturbance of the springs has considerable influence on that part of us which the metaphysicians call soul. Filled with these ideas during his convalescence, he boldly bore the torch of experience into the night of metaphysics; he tried to explain by the aid of anatomy the thin texture of understanding, and he found only mechanism where others had supposed an essence superior to matter. He had his philosophic conjectures printed under the title of "The Natural History of the Soul." The chaplain of the regiment sounded the tocsin against him, and at first sight all the devotees cried out against him.
 
@@ -264,7 +266,8 @@ Mais qui a parlé le premier? Qui a été le premier précepteur du genre human?
 
 On doit croire que les hommes les mieux organisés, ceux pour qui la nature aura épuisé ses bienfaits, auront instruit les autres. Ils n'auront pu entendre un bruit nouveau, par exemple, éprouver de nouvelles sensations, être frappé de tous ces beaux objets divers qui forment le ravissant spectacle de la nature, sans se trouver dans le cas de ce sourd de Chartres dont le grand Fontenelle nous a le premier donné l'histoire, lorsqu'il entendit pour la première fois à quarante ans le bruit étonnant des cloches.
 
-De là serait-il absurde de croire que ces premiers mortels essayèrent à la manière de ce sourd, ou à celle des animaux et des muets (autre espèce d'animaux), d'exprimer leurs nouveaux sentiments par des mouvements dépendants de l'économie de leur imagination, et conséquemment ensuite par des sons spontanés propres à chaque animal, expression naturelle de leur surprise, de leur joie, de leurs transports, ou de leurs besoins? Car sans doute ceux que la nature a doués d'un sentiment plus exquis, ont eu aussi plus de facilité pour l'exprimer.
+De là serait-il absurde de croire que ces premiers mortels essayèrent à la manière de ce sourd, ou à celle des animaux et des muets
+(autre espèce d'animaux), d'exprimer leurs nouveaux sentiments par des mouvements dépendants de l'économie de leur imagination, et conséquemment ensuite par des sons spontanés propres à chaque animal, expression naturelle de leur surprise, de leur joie, de leurs transports, ou de leurs besoins? Car sans doute ceux que la nature a doués d'un sentiment plus exquis, ont eu aussi plus de facilité pour l'exprimer.
 
 Voilà comme je conçois que les hommes ont employé leur sentiment, ou leur instinct, pour avoir de l'esprit, et enfin leur esprit, pour avoir des connaissances. Voilà par quels moyens, autant que je puis les saisir, on s'est rempli le cerveau des idées, pour le réception desquelles la nature l'avait formé. On s'est aidé l'un par l'autre; et les plus petits commencements s'agrandissant peu à peu, toutes les choses de l'univers ont été aussi facilement distinguées qu'un cercle.
 
@@ -356,7 +359,8 @@ Tel est le pour et le contre, et l'abrégé des grandes raisons qui partageront 
 
     "Non nostrum inter vos tantas componere lites."
 
-C'est ce que je disais à un Français de mes amis, aussi franc Pyrrhonien que moi, homme de beaucoup de mérite, et digne d'un meilleur sort. Il me fit à ce sujet une réponse fort singulière. Il est vrai, me dit-il, que le pour et le contre ne doit point inquiéter l'âme d'un philosophe, qui voit que rien n'est démontré avec assez de clarté pour forcer son consentement, et même que les idées indicatives qui s'offrent d'un côté, sont ausitôt détruites par celles qui se montrent de l'autre. Cependant, reprit-il, l'univers ne sera jamais heureux, à moins qu'il ne soit athée. Voici quelles étaient les raisons de cet abominable homme. Si l'athéisme, disait-il, était généralement répandu, toutes les branches de la religion seraient alors détruites et coupées par la racine. Plus de guerres théologiques; plus de soldats de religion; soldats terribles! la nature infectée d'un poison sacré, reprendrait ses droits et sa pureté. Sourds à toute autre voix, les mortels tranquilles ne suivraient que les conseils spontanés de leur propre individu, les seuls qu'on ne méprise point impunément et qui peuvent seuls nous conduire au bonheur par les agréables sentiers de la vertu.
+C'est ce que je disais à un Français de mes amis, aussi franc
+Pyrrhonien que moi, homme de beaucoup de mérite, et digne d'un meilleur sort. Il me fit à ce sujet une réponse fort singulière. Il est vrai, me dit-il, que le pour et le contre ne doit point inquiéter l'âme d'un philosophe, qui voit que rien n'est démontré avec assez de clarté pour forcer son consentement, et même que les idées indicatives qui s'offrent d'un côté, sont ausitôt détruites par celles qui se montrent de l'autre. Cependant, reprit-il, l'univers ne sera jamais heureux, à moins qu'il ne soit athée. Voici quelles étaient les raisons de cet abominable homme. Si l'athéisme, disait-il, était généralement répandu, toutes les branches de la religion seraient alors détruites et coupées par la racine. Plus de guerres théologiques; plus de soldats de religion; soldats terribles! la nature infectée d'un poison sacré, reprendrait ses droits et sa pureté. Sourds à toute autre voix, les mortels tranquilles ne suivraient que les conseils spontanés de leur propre individu, les seuls qu'on ne méprise point impunément et qui peuvent seuls nous conduire au bonheur par les agréables sentiers de la vertu.
 
 Telle est la loi naturelle; quiconque en est rigide observateur, est honnête homme, et mérite la confiance de tout le genre humain. Quiconque ne la suit pas scrupuleusement, a beau affecter les spécieux dehors d'une autre religion, est un fourbe, ou un hypocrite dont je me défie.
 
@@ -491,7 +495,8 @@ The metaphysicians who have hinted that matter may well be endowed with the facu
 
 The Leibnizians with their monads have set up an unintelligible hypothesis. They have rather spiritualized matter than materialized the soul. How can we define a being whose nature is absolutely unknown to us?{2}
 
-Descartes and all the Cartesians, among whom the followers of Malebranche have long been numbered, have made the same mistake. They have taken for granted two distinct substances in man, as if they had seen them, and positively counted them.
+Descartes and all the Cartesians, among whom the followers of
+Malebranche have long been numbered, have made the same mistake. They have taken for granted two distinct substances in man, as if they had seen them, and positively counted them.
 
 The wisest men have declared that the soul can not know itself save by the light of faith. However, as reasonable beings they have thought that they could reserve for themselves the right of examining what the Bible means by the word "spirit," which it uses in speaking of the human soul. And if in their investigation, they do not agree with the theologians on this point, are the theologians more in agreement among themselves on all other points?
 
@@ -557,7 +562,8 @@ Elsewhere he says:
     Drunk at a borough, civil at a ball,
     Friendly at Hackney, faithless at White Hall."
 
-In Switzerland we had a bailiff by the name of M. Steigner de Wittighofen. When he fasted he was a most upright and even a most indulgent judge, but woe to the unfortunate man whom he found on the culprit's bench after he had had a large dinner! He was capable of sending the innocent like the guilty to the gallows.
+In Switzerland we had a bailiff by the name of M. Steigner de
+Wittighofen. When he fasted he was a most upright and even a most indulgent judge, but woe to the unfortunate man whom he found on the culprit's bench after he had had a large dinner! He was capable of sending the innocent like the guilty to the gallows.
 
 We think we are, and in fact we are, good men, only as we are gay or brave; everything depends on the way our machine is running. One is sometimes inclined to say that the soul is situated in the stomach, and that Van Helmont,{14} who said that the seat of the soul was in the pylorus, made only the mistake of taking the part for the whole.
 
@@ -592,7 +598,8 @@ If, as is ordinarily observed, the imbecile does not lack brain, his brain will 
 
 Willis has noticed in addition to the softness of the brain-substance in children, puppies, and birds, that the corpora striata are obliterated and discolored in all these animals, and that the striations are as imperfectly formed as in paralytics....
 
-However cautious and reserved one may be about the consequences that can be deduced from these observations, and from many others concerning the kind of variation in the organs, nerves, etc., [one must admit that] so many different varieties can not be the gratuitous play of nature. They prove at least the necessity for a good and vigorous physical organization, since throughout the animal kingdom the soul gains force with the body and acquires keenness, as the body gains strength.
+However cautious and reserved one may be about the consequences that can be deduced from these observations, and from many others concerning the kind of variation in the organs, nerves, etc.,
+[one must admit that] so many different varieties can not be the gratuitous play of nature. They prove at least the necessity for a good and vigorous physical organization, since throughout the animal kingdom the soul gains force with the body and acquires keenness, as the body gains strength.
 
 Let us pause to contemplate the varying capacity of animals to learn. Doubtless the analogy best framed leads the mind to think that the causes we have mentioned produce all the difference that is found between animals and men, although we must confess that our weak understanding, limited to the coarsest observations, can not see the bonds that exist between cause and effects. This is a kind of harmony that philosophers will never know.
 
@@ -775,9 +782,11 @@ I am aware that this opinion has not been relished by all scholars, and that Sta
 
 To destroy the hypothesis of Stahl,{75} we need not make as great an effort as I find that others have done before me. We need only glance at a violinist. What flexibility, what lightness in his fingers! The movements are so quick, that it seems almost as if there were no succession. But I pray, or rather I challenge, the followers of Stahl who understand so perfectly all that our soul can do, to tell me how it could possibly execute so many motions so quickly, motions, moreover, which take place so far from the soul, and in so many different places. That is to suppose that a flute player could play brilliant cadences on an infinite number of holes that he could not know, and on which he could not even put his finger!
 
-But let us say with M. Hecquet{76} that all men may not go to Corinth.{77} Why should not Stahl have been even more favored by nature as a man than as a chemist and a practitioner? Happy mortal, he must have received a soul different from that of the rest of mankind,--a sovereign soul, which, not content with having some control over the voluntary muscles, easily held the reins of all the movements of the body, and could suspend them, calm them, or excite them, at its pleasure! With so despotic a mistress, in whose hands were, in a sense, the beating of the heart, and the laws of circulation, there could certainly be no fever, no pain, no weariness,...! The soul wills, and the springs play, contract or relax. But how did the springs of Stahl's machine get out of order so soon? He who has in himself so great a doctor, should be immortal.
+But let us say with M. Hecquet{76} that all men may not go to
+Corinth.{77} Why should not Stahl have been even more favored by nature as a man than as a chemist and a practitioner? Happy mortal, he must have received a soul different from that of the rest of mankind,--a sovereign soul, which, not content with having some control over the voluntary muscles, easily held the reins of all the movements of the body, and could suspend them, calm them, or excite them, at its pleasure! With so despotic a mistress, in whose hands were, in a sense, the beating of the heart, and the laws of circulation, there could certainly be no fever, no pain, no weariness,...! The soul wills, and the springs play, contract or relax. But how did the springs of Stahl's machine get out of order so soon? He who has in himself so great a doctor, should be immortal.
 
-Moreover, Stahl is not the only one who has rejected the principle of the vibration of organic bodies. Greater minds have not used the principle when they wished to explain the action of the heart, ... etc. One need only read the "Institutions of Medicine" by Boerhaave{78} to see what laborious and enticing systems this great man was obliged to invent, by the labor of his mighty genius, through failure to admit that there is so wonderful a force in all bodies.
+Moreover, Stahl is not the only one who has rejected the principle of the vibration of organic bodies. Greater minds have not used the principle when they wished to explain the action of the heart, ... etc. One need only read the "Institutions of Medicine" by
+Boerhaave{78} to see what laborious and enticing systems this great man was obliged to invent, by the labor of his mighty genius, through failure to admit that there is so wonderful a force in all bodies.
 
 Willis{79} and Perrault,{80} minds of a more feeble stamp, but careful observers of nature (whereas nature was known to the famous Leyden professor only through others and second hand, so to speak) seem to have preferred to suppose a soul generally extended over the whole body, instead of the principle which we are describing. But according to this hypothesis (which was the hypothesis of Vergil and of all Epicureans, an hypothesis which the history of the polyp might seem at first sight to favor) the movements which go on after the death of the subject in which they inhere are due to a remnant of soul still maintained by the parts that contract, though, from the moment of death, these are not excited by the blood and the spirits. Whence it may be seen that these writers, whose solid works easily eclipse all philosophic fables, are deceived only in the manner of those who have endowed matter with the faculty of thinking, I mean to say, by having expressed themselves badly in obscure and meaningless terms. In truth, what is this remnant of a soul, if it is not the "moving force" of the Leibnizians (badly rendered by such an expression), which however Perrault in particular has really foreseen. See his "Treatise on the Mechanism of Animals."
 
@@ -1051,7 +1060,8 @@ Greek physician and philosopher. Born at Pergamus, Mysia, he studied both the Pl
 9. The author of "L'histoire de l'âme" is La Mettrie himself.
 
 10. Hippocrates is often termed the "father of medicine." He was
-born in Cos in 460 B. C. He studied medicine under his father, Heraclides, and Herodicus of Selymbria; and philosophy under Gorgias and Democritus. He was the first to separate medicine from religion and from philosophy. He insisted that diseases must be treated by the physician, as if they were governed by purely natural laws. The Greeks had such respect for dead bodies that Hippocrates could not have dissected a human body, and consequently his knowledge of its structure was limited, but he seems to have been an acute and skilful observer of conditions in the living body. He wrote several works on medicine, and in one of them showed the first principles on which the public health must be based. The details of his life are hidden by tradition, but it is certain that he was regarded with great respect and veneration by the Greeks. [72]
+born in Cos in 460 B. C. He studied medicine under his father,
+Heraclides, and Herodicus of Selymbria; and philosophy under Gorgias and Democritus. He was the first to separate medicine from religion and from philosophy. He insisted that diseases must be treated by the physician, as if they were governed by purely natural laws. The Greeks had such respect for dead bodies that Hippocrates could not have dissected a human body, and consequently his knowledge of its structure was limited, but he seems to have been an acute and skilful observer of conditions in the living body. He wrote several works on medicine, and in one of them showed the first principles on which the public health must be based. The details of his life are hidden by tradition, but it is certain that he was regarded with great respect and veneration by the Greeks. [72]
 
 11. "The different combinations of these humors...." Compare this
 with Descartes's statement that the difference in men comes from the difference in the construction and position of the brain, which causes a difference in the action of the animal spirits. [73]
@@ -1116,7 +1126,8 @@ of language? An animal." Compare this with the statement of Hobbes:
 29. Fontenelle. See note 22.
 
 30. "All the faculties of the soul can be correctly reduced to
-pure imagination." Compare with this La Mettrie's statement in "L'histoire naturelle de l'âme": "The more one studies all the intellectual faculties, the more convinced one remains, that they are all included in the faculty of sensation, upon which they all depend so essentially that without it the soul could never perform any of its functions." [90] This resembles Condillac's doctrine of sensation: "Judgment, reflexion, desires, passions, etc., are nothing but sensation itself which is transformed in diverse ways." [91] Helvetius also says: "All the operations of the mind are reducible to sensation." [92]
+pure imagination." Compare with this La Mettrie's statement in
+"L'histoire naturelle de l'âme": "The more one studies all the intellectual faculties, the more convinced one remains, that they are all included in the faculty of sensation, upon which they all depend so essentially that without it the soul could never perform any of its functions." [90] This resembles Condillac's doctrine of sensation: "Judgment, reflexion, desires, passions, etc., are nothing but sensation itself which is transformed in diverse ways." [91] Helvetius also says: "All the operations of the mind are reducible to sensation." [92]
 
 31. "See to what one is brought by the abuse of language, and
 by the use of those fine words (spirituality, immateriality, etc.)." Compare Hobbes, "Though men may put together words of contradictory signification, as spirit and incorporeal; yet they can never have the imagination of anything answering to them." [93]
@@ -1307,7 +1318,8 @@ childhood he was always interested in mechanical contrivances. In 1738 he presen
 "Mécanisme d'un flûteur automate" (Paris, 1738). [155]
 
 86. "[Descartes] understood animal nature; he was the first to prove
-completely that animals are pure machines." Contrast this with La Mettrie's former reference in "L'histoire naturelle de l'âme" to "this absurd system 'that animals are pure machines.' Such a laughable opinion," he adds, "has never gained admittance among philosophers.... Experience does not prove the faculty of feeling any less in animals than in men." [156] It is evident that La Mettrie's opposition to this 'absurd system' was based upon his insistence on the similarity of men and animals. In "L'homme machine" he argues from the same premiss, that animals are machines, that men are like animals, and that therefore men also are machines.
+completely that animals are pure machines." Contrast this with
+La Mettrie's former reference in "L'histoire naturelle de l'âme" to "this absurd system 'that animals are pure machines.' Such a laughable opinion," he adds, "has never gained admittance among philosophers.... Experience does not prove the faculty of feeling any less in animals than in men." [156] It is evident that La Mettrie's opposition to this 'absurd system' was based upon his insistence on the similarity of men and animals. In "L'homme machine" he argues from the same premiss, that animals are machines, that men are like animals, and that therefore men also are machines.
 
 NOTES ON THE EXTRACTS FROM "L'HISTOIRE NATURELLE DE L'AME."
 
@@ -1581,7 +1593,8 @@ Tome 2.
 
 [58] "Man More than a Machine," pp. 10, 12. For statement of the editions to which these Notes make reference, see pp. 205-207.
 
-[59] Locke's "Essay Concerning Human Understanding," Book II. Chap. XXIII, § 15.
+[59] Locke's "Essay Concerning Human Understanding," Book
+II. Chap. XXIII, § 15.
 
 [60] Ibid., § 31.
 
@@ -1591,7 +1604,8 @@ Tome 2.
 
 [63] Condensed and translated from La Grande Encyclopédie, Vol. 4.
 
-[64] Condensed from the Encyclopaedia Britannica, 9th ed., Vol. XXIII. All references are to this edition.
+[64] Condensed from the Encyclopaedia Britannica, 9th ed.,
+Vol. XXIII. All references are to this edition.
 
 [65] "Man More than a Machine," p. 5.
 
@@ -1731,7 +1745,8 @@ Chap. I.
 
 [132] Condensed from the Century Dictionary, Vol. IX.
 
-[133] F. A. Lange, "History of Materialism," Vol. I, Sec. II, Chap. III.
+[133] F. A. Lange, "History of Materialism," Vol. I, Sec. II,
+Chap. III.
 
 [134] "Sylva Sylvarum sive Historia Naturalis Latio Transcripta a J. Gruteo." Lug. Batavos, 1648. Cf. Bk. IV, Experiment 400.
 

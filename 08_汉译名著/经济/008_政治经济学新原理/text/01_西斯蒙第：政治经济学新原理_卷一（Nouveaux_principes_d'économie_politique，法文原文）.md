@@ -15,7 +15,8 @@ src_sha256: "fa3817a5a8e2a37c30a1d47ec6426afe88e61373765ef1826afc42dcd67a7b29"
 
 # 西斯蒙第：政治经济学新原理 卷一（Nouveaux principes d'économie politique，法文原文）
 
-T^OBONTO UBKAHY
+T^OBONTO
+UBKAHY
 
 ■y)      '  W
 
@@ -131,7 +132,8 @@ SUR  CETTE  SECONDE  ÉDITION.        V
 
 toutes  les  autres  nations.  Cependant  elle  ne jouit  point  elle-même  d'une  opulence  qu  elle semble  avoir  acquise  aux  dépens  des  autres classes;  la  sécurité  lui  manque,  et  dans  chaque famille  la  privation  se  fait  sentir  plus  en^ core  que  l'abondance.  Si  j'entre  dans  ces  maisons dont  la  splendeur  est  toute  royale , j'entends  leurs  chefs  affirmer  que  si  on  supprime le  monopole  du  blé  qu'ils  exercent  contre leurs  concitoyens,  leurs  fortunes  seront anéanties,  car  leurs  terres,  qui  s'étendent  sur des  provinces  entières  \  ne  paieront  plus  les frais  de  culture.  Autour  de  ces  chefs  je  vois un  nombre  d'enfans,  sans  exemple  partout ailleurs  dans  la  classe  aristocratique;  plusieurs en  comptent  dix,  douze,  quelquefois davantage;  mais  tous  les  fils  cadets,  toutes  les filles,  sont  sacrifiés  à  la  vanité  de  l'aîné;  leur partage  en  capital  n'équivaudra  pas  à  une  année de  rente  de  leur  frère;  ils  devront  vieillir
 
-"•  J'ai  parlé  ailleurs  d'un  domaine  de  la  comtesse  de Suthcrland  ,  qui  couvre  400,000  hectares.  En  général , on  peut  compter  que  pour  chaque  millier  de  livres  sterling de  revenu  d'un  seigneur  anglais ,  il  possède  deux  milr les  géométriques,  carrés  en  superficie  ;  mais  en  Ecosse  , en  Irlande  et  au  pays  de  Galles,  le  méir.e  revenu  suppose une  étendue  de  domaines  plus  que  double.  L'accroissement colossal  des  fortunes  territoriales,  dans  les  der-«iers  temps ,  suffit  à  prouver  la  diminution  du  nombre 4es  propriétaires.
+"•  J'ai  parlé  ailleurs  d'un  domaine  de  la  comtesse  de
+Suthcrland  ,  qui  couvre  400,000  hectares.  En  général , on  peut  compter  que  pour  chaque  millier  de  livres  sterling de  revenu  d'un  seigneur  anglais ,  il  possède  deux  milr les  géométriques,  carrés  en  superficie  ;  mais  en  Ecosse  , en  Irlande  et  au  pays  de  Galles,  le  méir.e  revenu  suppose une  étendue  de  domaines  plus  que  double.  L'accroissement colossal  des  fortunes  territoriales,  dans  les  der-«iers  temps ,  suffit  à  prouver  la  diminution  du  nombre 4es  propriétaires.
 
 VJ  AVERTISSEMENT
 
@@ -231,7 +233,8 @@ AVERTISSEMENT
 
 DE   LA   PREMIÈRE   ÉDITION.
 
-L'ouvrage  que  je  soumets  aujourd'hui  au jugement  du  public  peut,  à  plusieurs  égards, être  considéré  comme  un  développement  de Farticle  Economie  politique,  que  j'ai  inséré dans  \ Encyclopédie  d'Edimbourg.
+L'ouvrage  que  je  soumets  aujourd'hui  au jugement  du  public  peut,  à  plusieurs  égards, être  considéré  comme  un  développement  de
+Farticle  Economie  politique,  que  j'ai  inséré dans  \ Encyclopédie  d'Edimbourg.
 
 Lorsque  les  éditeurs  de  cet  immense  recueil, où  l'on  trouve  tant  de  savoir  uni  à  des vues  si  nobles,  me  firent  l'honneur  de  me demander  un  article  sur  cette  science,  j'acceptai, croyant  n'avoir  à  faire  autre  chose qu'à  exposer  des  principes  universellement admis,  à  montrer  le  point  où  était  parvenue une  théorie  que  je  considérais  comme  arrêtée.
 En  effet,  j'étais  persuadé  qu'il  n'y  avait  plus autre  chose  à  faire  en  économie  politique  que de  répandre,  parmi  les  gouvernans  et  parmi la  masse  du  peuple,  une  doctrine  sur  laquelle les  théoriciens  me  paraissaient  universellement d'accord.  Je  n'avais  pas  fait  autre  chose dans  divers  écrits,  que  j'avais  publiés  moimême  à  différentes  occasions,  ou  sur  l'ensemble de  la  science,  ou  sur  plusieurs  de  ses branches.  Je  me  flattais  quelquefois  d'avoir exposé  plus  clairement  le  système  d'Adam
@@ -258,7 +261,8 @@ ce   que  je   n'avais  hasardé  qu'avec  timidité.
 
 XXlj  AVERTISSEMENT
 
-J  étais  vivement  ému  de  la  crise  commerciale que  l'Europe  a  éprouvée  dans  ces  dernières années  ;  des  souffrances  cruelles  des ouvriers  des  manufactures,  dont  j'avais  été témoin  en  Italie,  en  Suisse  et  en  France, et  que  tous  les  rapports  publics  montraient avoir  été  au  moins  égales  en  Angleterre,  en Allemagne  et  en  Belgique.  J'étais  persuadé que  les  gouvernemens ,  que  les  nations  faisaient fausse  route,  et  qu'ils  aggravaient  la détresse  à  laquelle  ils  s'efforçaient  de  remédier. J'avais  observé  avec  un  sentiment  non moins  douloureux  les  efforts  combinés  des propriétaires,  des  législateurs,  des  écrivains, pour  changer  les  systèmes  d'exploitations qui  répandaient  le  plus  de  bonheur  dans  les campagnes,  et  détruire  l'aisance  des  paysans, dans  l'espérance  d'obtenir  un  plus  grand  produit net.  Les  gouvernans  comme  les  écrivains me  paraissaient  s'égarer  à  la  recherche,  tantôt de  ce  qui  peut  augmenter  le  plus  la  richesse , tantôt  de  ce  qui  peut  augmenter  le  plus  la population;  tandis  que  l'une  et  l'autre,  considérées isolément,  ne  sont  que  des  abstractions; et  que  le  vrai  problème  de  l'homme d'Etat,  c'est  de  trouver  la  combinaison  et la  proportion  de  population  et  de  richesse qui  garantira  le  plus  de  bonheur  à  l'espèce humaine  sur  un  espace  donné.  De  tous  côtés
+J  étais  vivement  ému  de  la  crise  commerciale que  l'Europe  a  éprouvée  dans  ces  dernières années  ;  des  souffrances  cruelles  des ouvriers  des  manufactures,  dont  j'avais  été témoin  en  Italie,  en  Suisse  et  en  France, et  que  tous  les  rapports  publics  montraient avoir  été  au  moins  égales  en  Angleterre,  en
+Allemagne  et  en  Belgique.  J'étais  persuadé que  les  gouvernemens ,  que  les  nations  faisaient fausse  route,  et  qu'ils  aggravaient  la détresse  à  laquelle  ils  s'efforçaient  de  remédier. J'avais  observé  avec  un  sentiment  non moins  douloureux  les  efforts  combinés  des propriétaires,  des  législateurs,  des  écrivains, pour  changer  les  systèmes  d'exploitations qui  répandaient  le  plus  de  bonheur  dans  les campagnes,  et  détruire  l'aisance  des  paysans, dans  l'espérance  d'obtenir  un  plus  grand  produit net.  Les  gouvernans  comme  les  écrivains me  paraissaient  s'égarer  à  la  recherche,  tantôt de  ce  qui  peut  augmenter  le  plus  la  richesse , tantôt  de  ce  qui  peut  augmenter  le  plus  la population;  tandis  que  l'une  et  l'autre,  considérées isolément,  ne  sont  que  des  abstractions; et  que  le  vrai  problème  de  l'homme d'Etat,  c'est  de  trouver  la  combinaison  et la  proportion  de  population  et  de  richesse qui  garantira  le  plus  de  bonheur  à  l'espèce humaine  sur  un  espace  donné.  De  tous  côtés
 il  me  semblait  voir  des  gens  de   bien   qui
 
 ï
@@ -330,7 +334,8 @@ Mais  rien  n'est  plus  commun  dans  toutes  les sciences  politiques  que  de
 
 4  HISTOIRE     DE     LA     SCIENCE.
 
-rite  d'une  nation,  ils  comparent  toujours  l'en^ semble  de  sa  richesse ,  de  ses  droits  et  de  ses lumières  avec  la  quote  part  de  chacun  ;  et  la distance  qu'ils  trouvent  entre  le  puissant  et  le faible  ,  l'opulent  et  le  pauvre ,  l'oisif  et  le  manouvrier  ,  le  lettré  et  l'ignorant ,  leur  fait  conclure que  les  privations  des  derniers  sont  des vices  monstrueux  dans  l'ordre  politique.  Les  autres, considérant  toujours  abstraitement  le  but des  eiforts  des  hommes ,  lorsqu'ils  trouvent  une garantie  pour  clés  droits  divers,  et  des  moyens de  résistance  ,  comme  dans  les  républiques  de l'antiquité ,  appellent  cet  ordre  liberté ,  lors même  qu'il  est  fondé  sur  l'esclavage  des  basses classes.  Lorsqu'ils  trouvent  un  esprit  ingénieux, des  réflexions  profondes  ,  une  philosophie  in« quisitive ,  une  littérature  brillante ,  parmi  les lîopinies  distingués  d'une  nation ,  comme  en France  avant  la  révolution ,  ils  voient  dans  cet ordre  social  un  haut  degré  de  civilisation ,  lors même  que  les  quatre  cinquièmes  de  la  nation ne  savent  pas  lire,  et  que  toutes  les  provinces sont  plongées  dans  une  ignorance  profonde.
+rite  d'une  nation,  ils  comparent  toujours  l'en^ semble  de  sa  richesse ,  de  ses  droits  et  de  ses lumières  avec  la  quote  part  de  chacun  ;  et  la distance  qu'ils  trouvent  entre  le  puissant  et  le faible  ,  l'opulent  et  le  pauvre ,  l'oisif  et  le  manouvrier  ,  le  lettré  et  l'ignorant ,  leur  fait  conclure que  les  privations  des  derniers  sont  des vices  monstrueux  dans  l'ordre  politique.  Les  autres, considérant  toujours  abstraitement  le  but des  eiforts  des  hommes ,  lorsqu'ils  trouvent  une garantie  pour  clés  droits  divers,  et  des  moyens de  résistance  ,  comme  dans  les  républiques  de l'antiquité ,  appellent  cet  ordre  liberté ,  lors même  qu'il  est  fondé  sur  l'esclavage  des  basses classes.  Lorsqu'ils  trouvent  un  esprit  ingénieux, des  réflexions  profondes  ,  une  philosophie  in« quisitive ,  une  littérature  brillante ,  parmi  les lîopinies  distingués  d'une  nation ,  comme  en
+France  avant  la  révolution ,  ils  voient  dans  cet ordre  social  un  haut  degré  de  civilisation ,  lors même  que  les  quatre  cinquièmes  de  la  nation ne  savent  pas  lire,  et  que  toutes  les  provinces sont  plongées  dans  une  ignorance  profonde.
 Lorsqu'ils  trouvent  une  immense  accumulation de  richesses  ,  une  agriculture  perfectionnée  ,  un commerce  prospérant ,  des  manufactures  qui  multiplient sans  cesse  tous  les  produits  de  l'industrie humaine ,  et  un  gouvernement  qui  dispose de  trésors  presque  inépuisables ,  comme  en  Ai>-
 
 I
@@ -394,7 +399,8 @@ théorie  fût  devenue  Tobjet  d'une  science.
 
 Depuis  que  les  hommes  ont  formé  des  corps sociaux ,  ils  ont  dû  s'occuper  des  intérêts  communs que  leur  donnait  leur  richesse.  Une  partie de  la  fortune  publique  fut  destinée  ,  dès  l'origine des  sociétés  ,  à  pourvoir  aux  besoins  publics. La  perception  et  l'administration  de  ce revenu  national,  qui  n'appartient  plus  à  chacun, mais  à  tous  ,  devint  une  partie  essentielle  de  la science  des  hommes  d'état.  C'est  celle  que  nous nommons  la  finance.
 
-Les  fortunes  privées  ,  d'autre  part ,  compliquèrent les  intérêts  de  chaque  citoyen  ;  elles furent  exposées  aux  attaques  de  la  cupidité  et de  la  fraude  ;  elles  doivent  être  défendues  par Tautorité  publique  ,  d'après  le  contrat  fondamental des  sociétés  ,  qui  avait  réuni  les  forces individuelles  pour  protéger  chacun  avec  la  puissance de  tous.  Les  droits  sur  la  propriété ,  les partages  de  celle-ci,  les  moyens  de  la  transmettre ,  devinrent  une  des  branches  les  plus importantes  de  la  jurisprudence  civile  ;  et  l'ap-
+Les  fortunes  privées  ,  d'autre  part ,  compliquèrent les  intérêts  de  chaque  citoyen  ;  elles furent  exposées  aux  attaques  de  la  cupidité  et de  la  fraude  ;  elles  doivent  être  défendues  par
+Tautorité  publique  ,  d'après  le  contrat  fondamental des  sociétés  ,  qui  avait  réuni  les  forces individuelles  pour  protéger  chacun  avec  la  puissance de  tous.  Les  droits  sur  la  propriété ,  les partages  de  celle-ci,  les  moyens  de  la  transmettre ,  devinrent  une  des  branches  les  plus importantes  de  la  jurisprudence  civile  ;  et  l'ap-
 plication   de  la  justice  à  la  distribution  de  la
 
 LIVRE     I^'.,    CHAPITRE    III.  13
@@ -455,7 +461,8 @@ TOME  I.  2
 
 18        HISTOIRE   DE  LA  SCIENCE.
 
-tique ,  yp/jp-artçay)  )  la  Science  des  Richesses.  Sa définition  des  richeses  ,  V abondance  des  choses ouvrées  domestiques  et  publiques  ,  est  fort  juste  ^ L'exposition  de  l'invention  du  numéraire  ne  l'est pas  moins.  Son  esprit ,  riche  en  définitions  et  en distinctions,  classe  avec  assez  de  précision  les diverses  manières  d'acquérir  ,  par  l'agriculture  , par  les  arts  mécaniques  et  par  l'intérêt  des  capitaux. De  même  que  tous  les  anciens  ,  il  donne hautement  la  préférence  à  l'agriculture  ;  puis  il rejette  toute  sa  Chrémastistique  de  la  politique proprement  dite  :  c'est  la  matière ,  dit  il ,  sur  laquelle les  lois  s'exercent ,  et  non  leur  objet.
+tique ,  yp/jp-artçay)  )  la  Science  des  Richesses.  Sa définition  des  richeses  ,  V abondance  des  choses ouvrées  domestiques  et  publiques  ,  est  fort  juste  ^
+L'exposition  de  l'invention  du  numéraire  ne  l'est pas  moins.  Son  esprit ,  riche  en  définitions  et  en distinctions,  classe  avec  assez  de  précision  les diverses  manières  d'acquérir  ,  par  l'agriculture  , par  les  arts  mécaniques  et  par  l'intérêt  des  capitaux. De  même  que  tous  les  anciens  ,  il  donne hautement  la  préférence  à  l'agriculture  ;  puis  il rejette  toute  sa  Chrémastistique  de  la  politique proprement  dite  :  c'est  la  matière ,  dit  il ,  sur  laquelle les  lois  s'exercent ,  et  non  leur  objet.
 
 D'après  cette  décision ,  on  s'attendrait  à  trouver des  choses  plus  précises  dans  ses  deux  livres  sur les  Economiques.  Mais  le  texte  grec  de  la  plus grande  partie  de  ceux-ci  a  péri ,  et  Touvrage  ne repose  plus  que  sur  la  foi  douteuse  d'une  traduction latine  de  Léonard  Arétin.  Le  premier  livre est  consacré  aux  personnes  qui  composent  la famille  ,  le  second  aux  choses.  Ce  dernier  commence par  une  division  de  l'administration  économique des  rois  ,  des  satrapes  ,  des  villes  et  des particuliers  ,  qui  semble  promettre  des  observations curieuses  sur  la  richesse  publique  ;  cependant il  ne  se  compose  que  d'une  énumération  bizarre de  tous  les  expédiens  employés  par  des  tyrans,
 
@@ -497,7 +504,8 @@ CHAPITRE  IV.
 
 Première  révolution  opérée  dans  l'économie  politique  au seizième  siècle ,  par  les  ministres  de  Charles-Quint.
 
-S I  les  Romains  et  les  Grecs ,  parvenus  au  faîte de  la  civilisation ,  n'avaient  point  songé  que  Téconomie  politique  pouvait  être  l'objet  d'une science,  eux  qui  avaient  exercé  leur  esprit  ingénieux sur  une  si  grande  variété  de  sujets, qui  chercliaient  à  se  rendre  raison  de  tous  les faits  qu'ils  observaient,  et  qui,  jouissant  d'une grande  liberté ,  en  avaient  fait  usage  pour  Tétude  de  la  science  des  gouvernemens ,  et  l'avaient portée,  sous  plusieurs  rapports,  à  une  si  haute perfection ,  on  ne  devait  pas  s'attendre  à  ce  que cette  science  naquît  dans  le  moyen  âge ,  lorsqu'on se  permettait  à  peine  une  découverte  dans  un chemin  qui  n'aurait  pas  été  tracé  par  les  anciens , et  lorsque  le  pouvoir  de  généraliser  les  idées  semblait avoir  été  retiré  aux  hommes.  En  effet,  c'est dans  un  temps  bien  plus  rapproché  de  nous  que Tattention  des  spéculateurs  fut  enfin  ramenée sur  les  richesses  nationales,  parles  besoins  des états  et  la  détresse  des  peuples.
+S I  les  Romains  et  les  Grecs ,  parvenus  au  faîte de  la  civilisation ,  n'avaient  point  songé  que  Téconomie  politique  pouvait  être  l'objet  d'une science,  eux  qui  avaient  exercé  leur  esprit  ingénieux sur  une  si  grande  variété  de  sujets, qui  chercliaient  à  se  rendre  raison  de  tous  les faits  qu'ils  observaient,  et  qui,  jouissant  d'une grande  liberté ,  en  avaient  fait  usage  pour  Tétude  de  la  science  des  gouvernemens ,  et  l'avaient portée,  sous  plusieurs  rapports,  à  une  si  haute perfection ,  on  ne  devait  pas  s'attendre  à  ce  que cette  science  naquît  dans  le  moyen  âge ,  lorsqu'on se  permettait  à  peine  une  découverte  dans  un chemin  qui  n'aurait  pas  été  tracé  par  les  anciens , et  lorsque  le  pouvoir  de  généraliser  les  idées  semblait avoir  été  retiré  aux  hommes.  En  effet,  c'est dans  un  temps  bien  plus  rapproché  de  nous  que
+Tattention  des  spéculateurs  fut  enfin  ramenée sur  les  richesses  nationales,  parles  besoins  des états  et  la  détresse  des  peuples.
 
 Un  grand  changement  survenu  dans  la  politique générale  de  l'Europe,  au  seizième  siècle,
 
@@ -507,7 +515,8 @@ LIVRE     l*''.  ,     CHAPITRE     lY.  23
 opprima  les  petits  états  ,  détruisit  les  privilèges des  villes  et  des  provinces ,  et  transporta  le  droit de  disposer  de  la  fortune  nationale  à  un  petit
 nombre  de  souverains  absolument   étrangers   à
 l'industrie  par  laquelle  les  richesses   s'accumu-
-lent ou  se  conservent.  Jusqu'au  règne  de  Charles-Quint,  une  moitié  de  l'Europe,  soumise  au  régime  féodal ,  n'avait  point  de  liberté ,  point  de lumières  et  point  de  finances;  mais  l'autre  moitié,  qui  était  déjà  arrivée  à  un  haut  degré  de
+lent ou  se  conservent.  Jusqu'au  règne  de  Charles-
+Quint,  une  moitié  de  l'Europe,  soumise  au  régime  féodal ,  n'avait  point  de  liberté ,  point  de lumières  et  point  de  finances;  mais  l'autre  moitié,  qui  était  déjà  arrivée  à  un  haut  degré  de
 prospérité,    qui  augmentait  chaque  jour    sa  ri-
 chesse agricole,   ses  manufactures  et  son  com-
 merce,   était    gouvernée  par   des  hommes  qui
@@ -531,15 +540,18 @@ de  toutes  ces  villes    étaient  des  hommes  con-
 
 stamment  élevés  dans  les  affaires,  et  qui,  sans avoir  réduit  l'économie  politique  en  principes, avaient  cependant  le  sentiment  aussi-bien  que l'expérience  de  ce  qui  pouvait  servir  et  de  ce qui  pouvait  nuire  aux  intérêts  de  leurs  concitoyens.
 
-Les  terribles  guerres  qui  commencèrent  avec le  seizième  siècle ,  et  qui  renversèrent  tout  l'équilibre de  l'Europe,  élevèrent  au  pouvoir  absolu trois  ou  quatre  monarques  tout-puissans ,  qui  se partagèrent  le  domaine  de  la  civilisation.  Charles-Quint  réunit  sous  son  empire  tous  les  pavs  qui jusqu'alors  avaient  été  célébrés  pour  leur  industrie et  leur  richesse ,  l'Espagne ,  l'Italie  presque  en-^ tière,  la  Flandre  et  l'Allemagne;  mais  il  les  réunit après  les  avoir  ruinés,  et  son  administration, qui  supprima  tous  leurs  privilèges ,  les  empêcha de  se  rétablir.
+Les  terribles  guerres  qui  commencèrent  avec le  seizième  siècle ,  et  qui  renversèrent  tout  l'équilibre de  l'Europe,  élevèrent  au  pouvoir  absolu trois  ou  quatre  monarques  tout-puissans ,  qui  se partagèrent  le  domaine  de  la  civilisation.  Charles-
+Quint  réunit  sous  son  empire  tous  les  pavs  qui jusqu'alors  avaient  été  célébrés  pour  leur  industrie et  leur  richesse ,  l'Espagne ,  l'Italie  presque  en-^ tière,  la  Flandre  et  l'Allemagne;  mais  il  les  réunit après  les  avoir  ruinés,  et  son  administration, qui  supprima  tous  leurs  privilèges ,  les  empêcha de  se  rétablir.
 
 Les  rois  les  plus  absolus  ne  gouvernent  pas plus  par  eux-mêmes  que  ceux  dont  l'autorité  est limitée  par  les  lois.  Ils  remettent  leur  pouvoir  à des  ministres  qu'ils  se  figurent  choisir ,  au  lieu  de prendre  ceux  qui  leur  seraient  désignés  par  la confiance  populaire.  Mais  ils  les  prennent  dans  un autre  ordre  de  personnes  que  les  gouvernemens libres.  La  première  recommandation  à  leurs  yeux est  celle  d'un  rang  assez  élevé  pour  que  leurs mandataires  aient  vécu  dans  un  noble  loisir,  ou tout  au  moins  dans  une  complète  ignorance  de
 
 LIVRE     I^'.,     CHAPITRE     IV.  25
 
-réooiiomie  domestique.  Les  ministres  de  Charles-Quint,  quelque  talent  qu'ils  eussent  pour  les  négociations ou  Fintrigue ,  étaient  tous  également ignorans  dans  les  affaires  pécuniaires.  Ils  ruinèrent les  finances  publiques,  l'agriculture,  les manufactures,  le  commerce,  et  toute  espèce  d'industrie, d'une  extrémité  à  l'autre  de  l'immense monarchie  autrichienne,  et  ils  firent  sentir  au peuple  toute  la  différence  qu'on  devait  en  effet s'attendre  à  trouver  entre  leur  ignorance,  et  les connaissances  pratiques  des  magistrats  républicains.
+réooiiomie  domestique.  Les  ministres  de  Charles-
+Quint,  quelque  talent  qu'ils  eussent  pour  les  négociations ou  Fintrigue ,  étaient  tous  également ignorans  dans  les  affaires  pécuniaires.  Ils  ruinèrent les  finances  publiques,  l'agriculture,  les manufactures,  le  commerce,  et  toute  espèce  d'industrie, d'une  extrémité  à  l'autre  de  l'immense monarchie  autrichienne,  et  ils  firent  sentir  au peuple  toute  la  différence  qu'on  devait  en  effet s'attendre  à  trouver  entre  leur  ignorance,  et  les connaissances  pratiques  des  magistrats  républicains.
 
-Charles-Quint,  et  son  rival  François  P'.,  et Henri  VIII,  qui  voulait  tenir  entre  eux  la  balance, s'étaient  engagés  dans  des  dépenses  supérieures  à leurs  moyens.  L'ambition  de  leurs  successeurs,  et l'obstination  de  la  maison  d'Autriche,  qui  continua pendant  plus  d'un  siècle  des  guerres  ruineuses ,  firent  augmenter  sans  cesse  ces  dépenses, en  dépit  de  la  misère  publique,  Mais  plus  la  souffrance fut  générale,  plus  les  amis  de  fhumanité sentirent  fobligation  qui  leur  était  imposée  de prendre  en  mains  la  défense  du  pauvre.  Ce  fut de  la  science  des  finances  que  naquit  celle  de l'économie  politique ,  par  un  ordre  inverse  à  celui de  la  marche  naturelle  des  idées.  Les  philosophes voulaient  garantir  le  peuple  des  spoliations du  pouvoir  absolu;  ils  sentirent  que,  pour se  faire  écouter,  il  fallait  parler  aux  princes  de
+Charles-Quint,  et  son  rival  François  P'.,  et
+Henri  VIII,  qui  voulait  tenir  entre  eux  la  balance, s'étaient  engagés  dans  des  dépenses  supérieures  à leurs  moyens.  L'ambition  de  leurs  successeurs,  et l'obstination  de  la  maison  d'Autriche,  qui  continua pendant  plus  d'un  siècle  des  guerres  ruineuses ,  firent  augmenter  sans  cesse  ces  dépenses, en  dépit  de  la  misère  publique,  Mais  plus  la  souffrance fut  générale,  plus  les  amis  de  fhumanité sentirent  fobligation  qui  leur  était  imposée  de prendre  en  mains  la  défense  du  pauvre.  Ce  fut de  la  science  des  finances  que  naquit  celle  de l'économie  politique ,  par  un  ordre  inverse  à  celui de  la  marche  naturelle  des  idées.  Les  philosophes voulaient  garantir  le  peuple  des  spoliations du  pouvoir  absolu;  ils  sentirent  que,  pour se  faire  écouter,  il  fallait  parler  aux  princes  de
 
 26        HISTOIRE  DE  LA  SCIENCE.
 
@@ -555,7 +567,8 @@ Le  système  mercantile.
 
 Il  y  avait  aux  seizième  et  dix-septième  siècles trop  peu  de  liberté  en  Europe ,  pour  que  les  premiers philosophes  qui  s'occupèrent  d'économie politique ,  pussent  soumettre  leurs  spéculations aux  yeux  du  public  ;  et  les  finances  étaient  enveloppées d'un  trop  profond  secret,  pour  que ceux  qui  n'étaient  pas  dans  les  affaires  connussent les  faits ,  d'où  ils  auraient  pu  déduire  des  règles générales.  Aussi  ce  fut  dans  les  ministères  que commença  l'étude  de  l'économie  politique  ,  lorsque ,  par  un  heureux  hasard ,  les  rois  placèrent à  la  tête  de  leurs  finances  des  hommes  qui  réunissaient les  talens  h  la  probité ,  et  à  l'amour  du bien  public.
 
-Deux  grands  ministres  en  France ,  Sully  sous Henri  IV,  et  Golbert  sous  Louis  XIY,  portèrent les  premiers  quelque  lumière  sur  un  sujet ,  jusqu'alors considéré  comme  un  secret  d'état ,  où le  mystère  avait  nourri  et  caché  de  monstrueuses erreurs.  Malgré  tout  leur  génie  et  toute  leur puissance ,  rétablir  dans  les  finances  l'ordre  ,  la clarté ,  et  une  certaine  uniformité ,  était  une  tâche au-dessus  de  leurs  forces.  Cependant  l'un  et  l'autre,
+Deux  grands  ministres  en  France ,  Sully  sous
+Henri  IV,  et  Golbert  sous  Louis  XIY,  portèrent les  premiers  quelque  lumière  sur  un  sujet ,  jusqu'alors considéré  comme  un  secret  d'état ,  où le  mystère  avait  nourri  et  caché  de  monstrueuses erreurs.  Malgré  tout  leur  génie  et  toute  leur puissance ,  rétablir  dans  les  finances  l'ordre  ,  la clarté ,  et  une  certaine  uniformité ,  était  une  tâche au-dessus  de  leurs  forces.  Cependant  l'un  et  l'autre,
 
 28.  HISTOIRE     DE    LA     SCIENCE.
 
@@ -572,7 +585,12 @@ qu'il  consulta  ;  c'est  celui  qu'on  désigne  par  le nom  de  mercantile, 
 Il  est  juste  cependant  de  séparer  absolument le  système  mercantile  du  nom  de  Colbert  ;  c'était un  système  inventé  par  des  marchands,  dans  un pays  où  ils  étaient  sujets  et  non  pas  citoyens ,  où on  les  écartait  des  affaires  publiques  tout  en  leur demandant  des  conseils  ,  et  où  on  les  réduisait  à ne  connaître  que  leurs  propres  intérêts  ,  en  leur faisant  juger  ceux  des  autres.  C'était  aussi  un système  adopté  par  tous  les  ministres  des  gou-
 vernemens  absolus  ,  lorsqu'ils  se    donnaient  la
 
-^  Le  système  mercantile  se  trouve  développé  dans  divers ouvrages  de  Charles  Davenant,  1699,  1700;  dans Melon,  Essai  politique  sur  le  Commei^e ,  1734;  dans James  Steuart,  Inquiry  into  the  Principes  ofpolitical œconomy,  4  vol.,  Lond.,1763;  et  dans  Anton.  Genovesi, Lezzioni  di  Commercio ,  ossia  d'Economia  ci^dle.
+^  Le  système  mercantile  se  trouve  développé  dans  di-
+vers ouvrages  de  Charles  Davenant,  1699,  1700;  dans
+Melon,  Essai  politique  sur  le  Commei^e ,  1734;  dans
+James  Steuart,  Inquiry  into  the  Principes  ofpolitical
+œconomy,  4  vol.,  Lond.,1763;  et  dans  Anton.  Genovesi,
+Lezzioni  di  Commercio ,  ossia  d'Economia  ci^dle.
 Milano,  2  vol.,  1768.
 
 30        HISTOIRE  DE  LA  SCIENCE.
@@ -592,7 +610,8 @@ rent aux  marchands  la  force  pour  appuyer  l'industrie; et  puisque  le  bé
 ils  crurent  qu'ils   protégeraient  efficacement  le
 commerce ,    s'ils  lui  donnaient   les  moyens   de
 vendre  plus  cher  encore ,   et  d'acheter  meilleur
-marché.  Les  marchands  qu'ils  consultèrent,  saisirent avidement  ces  offres;  c'est  ainsi  que  naquit le  système  mercantile.  Antonio  de  Leyva , Fernand  de  Gonzague ,  le  duc  de  Tolède ,  ces avides  vice-rois  de  Charles-Quint  et  de  ses  descendans ,  inventeurs  de  tant  de  monopoles  ,  n'avaient pas  d'autre  notion  d'économie  politique.
+marché.  Les  marchands  qu'ils  consultèrent,  saisirent avidement  ces  offres;  c'est  ainsi  que  naquit le  système  mercantile.  Antonio  de  Leyva ,
+Fernand  de  Gonzague ,  le  duc  de  Tolède ,  ces avides  vice-rois  de  Charles-Quint  et  de  ses  descendans ,  inventeurs  de  tant  de  monopoles  ,  n'avaient pas  d'autre  notion  d'économie  politique.
 Dès    qu'on    voulut   cependant   réduire    en    sys-
 tème cette  spoliation  méthodique  des  consom-
 mateurs ,  dès  qu'on  en  occupa   des   assemblées
@@ -667,7 +686,8 @@ Le  système  agricole  ou  des  économistes.
 
 Le  système  mercantile  a  été  pendant  un  siècle universellement  adopté  par  les  gouvernemens , universellement  invoqué  par  les  négocians  et  les chambres  de  commerce,  universellement  commenté par  les  écrivains ,  comme  s'il  était  démontré avec  la  plus  haute  évidence,  sans  que  per-
 sonne  se  donnât  la    peine  de  l'établir  "sur  des
-preuves  nouvelles.  Mais  après  le  milieu  du  dixhuitième  siècle,  le  docteur  Quesnay  lui  opposa son  Tableau  économique,  commenté  ensuite  par Mirabeau  et  par  labbé  de  Rivière,  développé  par
+preuves  nouvelles.  Mais  après  le  milieu  du  dixhuitième  siècle,  le  docteur  Quesnay  lui  opposa son  Tableau  économique,  commenté  ensuite  par
+Mirabeau  et  par  labbé  de  Rivière,  développé  par
 Dupont  de  Nemours,    analysé  par  Turgot,  et
 adopté  par  une  secte  nombreuse  qui  se  forma
 en    France    sous  le    nom   d'économistes.  Cette
@@ -685,11 +705,13 @@ Quesnay  fonda  donc  le  second  système  en économie  politique ,  qu'on  no
 Le  négociant,  qui  porte  d'un  continent  à  l'au-
 
 ^  Tableau  éconoinique  et  Maximes  générales  du goiweniement  économique ,  par  François  Quesnay.  Yersailles,  1758.  —  L'Ami  des  hommes,  par  Mirabeau.
-Paris  ,  1  759.  —  L'Ordre  naturel  et  essentiel  des  sociétés politiques,  par  Mercier  de  La  Rivière.  Paris,  1767. — Physiocratie ,  par  Dupont  de  Nemours.  Paris,  1768.
+Paris  ,  1  759.  —  L'Ordre  naturel  et  essentiel  des  sociétés politiques,  par  Mercier  de  La  Rivière.  Paris,  1767. —
+Physiocratie ,  par  Dupont  de  Nemours.  Paris,  1768.
 
 LIVRE     l"'.  ,     CHAPITRE     VI.  39
 
-tre  les  productions  des  deux  hémisphères,  et qui,  rentré  dans  les  ports  de  sa  patrie ,  retrouve , lorsqu'il  vend  sa  cargaison,  une  somme  double de  celle  avec  laquelle  il  avait  commencé ses  courses  ne  parut  néanmoins  au  docteur Quesnay  avoir  fait  autre  chose  qu'un  échange.
+tre  les  productions  des  deux  hémisphères,  et qui,  rentré  dans  les  ports  de  sa  patrie ,  retrouve , lorsqu'il  vend  sa  cargaison,  une  somme  double de  celle  avec  laquelle  il  avait  commencé ses  courses  ne  parut  néanmoins  au  docteur
+Quesnay  avoir  fait  autre  chose  qu'un  échange.
 S'il  avait  vendu  aux  colonies  les  étoffes  d'Europe à  un  prix  plus  élevé  qu'elles  ne  lui  avaient coûté ,  c'est  qu  elles  valaient  réellement  davantage. Avec  leur  prix  d'achat  il  devait  encore se  faire  rembourser  de  la  valeur  de  son  temps , de  ses  soins ,  de  sa  subsistance ,  et  de  celle  de ses  matelots  et  de  ses  agens,  pendant  ses voyages.  Il  avait  un  remboursement  sexnblable à  prétendre  sur  le  prix  de  vente  des  cotons  ou des  sucres  qu'il  rapportait  en  Europe.  Si,  à  la fin  de  son  voyage,  il  lui  restait  quelque  profit, c'était  le  fruit  de  son  économie  et  de  son  savoir-faire. Le  salaire  que  lui  avaient  alloué  les consommateurs  pour  la  peine  qu'il  avait  prise en  voyage  était  plus  ample  que  la  somme  qu'il avait  dépensé;  n'importe,  car  il  est  de  la  nature d'un  salaire  de  devoir  être  dépensé  en  entier par  celui  qui  le  gagne;  et,  s'il  avait  dépensé le  sien ,  il  n'aurait  rien  ajouté  k  la  richesse  nationale par  le  travail  de  toute  sa  vie,  puisque les  marchandises  qu'il  rapportait  ne  faisaient que  compenser  tout  juste  la  valeur  des  mar-
 chandises   qu'il    avait    données    en    échange'
 
@@ -711,7 +733,8 @@ chose  que  ces   diverses  valeurs   accumulées.
 
 Enfin  l'économiste  français  porta  ses  regards sur  l'agriculture.  Le  laboureur  lui  parut  être dans  la  même  condition  que  le  commerçant  et l'artisan.  Gomme  le  dernier ,  il  fait  avec  la  terre un  échange  du  présent  contre  l'avenir.  Les  récoltes qu'il  fait  naître  renferment  la  valeur  accumulée de  son  travail  ;  elles  lui  paient  un  salaire auquel  il  a  le  même  droit  que  l'artisan  et le  marchand,  car  c'est  de  même  la  compensation de  tous  les  fruits  de  la  terre  qu'il  a  consommés pour  en  faire  naître  de  nouveaux.  Mais, après  que  ce  salaire  a  été  prélevé  ,  il  reste  un revenu  net  qu'on  ne  voyait  point  naître  des  manufactures ou  du  commerce  :  c'est  celui  que  le laboureur  paie  au  propriétaire  pour  l'usage  de sa  terre.
 
-Ce  revenu  des  propriétaires  de  terre  parut  à Quesnaj  d'une  nature  toute  différente  de  tous les  autres.  Ce  n'étaient  point  des  reprises ,  selon l'expression  qu'il  avait  adoptée  pour  désigner  le recouvrement  des  avances  faites  aux  travailleurs; ce  n'était  point  un  salaire ,  ce  n'était  point  le résultat  d'un  échange  ,  mais  le  prix  du  travail spontané  de  la  terre,  le  fruit  de  la  bienfaisance de  la  nature;  et  puisque  seul  il  ne  représentait point  des  richesses  préexistantes ,  seul  il  devait
+Ce  revenu  des  propriétaires  de  terre  parut  à
+Quesnaj  d'une  nature  toute  différente  de  tous les  autres.  Ce  n'étaient  point  des  reprises ,  selon l'expression  qu'il  avait  adoptée  pour  désigner  le recouvrement  des  avances  faites  aux  travailleurs; ce  n'était  point  un  salaire ,  ce  n'était  point  le résultat  d'un  échange  ,  mais  le  prix  du  travail spontané  de  la  terre,  le  fruit  de  la  bienfaisance de  la  nature;  et  puisque  seul  il  ne  représentait point  des  richesses  préexistantes ,  seul  il  devait
 
 42  HITQIRE    DE    LA     SCIENCE.
 
@@ -756,7 +779,8 @@ Une  très  -  grande  fermentation  fut  excitée chez  les  Français  par  le
 
 HISTOIRE     DE     LA     SC  lENCE.
 
-siennes,  un  système  non  moins  ingénieux,  et Lien  plus  nourri  de  faits  et  d'observations;  système qui,  après  une  courte  lutte,  repoussa  enfin les  deux  autres  dans  l'ombre,  parce  que  la  vérité triomphe  toujours  à  la  fin  des  erreurs  , même  les  plus  brillantes.
+siennes,  un  système  non  moins  ingénieux,  et
+Lien  plus  nourri  de  faits  et  d'observations;  système qui,  après  une  courte  lutte,  repoussa  enfin les  deux  autres  dans  l'ombre,  parce  que  la  vérité triomphe  toujours  à  la  fin  des  erreurs  , même  les  plus  brillantes.
 
 LIVRE    I".,     CHAPITRE     VII.  47
 
@@ -764,7 +788,9 @@ CHAPITRE   VIL
 
 Système  d'Adam  Smith.  Division  du  reste  de  cet  ouvrage.
 
-Adam  Smitii,  auteur  du  troisième  système d'Économie  politique^  au  lieu  de  chercher, comme  ses  prédécesseurs,  à  inventer  à  priori une  théorie  à  laquelle  il  s'efforcerait  ensuite  de rattaclier  tous  les  faits ,  reconnut  que  la  science du  gouvernement  était  expérimentale;  quelle ne  pouvait  se  fonder  que  sur  l'histoire  des  peuples divers,  et  que  c'était  seulement  d'une  observation judicieuse  des  faits  qu'on  pouvait  déduire des  principes.  Son  immortel  ouvrage , De  la  nature  et  des  causes  de  la  richesse  des Nations  y  qu'il  publia  en  1776,  et  qu'il  avait fait  précéder,  dès  1752,  de  Leçons  sur  V Economie politique ,  est  en  effet  le  résultat  d'une étude  philosophique  de  l'histoire  du  genre  humain. Ce  n'est  qu'après  s'être  éclairé  par  l'analyse des  révolutions  économiques  des  temps  passés, que  fauteur  s  élève  aux  lois  générales  de faccroissement  des  richesses,  et  qu'il  les  expose pour  la  première  fois.
+Adam  Smitii,  auteur  du  troisième  système d'Économie  politique^  au  lieu  de  chercher, comme  ses  prédécesseurs,  à  inventer  à  priori une  théorie  à  laquelle  il  s'efforcerait  ensuite  de rattaclier  tous  les  faits ,  reconnut  que  la  science du  gouvernement  était  expérimentale;  quelle ne  pouvait  se  fonder  que  sur  l'histoire  des  peuples divers,  et  que  c'était  seulement  d'une  observation judicieuse  des  faits  qu'on  pouvait  déduire des  principes.  Son  immortel  ouvrage ,
+De  la  nature  et  des  causes  de  la  richesse  des
+Nations  y  qu'il  publia  en  1776,  et  qu'il  avait fait  précéder,  dès  1752,  de  Leçons  sur  V Economie politique ,  est  en  effet  le  résultat  d'une étude  philosophique  de  l'histoire  du  genre  humain. Ce  n'est  qu'après  s'être  éclairé  par  l'analyse des  révolutions  économiques  des  temps  passés, que  fauteur  s  élève  aux  lois  générales  de faccroissement  des  richesses,  et  qu'il  les  expose pour  la  première  fois.
 
 Rejetant  également  deux  systèmes  exclusifs, dont  fun  ne  voulait  attribuer  la  création  de  la richesse  qu'au  commerce ,  et  l'autre  qu'à  fagri-
 
@@ -778,7 +804,8 @@ La  richesse  nationale  se  composa ,  à  ses yeux ,  de  la  terre ,  qui ,  
 
 LIVKE     1°'.,     CHAPITRE     VII.  4.9
 
-Adam  Smith  ne  reconnut  pas  seulement  que Xihaque  espèce  de  travail  contribuait  à  son  tour à  l'avantage  de  tous  et  à  Taccroissement  de  la richesse;  il  établit  en  principe  que  la  société demandait  alternativement  le  travail  dont  elle avait  le  plus  besoin,  par  l'organe  de  ceux  qui s'ofïVaient  à  le  paver;  que  ces  demandes  et  ces offres  étaient  la  seule  expression  de  ses  convenances à  laquelle  on  pût  se  fier,  et  que  l'autorité pouvait,  avec  une  pleine  sécurité,  se  reposer sur  l'intérêt  individuel ,  quant  à  la  marche de  l'industrie.
+Adam  Smith  ne  reconnut  pas  seulement  que
+Xihaque  espèce  de  travail  contribuait  à  son  tour à  l'avantage  de  tous  et  à  Taccroissement  de  la richesse;  il  établit  en  principe  que  la  société demandait  alternativement  le  travail  dont  elle avait  le  plus  besoin,  par  l'organe  de  ceux  qui s'ofïVaient  à  le  paver;  que  ces  demandes  et  ces offres  étaient  la  seule  expression  de  ses  convenances à  laquelle  on  pût  se  fier,  et  que  l'autorité pouvait,  avec  une  pleine  sécurité,  se  reposer sur  l'intérêt  individuel ,  quant  à  la  marche de  l'industrie.
 
 Il  affirma  que  le  travail  qui  serait  le  plus  demandé serait  toujours  le  plus  convenable  à  l'intérêt de  tous;  qu'il  serait,  par  cette  raison,  le mieux  payé;  qu'il  serait  aussi  le  mieux  exécuté.
 A  mesure  que  la  richesse  s'augmentait,  et  que la  nation  pouvait  disposer  de  plus  de  capitaux et  de  plus  de  bras,  il  jugea  qu'elle  tournerait son  activité  vers  l'agriculture,  le  commerce  intérieur, les  manufactures  destinées  à  la  consommation intérieure,  le  commerce  étranger, les  manufactures  destinées  à  la  consommation étrangère,  enfin  le  commerce  de  transport  :  il affirma  que  la  demande  du  marché  déterminerait toujours  le  passage  des  capitaux  et  des  bras, d'une  industrie  languissante  à  une  industrie  plus profitable;  il  ne  demanda  au  gouvernement
@@ -795,7 +822,8 @@ Il  serait  superflu  d'exposer  ici  avec  plus  de détails  un  système  cj[
 Après  cette  profession  de  notre  admiration profonde  pour  ce  génie  créateur,  de  notre  vive reconnaissance  pour  une  lumière  que  nous  ne devons  qu'à  lui,  on  s'étonnera  sans  doute  d'ap-
 
 ^  La  doctrine  d'Adam  Smith  est  exposée  dans  son  pi'opre  ouvrage,  An  Inquiry  into  the  nature  and  causes  of thé  wealth  of  nations ,  3  vol.  in-8°.  Voyez  aussi  Traité d'économie  politique,  de  J.-B.  Say,  2  vol.  in-S**.  Paris.
-Cours  d' économie  politique ,  ou  Exposition  des  principes qui  déterminent  la  prospérité  des  nations ,  par Henri  Storch.  6  vol.  in-8".  Pétersbourg,  1815.  Enfin  un ouvrage  que  j'ai  publié  il  y  a  quinze  ans ,  De  la  Richesse commerciale ,  2  vol.  in-S**.  Genève,  1803.
+Cours  d' économie  politique ,  ou  Exposition  des  principes qui  déterminent  la  prospérité  des  nations ,  par
+Henri  Storch.  6  vol.  in-8".  Pétersbourg,  1815.  Enfin  un ouvrage  que  j'ai  publié  il  y  a  quinze  ans ,  De  la  Richesse commerciale ,  2  vol.  in-S**.  Genève,  1803.
 
 LIVRE     l".  ,     CHAPITRE     VII.  51
 
@@ -819,7 +847,8 @@ i?oncurrence  libre  et  universelle  a  fait  de  trèsgrands  progrès  dans  
 
 Nous  croyons  devoir  avertir  d'avance  notre lecteur  de  cette  différence  importante  dans  les
 
-^  D'autres,  avant  nous,  avaient  remarqué  que  l'expérience ne  confînnait  point  pleinement  les  doctrines  d'Adam Smith;  et  fun  des  plus  illustres  parmi  ses  sectateurs^ M.  Ganilh,  s'est  entièrement  écarté  d'un  système  qu'il avait  d'abord  professé.  En  général  Adam  Smith  avait  trop considéré  la  science  comme  exclusivement  soumise  au calcul,  tandis  qu'elle  est,  sous  plusieurs  rapports,  du domaine  de  la  sensibilité  et  de  l'imagination,  qui  ne  se calculent  point.  M.  Ganilh  ,  il  est  vrai ,  en  poursuivant d'autres  calculs,  dont  les  bases  sont  bien  incertaines,  nous paraît  s'être  davantage  encore  éloigné  du  but  de  la  science.
+^  D'autres,  avant  nous,  avaient  remarqué  que  l'expérience ne  confînnait  point  pleinement  les  doctrines  d'Adam Smith;  et  fun  des  plus  illustres  parmi  ses  sectateurs^
+M.  Ganilh,  s'est  entièrement  écarté  d'un  système  qu'il avait  d'abord  professé.  En  général  Adam  Smith  avait  trop considéré  la  science  comme  exclusivement  soumise  au calcul,  tandis  qu'elle  est,  sous  plusieurs  rapports,  du domaine  de  la  sensibilité  et  de  l'imagination,  qui  ne  se calculent  point.  M.  Ganilh  ,  il  est  vrai ,  en  poursuivant d'autres  calculs,  dont  les  bases  sont  bien  incertaines,  nous paraît  s'être  davantage  encore  éloigné  du  but  de  la  science.
 
 54  HISTOIRE    DE     LA     SCIENG^. :
 
@@ -828,7 +857,9 @@ Nous  rangerons  ce  système  sous  six  chefs  qui nous  paraissent  comprendr
 
 LIVRE     1'='.,     CHAPITRE     VII.  55
 
-C'est  par  une  marche  absolument  opposée qu'aujourd'hui  môme ,  en  Angleterre ,  les  disciples d'Adam  Smith  se  sont  éloignés  de  sa  doctrine, et  plus  encore,  à  ce  qu'il  nous  semble, de  sa  manière  de  rechercher  la  vérité.  Adam Smith  considérait  l'économie  politique  comme une  science  d'expérience;  il  s'efforçait  d'examiner chaque  fait  dans  l'état  social  auquel  il  appar-'  tenait,  et  de  ne  jamais  perdre  de  vue  les  circonstances diverses  auxquelles  il  était  lié ,  les résultats  divers  par  lesquels  il  pouvait  influer sur  le  bonheur  national.  En  le  critiquant  aujourd'hui ,  nous  nous  permettrons  d'observer  qu'il n'a  pas  toujours  été  fidèle  à  cette  manière  synthétique de  raisonner  ;  qu'il  n'a  pas  toujours  eu en  vue  le  but  essentiel  qu'il  se  proposait,  les rapports  de  la  richesse  avec  la  population ,  ou avec  la  jouissance  nationale.  Ses  nouveaux  disciples, en  Angleterre,  se  sont  bien  davantage jetés  dans  des  abstractions  qui  nous  font  absolument perdre  de  vue  riiomme  auquel  appartient la  richesse  et  qui  doit  en  jouir.  La  science entre  leurs  mains  est  tellement  spéculative , qu'elle  semble  se  détacher  de  toute  pratique;
+C'est  par  une  marche  absolument  opposée qu'aujourd'hui  môme ,  en  Angleterre ,  les  disciples d'Adam  Smith  se  sont  éloignés  de  sa  doctrine, et  plus  encore,  à  ce  qu'il  nous  semble, de  sa  manière  de  rechercher  la  vérité.  Adam
+Smith  considérait  l'économie  politique  comme une  science  d'expérience;  il  s'efforçait  d'examiner chaque  fait  dans  l'état  social  auquel  il  appar-
+'  tenait,  et  de  ne  jamais  perdre  de  vue  les  circonstances diverses  auxquelles  il  était  lié ,  les résultats  divers  par  lesquels  il  pouvait  influer sur  le  bonheur  national.  En  le  critiquant  aujourd'hui ,  nous  nous  permettrons  d'observer  qu'il n'a  pas  toujours  été  fidèle  à  cette  manière  synthétique de  raisonner  ;  qu'il  n'a  pas  toujours  eu en  vue  le  but  essentiel  qu'il  se  proposait,  les rapports  de  la  richesse  avec  la  population ,  ou avec  la  jouissance  nationale.  Ses  nouveaux  disciples, en  Angleterre,  se  sont  bien  davantage jetés  dans  des  abstractions  qui  nous  font  absolument perdre  de  vue  riiomme  auquel  appartient la  richesse  et  qui  doit  en  jouir.  La  science entre  leurs  mains  est  tellement  spéculative , qu'elle  semble  se  détacher  de  toute  pratique;
 On  croirait  d'abord  qu'en  dégageant  la  théorie de  toutes  les  circonstances  accessoires,  on  doit la  rendre  plus  claire  et  plus  facile  à  saisir  :  le contraire  est  arrivé;  les  nouveaux  économistes
 anglais    sont   fort  obscurs,   et  ne  peuvent  être
 
@@ -837,7 +868,8 @@ anglais    sont   fort  obscurs,   et  ne  peuvent  être
 compris  qu'avec  beaucoup  de  fatigue,  parce  que notre  esprit  répugne  à  admettre  les  abstractions qu'ils  nous  demandent;  mais  cette  répugnance même  est  un  avertissement  que  nous  nous  éloignons de  la  vérité,  lorsque,  dans  les  sciences morales ,  où  tout  se  lie ,  nous  nous  efforçons  d'isoler un  principe  et  de  ne  voir  que  lui.
 
 L'ouvrage  ingénieux  de  M.  D.  Ricardo,  qui parut  en  1817,  et  qui  fut  bientôt  traduit  en français  et  enrichi,  par  M.  Say,  de  notes  où brille  une  critique  lumineuse,  nous  semble  un exemple  remarquable  de  cette  direction  nouvelle suivie  par  les  économistes  en  Angleterre.
-Ces  Principes  de  rEcoiiomie  politique  et  de VImpot  ont  produit  un  effet  prodigieux  parmi les  Anglais.  Un  journal ,  dont  l'autorité  est  imposante dans' la  science  \  les  annonce  comme ayant  fait  faire  à  l'économie  politique  le  plus grand  pas  qu'elle  ait  fait  depuis  Adam  Smith  ; cependant  nous  sentons  tellement  que  nous marchons  sur  un  autre  terrain,  qu'à  peine  aurions-nous eu  occasion  de  citer  cet  ouvrage,  ou pour  nous  appuyer  sur  ses  calculs,  ou  pour  les combattre  ,  si  sa  célébrité  ne  nous  en  avait  quelquefois fait  un  devoir.
+Ces  Principes  de  rEcoiiomie  politique  et  de
+VImpot  ont  produit  un  effet  prodigieux  parmi les  Anglais.  Un  journal ,  dont  l'autorité  est  imposante dans' la  science  \  les  annonce  comme ayant  fait  faire  à  l'économie  politique  le  plus grand  pas  qu'elle  ait  fait  depuis  Adam  Smith  ; cependant  nous  sentons  tellement  que  nous marchons  sur  un  autre  terrain,  qu'à  peine  aurions-nous eu  occasion  de  citer  cet  ouvrage,  ou pour  nous  appuyer  sur  ses  calculs,  ou  pour  les combattre  ,  si  sa  célébrité  ne  nous  en  avait  quelquefois fait  un  devoir.
 
 Un  administrateur  français,  dont  le  nom n'est  point  un  secret,  quoiqu'il  ne  Fait  pas  at-
 
@@ -960,7 +992,8 @@ autre  se  fût  mis  à  la  place  du  producteur  pour consommer.  On  peut ,
 L'échange  n'eut  pas  seulement  les  choses pour  objet ,  il  s'étendit  aussi  sur  le  travail ,  au moyen  duquel  toutes  choses  sont  produites.  Celui qui  avait  des  provisions  en  réserve  ,  ofirit de  nourrir  celui  dont  les  greniers  étaient  épuisés ,  à  condition  que  ce  dernier  travaillerait  pour lui.  Cet  entretien  donné  en  échange  du  travail fut  nommé  'salaire.
 
 L'échange  n'altère  pas  plus  la  nature  du  travail ,  qu'il  n'altère  celle  des  choses  produites.
-Il  peut  y  avoir ,  pour  la  société  comme  pour  le solitaire  ,  un  travail  inutile  et  un  travail  improductif. Quand  même  l'un  et  l'autre  obtiennent un  salaire ,  ils  n'en  conservent  pas  moins leur  caractère  propre ,  toutes  les  fois  que  1 premier  ne  répond  ni  aux  désirs  ni  aux  besoins de  celui  qui  emploie  le  travailleur ,  que  le  second n'admet  aucune  accumulation  de  ses  fruits* Le  salaire  que  reçoivent  l'un  et  l'autre  ouvriers , ne  doit  point  nous  faire  illusion  :  celui  qui  paie
+Il  peut  y  avoir ,  pour  la  société  comme  pour  le solitaire  ,  un  travail  inutile  et  un  travail  improductif. Quand  même  l'un  et  l'autre  obtiennent un  salaire ,  ils  n'en  conservent  pas  moins leur  caractère  propre ,  toutes  les  fois  que  1 premier  ne  répond  ni  aux  désirs  ni  aux  besoins de  celui  qui  emploie  le  travailleur ,  que  le  second n'admet  aucune  accumulation  de  ses  fruits*
+Le  salaire  que  reçoivent  l'un  et  l'autre  ouvriers , ne  doit  point  nous  faire  illusion  :  celui  qui  paie
 
 e
 
@@ -1078,7 +1111,8 @@ LIVRE     II,     CHAPITRE     III.  81
 
 appelés  à  plus  de  luxe ,  et  les  pauvres  seraient plus  misérables.
 
-Dans  un  même  esprit,  le  législateur  peut  accorder encore  au  pauvre  quelques  autres  garanties contre  ]a  concurrence  universelle.  Tout  aussi-Lien  que  l'institution  du  jour  de  repos,  elles seront  condamnées  par  ceux  qui  ne  considèrent que  l'accroissement  des  richesses ,  tandis  qu'elles obtiendront  l'approbation  de  ceux  qui  n'estiment cet  accroissement  qu'autant  qu'il  répand plus  de  bonheur  sur  tous  les  ordres  de  la  nation.
+Dans  un  même  esprit,  le  législateur  peut  accorder encore  au  pauvre  quelques  autres  garanties contre  ]a  concurrence  universelle.  Tout  aussi-
+Lien  que  l'institution  du  jour  de  repos,  elles seront  condamnées  par  ceux  qui  ne  considèrent que  l'accroissement  des  richesses ,  tandis  qu'elles obtiendront  l'approbation  de  ceux  qui  n'estiment cet  accroissement  qu'autant  qu'il  répand plus  de  bonheur  sur  tous  les  ordres  de  la  nation.
 
 Mais  ces  riches ,  qui  consomment  les  produits du  travail  des  autres,  ne  peuvent  les  obtenir que  par  des  échanges.  S'ils  donnent  cependant leur  richesse  acquise  et  accumulée  en  retour contre  ces  produits  nouveaux,  qui  sont  l'objet de  leur  fantaisie,  ils  semblent  exposés  à  épuiser bientôt  leurs  fonds  de  réserve  ;  ils  ne  travaillent point,  avons-nous  dit,  et  ils  ne  peuvent  même travailler  :  on  croirait  donc  que  chaque  jour  doit voir  diminuer  leurs  vieilles  richesses ,  et  que , lorsqu'il  ne  leur  en  restera  plus,  rien  ne  sera offert  en  échange  aux  ouvriers  qui  travaillaient exclusivement  pour  eux.  Les  ouvriers ,  comme nous  favons  vu,  ne  feront  jamais  usage  ni  de carrosses,  ni  d'habits  de  velours;  si  les  riches cessent  d'être  riches ,  justement  pour  en  avoir fait  quelque  temps  usage ,  les  carrossiers  et  les fabricans  de  velours  devront  périr  de  misère.
 
@@ -1146,7 +1180,8 @@ travail  est  facilité  et  rendu  infiniment  plus  productif. Le  riche ,  qu
 
 LIVRE     II,     CHAPITRE     IV.  87
 
-car  il  est  maître  en  quelque  sorte  du  travail  de Touvrier  auquel  il  les  fournit.  Gomme  compensation des  avantages  qu'il  a  mis  à  sa  portée ,  il prélève  la  part  la  plus  importante  des  fruits  de son  travail.  C'est  le  profit  du  capital  qu'il  lui  a avancé ,  ou  le  revenu  du  capitaliste.
+car  il  est  maître  en  quelque  sorte  du  travail  de
+Touvrier  auquel  il  les  fournit.  Gomme  compensation des  avantages  qu'il  a  mis  à  sa  portée ,  il prélève  la  part  la  plus  importante  des  fruits  de son  travail.  C'est  le  profit  du  capital  qu'il  lui  a avancé ,  ou  le  revenu  du  capitaliste.
 
 Quoique  l'ouvrier,  par  son  travail  journalier, ait  produit  beaucoup  plus  que  sa  dépense journalière,  il  est  rare  qu'après  avoir  partagé avec  le  propriétaire  de  terre  et  le  capitaliste  il lui  reste  grand'chose  au  delà  du  strict  nécessaire. Ce  qui  lui  reste  cependant  forme  son revenu  sous  le  nom  de  salaire  :  il  peut  le  consommer sans  reproduction.
 
@@ -1256,7 +1291,8 @@ LIVRE     IT,     CHAPITRE     IV.  95
 
 que  par  la  consommation.  Mais  le  capital  fixe ne  s'y  applique  que  d'une  manière  indirecte; il  se  consomme  lentement  pour  aider  à  reproduire ce  que  l'homme  consacre  à  son  usage;  le capital  circulant,  au  contraire,  ne  cesse  d'être appliqué  directement  à  l'usage  de  l'homme.  Il passe  au  fonds  de  consommation  de  l'ouvrier dont  il  forme  le  salaire,  et  qui  se  l'est  procuré en  échange  du  travail  qui  est  son  revenu; lorsque  l'opération  s'est  accomplie,  et  qu'il  s'est reproduit ,  il  passe  au  fonds  de  consommation d'une  autre  classe  d'hommes,  à  celui  de  l'acheteur qui  se  l'est  procuré  avec  un  revenu  quelconque. Toutes  les  fois  qu'une  chose  est  consommée, il  y  a  quelqu'un  pour  qui  elle  Test sans  retour,  en  même  temps  qu'il  peut  y  avoir quelqu'un  pour  qui  elle  est  consommée  avec reproduction.
 
-Ce  mouvement  de  la  richesse  est  tellement abstrait;  et  il  demande  une  si  grande  force d'attention  pour  le  bien  saisir ,  que  nous  croyons utile  de  le  suivre  dans  la  plus  simple  de  toutes les  opérations,  en  fixant  nos  regards  sur  une seule  famille.  Un  fermier  solitaire  dans  une colonie  éloignée,  et  à  l'entrée  des  déserts,  a récolté  cent  sacs  de  blé  cette  année  :  il  n'a  point de  marché  où  il  puisse  les  porter  ;  ce  blé,  dans tous  les  cas,  doit  être  consommé  à  peu  près  dans Tannée;  autrement  il  n'aurait  point  de  valeur
+Ce  mouvement  de  la  richesse  est  tellement abstrait;  et  il  demande  une  si  grande  force d'attention  pour  le  bien  saisir ,  que  nous  croyons utile  de  le  suivre  dans  la  plus  simple  de  toutes les  opérations,  en  fixant  nos  regards  sur  une seule  famille.  Un  fermier  solitaire  dans  une colonie  éloignée,  et  à  l'entrée  des  déserts,  a récolté  cent  sacs  de  blé  cette  année  :  il  n'a  point de  marché  où  il  puisse  les  porter  ;  ce  blé,  dans tous  les  cas,  doit  être  consommé  à  peu  près  dans
+Tannée;  autrement  il  n'aurait  point  de  valeur
 
 96  FORMATION     DE     LA     RICHESSE
 
@@ -1273,7 +1309,8 @@ générations  humaines  ne  croissent  pas  si  vite que  la  subsistance.  Si 
 Nous  avons  distingué  trois  espèces  de  richesses dans  une  famille  privée;  reprenons-les  en considérant  chaque  espèce  par  rapport  à  la  nation entière,  et  voyons  comment  le;  revenu national  peut  naître  de  ce  partage.
 
 De  même  qu'il  a  fallu  au  fermier  un  travail primitif  pour  abattre  les  bois,  ou  dessécher  les marais  qu'il  voulait  mettre  en  culture,  il  faut, pour  toute  espèce  d'entreprise ,  un  travail  primitif qui  facilite  et  augmente  la  reproduction du  capital  circulant.  Il  faut  ouvrir  la  mine  avant d'atteindre  le  minerai;  amener  l'eau  dans  les canaux ,  et  construire  le  moulin  ou  l'usine  avant de  les  faire  travailler;  bâtir  la  manufacture,  et faire  exécuter  le  métier,  avant  de  tisser  la laine,  le  chanvre  ou  la  soie.  Cette  première avance  est  toujours  accomplie  par  un  travail , ce  travail  est  toujours  représenté  par  un  salaire, et  ce  salaire  est  toujours  échangé  contre  les objets  nécessaires  à  la  vie,  que  les  ouvriers  consomment pendant  qu'ils  exécutent  ce  travail.
-C'est  donc  une  partie  de  la  consommation  annuelle qui  est  transformée  en  ëtabîissemens  du-TOME  I.  Ir
+C'est  donc  une  partie  de  la  consommation  annuelle qui  est  transformée  en  ëtabîissemens  du-
+TOME  I.  Ir
 
 98       FORMATION  DE  LA  RICHESSE.
 
@@ -1560,7 +1597,8 @@ Si  les  Lyonnais  ont  fabriqué,  en  1817,  cent
 
 126  FORMATION     DÉ    LA    RICHESSE.
 
-mille  chapeaux,  qu'ils  ont  vendus  vingt  francs pièce  aux  seuls  consommateurs  de  la  ville,  ce qui  fera  deux  millions  reçus  par  une  classe  de Lyonnais  et  payés  par  l'autre  ,  et  si  en  1 81 8 ils  fabriquent  une  quantité  égale  de  chapeaux qui  se  vendent  au  même  prix ,  tout  aussi promptement,  de  telle  sorte  cependant  que  dix mille  chapeaux  soient  achetés  par  des  habitans des  campagnes ,  et  que  dix  mille  Lyonnais  se passent  de  chapeaux,  on  pourra  dire  que  ceuxci  auront  fait  une  économie  de  deux  cent  mille francs  sans  que  les  chapeliers  aient  rien  perdu.
+mille  chapeaux,  qu'ils  ont  vendus  vingt  francs pièce  aux  seuls  consommateurs  de  la  ville,  ce qui  fera  deux  millions  reçus  par  une  classe  de
+Lyonnais  et  payés  par  l'autre  ,  et  si  en  1 81 8 ils  fabriquent  une  quantité  égale  de  chapeaux qui  se  vendent  au  même  prix ,  tout  aussi promptement,  de  telle  sorte  cependant  que  dix mille  chapeaux  soient  achetés  par  des  habitans des  campagnes ,  et  que  dix  mille  Lyonnais  se passent  de  chapeaux,  on  pourra  dire  que  ceuxci  auront  fait  une  économie  de  deux  cent  mille francs  sans  que  les  chapeliers  aient  rien  perdu.
 Si  au  contraire,  en  1818,  les  chapeliers  vendent au  même  prix  et  tout  aussi  promptement cent  mille  chapeaux  aux  habitans  de  Lyon,  et de  plus  dix  mille  aux  campagnards,  on  pourra dire  que  la  fabrique  de  chapeaux  a  augmenté son  capital  ,  de  deux  cent  mille  francs ,  sans qu'il  en  ait  rien  coûté  aux  consommateurs  lyonnais ;  et  les  deux  résultats ,  sous  un  certain  point de  vue ,  pourront  être  considérés  comme  égaux pour  la  ville  de  Lyon.  Mais  ce  n'est  pas  l'augmentation de  la  production  dans  le  premier cas  ;  ce  n'est  pas  la  diminution  de  la  consommation dans  le  second  ,  qui  augmenteront  ou maintiendront  le  capital  national;  c'est  la  demande nouvelle  faite  par  des  consommateurs en  état  de  payer,  et  de  payer  au  même  prix.
 Quant  à  la  vente  aux  campagnards  plutôt  qu'aux
 
@@ -1593,7 +1631,8 @@ TOME    I.  9
 monnaie  qui  garantisse,  par  une  empreinte  lé-* gale,  le  poids  et  le  titre  de  chaque  parcelle  des métaux  précieux  en  circulation.
 
 L'invention  de  la  monnaie  donna  une  activité toute  nouvelle  aux  échanges  :  elle  partagea  en quelque  sorte  chaque  contrat  en  deux  parties.
-Auparavant,  il  fallait  toujours  considérer  en même  temps  ce  qu'on  voulait  recevoir  et  ce qu'on  voulait  donner  :  au  moyen  du  numéraire ,  chacune  de  ces  opérations  fut  faite  séparément :  l'acquisition  de  ce  qu'on  voulait  recevoir s'appela  achat  ,*  l'abandon  du  superflu  dont on  voulait  se  défaire  s'appela  vente  :  et  les  deux marchés  furent  faits  indépendamment  l'un  de l'autre.  Le  cultivateur,  pour  se  défaire  de  son blé ,  n'attendit  plus  de  rencontrer  le  marchand d'habits  qui  lui  fournirait  la  chose  qui  lui  manquait ;  il  lui  suffit  de  trouver  de  l'argent ,  assuré que,  contre  cet  argent,  il  aurait  toujours  ensuite la  chose  désirée.  L'acheteur,  de  son  côté,  n'eut jamais  besoin  de  songer  à  ce  qui  pourrait  convenir au  vendeur;  avec  son  argent  il  fut  toujours sûr  de  le  satisfaire.  Aussi,  tandis  qu'avant Finvention  du  numéraire  il  fallait  une  rencontre heureuse  de  convenances  pour  qu'un  échange pût  prendre  place  ,  il  ny  eut  presque  plus  , après  son  invention,  d'acheteur  qui  ne  trouvât un  vendeur ,  ou  de  vendeur  qui  ne  trouvât  un acheteur.
+Auparavant,  il  fallait  toujours  considérer  en même  temps  ce  qu'on  voulait  recevoir  et  ce qu'on  voulait  donner  :  au  moyen  du  numéraire ,  chacune  de  ces  opérations  fut  faite  séparément :  l'acquisition  de  ce  qu'on  voulait  recevoir s'appela  achat  ,*  l'abandon  du  superflu  dont on  voulait  se  défaire  s'appela  vente  :  et  les  deux marchés  furent  faits  indépendamment  l'un  de l'autre.  Le  cultivateur,  pour  se  défaire  de  son blé ,  n'attendit  plus  de  rencontrer  le  marchand d'habits  qui  lui  fournirait  la  chose  qui  lui  manquait ;  il  lui  suffit  de  trouver  de  l'argent ,  assuré que,  contre  cet  argent,  il  aurait  toujours  ensuite la  chose  désirée.  L'acheteur,  de  son  côté,  n'eut jamais  besoin  de  songer  à  ce  qui  pourrait  convenir au  vendeur;  avec  son  argent  il  fut  toujours sûr  de  le  satisfaire.  Aussi,  tandis  qu'avant
+Finvention  du  numéraire  il  fallait  une  rencontre heureuse  de  convenances  pour  qu'un  échange pût  prendre  place  ,  il  ny  eut  presque  plus  , après  son  invention,  d'acheteur  qui  ne  trouvât un  vendeur ,  ou  de  vendeur  qui  ne  trouvât  un acheteur.
 
 LIVRE    II,    ciïAprnîi:;    vit.  131
 
@@ -1767,7 +1806,8 @@ bles,   le   nom   d'improductives   que    leur    avait
 donné  Adam  Smith  ,    parce   que   leur   ouvrage
 était  immatériel.  Il  serait  difficile  de  décider, quand  les  deux  noms  de  productif  et  d'impro-
 ductif sont  compris,   pourquoi  l'un  serait  plus
-honorable  que  l'autre;  mais  la  distinction  entre les  deux  classes  est  réelle  :  l'une  échange  toujours son  travail  contre  le  capital  d'une  nation ,  l'autre J'échange  toujours  contre  une  partie  du  revenu
+honorable  que  l'autre;  mais  la  distinction  entre les  deux  classes  est  réelle  :  l'une  échange  toujours son  travail  contre  le  capital  d'une  nation ,  l'autre
+J'échange  toujours  contre  une  partie  du  revenu
 national.    Cette  distinction  est  nécessaire  pour
 faire  comprendre    ce    que   c'est  que  le  capital
 d'une  nation  ,  et  comment  tour  à  tour  il  devient le  revenu  des  uns,  et  il  remplace  le  revenu  des autres,  ou  il  est  remplacé  par  lui.  Tout  le  reste
@@ -1868,7 +1908,8 @@ CHAPITÏIE  IL
 Influence  du  gouvernement  sur  les  progrès  de  la  culture.
 
 Les  progrès  de  l'ordre  social,  raugmeiîtatioii de  la  sécurité,  la  protection  que  le  gouvernement accorde  aux  droits  de  tous,  et  l'accroissement de  la  population  déterminent  l'agriculteur à  confier  k  la  terre,  pendant  un  temps toujours  plus  long,  le  travail  qui  fait  sa  richesse.
-Tant  qu'il  reste  dans  l'état  craintif  de  barbarie , il  n'ose  point  augmenter  à  ses  dépens  la  valeur d'un  immeuble  qu'il  sera  peut-être  forcé  d'abandonner d'un  moment  à  l'autre.  Dès  qu'il acquiert  la  sécurité  d'une  civilisation  complète , il  regarde  au  contraire  les  immeubles  comme plus  assurés  entre  ses  mains  qu'aucune  autre richesse .  Dans  les  déserts  de  l'Arabie  et  de  la Tartarie  ,  dans  les  savannes  de  l'Amérique avant  que  la  civilisation  ait  commencé  ,  dans les  pâturages  de  la  campagne  de  Rome  et  de la  Gapitanate  de  Fouille  après  qu'elle  a  fini, riiomme  se  contente  des  fruits  naturels  du  terrain ,  de  l'herbe  que  broutent  ses  troupeaux  ; et,  si  quelques-uns  de  ces  déserts  ont  une  valeur vénale,  ils  la  doivent  moins  encore  au  léger  travail  par  lequel  les  propriétaires  les  ont
+Tant  qu'il  reste  dans  l'état  craintif  de  barbarie , il  n'ose  point  augmenter  à  ses  dépens  la  valeur d'un  immeuble  qu'il  sera  peut-être  forcé  d'abandonner d'un  moment  à  l'autre.  Dès  qu'il acquiert  la  sécurité  d'une  civilisation  complète , il  regarde  au  contraire  les  immeubles  comme plus  assurés  entre  ses  mains  qu'aucune  autre richesse .  Dans  les  déserts  de  l'Arabie  et  de  la
+Tartarie  ,  dans  les  savannes  de  l'Amérique avant  que  la  civilisation  ait  commencé  ,  dans les  pâturages  de  la  campagne  de  Rome  et  de la  Gapitanate  de  Fouille  après  qu'elle  a  fini, riiomme  se  contente  des  fruits  naturels  du  terrain ,  de  l'herbe  que  broutent  ses  troupeaux  ; et,  si  quelques-uns  de  ces  déserts  ont  une  valeur vénale,  ils  la  doivent  moins  encore  au  léger  travail  par  lequel  les  propriétaires  les  ont
 
 LIVRE     ITI,     CHAPITRE     II.  457
 
@@ -1969,7 +2010,8 @@ CHAPITRE  III.
 
 De  Texploitation  patriarcale.
 
-Les  premiers  propriétaires  de  terre  furent eux-mêmes  cultivateurs,  ils  exécutèrent  tout le  travail  de  leurs  champs  avec  leurs  enfans  et leurs  domestiques.  Aucune  organisation  sociale ne  garantit  plus  de  bonheur  et  plus  de vertus  à  la  classe  la  plus  nombreuse  de  la  nation, plus  d'opulence  à  tous,  plus  de  stabilité  à Tordre  public.  L'appropriation  des  terres  avait été  reconnue  avantageuse  à  toute  la  société , parce  qu'elle  donnait  à  celui  qui  les  travaillait la  certitude  que ,  jusqu'aux  temps  les  plus  éloignés, il  jouirait  pleinement  du  fruit  de  son travail.  L'industrie  agricole  est  la  plus  lente  de toutes  :  quelques-uns  de  ses  produits  sont  séculaires; et  ce  n'est  que  le  petit-fils  qui  pourra abattre  le  chêne ,  lorsque  l'aïeul  a  planté  le gland.  Les  travaux  d'irrigation  et  d'écoulement, les  digues,  les  desséchemeiis  de  marais,  rendent des  fruits  après  plusieurs  siècles;  et  les travaux  communs  de  l'agriculture ,  indépendamment du  profit  immédiat  qu'on  en  attend,  produisent eux-mêmes  une  amélioration  durable qui  peut  se  transmettre  de  générations  en  gé^
+Les  premiers  propriétaires  de  terre  furent eux-mêmes  cultivateurs,  ils  exécutèrent  tout le  travail  de  leurs  champs  avec  leurs  enfans  et leurs  domestiques.  Aucune  organisation  sociale ne  garantit  plus  de  bonheur  et  plus  de vertus  à  la  classe  la  plus  nombreuse  de  la  nation, plus  d'opulence  à  tous,  plus  de  stabilité  à
+Tordre  public.  L'appropriation  des  terres  avait été  reconnue  avantageuse  à  toute  la  société , parce  qu'elle  donnait  à  celui  qui  les  travaillait la  certitude  que ,  jusqu'aux  temps  les  plus  éloignés, il  jouirait  pleinement  du  fruit  de  son travail.  L'industrie  agricole  est  la  plus  lente  de toutes  :  quelques-uns  de  ses  produits  sont  séculaires; et  ce  n'est  que  le  petit-fils  qui  pourra abattre  le  chêne ,  lorsque  l'aïeul  a  planté  le gland.  Les  travaux  d'irrigation  et  d'écoulement, les  digues,  les  desséchemeiis  de  marais,  rendent des  fruits  après  plusieurs  siècles;  et  les travaux  communs  de  l'agriculture ,  indépendamment du  profit  immédiat  qu'on  en  attend,  produisent eux-mêmes  une  amélioration  durable qui  peut  se  transmettre  de  générations  en  gé^
 
 166  DE    LA    RICHESSE    TERRITORIALE.
 
@@ -2084,7 +2126,8 @@ de   l'oisiveté,   firent   substituer  ,    dans   tous  les
 ploitation  patriarcale.  La  population   y   perdit
 beaucoup  en  bonheur  et  en   nombre;   la  terre
 n'y    gagna    pas   en  culture.    Les  propriétaires ,
-ayant  étendu  leur  patrimoine,  à  Rome,  par  les terrains  confisqués  sur  les  peuples  conquis  ;  en Grèce,  par  les  richesses  qu'ils  devaient  au  commerce ,  ils  abandonnèrent  le  travail  manuel ,  et
+ayant  étendu  leur  patrimoine,  à  Rome,  par  les terrains  confisqués  sur  les  peuples  conquis  ;  en
+Grèce,  par  les  richesses  qu'ils  devaient  au  commerce ,  ils  abandonnèrent  le  travail  manuel ,  et
 bientôt   après   ils   le    méprisèrent.    Ils   fixèrent
 leur  séjour  dans  les  villes;   ils  confièrent  l'ad-
 ministration de  leurs  terres  à  des  régisseurs  et
@@ -2137,12 +2180,15 @@ population  de  l'Italie  n'était  pas  moins  réduite que  lest  aujourd'hui 
 
 180    DE  LA  RICHESSE  TERRITORIALE.
 
-La  guerre  servile  de  Fan  73  à  71  avant  Jésus-Christ,  fit  connaître  à  Rome  le  danger  de  faire dépendre  la  subsistance  de  Fétat  d'une  population qu'on  réduisait  en  même  temps  à  la  misère et  au  désespoir.  Pompée  vainquit  Spartacus;  mais  un  nombre  prodigieux  d'esclaves  fut détruit,  et  les  maîtres  effrayés  préférèrent  renoncer à  une  partie  de  leurs  récoltes ,  pour  ne pas  augmenter  dans  leurs  champs  le  nombre de  leurs  ennemis.  La  culture  du  blé  fut  presque abandonnée  en  Italie ,  et  Rome  compta  , pour  sa  subsistance  ,  sur  les  moissons  de  l'Afrique et  de  TEgypte.  D'ailleurs  on  avait  éprouvé à  Rome  ,  comme  dans  le  golfe  du  Mexique , que  la  culture  servile  ne  peut  pas  se  maintenir sans  la  traite.  Les  travaux  forcés ,  la  mauvaise nourriture,  les  supplices,  l'oppression  de tout  genre,  détruisaient  rapidement  la  population réduite  en  esclavage.  Tant  que  les  armes de  l'empire  furent  prospérantes ,  ce  furent  les légions  romaines  qui  firent  la  traite.  On  peut voir,  dans  les  Commentaires  de  César,  combien souvent  ce  conquérant  condamnait  les  nations vaincues  tout  entières  à  être  vendues  sous la  lance  du  préteur.  La  frontière  du  Rhin  et du  Danube ,  <ielle  de  l'Afrique,  celle  de  FEuphrate ,  étaient  des  marchés  aux  esclaves  où l'on  recrutait  les  cultivateurs  de  l'Italie,  de  la
+La  guerre  servile  de  Fan  73  à  71  avant  Jésus-
+Christ,  fit  connaître  à  Rome  le  danger  de  faire dépendre  la  subsistance  de  Fétat  d'une  population qu'on  réduisait  en  même  temps  à  la  misère et  au  désespoir.  Pompée  vainquit  Spartacus;  mais  un  nombre  prodigieux  d'esclaves  fut détruit,  et  les  maîtres  effrayés  préférèrent  renoncer à  une  partie  de  leurs  récoltes ,  pour  ne pas  augmenter  dans  leurs  champs  le  nombre de  leurs  ennemis.  La  culture  du  blé  fut  presque abandonnée  en  Italie ,  et  Rome  compta  , pour  sa  subsistance  ,  sur  les  moissons  de  l'Afrique et  de  TEgypte.  D'ailleurs  on  avait  éprouvé à  Rome  ,  comme  dans  le  golfe  du  Mexique , que  la  culture  servile  ne  peut  pas  se  maintenir sans  la  traite.  Les  travaux  forcés ,  la  mauvaise nourriture,  les  supplices,  l'oppression  de tout  genre,  détruisaient  rapidement  la  population réduite  en  esclavage.  Tant  que  les  armes de  l'empire  furent  prospérantes ,  ce  furent  les légions  romaines  qui  firent  la  traite.  On  peut voir,  dans  les  Commentaires  de  César,  combien souvent  ce  conquérant  condamnait  les  nations vaincues  tout  entières  à  être  vendues  sous la  lance  du  préteur.  La  frontière  du  Rhin  et du  Danube ,  <ielle  de  l'Afrique,  celle  de  FEuphrate ,  étaient  des  marchés  aux  esclaves  où l'on  recrutait  les  cultivateurs  de  l'Italie,  de  la
 Gaule  et  de  la   Grèce  ,    et  c'était  au  prix  du
 
 LIVRE    HT,     CHAPITRE    IV.  181
 
-sang  qu'on  achetait  le  sang  \  Mais  la  victoire abandonna  les  Romains  asservis.  Les  provinces romaines  furent  aussi  souvent  pillées  par  les barbares ,  que  les  nations  barbares  avaient  été tourmentées  par  les  légions  romaines.  Les  esclaves furent  enlevés  de  toutes  les  fermes,  revendus dans  des  provinces  distantes,  ou  emmenés en  Germanie;  et  lorsque  Alaric  et  Rhadagaise parcoururent  l'Italie,  leur  armée  se  grossit  de toute  la  foule  qui  parlait  encore  la  langue  teutonique ,  et  de  tout  esclave  qui  pouvait  se  dire Gotli  ou  Germain.  Vers  le  même  temps  les révoltes  des  Bagaudes ,  en  Gaule ,  en  Italie  et  en Espagne,  montrèrent  que  l'oppression  des  campagnards n'avait  pas  cessé  avec  la  diminution de  leur  nombre ,  et  que  le  danger  de  la  culture servile  était  toujours  le  même.
+sang  qu'on  achetait  le  sang  \  Mais  la  victoire abandonna  les  Romains  asservis.  Les  provinces romaines  furent  aussi  souvent  pillées  par  les barbares ,  que  les  nations  barbares  avaient  été tourmentées  par  les  légions  romaines.  Les  esclaves furent  enlevés  de  toutes  les  fermes,  revendus dans  des  provinces  distantes,  ou  emmenés en  Germanie;  et  lorsque  Alaric  et  Rhadagaise parcoururent  l'Italie,  leur  armée  se  grossit  de toute  la  foule  qui  parlait  encore  la  langue  teutonique ,  et  de  tout  esclave  qui  pouvait  se  dire
+Gotli  ou  Germain.  Vers  le  même  temps  les révoltes  des  Bagaudes ,  en  Gaule ,  en  Italie  et  en
+Espagne,  montrèrent  que  l'oppression  des  campagnards n'avait  pas  cessé  avec  la  diminution de  leur  nombre ,  et  que  le  danger  de  la  culture servile  était  toujours  le  même.
 
 La  nation  toute  entière  avait  peu  à  peu  disparu par  ce  régime  odieux.  On  ne  trouvait plus  de  Romains  qu'à  Rome  ,  d'Italiens  que dans  les  grandes  villes.  Quelques  esclaves  gardaient encore  quelques  troupeaux  dans  les  cam-
 pagnes;  mais  les  fleuves  avaient   rompu  leurs
@@ -2166,7 +2212,8 @@ est  antérieure  à   la  loi.  L'esclave  n'a   pas   seu-
 
 i84  DE    LA    RICHESSE     TERRITORIALE.
 
-lement  été  volé  le  jour  ou  il  a  été  réduit  en servitude,  il  est  volé  chaque  jour,  lorsqu'il  est privé  sans  compensation  du  fruit  de  son  travail journalier.  Les  châtimens ,  les  supplices , par  lesquels  le  maître  punit  sa  résistance,  sont autant  de  délits  nouveaux  que  les  lois  négligent de  punir,  seulement  lorsqu'il  s'agit  de  lui.  Le maître  européen  ne  peut  se  faire  illusion  sur la  criminalité  de  ses  actions  :  autant  elles  sont contraires  à  la  loi  naturelle ,  autant  elles  le  sont à  la  loi  positive  dans  son  pays.  Le  législateur semble  seulement  s'être  abstenu  de  punir  les infractions  commises  trop  loin  de  son  inspection ;  si  le  maître  et  son  esclave  reviennent  en France  ou  en  Angleterre,  l'esclave  rentre  sous la  protection  de  la  loi  commune,  et  chacune des  injustices  du  maître  à  son  égard  est  punie, comme  elle  le  serait  à  l'égard  d'un  autre  citoyen.
+lement  été  volé  le  jour  ou  il  a  été  réduit  en servitude,  il  est  volé  chaque  jour,  lorsqu'il  est privé  sans  compensation  du  fruit  de  son  travail journalier.  Les  châtimens ,  les  supplices , par  lesquels  le  maître  punit  sa  résistance,  sont autant  de  délits  nouveaux  que  les  lois  négligent de  punir,  seulement  lorsqu'il  s'agit  de  lui.  Le maître  européen  ne  peut  se  faire  illusion  sur la  criminalité  de  ses  actions  :  autant  elles  sont contraires  à  la  loi  naturelle ,  autant  elles  le  sont à  la  loi  positive  dans  son  pays.  Le  législateur semble  seulement  s'être  abstenu  de  punir  les infractions  commises  trop  loin  de  son  inspection ;  si  le  maître  et  son  esclave  reviennent  en
+France  ou  en  Angleterre,  l'esclave  rentre  sous la  protection  de  la  loi  commune,  et  chacune des  injustices  du  maître  à  son  égard  est  punie, comme  elle  le  serait  à  l'égard  d'un  autre  citoyen.
 Parce  que,  dans  les  Antilles,  la  loi  positive  n'a pas  sanctionné  les  dispositions  les  plus  claires de  la  loi  naturelle,  le  maître  peut  bien  réclamer l'impunité  de  ses  délits  précédens  contre son  esclave,  mais  il  n'a  aucun  droit  à  demander que  la  loi  n'étende  pas  à  l'avenir  sa protection  à  tous  les  hommes ,  ne  réprime pas  toutes  les  injustices.  C'est  sa  faute  s'il  a sciemment  acquis  un  bien  volé,  s'il  a  payé pour  le  droit  de  commettre  une  injustice  qui
 se  répétait    à    chaque  heure ,   et   sur  le    carac-
 
@@ -2180,7 +2227,8 @@ qu'elle  ne  pourra   soutenir  la  concurrence;  que
 
 186  DE    LA    mCIIESSE    TERRITORIALE.
 
-les  garnisons  européennes  soient  retirées  des Antilles ,  qu'une  force  étrangère  qu'ils  ne  paient pas  ne  protège  plus  les  créoles  contre  les  nègres, et  le  dernier  créole  s'empressera  de  se retirer  avant  le  dernier  soldat.  Aujourd'hui môme  le  nègre  n'est  pas  une  propriété ,  il est  une  cause  de  perte  et  une  cause  de  danger pour  le  blanc.  Ce  n'est  point  l'esclave  qui crée  un  revenu  pour  le  planteur,  ce  revenu est  pris  tout  entier  dans  la  poche  du  consommateur européen,  auquel  les  marchandises  coloniales sont  vendues  à  un  prix  de  monopole; et  ce  même  consommateur  paie  encore  à  son gouvernement  des  impôts  pour  maintenir,  par une  force  militaire ,  une  exploitation  qui  n'est pas  seulement  entachée  d'injustice  et  de  cruauté, mais  qui  est  encore  plus  dispendieuse,  plus ruineuse  qu'aucune  autre.
+les  garnisons  européennes  soient  retirées  des
+Antilles ,  qu'une  force  étrangère  qu'ils  ne  paient pas  ne  protège  plus  les  créoles  contre  les  nègres, et  le  dernier  créole  s'empressera  de  se retirer  avant  le  dernier  soldat.  Aujourd'hui môme  le  nègre  n'est  pas  une  propriété ,  il est  une  cause  de  perte  et  une  cause  de  danger pour  le  blanc.  Ce  n'est  point  l'esclave  qui crée  un  revenu  pour  le  planteur,  ce  revenu est  pris  tout  entier  dans  la  poche  du  consommateur européen,  auquel  les  marchandises  coloniales sont  vendues  à  un  prix  de  monopole; et  ce  même  consommateur  paie  encore  à  son gouvernement  des  impôts  pour  maintenir,  par une  force  militaire ,  une  exploitation  qui  n'est pas  seulement  entachée  d'injustice  et  de  cruauté, mais  qui  est  encore  plus  dispendieuse,  plus ruineuse  qu'aucune  autre.
 
 Des  hommes  généreux  ont  cherché  à  soulager le  sort  des  nègres,  en  attaquant  avec  persévérance le  commerce  odieux  par  lequel  on  les recrutait.  Ils  ont  réussi  à  le  faire  interdire;  et ils  ont  ainsi  arrêté,  du  moins  dans  les  colonies anglaises ,  la  continuation  d'un  grand crime,  et  la  destruction  de  nouveaux  essaims de  malheureux.  Quant  au  soulagement  des  nègres déjà  réduits  en  esclavage  à  la  Jamaïque et  dans  les  colonies  anglaises,  le  remède  s'est trouvé  inefficace.  Les  propriétaires ,  disait-on  ,  ne
 
@@ -2279,7 +2327,8 @@ pour  que   ses  enfans  recueillent  les  fruits.
 
 Le  haut  état  de  culture  des  plus  belles  parties de  l'Italie,  et  surtout  de  la  Toscane,  où les  terres  sont  généralement  exploitées  de  cette manière ,  l'accumulation  d'un  capital  immense sur  le  sol,  l'invention  des  assolemens  les  mieux entendus,  et  de  beaucoup  de  procédés  industrieux qu'un  esprit  très-développé  et  très-observateur a  seul  pu  déduire  des  opérations  de la  nature ,  le  rassemblement  d'une  population très  -  nombreuse  sur  un  terrain  fort  limité  ,  et presque  partout  peu  fertile ,  montrent  assez  que ce  genre  d'exploitation  peut  être  aussi  avantageux au  pays  même  qu'au  paysan  ;  qu'il  peut  tout  ensemble rendre  très  -  heureuse  la  classe  inférieure vivant  du  travail  de  ses  mains,  et  tirer  de  la terre  des  frnits  abondans ,  pour  les  répandre avec  profusion  entre  les  hommes.
 
-Depuis  l'affranchissement  de  Saint-Domingue , l'exploitation  par  métayers  y  a  aussi  été  introduite, et  les  Haïtiens  ont  fait,  en  l'adoptant, preuve  d'une  haute  sagesse.  Tandis  que  les  phi-Jantropes  anglais  cherchent  le  moyen  d'affranchir graduellement  les  nègres  de  leurs  colonies , les  Haïtiens  ont  montré  à  côté  d'eux ,  à  leur porte,  le  moyen  pratique,  le  moyen  infaillible d'accoutumer  l'affranchi  au  travail ,  de  l'y  intéresser, de  réveiller  son  intelligence,  et  de  lui  faire
+Depuis  l'affranchissement  de  Saint-Domingue , l'exploitation  par  métayers  y  a  aussi  été  introduite, et  les  Haïtiens  ont  fait,  en  l'adoptant, preuve  d'une  haute  sagesse.  Tandis  que  les  phi-
+Jantropes  anglais  cherchent  le  moyen  d'affranchir graduellement  les  nègres  de  leurs  colonies , les  Haïtiens  ont  montré  à  côté  d'eux ,  à  leur porte,  le  moyen  pratique,  le  moyen  infaillible d'accoutumer  l'affranchi  au  travail ,  de  l'y  intéresser, de  réveiller  son  intelligence,  et  de  lui  faire
 
 i
 
@@ -2311,13 +2360,16 @@ de  ses  rapports  ,  et  n'a  ajouté  à  aucun  de  ses
 droits,  où  aucune  instruction  ne  peut  pénétrer clans  les  campagnes,  et  aucun  préjugé  ne  semble altérable.
 
 En  effet ,  l'exploitation  par  métayer  est  un  premier progrès  dans  la  condition  du  laboureur, mais  elle  ne  suffit  pas  seule  pour  assurer  d'autres progrès  successifs  ;  la  condition  du  paysan est  assez  lieureuse ,  mais  elle  est  toujours  la même  :  le  fils  est  exactement  à  la  place  où  se trouvait  son  père;  il  ne  songe  point  à  devenir plus  riche ,  il  ne  tente  point  de  changer  d'état.
-On  croirait  voir  une  de  ces  castes  de  flnde , que  la  religion  attache  irrévocablement  aux mêmes  métiers  et  aux  mêmes  pratiques.  Dans un  pays  comme  la  France,  où  tout  avance, où  tout  chemine  avec  activité,  une  classe  qui, dans  plusieurs  provinces,  fait  les  neuf  dixièmes de  la  population ,  et  qui  reste  stationnaire  depuis quatre  ou  cinq  siècles ,  doit  être  fort  en arrière  de  toute  la  nation.  La  même  classe  en Italie  avait  participé  aux  progrès  de  la  civilisation générale ,  parce  qu'elle  ne  faisait  guère que  la  moitié  de  la  nation ,  qu'elle  se  mêlait sans  cesse  avec  la  moitié  citadine,  et  que,  dans le  temps  du  moins  où  l'Italie  a  reçu  son  vrai développpement ,  les  villes  si  nombreuses  dans cette  contrée  ,  et  autrefois  si  florissantes ,  faisaient des  progrès  rapides  vers  les  lumières  de tout  genre.
+On  croirait  voir  une  de  ces  castes  de  flnde , que  la  religion  attache  irrévocablement  aux mêmes  métiers  et  aux  mêmes  pratiques.  Dans un  pays  comme  la  France,  où  tout  avance, où  tout  chemine  avec  activité,  une  classe  qui, dans  plusieurs  provinces,  fait  les  neuf  dixièmes de  la  population ,  et  qui  reste  stationnaire  depuis quatre  ou  cinq  siècles ,  doit  être  fort  en arrière  de  toute  la  nation.  La  même  classe  en
+Italie  avait  participé  aux  progrès  de  la  civilisation générale ,  parce  qu'elle  ne  faisait  guère que  la  moitié  de  la  nation ,  qu'elle  se  mêlait sans  cesse  avec  la  moitié  citadine,  et  que,  dans le  temps  du  moins  où  l'Italie  a  reçu  son  vrai développpement ,  les  villes  si  nombreuses  dans cette  contrée  ,  et  autrefois  si  florissantes ,  faisaient des  progrès  rapides  vers  les  lumières  de tout  genre.
 
 LIVRE     III,     CHAPITRE    V.  197
 
 En  France,  un  gouvernement  libçral  et  constitutionnel ne  sera  solidement  établi  clans  les provinces  contre -révolutionnaires  du  midi  de la  Loire ,  que  lorsqu'une  partie  des  terres  sera possédée  en  propre  par  les  cultivateurs,  quune autre  classe  de  paysans,  animés  de  plus  d'espoir et  éclairés  de  plus  de  lumières  ,  se  trouvera mêlée  avec  celle  des  métayers;  et  que  ceux-ci verront  enfin  la  possibilité  d'un  progrès  devant eux,  au  lieu  de  regarder  toujours  en  arrière.
 
-Dans  quelques  parties  de  l'Italie  ,  où  les mêmes  inconvéniens  ne  se  font  pas  sentir, I  on  en  éprouve  un  autre  dans  un  accroissement démesuré  de  la  population,  qui  est  aussi  attaché au  système  des  métayers.  Comme  la propriété  et  la  sûreté  individuelles  sont  tolérablement  garanties  pour  cette  classe,  la  population agricole  a  bientôt  atteint  ses  limites naturelles  ;  c'est-à-dire  ,  que  les  métairies  se sont  divisées  et  subdivisées,  jusqu'au  point  où, [dans  l'état  donné  de  la  science  rurale,  une  faimille  a  pu  se  maintenir  dans  une  honnête  aisance, par  un  travail  modéré,  avec  sa  part  des récoltes,  sur  l'espace  de  terre  qui  lui  était  demeuré. Nous  avons  vu  que,  dans  l'exploitation patriarcale,  la  population  se  serait  arrêtée  là  ;  si on  laissait  faire  les  métayers,  elle  s'y  arrêterait aussi  dans  l'exploitation  à  moitié  fruits;  mais
+Dans  quelques  parties  de  l'Italie  ,  où  les mêmes  inconvéniens  ne  se  font  pas  sentir,
+I  on  en  éprouve  un  autre  dans  un  accroissement démesuré  de  la  population,  qui  est  aussi  attaché au  système  des  métayers.  Comme  la propriété  et  la  sûreté  individuelles  sont  tolérablement  garanties  pour  cette  classe,  la  population agricole  a  bientôt  atteint  ses  limites naturelles  ;  c'est-à-dire  ,  que  les  métairies  se sont  divisées  et  subdivisées,  jusqu'au  point  où,
+[dans  l'état  donné  de  la  science  rurale,  une  faimille  a  pu  se  maintenir  dans  une  honnête  aisance, par  un  travail  modéré,  avec  sa  part  des récoltes,  sur  l'espace  de  terre  qui  lui  était  demeuré. Nous  avons  vu  que,  dans  l'exploitation patriarcale,  la  population  se  serait  arrêtée  là  ;  si on  laissait  faire  les  métayers,  elle  s'y  arrêterait aussi  dans  l'exploitation  à  moitié  fruits;  mais
 ih   ne    sont  pas  seuls    maîtres    de    leur    sort.
 
 198    DE  LA  RICHESSE  TERRITORIALE.
@@ -2411,7 +2463,8 @@ a  jugé   que    l'autre    moitié  suffirait   pour  faire
 vivre  le  cultivateur  ,  et  rembourser  ses  avances.
 Une  seule  erreur  en  économie  politique  a  rendu
 désastreux,   pour  l'un  de  ces  pays,  ce  qui  s'est
-trouvé  hautement  avantageux  dans  l'autre.  Le Hongrois  n'a  point  intéressé  le  laboureur  h  sa propre  industrie  :  en  partageant  la  terre  et  les jours  de  travail,  au  lieu  des  fruits,  il  a  fait  son ennemi  de  celui  qui  devait  être  son  auxiliaire.
+trouvé  hautement  avantageux  dans  l'autre.  Le
+Hongrois  n'a  point  intéressé  le  laboureur  h  sa propre  industrie  :  en  partageant  la  terre  et  les jours  de  travail,  au  lieu  des  fruits,  il  a  fait  son ennemi  de  celui  qui  devait  être  son  auxiliaire.
 Le  travail  s'est  fait  sans  ardeur  et  sans  intelligence ;  la  part  du  maître  a  été  bien  moindre qu'elle  n'aurait  été  dans  l'autre  système ,  et  il  ne la  recueille  qu'avec  crainte.  La  part  du  paysan
 est  si  réduite  ,  qu'il  vit  dans  une    misère  con-
 stante ;  et  quelques-uns  des  plus  fertiles  pays  de
@@ -2440,7 +2493,8 @@ i'ente,  qui  était  arbitraire,  est  devenue  perpétuelle et  inaltérable  
 
 Dans  le  royaume  de  Pologne  où  l'afFrancliissement  des  paysans  est  encore  tout  récent,  les corvées  se  perçoivent  en  nature;  mais  comme elles  sont  la  conséquence  d'un  contrat  volontaire ,  le  nombre  de  journées  que  doit  un  paysan se  proportionne  régulièrement  au  nombre  de mesures  de  terre  que  le  seigneur  lui  donne.  Cependant la  condition  du  paysan  ne  sera  vraiment fixée  que  quand  il  aura  échangé  cette redevance  contre  une  valeur  égale  payable  en produits  de  ses  fonds.
 
-L'interposition  du  législateur  que  nous  ré-^ clamions  en  faveur  du  métayer,  a  eu  lieu  dans presque  tous  les  pays  exploités  par  corvées ,  en faveur  du  paysan  ,  du  vassal  ou  du  serf.  Dans l'ancienne  France,  les  cens  furent  déclarés  imprescriptibles et  non  raclietables,  mais  aussi  ils ne  purent  plus  être  aggravés  par  le  seigneur.  En Angleterre,  le  copyholder  devait  payer  des  re^ devances  fixées  par  la  volonté  du  seigneur; mais  la  loi  déclara  que  cette  volonté  était  in-
+L'interposition  du  législateur  que  nous  ré-^ clamions  en  faveur  du  métayer,  a  eu  lieu  dans presque  tous  les  pays  exploités  par  corvées ,  en faveur  du  paysan  ,  du  vassal  ou  du  serf.  Dans l'ancienne  France,  les  cens  furent  déclarés  imprescriptibles et  non  raclietables,  mais  aussi  ils ne  purent  plus  être  aggravés  par  le  seigneur.  En
+Angleterre,  le  copyholder  devait  payer  des  re^ devances  fixées  par  la  volonté  du  seigneur; mais  la  loi  déclara  que  cette  volonté  était  in-
 
 TOME    I.  14
 
@@ -2493,14 +2547,17 @@ LIVRE     III,     CHAPITRÉ    VII.  213
 
 pays  où  le  régime  féodal  est  en  vigueur,  et  cest pour  cette  raison  que  les  capitations  ont  été  en tous  lieux  considérées  comme  une  marque  d'esclavage.
 
-Mais  cette  rente  levée  sur  la  personne,  en compensation  du  droit  que  le  maître  a  sur  son travail,  ne  pouvait  devenir  un  moyen  d'exploiter les  terres,  que  dans  un  pays  où  celles-ci sont  si  abondantes,  si  universellement  désertes , que  l'ouvrage  de  l'homme  est  tout,  et  que  le revenu  des  terres  est  compté  pour  rien.  Tel était  probablement  l'état  de  la  Russie  lorsque Yobroc  fut  fixé  pour  les  paysans  de  la  couronne.
+Mais  cette  rente  levée  sur  la  personne,  en compensation  du  droit  que  le  maître  a  sur  son travail,  ne  pouvait  devenir  un  moyen  d'exploiter les  terres,  que  dans  un  pays  où  celles-ci sont  si  abondantes,  si  universellement  désertes , que  l'ouvrage  de  l'homme  est  tout,  et  que  le revenu  des  terres  est  compté  pour  rien.  Tel était  probablement  l'état  de  la  Russie  lorsque
+Yobroc  fut  fixé  pour  les  paysans  de  la  couronne.
 Il  y  avait  plus  de  terres  fertiles  que  chacun  n'en pouvait  cultiver,  et  aucune  de  ces  terres  n'avait encore  été  améliorée  par  aucun  travail.  La  couronne abandonna  en  conséquence  à  ses  paysans l'usage  absolu  des  terres  où  leur  village  était situé,  et  au  lieu  de  leur  demander  en  échange ou  la  moitié  des  fruits,  ou  des  corvées,  ou  une rente  censive,  soit  en  nature,  soit  en  argent, levée  sur  le  sol ,  elle  exigea  d'eux  Yobroc ,  que chaque  esclave  mâle  paya  lorsqu'il  fut  arrivé à  l'âge  viril.  Ce  prix  de  rachat  ne  fut  pas  égal dans  toute  la  Russie.  Les  gouvernemeiis  de  cet empire  furent  divisés  en  quatre  classes;  et  Yobroc de  chacune  est  plus  ou  moins  fort  wselon  la  fertilité de  la  terre  ou  la  distance  des  marchés; mais  il  est  égal  pour  tous  les  hommes  d'ui\  même-
 
 214  DE    LA    RICHESSE     TERRITORIALE.
 
-gouvernement.  Nous  répétons  ce  mot  barbare, parce  que  le  paysan  russe,  outre  Yohroc,  paye une  seconde  capitation,  qui  seule  est  connue  sous ce  nom  ;  celle-ci  est  un  impôt  commun  à  tous  les Labitans  de  Fempire.
+gouvernement.  Nous  répétons  ce  mot  barbare, parce  que  le  paysan  russe,  outre  Yohroc,  paye une  seconde  capitation,  qui  seule  est  connue  sous ce  nom  ;  celle-ci  est  un  impôt  commun  à  tous  les
+Labitans  de  Fempire.
 
-La  liberté  a  fait  tant  de  progrès  dans  le  dernier demi-siècle,  que  les  paysans  qui  payent VobroG  forment  peut-être  aujourd'hui  la  classe  la plus  nombreuse  parmi  1rs  esclaves  des  nations civilisées.  En  1782,  on  comptait  quatre  millions six  cent  soixante-quinze  mille  individus  mâles parmi  les  paysans  russes  de  la  couronne.  Ce sont  de  beaucoup  les  plus  heureux  parmi  les serfs  de  cet  empire ,  dont  il  n'est  pas  rare  d'entendre vanter  le  bonheur  à  ceux  qui  regrettent les  anciens  temps,  et  qui  voient  avec  peine l'homme  recouvrer  ses  droits.  En  effet,  leur capitation  est  hiodérée  ,  leur  propriété  est  garantie ;par  la  loi,  et  chaque  village  ,  avec  l'autorisation de  ses  propres  magistrats  ,  distribue  les terres  qui  lui  sont  allouées,  aux  individus  dont il  se  compose.  Ceux-ci  ont  récemment  acquis  le droit  d'acheter  des  terres  en  propre;  ils  peuvent, à  prix  d'argent ,  obtenir  le  droit  de  voyager  jusqu'à trois  ans  dans  l'intérieur  de  l'empire;  ils  obtiennent aussi  quelquefois,  à  prix  d'argent,  la permission  de  se  faire  inscrire  parmi  les  bourgeois des  villes.  Avec  ces  privilèges ,  ils  jouissent  en  effet de  quelque  aisance  dans  leurs  ménages,  et  l'on
+La  liberté  a  fait  tant  de  progrès  dans  le  dernier demi-siècle,  que  les  paysans  qui  payent
+VobroG  forment  peut-être  aujourd'hui  la  classe  la plus  nombreuse  parmi  1rs  esclaves  des  nations civilisées.  En  1782,  on  comptait  quatre  millions six  cent  soixante-quinze  mille  individus  mâles parmi  les  paysans  russes  de  la  couronne.  Ce sont  de  beaucoup  les  plus  heureux  parmi  les serfs  de  cet  empire ,  dont  il  n'est  pas  rare  d'entendre vanter  le  bonheur  à  ceux  qui  regrettent les  anciens  temps,  et  qui  voient  avec  peine l'homme  recouvrer  ses  droits.  En  effet,  leur capitation  est  hiodérée  ,  leur  propriété  est  garantie ;par  la  loi,  et  chaque  village  ,  avec  l'autorisation de  ses  propres  magistrats  ,  distribue  les terres  qui  lui  sont  allouées,  aux  individus  dont il  se  compose.  Ceux-ci  ont  récemment  acquis  le droit  d'acheter  des  terres  en  propre;  ils  peuvent, à  prix  d'argent ,  obtenir  le  droit  de  voyager  jusqu'à trois  ans  dans  l'intérieur  de  l'empire;  ils  obtiennent aussi  quelquefois,  à  prix  d'argent,  la permission  de  se  faire  inscrire  parmi  les  bourgeois des  villes.  Avec  ces  privilèges ,  ils  jouissent  en  effet de  quelque  aisance  dans  leurs  ménages,  et  l'on
 
 LITRE    III,     CHAPITRE    VII.  ^5
 
@@ -2514,7 +2571,8 @@ Les  domaines  de  la  couronne,  dans  les  provinces autrefois  suédoises  et
 
 et  le  fermier  ou  les  sous-fermiers  ne  manquent guère  de  rendre  plus  dure  la  condition  des paysans.  Enfin,  de  nouvelles  terres  ont  souvent été  formées  par  Catherine  et  ses  prédécesseurs, pour  en  gratifier  quelque  favori  ;  et  alors les  paysans  des  terres  de  la  couronne,  ainsi donnés ,  perdaient  tous  leurs  privilèges  et  devenaient esclaves.  L'empereur  Alexandre  s'est  abstenu d'en  donner  jamais;  mais  aucune  loi  ne lie  à  cet  égard  ses  volontés  ou  celles  de  ses successeurs.
 
-En  1 782 ,  les  esclaves  qui  appartenaient  à  la noblesse  russe  formaient  une  population  de  six millions  six  cent  soixante- dix-huit  mille  individus mâles.  Parmi  ceux-ci,  le  plus  grand  nombre est  assujetti  aux  travaux  agricoles ,  et  paye Yohroc;  ce  sont  les  moins  malheureux,  quoique cet  obroC'  soit  variable  à  la  volonté  de leurs  maîtres,  et  que  le  reste  de  leur  propriété, non  plus  que  leur  personne  ,  ne  jouisse  d'aucune garantie;  en  sorte  que  tout  ce  qu'ils  ont épargné  par  une  longue  industrie,  pourrait légalement  leur  être  enlevé  tout  à  coup.  D'autres font  des  corvées  pour  leur  maître  ;  d'autres enfin  sont  donnés  en  bail  à  des  fermiers.  De plus  tous  les  esclaves  des  nobles  peuvent  être  enlevés aux  travaux  agricoles  pour  être  attachés aux  mines ,  aux  fabriques  et  aux  métiers ,  ou
+En  1 782 ,  les  esclaves  qui  appartenaient  à  la noblesse  russe  formaient  une  population  de  six millions  six  cent  soixante- dix-huit  mille  individus mâles.  Parmi  ceux-ci,  le  plus  grand  nombre est  assujetti  aux  travaux  agricoles ,  et  paye
+Yohroc;  ce  sont  les  moins  malheureux,  quoique cet  obroC'  soit  variable  à  la  volonté  de leurs  maîtres,  et  que  le  reste  de  leur  propriété, non  plus  que  leur  personne  ,  ne  jouisse  d'aucune garantie;  en  sorte  que  tout  ce  qu'ils  ont épargné  par  une  longue  industrie,  pourrait légalement  leur  être  enlevé  tout  à  coup.  D'autres font  des  corvées  pour  leur  maître  ;  d'autres enfin  sont  donnés  en  bail  à  des  fermiers.  De plus  tous  les  esclaves  des  nobles  peuvent  être  enlevés aux  travaux  agricoles  pour  être  attachés aux  mines ,  aux  fabriques  et  aux  métiers ,  ou
 pour  être  employés  aux   services   domestiques,
 
 LIVRE     III,     CHAPITRE     VII.  217
@@ -2610,7 +2668,8 @@ TOME  I.  15
 
 226  DE     LA    RICHESSE    TERRITORIALE.
 
-ont  fait  supprimer  les  intermédiaires  dans  les autres  carrières  ;  un  abîme  se  présente  entre Je  journalier,  et  toute  entreprise  de  manufacture ou  de  commerce ,  aussi-bien  que  de  fermage; et  la  classe  inférieure  a  perdu  fespéraiice  qui  la  soutenait,  dans  la  précédente  période de  la  civilisation.  Les  secours  même  de leur  paroisse ,  qui  sont  assurés  aux  journaliers anglais ,  augmentent  leur  dépendance  ;  dans l'état  de  souffrance  et  d'inquiétude  auquel  ils sont  réduits,  ils  peuvent  à  peine  conserver  le sentiment  de  la  dignité  humaine ,  ou  l'amour de  la  liberté;  et,  au  plus  haut  terme  de  la  civilisation moderne,  l'agriculture  se  rapproche  de cette  période  de  corruption  de  la  civilisation antique,  où  tout  l'ouvrage  des  champs  était lait  par  des  esclaves.
+ont  fait  supprimer  les  intermédiaires  dans  les autres  carrières  ;  un  abîme  se  présente  entre
+Je  journalier,  et  toute  entreprise  de  manufacture ou  de  commerce ,  aussi-bien  que  de  fermage; et  la  classe  inférieure  a  perdu  fespéraiice  qui  la  soutenait,  dans  la  précédente  période de  la  civilisation.  Les  secours  même  de leur  paroisse ,  qui  sont  assurés  aux  journaliers anglais ,  augmentent  leur  dépendance  ;  dans l'état  de  souffrance  et  d'inquiétude  auquel  ils sont  réduits,  ils  peuvent  à  peine  conserver  le sentiment  de  la  dignité  humaine ,  ou  l'amour de  la  liberté;  et,  au  plus  haut  terme  de  la  civilisation moderne,  l'agriculture  se  rapproche  de cette  période  de  corruption  de  la  civilisation antique,  où  tout  l'ouvrage  des  champs  était lait  par  des  esclaves.
 
 L'état  de  l'Irlande,  et  les  convulsions  auxquelles ce  malheureux  pays  est  sans  cesse  exposé ,  montrent  assez  combien  il  importe  au repos  et  à  la  sûreté  des  riches  eux-mêmes  que la  classe  agricole,  qui  forme  la  grande  majorité d'une  nation,  jouisse  de  l'aisance,  de  fespérance  et  du  bonheur.  Les  paysans  irlandais, qui  sont  toujours  prêts  à  se  soulever,  et  à  plonger leur  pays  dans  les  horreurs  d'une  guerre civile ,  vivent  dans  de  misérables  huttes ,  sur le  produit  d'un  carré  de  pommes -de- terre ,  et
 le  lait  d'une  vache.   Ils   sont  aujourd'hui    plus
@@ -2647,9 +2706,11 @@ I
 
 LIVRE     III,    CHAPITRE    VIII.  229
 
-un  prix  de  monopole.  On  rencontre  dans  l'Etat Ecclésiastique  plus  d'une  ville  qui  se  trouve  enclavée dans  une  ferme.  Il  est  bien  certain  que les  habitans  de  Népi ,  ou  ceux  de  Ronciglione , sont  dans  une  dépendance  absolue  du  fermier qui  les  entoure  de  toutes  parts,  ils  achètent  de lui  seul  toutes  les  denrées  qui  ne  peuvent  pas souffrir  de  longs  transports  ou  se  garder  longtemps,  comme  le  laitage,  les  herbages,  la  volaille. Si  la  ville  de  Vellétri  confine  avec  quatre fermiers ,  ou  celle  de  Tivoli  avec  dix ,  la  condition des  consommateurs  y  sera  d'autant  moins mauvaise  qu'ils  auront  plus  de  pourvoyeurs  ;  et plus  les  fermes  seront  petites ,  moins  les  fermiers pourront  exiger  un  prix  de  monopole.
+un  prix  de  monopole.  On  rencontre  dans  l'Etat
+Ecclésiastique  plus  d'une  ville  qui  se  trouve  enclavée dans  une  ferme.  Il  est  bien  certain  que les  habitans  de  Népi ,  ou  ceux  de  Ronciglione , sont  dans  une  dépendance  absolue  du  fermier qui  les  entoure  de  toutes  parts,  ils  achètent  de lui  seul  toutes  les  denrées  qui  ne  peuvent  pas souffrir  de  longs  transports  ou  se  garder  longtemps,  comme  le  laitage,  les  herbages,  la  volaille. Si  la  ville  de  Vellétri  confine  avec  quatre fermiers ,  ou  celle  de  Tivoli  avec  dix ,  la  condition des  consommateurs  y  sera  d'autant  moins mauvaise  qu'ils  auront  plus  de  pourvoyeurs  ;  et plus  les  fermes  seront  petites ,  moins  les  fermiers pourront  exiger  un  prix  de  monopole.
 
-Vis-à-vis  des  journaliers,  les  fermiers  exercent un  monopole  tout  semblable.  Les  habitans de  Népi  ou  de  Ronciglione,  lorsqu'ils  offrent leur  travail  contre  un  salaire ,  n'ont  à  traiter qu'avec  un  seul  homme ,  qui  est  maître  absolu de  les  réduire  au  plus  bas  terme  possible.  Ceux de  Vellétri  peuvent  espérer  une  concurrence  un peu  plus  grande  entre  quatre  voisins,  ceux  de Tivoli  une  concurrence  un  peu  plus  grande  encore entre  dix  ;  il  s'en  faut  bien  cependant  qu'ils se  sentent  assurés  que  leur  ouvrage  sera  payé  à son  prix.
+Vis-à-vis  des  journaliers,  les  fermiers  exercent un  monopole  tout  semblable.  Les  habitans de  Népi  ou  de  Ronciglione,  lorsqu'ils  offrent leur  travail  contre  un  salaire ,  n'ont  à  traiter qu'avec  un  seul  homme ,  qui  est  maître  absolu de  les  réduire  au  plus  bas  terme  possible.  Ceux de  Vellétri  peuvent  espérer  une  concurrence  un peu  plus  grande  entre  quatre  voisins,  ceux  de
+Tivoli  une  concurrence  un  peu  plus  grande  encore entre  dix  ;  il  s'en  faut  bien  cependant  qu'ils se  sentent  assurés  que  leur  ouvrage  sera  payé  à son  prix.
 
 D'ailleurs  le  gros  fermier  fait  une  économie immédiate  par  l'état  de  misère  auquel  il  a  ré-
 
@@ -2674,7 +2735,8 @@ Le  petit  fermier,  le  petit  propriétaire  peuvent se  trouver  dans  l'impo
 232  DE     LA    RICHESSE    TERRITORIALE.
 
 Les  avantages  dont  nous  venons  de  parler  tiennent tous  aux  conditions  que  les  gros  fermiers  sont en  état  d'imposer  à  ceux  avec  qui  ils  traitent.Quelques  autres  résultent  d'un  accroissement  réel  de richesses.  Le  petit  fermier,  ou  le  petit  propriétaire emploie  rarement  un  capital  sulïisant  même  pour sa  petite  exploitation;  il  est  toujours  pressé  de vendre,  il  est  rarement  en  état  d'acheter  à  temps.
-D'autre  part  le  grand  fermier  épargne  beaucoup de  temps  qui  est  perdu  par  le  petit.  La  direction d'un  ouvrage  demande  à  peu  près  le  même  degré d'attention  et  de  fatigue  sur  quelque  échelle  qu'il soit  entrepris ,  et  l'on  conduit  quarante  ouvriers aussi  facilement  que  quatre.  Mais  dix  fermiers faisaient  autrefois  en  même  temps  la  même  opération qu'un  seul  fait  aujourd'hui;  tout  ce  qui pouvait  être  alloué  comme  gages,  pour  le  tra-Vail  de  neuf  de  ces  dix  fermiers ,  peut  être  épargné aujourd'hui.  En  réunissant  dix  champs  en un  seul,  autant  de  clôtures  et  de  chemins  vicinaux peuvent  être  supprimés;  le  village  même avec  tout  le  terrain  qu'occupaient  ses  maisons et  ses  cours ,  peut  être  rendu  à  la  culture.
+D'autre  part  le  grand  fermier  épargne  beaucoup de  temps  qui  est  perdu  par  le  petit.  La  direction d'un  ouvrage  demande  à  peu  près  le  même  degré d'attention  et  de  fatigue  sur  quelque  échelle  qu'il soit  entrepris ,  et  l'on  conduit  quarante  ouvriers aussi  facilement  que  quatre.  Mais  dix  fermiers faisaient  autrefois  en  même  temps  la  même  opération qu'un  seul  fait  aujourd'hui;  tout  ce  qui pouvait  être  alloué  comme  gages,  pour  le  tra-
+Vail  de  neuf  de  ces  dix  fermiers ,  peut  être  épargné aujourd'hui.  En  réunissant  dix  champs  en un  seul,  autant  de  clôtures  et  de  chemins  vicinaux peuvent  être  supprimés;  le  village  même avec  tout  le  terrain  qu'occupaient  ses  maisons et  ses  cours ,  peut  être  rendu  à  la  culture.
 
 L'exploitation  en  grand  permet  de  faire  faire dans  le  même  temps,  à  un  même  nombre  d'hommes, une  plus  grande  masse  d'ouvrage;  elle tend  surtout  à  faire  obtenir  par  l'emploi  de  gros capitaux,  le  bénéfice  qu'on  obtenait  auparavant par  l'emploi  de  beaucoup  de  main-d'œuvre.  Elle
 
@@ -2687,30 +2749,35 @@ qui    s'abandonne    à   fexploitation    par   grandes
 
 234    DE  LA  RICHESSE  TERRITORIALE.
 
-fermes,  en  contemplant  l'état  où  elles  ont  réduit la  province  de  la  Campagne  de  Rome; c'est  le  nom  qu'on  donne  à  tout  le  pays  qui  s'étend depuis  la  montagne  de  Yiterbe  jusqu'à Terracine,  et  depuis  la  mer  jusqu'aux  montagnes de  la  Sabine.  Dans  cette  province  de  quatre-vingt-dix milles  de  longueur  sur  vingt-cinq de  large,  ou  deux  mille  deux  cent  cinquante milles  en  carré,  on  ne  compte  plus  aujourd'hui qu'environ  quarante  fermiers.  Ils  n'en  portent plus,  il  est  vrai,  le  nom,  qu'ils  regarderaient comme  au-dessoLis  d'eux.  On  les  appelle  mer" canti  di  tenute,  négocians  en  terres.  Ils  emploient à  ce  commerce  d'immenses  capitaux  ; et,  par  leur  extrême  richesse,  ils  rendent  la place  intenable  à  tous  leurs  concurrens.  Mais leur  manière  de  faire  valoir  les  terres ,  et  il  n'y a  aucun  doute  qu'elle  ne  soit  de  beaucoup  la plus  profitable  pour  eux ,  est  d'épargner  en  toute chose  sur  le  travail  de  l'homme,  de  se  contenter des  produits  naturels  du  sol,  de  n'avoir  en vue  que  le  pâturage ,  et  d'écarter  successivement tout  ce  qui  reste  de  population.  Ce  territoire de  Rome,  si  prodigieusement  fertile,  où cinq  arpens  nourrissaient  une  famille  et  formaient un  soldat,  où  la  vigne,  l'olivier,  le  figuier s'entremêlaient  aux  champs,  et  permettaient de  renouveler  trois  et  quatre  fois  les  récoltes par  année ,  à  peu  près  comme  dans  l'Etat  de
+fermes,  en  contemplant  l'état  où  elles  ont  réduit la  province  de  la  Campagne  de  Rome; c'est  le  nom  qu'on  donne  à  tout  le  pays  qui  s'étend depuis  la  montagne  de  Yiterbe  jusqu'à
+Terracine,  et  depuis  la  mer  jusqu'aux  montagnes de  la  Sabine.  Dans  cette  province  de  quatre-vingt-dix milles  de  longueur  sur  vingt-cinq de  large,  ou  deux  mille  deux  cent  cinquante milles  en  carré,  on  ne  compte  plus  aujourd'hui qu'environ  quarante  fermiers.  Ils  n'en  portent plus,  il  est  vrai,  le  nom,  qu'ils  regarderaient comme  au-dessoLis  d'eux.  On  les  appelle  mer" canti  di  tenute,  négocians  en  terres.  Ils  emploient à  ce  commerce  d'immenses  capitaux  ; et,  par  leur  extrême  richesse,  ils  rendent  la place  intenable  à  tous  leurs  concurrens.  Mais leur  manière  de  faire  valoir  les  terres ,  et  il  n'y a  aucun  doute  qu'elle  ne  soit  de  beaucoup  la plus  profitable  pour  eux ,  est  d'épargner  en  toute chose  sur  le  travail  de  l'homme,  de  se  contenter des  produits  naturels  du  sol,  de  n'avoir  en vue  que  le  pâturage ,  et  d'écarter  successivement tout  ce  qui  reste  de  population.  Ce  territoire de  Rome,  si  prodigieusement  fertile,  où cinq  arpens  nourrissaient  une  famille  et  formaient un  soldat,  où  la  vigne,  l'olivier,  le  figuier s'entremêlaient  aux  champs,  et  permettaient de  renouveler  trois  et  quatre  fois  les  récoltes par  année ,  à  peu  près  comme  dans  l'Etat  de
 
 I
 
 LIVRE     III,    CHAPITRE     VIII.  235
 
-Lucques,  qui  n'est  pas  plus  favorisé  par  la  nature ;  ce  territoire  a  vu  disparaître  peu  à  peu  les maisons  isolées ,  les  villages  ,  la  population  toute entière,  les  clôtures,  les  vigues,  les  oliviers  et tous  les  produits  qui  demandaient  l'attention continuelle,  le  labeur  et  surtout  l'affection  de l'homme.  De  vastes  champs  sont  venus  ensuite , et  les  mercanti  di  tenute  ont  trouvé  plus  économique d'en  faire  faire  les  semailles  et  les  moissons par  des  bandes  d'ouvriers  qui  descendent chaque  année  des  montagnes  de  la  Sabine  ;  ceuxci,  accoutumés  à  vivre  d'un  morceau  de  pain, dorment  en  plein  air  sous  la  rosée,  périssent par  centaines  de  la  fièvre  maremmane  dans  chaque campagne ,  faute  de  soins ,  et  se  contentent cependant,  pour  courir  ces  dangers ,  du  plus  misérable salaire.  Une  population  indigène  dans la  Campagne  de  Rome  serait  inutile  aux  fermiers, et  elle  a  complètement  disparu.  Quelques villes  demeurent  encore  debout  au  milieu des  vastes  champs  qui  appartiennent  à  un  seul maître  ;  mais  Népi  et  Ronciglione  voient  rapidement périr  des  habitans  qu'on  a  rendus  étrangers au  sol  par  lequel  ils  devaient  vivre,  et  l'on peut  calculer  d'avance  l'époque  attendue  où  la charrue  devra  passer  sur  le  terrain  qu'occupent leurs  palais  ;  comme  elle  passe  déjà  sur  les  ruines de  San  Lorenzo,  de  Vico,  de  Bracciano,  et  de Rome  elle-même.  D'autre  part  les  champs  à  leur
+Lucques,  qui  n'est  pas  plus  favorisé  par  la  nature ;  ce  territoire  a  vu  disparaître  peu  à  peu  les maisons  isolées ,  les  villages  ,  la  population  toute entière,  les  clôtures,  les  vigues,  les  oliviers  et tous  les  produits  qui  demandaient  l'attention continuelle,  le  labeur  et  surtout  l'affection  de l'homme.  De  vastes  champs  sont  venus  ensuite , et  les  mercanti  di  tenute  ont  trouvé  plus  économique d'en  faire  faire  les  semailles  et  les  moissons par  des  bandes  d'ouvriers  qui  descendent chaque  année  des  montagnes  de  la  Sabine  ;  ceuxci,  accoutumés  à  vivre  d'un  morceau  de  pain, dorment  en  plein  air  sous  la  rosée,  périssent par  centaines  de  la  fièvre  maremmane  dans  chaque campagne ,  faute  de  soins ,  et  se  contentent cependant,  pour  courir  ces  dangers ,  du  plus  misérable salaire.  Une  population  indigène  dans la  Campagne  de  Rome  serait  inutile  aux  fermiers, et  elle  a  complètement  disparu.  Quelques villes  demeurent  encore  debout  au  milieu des  vastes  champs  qui  appartiennent  à  un  seul maître  ;  mais  Népi  et  Ronciglione  voient  rapidement périr  des  habitans  qu'on  a  rendus  étrangers au  sol  par  lequel  ils  devaient  vivre,  et  l'on peut  calculer  d'avance  l'époque  attendue  où  la charrue  devra  passer  sur  le  terrain  qu'occupent leurs  palais  ;  comme  elle  passe  déjà  sur  les  ruines de  San  Lorenzo,  de  Vico,  de  Bracciano,  et  de
+Rome  elle-même.  D'autre  part  les  champs  à  leur
 
 236  DE    LA     RICHESSE     TERRITORIALE.
 
 tour  font  place  au  pâturage,  et  dans  ceux-ci  les ronces  et  les  genêts  empiètent  chaque  jour  la place  des  graminées;  au  centre  de  la  civilisation ,  on  voit  renaître  les  steppes  de  la  Tartarie.
 
-Le  législateur  est  sans  doute  appelé  à  arrêter cette  proscription  de  la  population  exercée  au nom  de  la  propriété.  Ce  n'est  pas  pour  qu'on  empêche la  terre  de  produire ,  et  l'homme  d'employer utilement  son  travail ,  que  le  droit  du premier  occupant  a  été  garanti.  Mais  ce  qui rend  le  devoir  du  législateur  plus  étroit  encore  , c'est  que  tout  le  mal  qui  résulte  de  cette  exploitation vicieuse  est  son  ouvrage.  La  nature  avait préparé  un  correctif  aux  malheurs  résultant  de Taccumulation  des  propriétés  :  c'était  la  multiplication des  familles  et  le  partage  égal  des  héritages qui  devaient  s'ensuivre.  Le  fléau  des grandes  richesses ,  non  moins  redoutable  pour la  société  que  celui  d'une  grande  misère,  se  serait dissipé  de  lui-même,  si  le  législateur  n'avait pas  cherché  à  les  rendre  éternelles  par  des primogénitures.  La  loi  ne  peut  point,  peut-être, sans  faire  trop  sentir  sa  pesanteur  ,  régler  l'étendue d'une  ferme  ;  mais  elle  doit  sans  cesse avoir  en  vue  de  rendre  fréquens  les  partages  de propriété  ,  pour  éviter  le  plus  grand  malheur national ,  celui  qu'éprouve  aujourd'hui  la  Campagne de  Rome  ,  l'expulsion  de  la  nation  hors de  ses  propres  foyers.
+Le  législateur  est  sans  doute  appelé  à  arrêter cette  proscription  de  la  population  exercée  au nom  de  la  propriété.  Ce  n'est  pas  pour  qu'on  empêche la  terre  de  produire ,  et  l'homme  d'employer utilement  son  travail ,  que  le  droit  du premier  occupant  a  été  garanti.  Mais  ce  qui rend  le  devoir  du  législateur  plus  étroit  encore  , c'est  que  tout  le  mal  qui  résulte  de  cette  exploitation vicieuse  est  son  ouvrage.  La  nature  avait préparé  un  correctif  aux  malheurs  résultant  de
+Taccumulation  des  propriétés  :  c'était  la  multiplication des  familles  et  le  partage  égal  des  héritages qui  devaient  s'ensuivre.  Le  fléau  des grandes  richesses ,  non  moins  redoutable  pour la  société  que  celui  d'une  grande  misère,  se  serait dissipé  de  lui-même,  si  le  législateur  n'avait pas  cherché  à  les  rendre  éternelles  par  des primogénitures.  La  loi  ne  peut  point,  peut-être, sans  faire  trop  sentir  sa  pesanteur  ,  régler  l'étendue d'une  ferme  ;  mais  elle  doit  sans  cesse avoir  en  vue  de  rendre  fréquens  les  partages  de propriété  ,  pour  éviter  le  plus  grand  malheur national ,  celui  qu'éprouve  aujourd'hui  la  Campagne de  Rome  ,  l'expulsion  de  la  nation  hors de  ses  propres  foyers.
 
 LIVRE     III,     CHAPITRE     VIII.  237
 
-Tandis  qu'en  Angleterre  la  classe  des  paysans marche  rapidement  à  sa  destruction ,  qu'elle  est déjà  détruite  dans  la  Campagne  de  Rome,  elle s'élève  en  France,  se  fortifie ,  et,  sans  abandonner le  travail  manuel ,  elle  jouit  de  l'abondance, développe  son  esprit,  et  adopte,  quoique  avec lenteur,  les  découvertes  de  la  science.  Une  longue guerre  et  de  pesantes  contributions  n'ont pu  arrêter  les  progrès  que  l'acquisition  du  droit de  propriété  a  fait  faire  aux  habitans  des  campagnes. Les  provinces  les  plus  industrieuses  ont été  amenées  par-là  à  une  modification  inattendue du  bail  à  ferme  :  c'est  Yamodiatiou  parcellaire. Un  grand  propriétaire,  plutôt  que  de donner  sa  ferme  à  exploiter  à  un  seul  fermier, trouve  aujourd'hui  infiniment  mieux  son  compte à  partager  son  domaine  entre  un  grand  nombre de  paysans  ses  voisins,  qui  prennent  chacun  de lui  autant  de  terrain  qu'il  leur  en  faut  pour  les occuper  toute  l'année.  Le  paysan  sacrifie  en général ,  il  est  vrai ,  la  terre  qu'il  tient  à  ferme à  celle  qu'il  possède  en  propre  ;  cependant lune  et  l'autre  sont  cultivées  avec  cette  affection que  donne  au  laboureur  un  intérêt  direct, et  cette  intelligence  qui  s'est  développée  en lui  depuis  que  son  seigneur  ne  peut  plus  l'opprimer. En  effet,  la  classe  agricole  est  en France  aussi  heureuse  que  lui  permettent  de l'être  les  circonstances  politiques  où  se  trouve
+Tandis  qu'en  Angleterre  la  classe  des  paysans marche  rapidement  à  sa  destruction ,  qu'elle  est déjà  détruite  dans  la  Campagne  de  Rome,  elle s'élève  en  France,  se  fortifie ,  et,  sans  abandonner le  travail  manuel ,  elle  jouit  de  l'abondance, développe  son  esprit,  et  adopte,  quoique  avec lenteur,  les  découvertes  de  la  science.  Une  longue guerre  et  de  pesantes  contributions  n'ont pu  arrêter  les  progrès  que  l'acquisition  du  droit de  propriété  a  fait  faire  aux  habitans  des  campagnes. Les  provinces  les  plus  industrieuses  ont été  amenées  par-là  à  une  modification  inattendue du  bail  à  ferme  :  c'est  Yamodiatiou  parcellaire. Un  grand  propriétaire,  plutôt  que  de donner  sa  ferme  à  exploiter  à  un  seul  fermier, trouve  aujourd'hui  infiniment  mieux  son  compte à  partager  son  domaine  entre  un  grand  nombre de  paysans  ses  voisins,  qui  prennent  chacun  de lui  autant  de  terrain  qu'il  leur  en  faut  pour  les occuper  toute  l'année.  Le  paysan  sacrifie  en général ,  il  est  vrai ,  la  terre  qu'il  tient  à  ferme à  celle  qu'il  possède  en  propre  ;  cependant lune  et  l'autre  sont  cultivées  avec  cette  affection que  donne  au  laboureur  un  intérêt  direct, et  cette  intelligence  qui  s'est  développée  en lui  depuis  que  son  seigneur  ne  peut  plus  l'opprimer. En  effet,  la  classe  agricole  est  en
+France  aussi  heureuse  que  lui  permettent  de l'être  les  circonstances  politiques  où  se  trouve
 
 238    DE  LA  RICHESSE  TERRITORIALE.
 
 aujourd'hui  une   patrie    qu'elle   aime    avec  en-
 thousiasme.
 
-En  cherchant  à  faire  comprendre  quels  graves inconvéniens  peuvent  résulter  de  l'étendue  des fermes,  et  du  renoncement  des  fermiers  à  tout travail  manuel  ,  nous  n'avons  point  traité  à fond  la  question  de  la  grande  et  ôs  la  petite culture  ;  nous  ne  le  pouvions  point ,  car  elle rentre  bien  davantage  dans  la  science  de  l'agriculture que  dans  celle  de  l'économie  politique. Le  climat ,  l'exposition  ,  les  marchés , déterminent  la  nature  des  récoltes  qu'on  demande à  la  ten'e  ,  et  la  nature  de  ces  récoltes détermine  la  grandeur  des  fermes  ou  des  métairies. Le  sjstème  qui  convient  aux  terres  à blé  et  aux  prairies ,  est  ruineux  pour  les  vignes , les  oliviers,  les  vergers.  La  grande  culture  appartient aux  produits  qui  sont  obtenus  surtout à  l'aide  des  animaux  ,  la  petite  à  ceux  qui  demandent les  soins  diligens  et  quelquefois  minutieux de  l'homme.  Le  plus  souvent  il  ne  dépend point  de  nous  de  choisir  entre  elles  ;  aussi  l'étendue des  propriétés  ne  détermine  point  la  préférence donnée  à  l'une  ou  à  l'autre.  En  Toscane , pays  de  petite  culture,  un  grand  domaine  (  ujui Fattoria)  est  divisé  en  vingt  ou  trente  métairies  ; dans  le  patrimoine  de  Saint- Pierre,  pays  de grande  culture ,  sept  ou  huit  domaines  sont souvent  réunis  ensemble  par  un  seul  fermier.
+En  cherchant  à  faire  comprendre  quels  graves inconvéniens  peuvent  résulter  de  l'étendue  des fermes,  et  du  renoncement  des  fermiers  à  tout travail  manuel  ,  nous  n'avons  point  traité  à fond  la  question  de  la  grande  et  ôs  la  petite culture  ;  nous  ne  le  pouvions  point ,  car  elle rentre  bien  davantage  dans  la  science  de  l'agriculture que  dans  celle  de  l'économie  politique. Le  climat ,  l'exposition  ,  les  marchés , déterminent  la  nature  des  récoltes  qu'on  demande à  la  ten'e  ,  et  la  nature  de  ces  récoltes détermine  la  grandeur  des  fermes  ou  des  métairies. Le  sjstème  qui  convient  aux  terres  à blé  et  aux  prairies ,  est  ruineux  pour  les  vignes , les  oliviers,  les  vergers.  La  grande  culture  appartient aux  produits  qui  sont  obtenus  surtout à  l'aide  des  animaux  ,  la  petite  à  ceux  qui  demandent les  soins  diligens  et  quelquefois  minutieux de  l'homme.  Le  plus  souvent  il  ne  dépend point  de  nous  de  choisir  entre  elles  ;  aussi  l'étendue des  propriétés  ne  détermine  point  la  préférence donnée  à  l'une  ou  à  l'autre.  En  Toscane , pays  de  petite  culture,  un  grand  domaine  (  ujui
+Fattoria)  est  divisé  en  vingt  ou  trente  métairies  ; dans  le  patrimoine  de  Saint- Pierre,  pays  de grande  culture ,  sept  ou  huit  domaines  sont souvent  réunis  ensemble  par  un  seul  fermier.
 
 LIVRE    III,     CHAPITRE     VIII.  239
 
@@ -2735,7 +2802,8 @@ pauvre.  Le  cottager  est  inférieur  en  jouissances , en  espérances  ,  en
 
 lors  il  me  semble  que  le  but  de  la  création  de la  richesse  est  manqué.
 
-En  y  regardant  de  plus  près,  je  m'afflige  de voir  toutes  les  petites  jouissances  que  donne  la nature,  retranchées  avec  l'homme  qui  doit  en jouir.  Point  de  vergers  ,  point  d'arbres  fruitiers n'égaient  la  campagne  ;  non  que  le  climat  les repousse  ,  il  est  égal  à  celui  d'une  partie  de  la France ,  et  meilleur  que  celui  de  l'Allemagne  ; mais  les  soins  minutieux  des  arbres  fruitiers  sont au-dessous  de  l'attention  du  fermier  de  cinq  cents acres  ;  de  même  il  ne  se  donne  point  la  peine d'élever  de  la  volaille  :  des  vaisseaux  chargés d'œufs  arrivent  de  Normandie  pour  approvisionner les  marchés  anglais.  Il  a  de  grands  troupeaux de  vaches ,  et  sa  laiterie  est  montée  avec une  élégance  et  une  propreté  qui  nous  fait  envie ,  mais  il'  ne  vend  point  de  beurre ,  de  crème  , ni  de  laitage.  Enfin  il  méprise  davantage  encore l'art  du  jardinage,  en  sorte  qu'on  ne  trouve  des légumes  en  abondance  que  dans  le  voisinage  des grandes  villes ,  ou  dans  le  potager  des  seigneurs.
+En  y  regardant  de  plus  près,  je  m'afflige  de voir  toutes  les  petites  jouissances  que  donne  la nature,  retranchées  avec  l'homme  qui  doit  en jouir.  Point  de  vergers  ,  point  d'arbres  fruitiers n'égaient  la  campagne  ;  non  que  le  climat  les repousse  ,  il  est  égal  à  celui  d'une  partie  de  la
+France ,  et  meilleur  que  celui  de  l'Allemagne  ; mais  les  soins  minutieux  des  arbres  fruitiers  sont au-dessous  de  l'attention  du  fermier  de  cinq  cents acres  ;  de  même  il  ne  se  donne  point  la  peine d'élever  de  la  volaille  :  des  vaisseaux  chargés d'œufs  arrivent  de  Normandie  pour  approvisionner les  marchés  anglais.  Il  a  de  grands  troupeaux de  vaches ,  et  sa  laiterie  est  montée  avec une  élégance  et  une  propreté  qui  nous  fait  envie ,  mais  il'  ne  vend  point  de  beurre ,  de  crème  , ni  de  laitage.  Enfin  il  méprise  davantage  encore l'art  du  jardinage,  en  sorte  qu'on  ne  trouve  des légumes  en  abondance  que  dans  le  voisinage  des grandes  villes ,  ou  dans  le  potager  des  seigneurs.
 Le  riche  fermier  ne  s'occupe  que  des  marchés •de  blé  et  de  bétail  ;  tous  les  détails  de  l'agriculture qui  rapportent  peu  d'argent,  mais  beaucoup de  jouissances  aux  pauvres  ménages  du  continent ,  lui  paraissent  indignes  de  lui.
 
 Tout  a  donc  été  sacrifié  à  l'art  de  produire  du blé  ;  mais  alors  par  quelle  bizarrerie  le  fermier
@@ -2795,7 +2863,8 @@ La  législation  anglaise  a  cherché ,  de  son côté ,  à  favoriser  cett
 
 LIVRE     III,    CHAPITRE    IX.  247
 
-croît  très-sensiblement  dans  chaque  comté  ^ Presque  toutes  les  fois  qu'un  pareil  bail  se termine,  le  propriétaire,  au  lieu  de  le  renouveler ,  afferme  sa  terre  pour  le  terme  de  vingtun  ans  ;  et  il  ne  laisse  subsister  d'autres  freeholds  que  ceux  qu'il  juge  nécessaires  pour conserver  son  influence  dans  les  élections  de comtés.  En  Irlande,  les  petites  possessions  qui sont  accordées  aux  cottagers  leurs  sont  cédées pour  la  vie ,  ce  qui  en  fait  autant  de  francstenanciers  complètement  dépendans  du  seigneur à  chaque  élection.  Si  le  législateur  voulait encourager  cette  forme  d'exploitation,  il aurait  dû  exiger ,  pour  qu'un  franc-tenancier eût  droit  de  voter,  qu'il  jouît  d'un  revenu  bien supérieur  à  celui  de  quarante  shellings,  qu'a fixé  la  loi.  La  prime  accordée  au  morcellement de  cette  seule  espèce  d'exploitation,  et l'exclusion  prononcée  contres  toutes  les  autres, sont  aussi  contraires  au  but  économique  qu'au
+croît  très-sensiblement  dans  chaque  comté  ^
+Presque  toutes  les  fois  qu'un  pareil  bail  se termine,  le  propriétaire,  au  lieu  de  le  renouveler ,  afferme  sa  terre  pour  le  terme  de  vingtun  ans  ;  et  il  ne  laisse  subsister  d'autres  freeholds  que  ceux  qu'il  juge  nécessaires  pour conserver  son  influence  dans  les  élections  de comtés.  En  Irlande,  les  petites  possessions  qui sont  accordées  aux  cottagers  leurs  sont  cédées pour  la  vie ,  ce  qui  en  fait  autant  de  francstenanciers  complètement  dépendans  du  seigneur à  chaque  élection.  Si  le  législateur  voulait encourager  cette  forme  d'exploitation,  il aurait  dû  exiger ,  pour  qu'un  franc-tenancier eût  droit  de  voter,  qu'il  jouît  d'un  revenu  bien supérieur  à  celui  de  quarante  shellings,  qu'a fixé  la  loi.  La  prime  accordée  au  morcellement de  cette  seule  espèce  d'exploitation,  et l'exclusion  prononcée  contres  toutes  les  autres, sont  aussi  contraires  au  but  économique  qu'au
 
 ^  Ce  n'est  pas  proprement  ie  nombre  desjree-holdér's^ <[ui  décroît  en  Angleterre  ,  mais  l'étendue  des  terres  soumises à  ce  système  d'exploitation.  Les  seigneurs,  pour avoir  un  grand  nombre  d'électeurs  à  leurs  ordres ,  multiplient les  Jree-holds  aux  approches  des  élections  générales; mais  ce  ne  sont  jamais  de  grands  domaines  qu'ils concèdent  ainsi  à  leurs  fermiers ,  il  les  réduisent  au  contraire à  la  plus  basse  limite  légale,  d'une  valeur  annuelle de  quarante  shellings,  tandis  qu'ils  mettent  à  ferme  toutes les  terres  dont  ils  veulent  tirer  un  revenu.
 
@@ -2842,13 +2911,15 @@ L'Angleterre ,  comme  nous  l'avons  vu ,  est  un pays  de  grandes  fermes.  
 
 oouvrer  de  Targent  par  la  vente  de  leurs  denrées ,  dont  la  presque  totalité  passe  en  effet  sur le  marché.  Ces  fermiers  ne  peuvent  pas  continuer une  industrie  perdante  ;  si  le  blé  qu'ils  récoltent et  qu'ils  vendent  ne  leur  rembourse  pas les  salaires  qu'ils  avancent,  ils  retireront  leur capital  de  l'agriculture,  ils  rendront  la  terre déserte  au  propriétaire ,  qui  n'en  obtiendra  plus aucun  revenu ,  ce  n'est  pas  leur  affaire  ;  ils  congédieront leurs  ouvriers,  qui  mourront  de  faim , ce  n'est  pas  leur  affaire  non  plus,  et  la  production du  blé  cessera.  Or ,  les  propriétaires de  terre  et  les  fermiers  disent  tous  d'une  voix , en  Angleterre,  que  le  prix  actuel  de  cinquante à  soixante  sbellings  le  quarter,  est  à  peine  un prix  rémunérateur ,  remunerating  price ,  qu'il compense  tout  juste  les  frais  de  production ,  et que ,  si  ce  prix  vient  à  baisser ,  ils  seront  obligés d'abandonner  la  culture  du  blé.
 
-D'autre  part ,  les  pays  qui  bordent  la  Baltique, la  mer  Noire,  et  la  mer  Méditerranée,  et les  pays  qui  bordent  les  grandes  rivières  d'Amérique, offrent  des  quantités  de  blé  sufïisantes  pour nourrir  toute  l'Angleterre ,  à  un  prix  infiniment inférieur  à  ce  prix  rémunérateur.  Le  plus  beau blé,  qui  se  vendait  cinquante  -  six  shellings  le quarter  en  Angleterre  ,  étoit  offert  au  mois d'août  1 826  ,  sur  le  port  de  Dantzig ,  et  même  de Lubeck,  à  dix-sept  shellings.  Ce  printemps,  le
+D'autre  part ,  les  pays  qui  bordent  la  Baltique, la  mer  Noire,  et  la  mer  Méditerranée,  et les  pays  qui  bordent  les  grandes  rivières  d'Amérique, offrent  des  quantités  de  blé  sufïisantes  pour nourrir  toute  l'Angleterre ,  à  un  prix  infiniment inférieur  à  ce  prix  rémunérateur.  Le  plus  beau blé,  qui  se  vendait  cinquante  -  six  shellings  le quarter  en  Angleterre  ,  étoit  offert  au  mois d'août  1 826  ,  sur  le  port  de  Dantzig ,  et  même  de
+Lubeck,  à  dix-sept  shellings.  Ce  printemps,  le
 
 m
 
 LIVRE     III,     CHAPITRE     X.  253
 
-ministère  a  été  alarmé  sur  l'état  des  récoltes  en Angleterre ,  il  a  demandé  au  parlement  la  permission d'introduire ,  au  cas  de  besoin ,  une quantité  limitée  de  blé,  sous  un  droit  de  dix shellings  par  quarter  ;  il  a  rencontré  la  plus  violente opposition,  même  à  cette  mesure  temporaire, de  la  part  de  l'aristocratie,  et  il  n'en a  triomphé  que  par  l'appel  h  son  aide  de  toutes ses  créatures.
+ministère  a  été  alarmé  sur  l'état  des  récoltes  en
+Angleterre ,  il  a  demandé  au  parlement  la  permission d'introduire ,  au  cas  de  besoin ,  une quantité  limitée  de  blé,  sous  un  droit  de  dix shellings  par  quarter  ;  il  a  rencontré  la  plus  violente opposition,  même  à  cette  mesure  temporaire, de  la  part  de  l'aristocratie,  et  il  n'en a  triomphé  que  par  l'appel  h  son  aide  de  toutes ses  créatures.
 
 Cependant  une  crise  commerciale  tourmentait les  manufactures  de  cette  nation  qui  a  des-
 tiné plus  de   la   moitié    de  sa   population  aux
@@ -2882,11 +2953,14 @@ Mais  que  fera  le  journalier?  Malgré  l'inconcevable diminution  de  main-d
 
 256    DE  LA  RICHESSE  TERRITORIALE.
 
-d'iiui  qui  goit  en  état  de  les  recevoir?  L'agriculture emploie  en  Angleterre  un  peu  moins  de  bras que  tous  les  autres  métiers  réunis,  tandis  qu'en France  elle  en  emploie  quatre  fois  autant  que tous  les  métiers  réunis;  comment  un  seul  métier ,  comment  tous  les  métiers  réunis ,  recevraient-ils dans  leur  sein  tous  les  agriculteurs  ?
+d'iiui  qui  goit  en  état  de  les  recevoir?  L'agriculture emploie  en  Angleterre  un  peu  moins  de  bras que  tous  les  autres  métiers  réunis,  tandis  qu'en
+France  elle  en  emploie  quatre  fois  autant  que tous  les  métiers  réunis;  comment  un  seul  métier ,  comment  tous  les  métiers  réunis ,  recevraient-ils dans  leur  sein  tous  les  agriculteurs  ?
 
 Y  a-t-il  un  gouvernement  qui  pût  volontairement exposer  la  moitié  de  la  nation  qu'il gouverne  k  une  crise  semblable?  S'il  le  faisait, pourrait-il  résister  ensuite  à  l'explosion  de  son désespoir  ?  Ceux  auxquels  on  sacrifierait  ainsi  les agriculteurs  y  trouveraient-ils  eux-mêmes  ensuite aucun  avantage?  Les  mêmes  agriculteurs  sont les  consommateurs  les  plus  rapprochés  et  les plus  sûrs  des  manufactures  anglaises.  La  cessation de  leur  consommation  porterait  à  l'industrie un  échec  plus  funeste  que  la  clôture  d'un  des plus  grands  marchés  étrangers.
 
-Je  conçois,  il  est  vrai,  qu'on  m'accusera  de porter  les  choses  à  l'extrême ,  et  j'entends  déjà un  économiste  me  dire  que  dans  les  pays  qui fournissent  de  blés  l'Angleterre,  pas  plus  qu'en Angleterre,  la  culture  du  blé  ne  saurait  continuer si  elle  ne  donne  pas  un  prix  rémunérateur  ;  que les  terres  à  blé  de  Pologne  ne  rendant  pas  le profit  qu'on  peut  trouver  dans  toute  autre  industrie, les  fermiers  de  Pologne  feront  un  autre usage  de  leurs  capitaux;  que  les  terres  jN°.  4, N".  5,  N^  6,  cesseront  d'être  cultivées  en  Po-
+Je  conçois,  il  est  vrai,  qu'on  m'accusera  de porter  les  choses  à  l'extrême ,  et  j'entends  déjà un  économiste  me  dire  que  dans  les  pays  qui fournissent  de  blés  l'Angleterre,  pas  plus  qu'en
+Angleterre,  la  culture  du  blé  ne  saurait  continuer si  elle  ne  donne  pas  un  prix  rémunérateur  ;  que les  terres  à  blé  de  Pologne  ne  rendant  pas  le profit  qu'on  peut  trouver  dans  toute  autre  industrie, les  fermiers  de  Pologne  feront  un  autre usage  de  leurs  capitaux;  que  les  terres  jN°.  4,
+N".  5,  N^  6,  cesseront  d'être  cultivées  en  Po-
 
 LIVRE     III,     CHAPITRE     X.  257
 
@@ -2894,7 +2968,8 @@ logne  comme  en  Angleterre,  tandis  que  les terres  N".  4  ,  N\  2,  N°  
 
 Les  économistes  qui  parlent  ainsi,  et  qui  se  figurent qu'avec  leurs  huit  numéros  ils  peuvent  désigner non-seulement  tous  les  degrés  de  fertilité, mais  toutes  les  causes  qui  influent  sur  la  production agricole ,  n'ont  jamais  réfléchi  sur  les  difîerentes  espèces  d'exploitations;  ils  ne  savent  point que  dans  l'exploitation  par  corvée ,  le  travail  qui produira  le  blé  a  été  payé  une  fois  pour  toutes d'avance,  qu'il  continue  dès  lors  à  être  dû  de génération  en  génération,  de  telle  sorte  que  celui qui  vend  le  blé  ne  trouve  jamais  qu'il  lui  revient trop  cher ,  ou  qu'il  le  vend  trop  bon  marché pour  en  continuer  la  culture  ;  le  blé  ne  lui  coûte autre  chose  que  quelques  centaines  de  coups  de bâton  à  distribuer  parmi  ses  paysans,  et  à  quelque prix  qu'il  le  vende ,  il  se  tient  toujours pour  payé  des  coups  de  bâton  qu'il  a  donnés.
 
-Nous  l'avons  vu,  dans  les  immenses  pays  cultivés par  corvées,  et  qui  comprennent  toute  la Pologne,  les  contrées  les  plus  fertiles  de  la  Russie méridionale,  et  bien  d'autres  régions  barbares, la  terre  est  divisée  en  deux  parts,  celle  du  paysan et  celle  du  seigneur.  La  part  du  paysan  nourrit la  nation  cultivatrice;  le  produit  de  la  part  du
+Nous  l'avons  vu,  dans  les  immenses  pays  cultivés par  corvées,  et  qui  comprennent  toute  la
+Pologne,  les  contrées  les  plus  fertiles  de  la  Russie méridionale,  et  bien  d'autres  régions  barbares, la  terre  est  divisée  en  deux  parts,  celle  du  paysan et  celle  du  seigneur.  La  part  du  paysan  nourrit la  nation  cultivatrice;  le  produit  de  la  part  du
 seigneur  se   vend   tout  entier  au  dehors ,  c'est
 
 TOME    I  17
@@ -2929,7 +3004,8 @@ La  richesse,  nous  ne  pouvons  nous  lasser  de le  répéter,  n'est  point 
 
 LIVRE     III,     CHAPITRE     X.  261
 
-11  est  qu  uii  des  moyens  d'arriver  à  ce  but.  Le svstème  des  grandes  fermes,  des  grands  capitaux employés  à  l'agriculture,  de  l'union  des sciences  naturelles  à  ces  grandes  exploitations  , a  favorisé,  nous  ne  le  nions  point,  de  certains progrès  de  la  richesse  ;  les  labourages  sont  mieux faits ,  les  mauvaises  herbes  sont  mieux  extirpées des  champs,  les  moissons  sont  plus  abondantes en  proportion  des  semailles ,  de  même  que  tout l'entretien  du  bétail  est  mieux  entendu  ;  mais  l'i  ndustrie  d'où  dépend  la  subsistance  même  de  la nation  entière  est  constamment  soumise  aux cours  des  marchés;  la  culture  du  blé  doit  être reprise  ou  abandonnée  en  Angleterre  selon  que les  mercuriales  de  Dantzig,  de  Taganrok  ou de  Kentucky  indiquent  du  profit  ou  de  la  perte pour  les  blés  anglais ,  ou  pour  les  blés  russes  ou américains.  Gela  doit  être  dans  un  pays  où  Je blé  n'est  cultivé  que  pour  le  vendre  ;  un  fermier de  mille  acres,  récoltant  chaque  année,  tantôt sur  une  partie  de  ses  champs ,  tantôt  sur  l'autre  , I  environ  douze  cents  quarters  de  blé  ,  n'en  consomme pas  plus  de  vingt  à  trente  pour  lui  même ou  sa  famille  ;  tout  le  reste  doit  être  vendu ,  et  la valeur  mercantile  est  la  seule  chose  qui  l'occupe dans  sa  production.  Mais  si  les  fermes  au  lieu de  mille  acres  étaient  de  cinquante  ;  si  les  vingt familles  qui  remplaceraient  le  grand  fermier  cul-
+11  est  qu  uii  des  moyens  d'arriver  à  ce  but.  Le svstème  des  grandes  fermes,  des  grands  capitaux employés  à  l'agriculture,  de  l'union  des sciences  naturelles  à  ces  grandes  exploitations  , a  favorisé,  nous  ne  le  nions  point,  de  certains progrès  de  la  richesse  ;  les  labourages  sont  mieux faits ,  les  mauvaises  herbes  sont  mieux  extirpées des  champs,  les  moissons  sont  plus  abondantes en  proportion  des  semailles ,  de  même  que  tout l'entretien  du  bétail  est  mieux  entendu  ;  mais  l'i  ndustrie  d'où  dépend  la  subsistance  même  de  la nation  entière  est  constamment  soumise  aux cours  des  marchés;  la  culture  du  blé  doit  être reprise  ou  abandonnée  en  Angleterre  selon  que les  mercuriales  de  Dantzig,  de  Taganrok  ou de  Kentucky  indiquent  du  profit  ou  de  la  perte pour  les  blés  anglais ,  ou  pour  les  blés  russes  ou américains.  Gela  doit  être  dans  un  pays  où  Je blé  n'est  cultivé  que  pour  le  vendre  ;  un  fermier de  mille  acres,  récoltant  chaque  année,  tantôt sur  une  partie  de  ses  champs ,  tantôt  sur  l'autre  ,
+I  environ  douze  cents  quarters  de  blé  ,  n'en  consomme pas  plus  de  vingt  à  trente  pour  lui  même ou  sa  famille  ;  tout  le  reste  doit  être  vendu ,  et  la valeur  mercantile  est  la  seule  chose  qui  l'occupe dans  sa  production.  Mais  si  les  fermes  au  lieu de  mille  acres  étaient  de  cinquante  ;  si  les  vingt familles  qui  remplaceraient  le  grand  fermier  cul-
 tivaient elles-mêmes  leurs   champs  ,    chacune,
 
 262  DE     LA     RICHESSE    TERRITORIALE.
@@ -2955,16 +3031,19 @@ La  fluctuation  des  spéculations  ne  se  fera  sentir que  sur  le  cinquiè
 
 LIVRE     III,     CHAPITRE     X.  265
 
-Jations,  celles  résultant  des  deux  erreurs  que  les Anglais  nomment  oi^er  trading  and  under  tra^ ding  (  excès  en  plus  ou  en  moins  dans  le  commerce), se  font  sentir  sur  la  totalité  des  blés  produits, et  affectent  la  nation  tout  entière.
+Jations,  celles  résultant  des  deux  erreurs  que  les
+Anglais  nomment  oi^er  trading  and  under  tra^ ding  (  excès  en  plus  ou  en  moins  dans  le  commerce), se  font  sentir  sur  la  totalité  des  blés  produits, et  affectent  la  nation  tout  entière.
 
-Ce  n  est  pas  tout  :  les  Anglais  nous  représentent leurs  grandes  fermes  comme  le  seul  moyen de  perfectionner  l'agriculture,  c'est-à-dire  de  se procurer  une  plus  grande  abondance  de  produits ruraux  à  meilleur  marché ,  et  voici  que  tout  au contraire  ils  les  produisent  plus  chèrement.  Voici que  ces  fermiers  si  riches,  si  intelligens,  si  bien secondés  par  tous  les  progrès  des  sciences,  dont les  attelages  sont  si  beaux,  les  haies  si  bien closes  j  les  champs  si  nets  de  mauvaise  herbe, ne  peuvent  soutenir  la  concurrence  du  misérable pajsan  polonais,  ignorant,  abruti  par  l'esclavage, ne  trouvant  de  refuge  que  dans  Tivrognerie ,  et  dont  l'agriculture  est  encore  dans  l'enfance de  l'art.  Les  blés,  recueillis  dans  le  centre  de  la Pologne,  après  avoir  payé  les  frais  d'un  transport de  plusieurs  centaines  de  lieues,  parles  rivières, par  terre  et  par  mer,  après  avoir  acquitté  des^ droits  d'entrée  de  trente  et  quarante  pour  cent sur  leur  valeur,  sont  encore  à  meilleur  marché que  ceux  des  plus  riches  comtés  de  l'Angleterre.
+Ce  n  est  pas  tout  :  les  Anglais  nous  représentent leurs  grandes  fermes  comme  le  seul  moyen de  perfectionner  l'agriculture,  c'est-à-dire  de  se procurer  une  plus  grande  abondance  de  produits ruraux  à  meilleur  marché ,  et  voici  que  tout  au contraire  ils  les  produisent  plus  chèrement.  Voici que  ces  fermiers  si  riches,  si  intelligens,  si  bien secondés  par  tous  les  progrès  des  sciences,  dont les  attelages  sont  si  beaux,  les  haies  si  bien closes  j  les  champs  si  nets  de  mauvaise  herbe, ne  peuvent  soutenir  la  concurrence  du  misérable pajsan  polonais,  ignorant,  abruti  par  l'esclavage, ne  trouvant  de  refuge  que  dans  Tivrognerie ,  et  dont  l'agriculture  est  encore  dans  l'enfance de  l'art.  Les  blés,  recueillis  dans  le  centre  de  la
+Pologne,  après  avoir  payé  les  frais  d'un  transport de  plusieurs  centaines  de  lieues,  parles  rivières, par  terre  et  par  mer,  après  avoir  acquitté  des^ droits  d'entrée  de  trente  et  quarante  pour  cent sur  leur  valeur,  sont  encore  à  meilleur  marché que  ceux  des  plus  riches  comtés  de  l'Angleterre.
 
 Pour  expliquer  ce  contraste  qui  les  confond, les  économistes  anglais,  qui  n'ont  jamais  voulu examiner  ce  qui  se  passe  dans  les  autres  pays.
 
 266    DE  LA  RICHESSE  TERRITORIALE.
 
 accusent  les  ministres  tour  à  tour  du  poids  des impôts  qui  pèsent  sur  eux,  et  des  altérations  du numéraire.  Je  n'ai  point  réussi  à  comprendre  les argumens  de  l'école  moderne  sur  les  altérations du  numéraire ,  ni  même  à  me  persuader  que  ceux qui  en  faisaient  usage  les  comprissent  eux-mêmes.
-Quant  aux  impôts,  il  est  sûr  qu'ils  sont  lourds, et  qu'ils  doivent  augmenter  le  prix  de  toute chose  ;  mais  ce  serait  estimer  bien  peu  la  liberté britannique  que  de  ne  pas  convenir  que  la  privation de  toute  sécurité,  de  toute  garantie,  de toute  justice,  est  un  impôt  plus  lourd  encore  sur le  paysan  polonais,  sur  le  fellali  d'Egypte  ou  de Barbarie,  que  tous  ceux  que  payent  les  laboureurs anglais.
+Quant  aux  impôts,  il  est  sûr  qu'ils  sont  lourds, et  qu'ils  doivent  augmenter  le  prix  de  toute chose  ;  mais  ce  serait  estimer  bien  peu  la  liberté britannique  que  de  ne  pas  convenir  que  la  privation de  toute  sécurité,  de  toute  garantie,  de toute  justice,  est  un  impôt  plus  lourd  encore  sur le  paysan  polonais,  sur  le  fellali  d'Egypte  ou  de
+Barbarie,  que  tous  ceux  que  payent  les  laboureurs anglais.
 
 On  fera  toujours  bien  de  demander  aux  ministres des  réductions  et  de  l'économie;  mais, comme  toutes  ces  réductions  ne  peuvent  changer l'intérêt  de  la  dette,  les  impôts  ne  peuvent  non plus  être  fort  diminués.  C'est  le  système  d'exploitation qui  est  mauvais,  qui  repose  sur  une base  dangereuse ,  et  qu'il  faut  s'efforcer  de  changer, non  pas  violemment  et  précipitamment, mais  du  moins  activement.  C'est  ce  système  même qui  a  été  présenté  récemment  à  notre  admiration par  tous  les  écrivains,  et  qu'il  nous  importe  au contraire  de  bien  connaître ,  pour  nous  garder  de l'imiter.
 
@@ -2983,7 +3062,8 @@ Que  perdront  les  manufactures  par  la  cessation de  la  consommation  des  
 
 3".  Sur  quelle  sécurité  pourra  compter  la  nation, si  sa  subsistance  dépend  tout  entière  des étrangers,  et  en  particulier  de  ceux  qui  peuvent le  plus  facilement  devenir  ses  ennemis ,  des  gouvernemens  les  plus  barbares  et  les  plus  despotiques de  l'Europe ,  de  ceux  qui  seront  le  moins arrêtés  quand  ils  voudront  lui  causer  du  dommage ,  par  le  dommage  qu'ils  causeront  en  même temps  à  leurs  propres  sujets  ?  Que  deviendra l'honneur  de  l'Angleterre,  si  l'empereur  russe, toutes  les  fois  qu'il  voudra  obtenir  d'elle  une  concession quelconque,  peut  l'affamer,  en  fermant les  ports  de  la  Baltique?
 
-Ce  sont  ces  difficultés,  et  bien  d'autres  encore, qu'il  faut  peser  dans  la  confection  d'une loi  qui  peut  bannir  le  labourage  de  l'Angleterre  ; ce  sont  ces  difficultés  qui  se  représenteront  encore sous  une  autre  forme ,  dans  dix  ou  vingt  ans, quand  la  multiplication  rapide  des  moutons  dans TAustralasie  amènera  dans  les  ports  d'Angleterre des  quantités  de  laines  si  prodigieuses ,  à  des  prix si  bas,  que  l'éducation  des  moutons  deviendra aussi  peu  profitable  en  Angleterre,  que  l'est  aujourd'hui la  culture  des  champs;  ce  sont  enfin les  conséquences  de  la  concun^ence  universelle, pour  produire  tout  au  meilleur  marché  possible , dont  il  faut  prévoir  les  suites,  aujourd'hui  que tous  nos  progrès  nous  amènent  k  ne  considérer l'univers  que  comme  un  seul  vaste  marché.
+Ce  sont  ces  difficultés,  et  bien  d'autres  encore, qu'il  faut  peser  dans  la  confection  d'une loi  qui  peut  bannir  le  labourage  de  l'Angleterre  ; ce  sont  ces  difficultés  qui  se  représenteront  encore sous  une  autre  forme ,  dans  dix  ou  vingt  ans, quand  la  multiplication  rapide  des  moutons  dans
+TAustralasie  amènera  dans  les  ports  d'Angleterre des  quantités  de  laines  si  prodigieuses ,  à  des  prix si  bas,  que  l'éducation  des  moutons  deviendra aussi  peu  profitable  en  Angleterre,  que  l'est  aujourd'hui la  culture  des  champs;  ce  sont  enfin les  conséquences  de  la  concun^ence  universelle, pour  produire  tout  au  meilleur  marché  possible , dont  il  faut  prévoir  les  suites,  aujourd'hui  que tous  nos  progrès  nous  amènent  k  ne  considérer l'univers  que  comme  un  seul  vaste  marché.
 
 269
 
@@ -3108,7 +3188,8 @@ Les  lois  des  monarchies  ont  permis  des  substitutions perpétuelles  de  p
 position  de  sa  fortune,  il  ne  leur  laisse  le  pouvoir ni  de  l'aliéner,  ni  de  la  diviser,  ni  de  la  soumettre à  aucune  hypothèque ,  ni  d'en  disposer par  testament.  Il  les  oblige  au  contraire  à  laisser cet  héritage  dans  son  intégrité,  de  mâle  en mâle,  au  représentant  futur  de  la  famille, qui,  avant  même  sa  naissance,  est  supposé avoir  un  droit  supérieur  à  celui  de  la  génération existante.  Cette  substitution  perpétuelle ,  que les  Anglais  connaissent  sous  le  nom  à'entail, et  les  Espagnols  sous  celui  de  majordzgo ,  est désignée  en  Italie  par  celui  àefedecommesso, parce  que  le  tenancier  actuel  n'est  considéré que  comme  héritier  fiduciaire,  pour  l'avantage
 des  générations   qui   n'existent  pas  encore.
 
-Le  premier  fondateur  d'une  substitution  perpétuelle s'est  toujours  réservé  une  partie  de son  bien ,  qu'il  n'a  point  soumise  au  lien  du Jidéicommis  ou  du  majorât ,  et  qu'il  partage également  entre  ses  enfians.  Son  fils  aîné  peut encore  lui-même  conserver  une  partie  de  biens libres ,  qui  lui  sert  à  donner  une  légitime  à  ses fils  cadets  et  à  ses  filles.  Tant  que  les  fils  cadets des  maisons  riches  ont  pu  employer  leur  activité et  leurs  petits  capitaux  ,  qu'ils  se  sont  élevés  dans les  armes ,  dans  la  marine ,  dans  les  lettres , dans  l'église ,  aussi-bien  que  dans  le  commerce , toujours  au  moyen  des  premières  avances  que la  maison  parternelle  avait  faites  pour  leur  éta-
+Le  premier  fondateur  d'une  substitution  perpétuelle s'est  toujours  réservé  une  partie  de son  bien ,  qu'il  n'a  point  soumise  au  lien  du
+Jidéicommis  ou  du  majorât ,  et  qu'il  partage également  entre  ses  enfians.  Son  fils  aîné  peut encore  lui-même  conserver  une  partie  de  biens libres ,  qui  lui  sert  à  donner  une  légitime  à  ses fils  cadets  et  à  ses  filles.  Tant  que  les  fils  cadets des  maisons  riches  ont  pu  employer  leur  activité et  leurs  petits  capitaux  ,  qu'ils  se  sont  élevés  dans les  armes ,  dans  la  marine ,  dans  les  lettres , dans  l'église ,  aussi-bien  que  dans  le  commerce , toujours  au  moyen  des  premières  avances  que la  maison  parternelle  avait  faites  pour  leur  éta-
 
 LIVRE     lïl,     CHAPITRE    XII.  281
 
@@ -3207,7 +3288,8 @@ Une  expérience  universelle  semblait  avoir  convaincu tous  les  législateu
 
 292  DE     LA     RICHESSE    TERRITORIALE.
 
-pour  que  les  héritages  pussent  être  confisqués en  cas  de  haute  trahison;  et  en  effet,  depuis  le règne  d'Edouard  IV ,  et  surtout  depuis  celui  de Henri  VÏII,  une  procédure  feinte ,  connue  dans  la loi  anglaise  sous  les  noms  de  fines  and  recoveries, a  donné  au  tenancier  le  moyen  de  les  annuler; mais  la  loi  a  pris  sous  sa  garantie  une  première substitution  (remainder) ,  et  celle-ci,  étant  constamment renouvelée ,  produit  à  peu  près  le même  effet.  Les  substitutions  perpétuelles  ont dès  long-temps  coopéré  à  la  ruine  de  TEspagne,  du  Portugal  et  de  leurs  colonies;  elles sont  communes  en  Allemagne  ;  elles  ont  été permises  de  nouveau  en  France,  par  Napoléon, qui  sacrifia  fintérêt  bien  reconnu  de  Tétat  au  désir de  foncier  des  majorais  pour  sa  nouvelle  noblesse, et  elles  se  sont  affermies  encore  depuis  la restauration  :  enfin,  la  plupart  des  gouvernemens rétablis  en  Italie  leur  ont  rendu  leur  ancienne vigueur,  en  haine  des  doctrines  philosophiques avec  lesquelles  on  les  avait  attaquées.
+pour  que  les  héritages  pussent  être  confisqués en  cas  de  haute  trahison;  et  en  effet,  depuis  le règne  d'Edouard  IV ,  et  surtout  depuis  celui  de
+Henri  VÏII,  une  procédure  feinte ,  connue  dans  la loi  anglaise  sous  les  noms  de  fines  and  recoveries, a  donné  au  tenancier  le  moyen  de  les  annuler; mais  la  loi  a  pris  sous  sa  garantie  une  première substitution  (remainder) ,  et  celle-ci,  étant  constamment renouvelée ,  produit  à  peu  près  le même  effet.  Les  substitutions  perpétuelles  ont dès  long-temps  coopéré  à  la  ruine  de  TEspagne,  du  Portugal  et  de  leurs  colonies;  elles sont  communes  en  Allemagne  ;  elles  ont  été permises  de  nouveau  en  France,  par  Napoléon, qui  sacrifia  fintérêt  bien  reconnu  de  Tétat  au  désir de  foncier  des  majorais  pour  sa  nouvelle  noblesse, et  elles  se  sont  affermies  encore  depuis  la restauration  :  enfin,  la  plupart  des  gouvernemens rétablis  en  Italie  leur  ont  rendu  leur  ancienne vigueur,  en  haine  des  doctrines  philosophiques avec  lesquelles  on  les  avait  attaquées.
 
 Il  faut  le  concours  de  plusieurs  circonstances pour  rendre  l'effet  des  substitutions  aussi  désastreux que  nous  venons  de  le  représenter.  Lorsqu'un pays  est  parvenu,  comme  l'Angleterre, a  un  haut  degré  de  prospérité  ,  lorsque  toutes les  carrières  sont  ouvertes  aux  hommes  actifs  et industrieux ,  lorsque  les  places  du  gouvernement,
 la  marine ,  l'armée  ,  le  commerce ,   les   Indes ,
@@ -3246,7 +3328,8 @@ LIVRE     III,     CHAPITRE     XII.  297
 trainte.  Or,  quelque  limitée  que  soit  la  part  des cadets,  elle  finit  nécessairement,  quand  ils  sont nombreux,  par  ruiner  le  plus  riche  patrimoine.
 
 Toutes  les  aristocraties  qui  se  sont  maintenues dans  l'univers,  en  Grèce,  dans  la  république romaine ,  à  Florence,  h  Venise,  dans  toutes  les républiques  italiennes  du  moyen  âge  ,  dans  toutes celles  de  la  Suisse  et  de  l'Allemagne ,  ont  été régies  par  la  loi  du  partage  égal  entre  les  enfans.
-Des  fortunes  colossales  s'y  sont  maintenues  pendant plusieurs  siècles,  même  lorsquelles  étaient engagées  dans  le  commerce,  comme  celles  des Strozzi  et  des  Médicis  à  Florence,  ou  des  Fugger  à  Augsbourg.  L'on  a  rarement  vu  dans  ces familles  un  grand  nombre  de  frères,  et  elles  ne s'en  sont  pas  éteintes  plus  rapidement.
+Des  fortunes  colossales  s'y  sont  maintenues  pendant plusieurs  siècles,  même  lorsquelles  étaient engagées  dans  le  commerce,  comme  celles  des
+Strozzi  et  des  Médicis  à  Florence,  ou  des  Fugger  à  Augsbourg.  L'on  a  rarement  vu  dans  ces familles  un  grand  nombre  de  frères,  et  elles  ne s'en  sont  pas  éteintes  plus  rapidement.
 
 Tous  les  corps  de  noblesse  qu'on  a  vus  réduits à  une  dégradante  pauvreté  dans  les  monarchies ou  les  principautés  d'Espagne ,  d'Italie ,  d'Allemagne ou  de  l'ancienne  France ,  ont  vécu  sous le  régime  des  majorats  et  des  substitutions.  On a  toujours  vu  chaque  père  avoir  un  grand  nombre de  fils ,  dont  tous  les  cadets  étaient  condamnés à  la  fainéantise  et  à  la  misère.  Leur  nombre n'empêchait  point  les  familles  nobles  de  s'éteindre; c'est  même  une  observation  journalière dans  ces  pays-là ,  que  le  père  qui  a  huit  enfans a  rarement  des  petits-fils.  Mais ,  s'il  arrivait  quel-
 quefois que  les  cadets  se  mariassent,  ils   don-
@@ -3270,12 +3353,14 @@ CHAPITRE  XIII.
 
 Théorie  de  M.  Ricardo  sur  la  rente  des  terres.
 
-On  pourrait  trouver  que  nous  n'avons  exposé que  très-imparfaitement  la  nature  et  les  développemens  de  la  richesse  territoriale,  si  nous passions  entièrement  sous  silence  la  doctrine nouvelle  que  vient  de  développer  un  écrivain qui  jouit  en  Angleterre  d'une  grande  célébrité; doctrine  absolument  contraire  à  celle  d'Adam Smith,  et  qui  s'éloigne  tellement  de  la  nôtre, que  nous  n'avons  pas  même  eu  occasion  de  la combattre  en  exposant  nos  propres  principes.
+On  pourrait  trouver  que  nous  n'avons  exposé que  très-imparfaitement  la  nature  et  les  développemens  de  la  richesse  territoriale,  si  nous passions  entièrement  sous  silence  la  doctrine nouvelle  que  vient  de  développer  un  écrivain qui  jouit  en  Angleterre  d'une  grande  célébrité; doctrine  absolument  contraire  à  celle  d'Adam
+Smith,  et  qui  s'éloigne  tellement  de  la  nôtre, que  nous  n'avons  pas  même  eu  occasion  de  la combattre  en  exposant  nos  propres  principes.
 C'est  celle  que  M.  D,  Ricardo  a  exposée  dans son  nouvel  ouvrage  des  Principes  de  V Economie politique  et  de  V Impôt  ^  et  que  M.  Say  a  réfutée en  partie  dans  les  excellentes  notes  qu'il  a  jointes à  la  traduction  ^
 
 M.  Ricardo  établit  en  principe ,  qu'un  parfait équilibre  se  maintient  toujours  entre  les bénéfices  de  chaque  espèce  d'industrie,  parce qu'aussitôt  qu'une  industrie  quelconque  est  rendue moins  lucrative  que  les  autres  par  quelque
 
-■•  Principles  of  politicaL  œconomy  and  taxation ,  by David  Ricardo  ,  esq^  ,  1  vol.  in-8°.  ,  1817.  Nous  avons cité  la  traduction  à  cause  des  notes  qui  y  sont  jointes.
+■•  Principles  of  politicaL  œconomy  and  taxation ,  by
+David  Ricardo  ,  esq^  ,  1  vol.  in-8°.  ,  1817.  Nous  avons cité  la  traduction  à  cause  des  notes  qui  y  sont  jointes.
 
 LIVRE     III,     CHAPITRE    XIÏI.  301
 
@@ -3308,12 +3393,14 @@ est  nombretuse,  et  plus  cet  obstacle  est  grand; or,  comme  tandis  que  
 
 Nous  protesterons  de  même  contre  la  supposition que  les  fermiers  fassent  habituellement  la loi  au  propriétaire  de  terre.  Il  nous  paraît  que  le plus  souvent  ils  doivent  la  recevoir  de  lui.  La quantité  de  terres  affermables  est  limitée  et  ne peut  s'accroître;  la  quantité  des  capitaux  et  le nombre  des  bras  offerts  s'accroît  indéfiniment,  et il  doit  se  trouver  le  plus  souvent,  dans  la  société, plus  de  gens  qui  demandent  des  terres  à  cultiver, que  de  gens  qui  veulent  en  donner.
 
-Mais ,  sans  nous  arrêter  à  ces  différences  essentielles ,  puisqu'elles  attaquent  tout  le  système  de M.  Ricardo,  nous  contesterons  ses  conclusions dans  sa  manière  même  de  raisonner.  Lorsque  la population  augmente,  et  qu'elle  possède  un  revenu avec  lequel  elle  peut  acheter  sa  subsistance , elle  oblige  à  mettre  en  culture  des  terrains  qui
+Mais ,  sans  nous  arrêter  à  ces  différences  essentielles ,  puisqu'elles  attaquent  tout  le  système  de
+M.  Ricardo,  nous  contesterons  ses  conclusions dans  sa  manière  même  de  raisonner.  Lorsque  la population  augmente,  et  qu'elle  possède  un  revenu avec  lequel  elle  peut  acheter  sa  subsistance , elle  oblige  à  mettre  en  culture  des  terrains  qui
 auparavant  étaient  en    friche,   mais   en  même
 
 304  DE     LA    RICHESSE    TERRITORIALE.
 
-temps  elle  assure  à  celui  qui  possède  ces  terrains le  moyen  de  s'en  faire  payer  l'usage.  Si  les  terrains non  cultivés  et  de  mauvaise  qualité  n'appartenaient à  personne ,  et  si  chacun  indifféremment était  libre  de  les  mettre  en  culture,  au moment  où  il  croirait  y  trouver  de  l'avantage , le  raisonnement  de  M.  Ricardo  serait  fondé.  Mais l'on  sait  bien  que ,  dans  tout  pays  civilisé ,  la  totalité des  terrains,  bons  et  mauvais,  cultivés  et en  friche ,  est  appropriée ,  ou  aux  particuliers ,  ou aux  communes  ;  que  personne  ne  peut  par  conséquent les  mettre  en  valeur  sans  acheter  le  consentement du  propriétaire,  et  que  le  prix  de  cet achat  est  ce  qu'on  nomme  le  fermage.  En  Amérique même ,  à  l'extrémité  des  établissemens occidentaux,  où  un  pays  neuf  d'une  immense étendue  appelle  sans  cesse  de  nouveaux  cultivateurs, on  n'obtient  la  terre  qu'en  l'achetant  des États  au  prix  de  deux  dollars  par  acre.  Ce  prix est  minime  sans  doute ,  mais  enfin  il  représente le  capital  d'une  rente  tout-à-fait  indépendante de  la  comparaison  qu'établit  M.  llicardo.  La propriété  de  la  terre  est  toujours  quelque  chose; notre  auteur  a  supposé  qu'elle  n'était  rien.  Il  a appelé  zéro  le  plus  bas  terme  de  son  échelle  de comparaison;  là  où  il  a  placé  le  zéro,  il  devait tout  au  moins  placer  l'unité.
+temps  elle  assure  à  celui  qui  possède  ces  terrains le  moyen  de  s'en  faire  payer  l'usage.  Si  les  terrains non  cultivés  et  de  mauvaise  qualité  n'appartenaient à  personne ,  et  si  chacun  indifféremment était  libre  de  les  mettre  en  culture,  au moment  où  il  croirait  y  trouver  de  l'avantage , le  raisonnement  de  M.  Ricardo  serait  fondé.  Mais l'on  sait  bien  que ,  dans  tout  pays  civilisé ,  la  totalité des  terrains,  bons  et  mauvais,  cultivés  et en  friche ,  est  appropriée ,  ou  aux  particuliers ,  ou aux  communes  ;  que  personne  ne  peut  par  conséquent les  mettre  en  valeur  sans  acheter  le  consentement du  propriétaire,  et  que  le  prix  de  cet achat  est  ce  qu'on  nomme  le  fermage.  En  Amérique même ,  à  l'extrémité  des  établissemens occidentaux,  où  un  pays  neuf  d'une  immense étendue  appelle  sans  cesse  de  nouveaux  cultivateurs, on  n'obtient  la  terre  qu'en  l'achetant  des
+États  au  prix  de  deux  dollars  par  acre.  Ce  prix est  minime  sans  doute ,  mais  enfin  il  représente le  capital  d'une  rente  tout-à-fait  indépendante de  la  comparaison  qu'établit  M.  llicardo.  La propriété  de  la  terre  est  toujours  quelque  chose; notre  auteur  a  supposé  qu'elle  n'était  rien.  Il  a appelé  zéro  le  plus  bas  terme  de  son  échelle  de comparaison;  là  où  il  a  placé  le  zéro,  il  devait tout  au  moins  placer  l'unité.
 
 Nous  avons  appelé  produit  brut  l'ensemble  de la  récolte  annuelle  du  sol,  telle  qu'elle  doit  être
 
@@ -3433,7 +3520,8 @@ LIVRE     III,     CHAPITRE    XIII.  311
 
 cardo ,  se  font  sentir.  Dans  un  même  district ,  un fermier  choisissant  entre  deux  terres ,  paiera  en effet  au  propriétaire  de  la  meilleure  une  mieuxyalue  égale  à  ce  que  cette  terre  rend  de  plus  que l'autre  avec  un  même  travail.  Pour  estimer  cette supériorité,  il  fera  entrer  en  ligne  de  compte  les améliorations  que  le  propriétaire  a  faites  à  sa terre  avec  son  propre  capital,  tout  aussi-bien  que la  nature  du  terrain.  Parmi  ces  améliorations, plusieurs  sont  séculaires  ;  les  canaux  de  la  Lombardie,  les  terrasses  de  la  Toscane,  datent  de trois  ou  quatre  siècles.  Des  bonifications  semblables se  confondent  avec  la  nature  même  du  sol.
 
-Quelquefois  le  produit  net  que  donne  la  nature cesse  absolument,  tandis  que  le  produit  net que  le  monopole  assure  à  la  propriété,  augmente de  valeur.  Les  jardins  cultivés  dans  l'enceinte  de Paris  rapportent  un  loyer  très-considérable;  ce loyer  représente  le  travail  de  la  nature,  qui  est fort  actif;  car  cette  terre ,  enrichie  par  des  améliorations séculaires ,  rend  beaucoup  plus  de  subsistance qu'on  ne  doit  en  consommer  pour  la travailler.  Mais  qu'on  bâtisse  une  rue  marchande au  travers  de  ces  jardins,  le  sol  cessera  absolument de  produire  ;  et  il  se  vendra  plus  cher  encore que  lorsqu'il  se  couvrait  de  riches  récoltes.
+Quelquefois  le  produit  net  que  donne  la  nature cesse  absolument,  tandis  que  le  produit  net que  le  monopole  assure  à  la  propriété,  augmente de  valeur.  Les  jardins  cultivés  dans  l'enceinte  de
+Paris  rapportent  un  loyer  très-considérable;  ce loyer  représente  le  travail  de  la  nature,  qui  est fort  actif;  car  cette  terre ,  enrichie  par  des  améliorations séculaires ,  rend  beaucoup  plus  de  subsistance qu'on  ne  doit  en  consommer  pour  la travailler.  Mais  qu'on  bâtisse  une  rue  marchande au  travers  de  ces  jardins,  le  sol  cessera  absolument de  produire  ;  et  il  se  vendra  plus  cher  encore que  lorsqu'il  se  couvrait  de  riches  récoltes.
 Le  propriétaire  se  fait  payer  l'avantage  du  lieu , et  de  plus  tous  les  fruits  qu'il  a  renoncé  à  produire. Ce  fermage  d'un  terrain  qu'on  empêche
 
 312  DE    LA     aiGIIESSE     TERRITORIALE.
@@ -4026,13 +4114,15 @@ L'ouverture  de  l'immense  marché  qu'offrait  aux producteurs  industrieux  l
 
 LIVRE    IV,     CHAPITRE    IV.  369
 
-dians  les  parties  les  plus  reculées  du  Mexique,  de Colombie ,  du  Brésil ,  de  Rio  de  la  Plata ,  du  Chili et  du  Pérou.  Avant  que  le  ministère  se  fût  déterminé à  reconnaître  ces  nouveaux  états,  il  eut soin  dy  protéger  le  commerce  anglais  par  des stations  fréquentes  de  vaisseaux  de  ligne,  dont les  commandans  remplissaient  des  fonctions  plus diplomatiques  que  militaires.  Il  a  ensuite  bravé les  clameurs  de  la  sainte -alliance  et  reconnu  les nouvelles  républiques ,  au  moment  où  toute  l'Europe, au  contraire,  conjurait  leur  ruine.  Mais, quelque  immense  que  fût  le  débouché  qu'offrait l'Amérique  libre,  il  n'aurait  point  encore  sufïi pour  absorber  toutes  les  marchandises  que  l'Angleterre avait  produites  par-delà  les  besoins  de  la consommation ,  si  les  emprunts  des  nouvelles  républiques n'avaient  tout  à  coup  augmenté  démesurément leurs  moyens  d'acheter  des  marchandises anglaises.  Chaque  état  de  l'Amérique  emprunta aux  Anglais  une  somme  suffisante  pour mettre  en  action  son  gouvernement;  et,  quoique ce  fût  un  capital,  il  la  dépensa  immédiatement dans  l'année  comme  un  revenu ,  c'est-à-dire  qu'il l'employa  tout  entière  à  acheter  des  marchandises anglaises  pour  le  compte  du  public ,  ou  à payer  celles  qui  avaient  été  expédiées  pour  le compte  des  particuliers.  De  nombreuses  compagnies furent  en  même  temps  formées ,  avec  d'immenses capitaux ,  pour  exploiter  toutes  les  mines
+dians  les  parties  les  plus  reculées  du  Mexique,  de
+Colombie ,  du  Brésil ,  de  Rio  de  la  Plata ,  du  Chili et  du  Pérou.  Avant  que  le  ministère  se  fût  déterminé à  reconnaître  ces  nouveaux  états,  il  eut soin  dy  protéger  le  commerce  anglais  par  des stations  fréquentes  de  vaisseaux  de  ligne,  dont les  commandans  remplissaient  des  fonctions  plus diplomatiques  que  militaires.  Il  a  ensuite  bravé les  clameurs  de  la  sainte -alliance  et  reconnu  les nouvelles  républiques ,  au  moment  où  toute  l'Europe, au  contraire,  conjurait  leur  ruine.  Mais, quelque  immense  que  fût  le  débouché  qu'offrait l'Amérique  libre,  il  n'aurait  point  encore  sufïi pour  absorber  toutes  les  marchandises  que  l'Angleterre avait  produites  par-delà  les  besoins  de  la consommation ,  si  les  emprunts  des  nouvelles  républiques n'avaient  tout  à  coup  augmenté  démesurément leurs  moyens  d'acheter  des  marchandises anglaises.  Chaque  état  de  l'Amérique  emprunta aux  Anglais  une  somme  suffisante  pour mettre  en  action  son  gouvernement;  et,  quoique ce  fût  un  capital,  il  la  dépensa  immédiatement dans  l'année  comme  un  revenu ,  c'est-à-dire  qu'il l'employa  tout  entière  à  acheter  des  marchandises anglaises  pour  le  compte  du  public ,  ou  à payer  celles  qui  avaient  été  expédiées  pour  le compte  des  particuliers.  De  nombreuses  compagnies furent  en  même  temps  formées ,  avec  d'immenses capitaux ,  pour  exploiter  toutes  les  mines
 
 TOxME    I.  24
 
 370  TJE     LA    RICHESSE    COMMERCIALE.
 
-frAmérique  ;  mais  tout  l'argent  qu'elles  ont  dépensé est  de  même  revenu  en  Angleterre  pour payer  ou  les  macliines  dont  elles  ont  directement lait  usage,  ou  les  marcliandises  expédiées  aux lieux  où  elles  devaient  travailler.  Tant  qu'a  duré ce  singulier  commerce,  où  les  Anglais  demandaient seulement  aux  Américains  de  vouloir  bien acheter,  avec  des  capitaux  anglais ,  des  marchandises anglaises ,  et  de  les  consommer  pour  l'amour d'eux ,  la  prospérité  des  manufactures  anglaises  a paru  brillante.  Non  plus  le  revenu,  mais  le  capital anglais  a  été  employé  à  activer  la  consommation; les  Anglais,  achetant  et  payant  eux-mêmes leurs  propres  marchandises  qu'ils  envoyaient  en Amérique ,  ne  se  sont  épargnés  que  le  plaisir d'en  jouir  eux-mêmes.  Jamais  les  manufactures anglaises  n'ont  eu  plus  de  commandes  que  durant cette  suite  de  spéculations  de  1825,  qui  a si  fort  étonné  le  monde;  mais,  quand  les  capitaux ont  été  dépensés ,  et  que  le  moment  de  payer  est venu ,  tout  à  coup  le  voile  est  tombé ,  l'illusion  a cessé,  et  la  détresse  a  recommencé  bien  plus  forte qu'elle  n'était  en  1818.  En  effet,  la  production s'était  encore  démesurément  accrue,  la  population manufacturière  n'avait  cessé  d'augmenter; mais  une  masse  énorme  de  capitaux,  employés dans  des  spéculations  hasardeuses,  et  dont  les retours  tout  au  moins  seront  très -longs,  était soustraite  à  l'industrie,  et  les  acheteurs  étran-
+frAmérique  ;  mais  tout  l'argent  qu'elles  ont  dépensé est  de  même  revenu  en  Angleterre  pour payer  ou  les  macliines  dont  elles  ont  directement lait  usage,  ou  les  marcliandises  expédiées  aux lieux  où  elles  devaient  travailler.  Tant  qu'a  duré ce  singulier  commerce,  où  les  Anglais  demandaient seulement  aux  Américains  de  vouloir  bien acheter,  avec  des  capitaux  anglais ,  des  marchandises anglaises ,  et  de  les  consommer  pour  l'amour d'eux ,  la  prospérité  des  manufactures  anglaises  a paru  brillante.  Non  plus  le  revenu,  mais  le  capital anglais  a  été  employé  à  activer  la  consommation; les  Anglais,  achetant  et  payant  eux-mêmes leurs  propres  marchandises  qu'ils  envoyaient  en
+Amérique ,  ne  se  sont  épargnés  que  le  plaisir d'en  jouir  eux-mêmes.  Jamais  les  manufactures anglaises  n'ont  eu  plus  de  commandes  que  durant cette  suite  de  spéculations  de  1825,  qui  a si  fort  étonné  le  monde;  mais,  quand  les  capitaux ont  été  dépensés ,  et  que  le  moment  de  payer  est venu ,  tout  à  coup  le  voile  est  tombé ,  l'illusion  a cessé,  et  la  détresse  a  recommencé  bien  plus  forte qu'elle  n'était  en  1818.  En  effet,  la  production s'était  encore  démesurément  accrue,  la  population manufacturière  n'avait  cessé  d'augmenter; mais  une  masse  énorme  de  capitaux,  employés dans  des  spéculations  hasardeuses,  et  dont  les retours  tout  au  moins  seront  très -longs,  était soustraite  à  l'industrie,  et  les  acheteurs  étran-
 
 I
 
@@ -4041,7 +4131,8 @@ LIVRE    IV,     CHAPITRE    IV.  371
 gers ,  qui  avaient  en  une  ou  deux  années  mangé ces  immenses  capitaux,  étaient  retombés  dans leur  pauvreté  primitive ,  qui  les  forçait  à  l'économie ,  avec  une  énorme  dette  de  plus.
 
 La  crise  est  donc  revenue  plus  forte  que  jamais  : point  de  commandes  dans  les  manufactures ,  point de  débit,  des  salaires  insufïisans  offerts  aux  ouvriers, dont  un  grand  nombre  ne  peut  même trouver  aucun  ouvrage;  les  capitaux  des  manufacturiers entièrement  engagés  dans  leurs  produits ouvrés,  qui  encombrent  tous  leurs  magasins; tels  sont  les  signes  de  la  détresse  actuelle et  de  la  disproportion  croissante  entre  la  production et  la  consommation.  La  souffrance  infligée au  peuple  est  grande,  et  peut-être  sera longue,  car  la  fausse  prospérité  de  l'année  passée a  beaucoup  aggravé  la  situation  de  l'Angleterre.
-Les  cris  de  joie  par  lesquels  on  célèbre  l'arrivée de  quelques  commandes,  l'activité  rendue  à  quelques manufactures ,  ne  doivent  pas  nous  faire  illusion. L'Angleterre  a  avancé  40,000,000  sterling (  un  milliard  )  aux  divers  États  qui  lui  ont  fait des  emprunts ,  et  une  somme  égale  aux  diverses compagnies  qui  ont  fait  tant  d'entreprises  gigantesques.  Ces  deux  milliards  dépensés  dans  les deux  ou  trois  dernières  années,  non-seulement ne  pourront  pas  se  dépenser  de  nouveau  dans  les deux  ou  trois  années  prochaines  :  il  est  très-probable que  l'intérêt  même  de  cet  argent  impru-
+Les  cris  de  joie  par  lesquels  on  célèbre  l'arrivée de  quelques  commandes,  l'activité  rendue  à  quelques manufactures ,  ne  doivent  pas  nous  faire  illusion. L'Angleterre  a  avancé  40,000,000  sterling
+(  un  milliard  )  aux  divers  États  qui  lui  ont  fait des  emprunts ,  et  une  somme  égale  aux  diverses compagnies  qui  ont  fait  tant  d'entreprises  gigantesques.  Ces  deux  milliards  dépensés  dans  les deux  ou  trois  dernières  années,  non-seulement ne  pourront  pas  se  dépenser  de  nouveau  dans  les deux  ou  trois  années  prochaines  :  il  est  très-probable que  l'intérêt  même  de  cet  argent  impru-
 
 24.
 
@@ -4070,7 +4161,8 @@ La  main-d'œuvre  est  le  plus  important^  et jusqu'à  un  certain  point,  
 
 Le  bas  prix  de  la  main-d'œuvre  permet  en général  au  producteur  d'établir  sa  marchandise h  meilleur  marché;  il  lui  fait  trouver  du  profit dans  une  industrie ,  qui  serait  perdante  dans  un pays  où  les  salaires  seraient  plus  élevés.  Il  augmente ainsi  le  débit  de  la  manufacture,  et  lui donne  une  apparence  de  prospérité.  Souvent,  en effet,  l'on  a  regardé  la  ténuité  du  prix  du  salaire comme  une  cause  efficiente  du  succès  des  manufactures dans  un  pays.
 
-Mais  le  prix  de  la  main-d'œuvre  peut  être  bas, ou  réellement  ou  nominalement,  selon  que  le travail  s'échange  contre  une  quantité  insuffisante ou  surabondante  des  choses  nécessaires  à la  vie.  L'argent  n'est  que  le  signe  de  l'échange , l'ouvrier  n'a  aucune  intention  de  le  garder  ;  il  ne Ta  pas  plus  tôt  reçu ,  qu'il  le  rend  contre  les  provisions dont  il  a  besoin.  Si  celles-ci  sont  à  bas prix,  et  si  sa  journée  de  travail  s'échange  finalement, non-seulement  contre  le  strict  nécessaire, mais  contre  une  quantité  suffisante  pour  qu'il  ait quelque  superflu;  le  salaire  n'efet  à  bas  prix  que nominalement.  Au  superflu  seul  est  attaché  le sentiment  de  l'aisance  ;  ce  n'est  que  par  lui  que la  vie  a  du  prix ,  et  que  le  travail  est  mêlé  de  plaisir. Lorsque  l'ouvrier  obtient,  par  son  travail ,  du
+Mais  le  prix  de  la  main-d'œuvre  peut  être  bas, ou  réellement  ou  nominalement,  selon  que  le travail  s'échange  contre  une  quantité  insuffisante ou  surabondante  des  choses  nécessaires  à la  vie.  L'argent  n'est  que  le  signe  de  l'échange , l'ouvrier  n'a  aucune  intention  de  le  garder  ;  il  ne
+Ta  pas  plus  tôt  reçu ,  qu'il  le  rend  contre  les  provisions dont  il  a  besoin.  Si  celles-ci  sont  à  bas prix,  et  si  sa  journée  de  travail  s'échange  finalement, non-seulement  contre  le  strict  nécessaire, mais  contre  une  quantité  suffisante  pour  qu'il  ait quelque  superflu;  le  salaire  n'efet  à  bas  prix  que nominalement.  Au  superflu  seul  est  attaché  le sentiment  de  l'aisance  ;  ce  n'est  que  par  lui  que la  vie  a  du  prix ,  et  que  le  travail  est  mêlé  de  plaisir. Lorsque  l'ouvrier  obtient,  par  son  travail ,  du
 
 que  les  ouvriers  fussent  réduits  à  l'étroit  nécessaire  ,  et qu'ils  ne  pussent  pas  reculer  davantage  ,  ce  qui  heureusement né  se  réalise  prestpïe  jamais.
 
@@ -4491,7 +4583,8 @@ TOME   I.  27
 nient  qui  accorde  une  exemption  semblable  , accorde  aux  étrangers  le  droit  de  lever  un  impôt sur  ses  sujets.  Le  fisc  ou  le  consommateur perdent  tout  ce  que  l'étranger  gagne.
 
 Lorsque  le  traité  de  commerce  portait  une concession  d'exemptions  réciproques  ,  chaque état  aurait  dû  trouver  qu'il  achetait  trop  cher le  monopole  accordé  à  ses  producteurs  ,  par  le monopole  accordé  aux  étrangers  contre  ses  consommateurs, d'autant  plus  qu'il  n'existait  aucune sorte  de  rapports  entre  l'un  et  l'autre  commerce.
-On  peut  trouver  une  apparence  de  raison  à  ce que  les  consommateurs  de  draps  soient  taxés pour  l'avantage  des  fabricans  de  draps  ;  mais  il n'y  en  a  aucune  à  ce  que  les  consommateurs  de vin  en  Angleterre  éprouvent  une  perte ,  en  compensation de  l'avantage  des  vendeurs  d'étoffe  en Portugal.
+On  peut  trouver  une  apparence  de  raison  à  ce que  les  consommateurs  de  draps  soient  taxés pour  l'avantage  des  fabricans  de  draps  ;  mais  il n'y  en  a  aucune  à  ce  que  les  consommateurs  de vin  en  Angleterre  éprouvent  une  perte ,  en  compensation de  l'avantage  des  vendeurs  d'étoffe  en
+Portugal.
 
 11  serait  inutile  de  poursuivre  les  erreurs  du système  des  anciens  traités  de  commerce  ;  on ne  pourrait  plus  espérer  aujourd'hui  en  Europe d'en  établir  un  à  des  conditions  inégales ,  et  il est  probable  que  les  premiers  qu'on  sera  appelé à  négocier  seront  fondés  sur  des  bases  plus  libérales ;  qu'ils  auront  pour  but  d'écarter  les  entraves du  système  prohibitif,  que  l'industrie ne  pourra  pas  supporter  long-temps  encore;  et que  ,  commençant  par  supprimer  les  barrières
 entre  deux  nations  voisines  ,    ils  accoutumeront
@@ -4542,7 +4635,8 @@ CHAPITRE   X.
 
 Restrictions  apportées  par  les  lois  à  la  multiplication  des producteurs.
 
-Les  monopoles ,  que  nous  venons  de  passer  en revue,  n'étaient  point  les  seuls  dont  les  marchands eussent  réussi  à  obtenir  l'établissement,  ils  s'étaient formés  en  corps  et  communautés ,  sous Tautorité  du  gouvernement;  ils  avaient  fait  sanctionner par  des  lois  leurs  statuts  et  leurs  privilèges  ; et  le  résultat  de  leur  organisation  avait  été  tout ensemble  de  limiter  leur  nombre  et  l'activité  de chacun,  de  sorte  que  la  production  ne  surpassât jamais  la  demande,  ou  même  ne  l'égalât  jamais.
+Les  monopoles ,  que  nous  venons  de  passer  en revue,  n'étaient  point  les  seuls  dont  les  marchands eussent  réussi  à  obtenir  l'établissement,  ils  s'étaient formés  en  corps  et  communautés ,  sous
+Tautorité  du  gouvernement;  ils  avaient  fait  sanctionner par  des  lois  leurs  statuts  et  leurs  privilèges  ; et  le  résultat  de  leur  organisation  avait  été  tout ensemble  de  limiter  leur  nombre  et  l'activité  de chacun,  de  sorte  que  la  production  ne  surpassât jamais  la  demande,  ou  même  ne  l'égalât  jamais.
 
 Tous  les  métiers  avaient  été  classés,  et  personne ne  pouvait  travailler  ou  vendre  s'il  n'appartenait à  l'une  des  classes  qu'on  nommait  communautés, et  qui  avaient  pour  chefs  des  délégués  du  corps, qui  exerçaient  la  jurande.  Ceux-ci  maintenaient la  police  dans  la  communauté ,  et  ils  levaient  des amendes  pour  chaque  contravention  à  ses  règlemens.  En  général,  le  nombre  des  maîtres  était fixé  dans  chaque  communauté ,  et  le  maître  pouvait seul  tenir  boutique ,  acheter  et  vendre  pour son  compte.  Chaque  maître  ne  pouvait  former qu'un  certain  nombre  d'apprentis,  auxquels  il
 
@@ -4566,7 +4660,8 @@ LIVRE     IV,     CHAPITRE     X.  427
 
 de  l'apprentissage  émousse  l'esprit  et  décourage l'industrie;  que  le  coDSonimateur  a  seul  droit de  juger  ce  qui  lui  convient,  et  d'abandonner une  production  encouragée  par  les  statuts  des jurandes,  pour  en  rechercher  une  qui  leur  est contraire  ;  que  la  fraude  enfin  n'est  jamais  prévenue ou  punie  plus  sûrement  que  par  l'ache-i teur.
 
-Les  progrès  de  l'industrie  s'étaient  déjà  dérobés aux  jurandes  avant  leur  abolition  :  leurs statuts  ne  s'exerçaient,  en  général,  que  dans les  villes  fermées;  les  faubourgs  étaient  considérés comme  des  lieux  privilégiés,  où  l'industrie était  libre  :  les  métiers  inventés  depuis  les  dernières lois,  s'étaient  maintenus  indépendans; la  plupart  des  grandes  manufactures,  soit  en France,  soit  en  Angleterre,  se  trouvaient  dès lors  affranchies  de  l'apprentissage  et  de  la  domination des  jurandes;  et  cette  bigarrure  augmentait firritation  de  ceux  qui  se  voyaient refuser  dans  leur  patrie  la  libre  propriété  de leur  travail ,  et  l'exercice  de  talens  qu'ils  sentaient en  eux.
+Les  progrès  de  l'industrie  s'étaient  déjà  dérobés aux  jurandes  avant  leur  abolition  :  leurs statuts  ne  s'exerçaient,  en  général,  que  dans les  villes  fermées;  les  faubourgs  étaient  considérés comme  des  lieux  privilégiés,  où  l'industrie était  libre  :  les  métiers  inventés  depuis  les  dernières lois,  s'étaient  maintenus  indépendans; la  plupart  des  grandes  manufactures,  soit  en
+France,  soit  en  Angleterre,  se  trouvaient  dès lors  affranchies  de  l'apprentissage  et  de  la  domination des  jurandes;  et  cette  bigarrure  augmentait firritation  de  ceux  qui  se  voyaient refuser  dans  leur  patrie  la  libre  propriété  de leur  travail ,  et  l'exercice  de  talens  qu'ils  sentaient en  eux.
 
 Les  jurandes  furent  abolies  en  France  par  la révolution,  et  leur  rétablissement  n'est,  en  général, demandé  que  par  ces  défenseurs  des anciens  préjugés,  des  anciens  abus,  qui  interdisent l'examen,  et  qui,  dans  les  questions
 politiques   aussi-bien  que  religieuses,   sont  tou-
@@ -4627,7 +4722,8 @@ TOME   I.  28
 
 434  DE     LA     RICHESSE     COMMERCIALE.
 
-lui  total  de  2,143,147  familles  ou  10,150,615  individus,  est  vraiment  eiFra^^ante^  Heureusement 1^  Fii'ance  est  bien  loin  d'avoir  un  si  grand  nombre d'ouvriers  dont  la  subsistance  tienne  aux chances  d'uQ  marché  éloigné ,  qui  dans  leur plus  haute  prospérité  jouissent  à  peine  de  la vie ,  et  qui  la  voient  menacée  par  chaque  progrès d'une  industrie  rivale  de  la  leur,  ou  par chaque  découverte  des  sciences  qui  remplace leurs  bras  par  une  force  aveugle.  Cependant les  ouvriers  dans  les  manufactures  de  draps  du Dauphiné  ne  gagnent  (en  181 9)  que  huit  sous  par jour;  ils  gagnent  moins  peut-être  encore  dans celles  de  coton  :  on  a  vu  dans  ces  dernières,  les éplucheuses  gagner  moins  de  quatre  sous  par jour.  N'est-ce  donc  pas  un  devoir  étroit  d'humanité d'empêcher  qu'une  génération  nouvelle ne  soit  appelée  à  une  existence  aussi  raiisérable  ?
+lui  total  de  2,143,147  familles  ou  10,150,615  individus,  est  vraiment  eiFra^^ante^  Heureusement 1^  Fii'ance  est  bien  loin  d'avoir  un  si  grand  nombre d'ouvriers  dont  la  subsistance  tienne  aux chances  d'uQ  marché  éloigné ,  qui  dans  leur plus  haute  prospérité  jouissent  à  peine  de  la vie ,  et  qui  la  voient  menacée  par  chaque  progrès d'une  industrie  rivale  de  la  leur,  ou  par chaque  découverte  des  sciences  qui  remplace leurs  bras  par  une  force  aveugle.  Cependant les  ouvriers  dans  les  manufactures  de  draps  du
+Dauphiné  ne  gagnent  (en  181 9)  que  huit  sous  par jour;  ils  gagnent  moins  peut-être  encore  dans celles  de  coton  :  on  a  vu  dans  ces  dernières,  les éplucheuses  gagner  moins  de  quatre  sous  par jour.  N'est-ce  donc  pas  un  devoir  étroit  d'humanité d'empêcher  qu'une  génération  nouvelle ne  soit  appelée  à  une  existence  aussi  raiisérable  ?
 
 Ce  ne  sont  point  les  jurandes  qu'il  s'agit  de rétablir  ;  ce  n'était  que  par  hasard  en  quelque
 
@@ -4658,7 +4754,8 @@ CHAPITRE  XL
 
 Des  douanes.
 
-Les  divers  expédiens  que  nous  venons  de  passer en  revue,  et  auxquels  les  gouvernemens  ont eu  recours  pour  protéger  le  commerce ,  sont  généralement décriés  ;  mais  presque  tous  les  souverains s'accordent  encore  à  regarder  les  douanes, dont  ils  garnissent  les  frontières  de  leurs  états, comme  donnant  une  protection  nécessaire  à  l'industrie. Leur  système  général  est  d'employer  la douane  à  empêcher  l'exportation  de  matières premières  sur  lesquelles  l'industrie  nationale doit  s'exercer,  pour  que  le  marchand  qui  les  revendra, gagne  davantage  en  les  achetant  bon marché  ;  et  k  repousser  en  même  temps  de  leurs États  les  produits  des  manufactures  étrangères, ou  à  les  charger  du  moins  de  pesans  droits  d'entrée ,  pour  donner  un  avantage  aux  producteurs nationaux.
+Les  divers  expédiens  que  nous  venons  de  passer en  revue,  et  auxquels  les  gouvernemens  ont eu  recours  pour  protéger  le  commerce ,  sont  généralement décriés  ;  mais  presque  tous  les  souverains s'accordent  encore  à  regarder  les  douanes, dont  ils  garnissent  les  frontières  de  leurs  états, comme  donnant  une  protection  nécessaire  à  l'industrie. Leur  système  général  est  d'employer  la douane  à  empêcher  l'exportation  de  matières premières  sur  lesquelles  l'industrie  nationale doit  s'exercer,  pour  que  le  marchand  qui  les  revendra, gagne  davantage  en  les  achetant  bon marché  ;  et  k  repousser  en  même  temps  de  leurs
+États  les  produits  des  manufactures  étrangères, ou  à  les  charger  du  moins  de  pesans  droits  d'entrée ,  pour  donner  un  avantage  aux  producteurs nationaux.
 
 Cette  première  distinction  entre  les  matières premières  et  les  matières  ouvrées,  qui  parait  fort simple  en  l'exprimant  en  termes  généraux,  ne l'est  point  dans  la  pratique.  11  n'y  a  de  matière absolument  première,  que  le  marbre  dans  la carrière ,  le  minerai  dans  la  mine  ,  le  bois  de  con-
 
@@ -4799,7 +4896,8 @@ LIVRE     IV,      CHAPITllE     Kll.  453
 
 chacun  la  confiance  que  par  sa  sagesse  il  peut pourvoir  h  sa  propre  existence,  il  fait  dépendre notre  prospérité  des  erreurs  et  des  fautes  d'autrui.  Le  commerce  est  un  lien  entre  les  nations , et  il  contribue  h  la  civilisation  universelle  ;  mais le  commerce  excite  aussi  une  rivalité  secrète  de chacun  contre  tous  ,  et  il  ne  fonde  la  prospérité d'un  fabricant  que  sur  la  ruine  de  son  confrère.
 
-Nous  n'avons  vu  aucune  société  conduite  avec assez  de  sagesse  pour  que  la  richesse  territoriale ou  la  richesse  commerciale  y  procurassent aux  citoyens  tout  le  bonheur  qu'on  peut en  attendre.  Dans  chaque  état  nous  pouvons  relever des  fautes  grossières  ,  des  injustices  criantes auxquelles  nous  pouvons  attribuer  les  calamités qu'on  y  éprouve  ;  il  n'est  pas  facile  de  tracer avec  précision  la  limite  de  leurs  conséquences , et  l'expérience  ne  nous  a  point  encore  appris quels  effets  l'une  de  ces  richesses  pourrait  produire sans  l'autre  ,  ou  comment  l'une  naîtrait de  l'autre  au  moment  opportun.  Mais  enfin Fétat  dont  la  prospérité  passe  aujourd'hui  celle de  tous  les  autres  est  sans  contredit  la  confédération de  l'Amérique  septentrionale  :  le bonheur  dont  on  y  jouit  est  fondé  sur  les  déve-
+Nous  n'avons  vu  aucune  société  conduite  avec assez  de  sagesse  pour  que  la  richesse  territoriale ou  la  richesse  commerciale  y  procurassent aux  citoyens  tout  le  bonheur  qu'on  peut en  attendre.  Dans  chaque  état  nous  pouvons  relever des  fautes  grossières  ,  des  injustices  criantes auxquelles  nous  pouvons  attribuer  les  calamités qu'on  y  éprouve  ;  il  n'est  pas  facile  de  tracer avec  précision  la  limite  de  leurs  conséquences , et  l'expérience  ne  nous  a  point  encore  appris quels  effets  l'une  de  ces  richesses  pourrait  produire sans  l'autre  ,  ou  comment  l'une  naîtrait de  l'autre  au  moment  opportun.  Mais  enfin
+Fétat  dont  la  prospérité  passe  aujourd'hui  celle de  tous  les  autres  est  sans  contredit  la  confédération de  l'Amérique  septentrionale  :  le bonheur  dont  on  y  jouit  est  fondé  sur  les  déve-
 loppemens    rapides  de  la   richesse    territoriale.
 
 On  annonce  que  de  nombreux  émigrans  vont y  porter  toutes  les  manufactures  de  l'Angleterre  ;
@@ -4815,7 +4913,8 @@ LIVBE     IV,     CHAPITIIE     XII.  455
 
 premiers  sentimens,  et  il  revient  en  Angleterre, désireux  d'y  finir  ses  jours.
 
-On  peut  sans  doute  attribuer  en  partie  son jugement  à  la  puissance  de  ses  habitudes  qu'il fallait  vaincre,  à  l'empire  des  préjugés  qu'il  ne soupçonnait  pas  même  en  lui,  et  qui  se  trouvaient heurtés  par  des  préjugés  contraires.  Cependant le  tableau  qu'il  nous  présente  des  Etats-Unis  est  une  des  plus  importantes  leçons  que nous  puissions  recevoir  sur  l'économie  politique.
+On  peut  sans  doute  attribuer  en  partie  son jugement  à  la  puissance  de  ses  habitudes  qu'il fallait  vaincre,  à  l'empire  des  préjugés  qu'il  ne soupçonnait  pas  même  en  lui,  et  qui  se  trouvaient heurtés  par  des  préjugés  contraires.  Cependant le  tableau  qu'il  nous  présente  des  Etats-
+Unis  est  une  des  plus  importantes  leçons  que nous  puissions  recevoir  sur  l'économie  politique.
 Il  nous  montre  quelles  ont  été  les  conséquences de  l'adoption  presque  absolue  de  ce  qu'on  a  coutume d'appeler  les  saines  doctrines  en  administration, dans  le  pays  du  monde  qui  semblait le  plus  propre  à  les  recevoir.
 
 Les  Américains  se  sont  attachés  au  principe nouveau ,  de  travailler  à  produire  sans  calculer  le marché,  et  à  produire  toujours  plus.  Comme  ils avaient  derrière  eux  un  immense  continent,  traversé par  un  nombre  prodigieux  de  rivières  navigables, leur  population  pouvait  s'accroître,  et s'étendre  dans  un  pays  toujours  nouveau,  presque aussi  rapidement  que  leurs  richesses  ;  les terres  ne  leur  coûtant  presque  rien,  la  rente des  plus  fertiles  étant  presque  nulle ,  les  produits croissans  des  champs  semblaient  toujours  prêts pour  acheter  les  produits  croissans  des  villes; et  la  population  croissante,  et  toujours  riche-
@@ -4838,9 +4937,12 @@ Des  manufactures  en  très- grand  nombre  ont été  déjà  établies ,  sur
 
 LIVBE     IV,     CHAPITRE     XII.  457
 
-vriers.  Pittsbourg  en  Pensjlvanie ,  la  plus  importante ville  manufacturière  de  tous  les  Etats-Unis  ,  et  qu'on  y  désigne  par  le  surnom  de Birmingham  américain ,  n'emploie  pour  quarante-un métiers  divers,  qui  roulent  sur  un  capital de  tout  près  de  deux  millions  de  dollars, que  douze  cent  quatre-vingts  ouvriers.  Cependant les  manufactures  y  sont  déjà  dans  un  état  de grande  souffrance;  il  n'y  a  plus  de  proportion entre  l'offre  et  la  demande  de  travail,  et  des réclamations  î^ont  adressées  de  toutes  parts  au congrès,  pour  obtenir  un  système  protecteur de  douanes,  semblable  à  celui  de  l'Europe  ^
+vriers.  Pittsbourg  en  Pensjlvanie ,  la  plus  importante ville  manufacturière  de  tous  les  Etats-
+Unis  ,  et  qu'on  y  désigne  par  le  surnom  de
+Birmingham  américain ,  n'emploie  pour  quarante-un métiers  divers,  qui  roulent  sur  un  capital de  tout  près  de  deux  millions  de  dollars, que  douze  cent  quatre-vingts  ouvriers.  Cependant les  manufactures  y  sont  déjà  dans  un  état  de grande  souffrance;  il  n'y  a  plus  de  proportion entre  l'offre  et  la  demande  de  travail,  et  des réclamations  î^ont  adressées  de  toutes  parts  au congrès,  pour  obtenir  un  système  protecteur de  douanes,  semblable  à  celui  de  l'Europe  ^
 
-Mais  la  conséquence  la  plus  remarquable  de l'accroissement  si  rapide  de  la  population  et  de la  richesse  en  Amérique,  et  de  la  tendance  de toutes  les  institutions  sociales  à  redoubler  encore cette  rapidité ,  c'est  l'influence  qu'a  eue  cette  folle enclière  universelle  sur  le  caractère  moral  des habitans.  La  partie  stationnaire  de  la  nation,  la partie  conservatrice  des  anciennes  habitudes, en  a  été  totalement  retranchée  :  il  n'y  a  aucun Américain  qui  ne  se  propose  un  progrès  de  fortune, et  un  progrès  rapide.  Le  gain  à  faire  est devenu  la  première  considération  de  la  vie;  et, dans  la  nation  la  plus  libre  de  la  terre ,  la  liberté elle-même  a  perdu  de  son  prix,  comparée  au
+Mais  la  conséquence  la  plus  remarquable  de l'accroissement  si  rapide  de  la  population  et  de la  richesse  en  Amérique,  et  de  la  tendance  de toutes  les  institutions  sociales  à  redoubler  encore cette  rapidité ,  c'est  l'influence  qu'a  eue  cette  folle enclière  universelle  sur  le  caractère  moral  des habitans.  La  partie  stationnaire  de  la  nation,  la partie  conservatrice  des  anciennes  habitudes, en  a  été  totalement  retranchée  :  il  n'y  a  aucun
+Américain  qui  ne  se  propose  un  progrès  de  fortune, et  un  progrès  rapide.  Le  gain  à  faire  est devenu  la  première  considération  de  la  vie;  et, dans  la  nation  la  plus  libre  de  la  terre ,  la  liberté elle-même  a  perdu  de  son  prix,  comparée  au
 
 *  Fearon ,  pages  206  et  299.
 
@@ -4864,7 +4966,8 @@ pie  calculateur,  ne  suffit  plus  lorsqu'elle  est rouillée  par  les  préj
 
 Lorsque  des  préjugés  enracinés  ont  abandonné au  mépris  toutes  les  professions  utiles  et  industrieuses; lorsqu'une  nation  croit  qu'il  ne  peut  y avoir  de  dignité  que  dans  un  noble  loisir;  lorsque des  savans  eux-mêmes,  entraînés  par  l'opinion publique ,  rougissent  des  applications  utiles qu'on  a  faites  de  leurs  découvertes,  il  devient peut-être  nécessaire  d'accorder  à  l'industrie  qu'on veut  créer,  des  faveurs  tout-à-fait  extraordinaires, de  fixer  sans  cesse  la  pensée  d'un  peuple trop  vif  sur  la  carrière  de  fortune  qui  lui  est  ouverte, d'associer  intimement  les  découvertes  de la  science  à  celles  des  arts,  et  de  tenter  l'ambition de  ceux  qui  avaient  toujours  vécu  dans  l'oisiveté ,  par  des  fortunes  si  brillantes ,  qu'ils  songent enfin  à  ce  qu'ils  pourraient  faire  de  leurs richesses  et  de  leur  activité.
 
-A  ceux  qui  conseillaient  ces  efîbrts,  Adam Smith  avait  objecté,  que  le  capital  mercantile d'une  nation  est  limité  dans  un  temps  donné , et  que  ceux  qui  en  disposent ,  désirant  toujours le  faire  valoir  à  leur  plus  grand  avantage,
+A  ceux  qui  conseillaient  ces  efîbrts,  Adam
+Smith  avait  objecté,  que  le  capital  mercantile d'une  nation  est  limité  dans  un  temps  donné , et  que  ceux  qui  en  disposent ,  désirant  toujours le  faire  valoir  à  leur  plus  grand  avantage,
 n'ont   besoin    d'aucun   stimulant  nouveau  pour
 
 LIVRE    IV,    CHAPITRE    XII.  46f
@@ -4893,7 +4996,8 @@ ADDITION  AU  LIVRE  III,
 
 CHAPITRE     X,     PAGE     257.
 
-Dans  tous  les  pays  où  le  servage  est  établi , le  cultivateur  est  exposé  à  de  mauvais  traite* mens ,  s'il  ne  montre  pas  pour  le  travail  l'activité et  le  zèle  que  ses  piqueurs  lui  demandent , et  qu'on  ne  peut ,  après  tout ,  guère  attendre  de lui.  Mais  quoique  le  seigneur,  marcliand  de  blé, ne  fasse  guère  d'autre  avance  pour  la  culture,  que celle  des  coups  de  bâton  qui  se  distribuent  en son  nom,  il  ne  faut  pas  croire  que  la  condition des  paysans  qui  font  naître  ce  blé  soit  égale partout,  ou  qu'elle  soit  très- malheureuse  :  elle est  au  contraire,  sous  le  rapport  purement  matériel, singulièrement  aisée  dans  ces  immenses régions  de  la  Pologne  et  de  la  Russie  méridionale qui  exportent  leurs  blés  par  la  mer Noire ,  et  qui  les  offrent  aujourd'hui  à  un  prix  si bas,  que  l'agriculture  d'aucun  pays  civilisé  ne peut  soutenir  leur  concurrence.  On  lira  peut-être avec  intérêt  quelques  faits  sur  ces  pays  nouveaux, qui  influent  sur  l'industrie  du  monde  entier.  Biais que  nous  avons  rejetés  ici ,  parce  qu'ils  auraient interrompu  la  suite  de  nos  raisonnemens.
+Dans  tous  les  pays  où  le  servage  est  établi , le  cultivateur  est  exposé  à  de  mauvais  traite* mens ,  s'il  ne  montre  pas  pour  le  travail  l'activité et  le  zèle  que  ses  piqueurs  lui  demandent , et  qu'on  ne  peut ,  après  tout ,  guère  attendre  de lui.  Mais  quoique  le  seigneur,  marcliand  de  blé, ne  fasse  guère  d'autre  avance  pour  la  culture,  que celle  des  coups  de  bâton  qui  se  distribuent  en son  nom,  il  ne  faut  pas  croire  que  la  condition des  paysans  qui  font  naître  ce  blé  soit  égale partout,  ou  qu'elle  soit  très- malheureuse  :  elle est  au  contraire,  sous  le  rapport  purement  matériel, singulièrement  aisée  dans  ces  immenses régions  de  la  Pologne  et  de  la  Russie  méridionale qui  exportent  leurs  blés  par  la  mer
+Noire ,  et  qui  les  offrent  aujourd'hui  à  un  prix  si bas,  que  l'agriculture  d'aucun  pays  civilisé  ne peut  soutenir  leur  concurrence.  On  lira  peut-être avec  intérêt  quelques  faits  sur  ces  pays  nouveaux, qui  influent  sur  l'industrie  du  monde  entier.  Biais que  nous  avons  rejetés  ici ,  parce  qu'ils  auraient interrompu  la  suite  de  nos  raisonnemens.
 
 Ces  plaines  interminables  qui  s'étende  ut  dans toutes  les  directions,  au  nord  de  la  mer  Noire,
 
@@ -4906,7 +5010,8 @@ semblent  être  le  pays  de  la  terre  le  plus  propre  à la  culture  des 
 Mais  cette  riche  contrée ,  qui  pendant  des  siècles a  été  exposée  aux  déprédations  des  Cosaques et  des  Tartares ,  est  presque  absolument  déserte.
 Pendant  des  siècles  la  culture  pourra  continuer  à s'y  étendre ,  et  la  population  à  s'y  multiplier  rapidement. Jusqu'à  ce  jour ,  son  unique  industrie est  de  produire-  du  blé  pour  l'exportation  ,  et  des enfans  pour  produire  à  la  génération  prochaine plus  de  blé  encore.  Il  n'y  a  point  de  ville ,  point de  population  industrielle  ou  commerciale  pour consommer  les  fruits  des  campagnes ,  mais  seulement quelques  seigneurs ,  ayant  chacun  des milliers  de  familles  de  paysans.
 
-Dans  la  partie  de  la  Pologne  qui  avoisine  la Bessarabie ,  l'usage  est  que  le  seigneur  accorde  à chaque  famille  ou  chaumière  de  paysans,  1 4  morgues de  terre  labourable ,  équivalant  à  1 0  hec-
+Dans  la  partie  de  la  Pologne  qui  avoisine  la
+Bessarabie ,  l'usage  est  que  le  seigneur  accorde  à chaque  famille  ou  chaumière  de  paysans,  1 4  morgues de  terre  labourable ,  équivalant  à  1 0  hec-
 tares mesure  de  France,  ou  à  25   acres  mesure
 
 ADDITION    AU    LIVRE     III,    CHAPITRE    X.        467
@@ -4934,7 +5039,8 @@ réjouissance.
 
 468    DE    LA    RICHESSE    TERhIT.,    ADDITION,    ETC.
 
-sur  les  terres  qu'il  s'est  réservées  à  sa  main.  La totalité  de  ce  blé  est  destinée  à  l'exportation , car  toute  la  population  du  pays  est  amplement nouriie  par  celui  que  les  paysans  cultivent  pour eux-mêmes  sur  leur  héritage.  Ce  blé  n'a  coûté au  seigneur  que  la  concession  h  perpétuité  d'une portion  de  terre  sans  valeur;  aussi  est- il  obligé de  le  vendre  pour  le  prix  quelconque  qu'il  en peut  trouver.  En  effet,  le  chetw^ert,  mesure russe  du  blé  ^ ,  qui  suffit  à  ensemencer  deux morgues  de  terre,  ou  environ  un  hectare  et demi ,  et  qui  se  vendait  couramment  1 5  francs , année  commune ,  qui  s'est  vendue  40  francs dans  les  années  de  cherté,  est  offert  aujourd'hui pour  de  3  francs  50  cent,  à  4  francs ,  rendue  à Odessa ,  et  même ,  à  ce  bas  prix ,  le  blé  de  ces provinces  ne  trouve  point  d'acheteurs ,  même ,  à ce  bas  prix  aussi,  la  population,  et  avec  elle  les défrichemens, continuent  à  faire  des  progrès  rapides, de  manière  à  pouvoir  approvisionner  aisément tous  les  marchés  que  l'Europe  civilisée laissera  ouverts  aux  Russes  et  aux  Polonais.
+sur  les  terres  qu'il  s'est  réservées  à  sa  main.  La totalité  de  ce  blé  est  destinée  à  l'exportation , car  toute  la  population  du  pays  est  amplement nouriie  par  celui  que  les  paysans  cultivent  pour eux-mêmes  sur  leur  héritage.  Ce  blé  n'a  coûté au  seigneur  que  la  concession  h  perpétuité  d'une portion  de  terre  sans  valeur;  aussi  est- il  obligé de  le  vendre  pour  le  prix  quelconque  qu'il  en peut  trouver.  En  effet,  le  chetw^ert,  mesure russe  du  blé  ^ ,  qui  suffit  à  ensemencer  deux morgues  de  terre,  ou  environ  un  hectare  et demi ,  et  qui  se  vendait  couramment  1 5  francs , année  commune ,  qui  s'est  vendue  40  francs dans  les  années  de  cherté,  est  offert  aujourd'hui pour  de  3  francs  50  cent,  à  4  francs ,  rendue  à
+Odessa ,  et  même ,  à  ce  bas  prix ,  le  blé  de  ces provinces  ne  trouve  point  d'acheteurs ,  même ,  à ce  bas  prix  aussi,  la  population,  et  avec  elle  les défrichemens, continuent  à  faire  des  progrès  rapides, de  manière  à  pouvoir  approvisionner  aisément tous  les  marchés  que  l'Europe  civilisée laissera  ouverts  aux  Russes  et  aux  Polonais.
 
 ^  D'après  Robert  Hamilton ,  Introduction  to  merchaitdise ,  Edinhurgh ,  1 820 ,  le  clietwert  équivaut  à  5  bushels de  Winchester  et  -~z.  Le  chetwert  se  divise  en  deux  osmins,  et  chacun  de  ceux-ci  en  quatre  chetweriks.  Art.
 Riissia  ^  Dry  measures  ,  page  299.
@@ -5044,7 +5150,8 @@ L'économie  politique  ne  fut  point  étudiée  dans  le moyen  âge ib.
 
 Mais  les  chefs  des  villes  libres  en  avaient  acquis les  premières  notions  par  l'étude  de  leur  propre économie  domestique 23
 
-Les  guerres  du  seizième  siècle  soumettent  presque toutes  les  villes  libres  à  un  monarque  absolu , Charles-Quint,  qui  les  ruine 24
+Les  guerres  du  seizième  siècle  soumettent  presque toutes  les  villes  libres  à  un  monarque  absolu ,
+Charles-Quint,  qui  les  ruine 24
 
 Les  rois  absolus  prennent  pour  ministres  des hommes  qui  n'étudient  point  leur  propre  économie ,  et  qui  vivent  dans  un  noble  loisir ib.
 
@@ -5552,7 +5659,8 @@ marchand  et  le  détaillant 1 39
 
 Chapitre  IX.  —  Classes  qui  travaillent  sans  que
 
-LE  PRIX  DE  LEUR  TRAVAIL  SE  REALISE  DANS  UN  OBJET PRODUIT  PAR  ELLES 141
+LE  PRIX  DE  LEUR  TRAVAIL  SE  REALISE  DANS  UN  OBJET
+PRODUIT  PAR  ELLES 141
 
 La  société  a  autant  besoin  d'une  population  gar-
 dienne, que  d'une  population  productive  .   .   .     ib.
@@ -5711,7 +5819,8 @@ Les  esclaves  romains  se  joignent  aux  ennemis, lors  de  l'invasion  des  b
 
 La  nation  disparaît  presqu'en  entier ,  et  la  terre reprend  un  aspect  sauvage ib.
 
-Exploitation  servile  des  colonies  du  golphe  du Mexique 182
+Exploitation  servile  des  colonies  du  golphe  du
+Mexique 182
 
 V exploitation  servile  est  si  dispendieuse  que  les colons  ne  peuvent  la  cotitinuer  qu'à  l'aide  du monopole  pour  leurs  productions ib.
 
@@ -5757,7 +5866,8 @@ taux, obtient  les  jouissances  de  la  propriété.   .  193
 
 Haut  état  de  culture  de  plusieurs  parties  de  l'Italie exploitées  ainsi 194
 
-L'exploitation  à  moitié  fruits ,  introduite  à Haïti ,  a  accoutumé  les  nègres  affranchis  à l'industrie ib.
+L'exploitation  à  moitié  fruits ,  introduite  à
+Haïti ,  a  accoutumé  les  nègres  affranchis  à l'industrie ib.
 
 Ce  système  n'a  point  si  bien  réussi  en  France,  où il  a  arrêté  les  progrès  des  paysans 1 95
 
@@ -5855,7 +5965,8 @@ Les  premiers  fermiers  culti^ent  de  leurs  mains, de  concert  avec  leurs  
 
 La  condition  des  fermiers  et  de  leurs  valets  de ferme  est  alors  assez  heureuse 221
 
-Changement  dans  la  condition  des  fermiers  en Angleterre;  de  simples  laboureurs,  ils  deviennent des  spéculateurs  en  agriculture 222
+Changement  dans  la  condition  des  fermiers  en
+Angleterre;  de  simples  laboureurs,  ils  deviennent des  spéculateurs  en  agriculture 222
 
 Deux  sens  diffcrens  attachés  aux  mots  de  petite et  de  grande  culture.  Note 223
 
@@ -5968,7 +6079,8 @@ Les  fermiers  en  Angleterre  abandonneraient  la culture  du  blé  s'ils  n'o
 
 rémunérateur ib.
 
-L'Europe  orientale  ^  l'Afrique  et  l'Amérique  offrent du  blé  infiniment  au-dessous  de  ce  prix.  252 Irritation  des  manufacturiers  auxquels  on  fait
+L'Europe  orientale  ^  l'Afrique  et  l'Amérique  offrent du  blé  infiniment  au-dessous  de  ce  prix.  252
+Irritation  des  manufacturiers  auxquels  on  fait
 
 payer  le  blé  au-dessus  de  son  prix 253
 
@@ -6011,7 +6123,8 @@ DES     MATIÈRES.  495
 
 Pages.
 
-Ce  n'est  point  uniquement  l'effet  des  impôts.  .  265 Considérations  à  peser  en  changeant  la  loi  sur
+Ce  n'est  point  uniquement  l'effet  des  impôts.  .  265
+Considérations  à  peser  en  changeant  la  loi  sur
 
 le  commerce  des  blés 267
 
@@ -6049,7 +6162,8 @@ Le  but  des    législateurs   doit  donc  toujours  être
 de  faire  passer  la  propriété   des  biens -fonds  à
 ceux  qui  ont  assez  d'argent  pour  les  faire  valoir.  272 Il  est  à  désirer  que  tout  propriétaire  embarrassé
 
-vende  ses  terres  au  lieu  d'emprunter  dessus.  .  273 Les  sûretés  données  aux  prêts  hypothécaires  n'ont
+vende  ses  terres  au  lieu  d'emprunter  dessus.  .  273
+Les  sûretés  données  aux  prêts  hypothécaires  n'ont
 
 profité   ni    aux  emprunteurs    ni  à   la  société.  274
 On  devrait  faciliter  bien  plus  la  vente  de  la  terre
@@ -6278,7 +6392,8 @@ Le  marché  du  producteur  s'étend  jusqu'à  tout pays  où  le  prix  moyen
 
 ne  reste  pas  au-dessous  du  sien 337
 
-Chapitre  III. — Comment  le  vendeur  étend  son  débit.  338 Dès  que  le  prix  de  l'acheteur  s'élève  le  producteur
+Chapitre  III. — Comment  le  vendeur  étend  son  débit.  338
+Dès  que  le  prix  de  l'acheteur  s'élève  le  producteur
 
 augmente  sa  fabrication ib.
 
@@ -6308,7 +6423,9 @@ leurs 343
 Le  bénéfice  des  consommateurs  ne  sera  nullement
 
 proportionné  à  la  perte  des  producteurs.   ...     ib.
-Un  fabricant  n'inventerait  point  un  procédé  nouveau ,  s'il  était  sûr  d'être  immédiatement  imité.  344 Le  producteur  cherche  surtout  à  étendre  son  débit aux  dépens  d'auti-es  producteurs  étrangers.  345 L'avantage  qu'il  obtient  ainsi  sur  eux  est  toujours fort  précaire 347
+Un  fabricant  n'inventerait  point  un  procédé  nouveau ,  s'il  était  sûr  d'être  immédiatement  imité.  344
+Le  producteur  cherche  surtout  à  étendre  son  débit aux  dépens  d'auti-es  producteurs  étrangers.  345
+L'avantage  qu'il  obtient  ainsi  sur  eux  est  toujours fort  précaire 347
 
 DES
 
@@ -6391,7 +6508,8 @@ pouvaient  être  civilisés 363
 
 Tous  les  rapports  du  commerce  annoncent  aujourd'hui l'engorgement  des  marchés 364
 
-Les  marchandises  repoussées  de  l'Europe  ont  inondé l'Inde ,  l'Amérique  méridionale  et  la  Nouvelle-Hollande 365
+Les  marchandises  repoussées  de  l'Europe  ont  inondé l'Inde ,  l'Amérique  méridionale  et  la  Nouvelle-
+Hollande 365
 
 Engorgement  de  tous  les  marchés  de  l'Amérique
 
@@ -6417,7 +6535,8 @@ Prospérité  renaissante  du  commerce  anglais  de 1819  à  1826,  à  quelle
 
 L'ouverture  du  commerce  de  l'Amérique  méridionale fut  d'abord  un  immense  avantage pour  les  fabriques ib.
 
-Mais  les  Anglais  ayant  prêté  des  capitaux  aux Américains ,  une  activité  illusoire  se  joignit
+Mais  les  Anglais  ayant  prêté  des  capitaux  aux
+Américains ,  une  activité  illusoire  se  joignit
 à  la   demande  réelle 369
 
 Les  Anglais  ont  payé  eux-mêmes  les  envois  faits aux  Américains,  et  ils  ont  fourni  en  même temps  le  capital  et  la  marchandise 370

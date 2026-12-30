@@ -179,13 +179,186 @@ Out of Bondage.—Paying the Captive.—Yours Truly, Huck Finn.
 
 ILLUSTRATIONS.
 
- The Widows Moses and the “Bulrushers” Miss Watson Huck Stealing Away They Tip-toed Along Jim Tom Sawyer’s Band of Robbers Huck Creeps into his Window Miss Watson’s Lecture The Robbers Dispersed Rubbing the Lamp ! ! ! ! Judge Thatcher surprised Jim Listening “Pap” Huck and his Father Reforming the Drunkard Falling from Grace Getting out of the Way Solid Comfort Thinking it Over Raising a Howl “Git Up” The Shanty Shooting the Pig Taking a Rest In the Woods Watching the Boat Discovering the Camp Fire Jim and the Ghost Misto Bradish’s Nigger Exploring the Cave In the Cave Jim sees a Dead Man They Found Eight Dollars Jim and the Snake Old Hank Bunker “A Fair Fit” “Come In” “Him and another Man” She puts up a Snack “Hump Yourself” On the Raft He sometimes Lifted a Chicken “Please don’t, Bill” “It ain’t Good Morals” “Oh! Lordy, Lordy!” In a Fix “Hello, What’s Up?” The Wreck We turned in and Slept Turning over the Truck Solomon and his Million Wives The story of “Sollermun” “We Would Sell the Raft” Among the Snags Asleep on the Raft “Something being Raftsman” “Boy, that’s a Lie” “Here I is, Huck” Climbing up the Bank “Who’s There?” “Buck” “It made Her look Spidery” “They got him out and emptied Him” The House Col. Grangerford Young Harney Shepherdson Miss Charlotte “And asked me if I Liked Her” “Behind the Wood-pile” Hiding Day-times “And Dogs a-Coming” “By rights I am a Duke!” “I am the Late Dauphin” Tail Piece On the Raft The King as Juliet “Courting on the Sly” “A Pirate for Thirty Years” Another little Job Practizing Hamlet’s Soliloquy “Gimme a Chaw” A Little Monthly Drunk The Death of Boggs Sherburn steps out A Dead Head He shed Seventeen Suits Tragedy Their Pockets Bulged Henry the Eighth in Boston Harbor Harmless Adolphus He fairly emptied that Young Fellow “Alas, our Poor Brother” “You Bet it is” Leaking Making up the “Deffisit” Going for him The Doctor The Bag of Money The Cubby Supper with the Hare-Lip Honest Injun The Duke looks under the Bed Huck takes the Money A Crack in the Dining-room Door The Undertaker “He had a Rat!” “Was you in my Room?” Jawing In Trouble Indignation How to Find Them He Wrote Hannah with the Mumps The Auction The True Brothers The Doctor leads Huck The Duke Wrote “Gentlemen, Gentlemen!” “Jim Lit Out” The King shakes Huck The Duke went for Him Spanish Moss “Who Nailed Him?” Thinking He gave him Ten Cents Striking for the Back Country Still and Sunday-like She hugged him tight “Who do you reckon it is?” “It was Tom Sawyer” “Mr. Archibald Nichols, I presume?” A pretty long Blessing Traveling By Rail Vittles A Simple Job Witches Getting Wood One of the Best Authorities The Breakfast-Horn Smouching the Knives Going down the Lightning-Rod Stealing spoons Tom advises a Witch Pie The Rubbage-Pile “Missus, dey’s a Sheet Gone” In a Tearing Way One of his Ancestors Jim’s Coat of Arms A Tough Job Buttons on their Tails Irrigation Keeping off Dull Times Sawdust Diet Trouble is Brewing Fishing Every one had a Gun Tom caught on a Splinter Jim advises a Doctor The Doctor Uncle Silas in Danger Old Mrs. Hotchkiss Aunt Sally talks to Huck Tom Sawyer wounded The Doctor speaks for Jim Tom rose square up in Bed “Hand out them Letters” Out of Bondage Tom’s Liberality Yours Truly
+ The Widows
+ Moses and the “Bulrushers”
+ Miss Watson
+ Huck Stealing Away
+ They Tip-toed Along
+ Jim
+ Tom Sawyer’s Band of Robbers
+ Huck Creeps into his Window
+ Miss Watson’s Lecture
+ The Robbers Dispersed
+ Rubbing the Lamp
+ ! ! ! !
+ Judge Thatcher surprised
+ Jim Listening
+ “Pap”
+ Huck and his Father
+ Reforming the Drunkard
+ Falling from Grace
+ Getting out of the Way
+ Solid Comfort
+ Thinking it Over
+ Raising a Howl
+ “Git Up”
+ The Shanty
+ Shooting the Pig
+ Taking a Rest
+ In the Woods
+ Watching the Boat
+ Discovering the Camp Fire
+ Jim and the Ghost
+ Misto Bradish’s Nigger
+ Exploring the Cave
+ In the Cave
+ Jim sees a Dead Man
+ They Found Eight Dollars
+ Jim and the Snake
+ Old Hank Bunker
+ “A Fair Fit”
+ “Come In”
+ “Him and another Man”
+ She puts up a Snack
+ “Hump Yourself”
+ On the Raft
+ He sometimes Lifted a Chicken
+ “Please don’t, Bill”
+ “It ain’t Good Morals”
+ “Oh! Lordy, Lordy!”
+ In a Fix
+ “Hello, What’s Up?”
+ The Wreck
+ We turned in and Slept
+ Turning over the Truck
+ Solomon and his Million Wives
+ The story of “Sollermun”
+ “We Would Sell the Raft”
+ Among the Snags
+ Asleep on the Raft
+ “Something being Raftsman”
+ “Boy, that’s a Lie”
+ “Here I is, Huck”
+ Climbing up the Bank
+ “Who’s There?”
+ “Buck”
+ “It made Her look Spidery”
+ “They got him out and emptied Him”
+ The House
+ Col. Grangerford
+ Young Harney Shepherdson
+ Miss Charlotte
+ “And asked me if I Liked Her”
+ “Behind the Wood-pile”
+ Hiding Day-times
+ “And Dogs a-Coming”
+ “By rights I am a Duke!”
+ “I am the Late Dauphin”
+ Tail Piece
+ On the Raft
+ The King as Juliet
+ “Courting on the Sly”
+ “A Pirate for Thirty Years”
+ Another little Job
+ Practizing
+ Hamlet’s Soliloquy
+ “Gimme a Chaw”
+ A Little Monthly Drunk
+ The Death of Boggs
+ Sherburn steps out
+ A Dead Head
+ He shed Seventeen Suits
+ Tragedy
+ Their Pockets Bulged
+ Henry the Eighth in Boston Harbor
+ Harmless
+ Adolphus
+ He fairly emptied that Young Fellow
+ “Alas, our Poor Brother”
+ “You Bet it is”
+ Leaking
+ Making up the “Deffisit”
+ Going for him
+ The Doctor
+ The Bag of Money
+ The Cubby
+ Supper with the Hare-Lip
+ Honest Injun
+ The Duke looks under the Bed
+ Huck takes the Money
+ A Crack in the Dining-room Door
+ The Undertaker
+ “He had a Rat!”
+ “Was you in my Room?”
+ Jawing
+ In Trouble
+ Indignation
+ How to Find Them
+ He Wrote
+ Hannah with the Mumps
+ The Auction
+ The True Brothers
+ The Doctor leads Huck
+ The Duke Wrote
+ “Gentlemen, Gentlemen!”
+ “Jim Lit Out”
+ The King shakes Huck
+ The Duke went for Him
+ Spanish Moss
+ “Who Nailed Him?”
+ Thinking
+ He gave him Ten Cents
+ Striking for the Back Country
+ Still and Sunday-like
+ She hugged him tight
+ “Who do you reckon it is?”
+ “It was Tom Sawyer”
+ “Mr. Archibald Nichols, I presume?”
+ A pretty long Blessing
+ Traveling By Rail
+ Vittles
+ A Simple Job
+ Witches
+ Getting Wood
+ One of the Best Authorities
+ The Breakfast-Horn
+ Smouching the Knives
+ Going down the Lightning-Rod
+ Stealing spoons
+ Tom advises a Witch Pie
+ The Rubbage-Pile
+ “Missus, dey’s a Sheet Gone”
+ In a Tearing Way
+ One of his Ancestors
+ Jim’s Coat of Arms
+ A Tough Job
+ Buttons on their Tails
+ Irrigation
+ Keeping off Dull Times
+ Sawdust Diet
+ Trouble is Brewing
+ Fishing
+ Every one had a Gun
+ Tom caught on a Splinter
+ Jim advises a Doctor
+ The Doctor
+ Uncle Silas in Danger
+ Old Mrs. Hotchkiss
+ Aunt Sally talks to Huck
+ Tom Sawyer wounded
+ The Doctor speaks for Jim
+ Tom rose square up in Bed
+ “Hand out them Letters”
+ Out of Bondage
+ Tom’s Liberality
+ Yours Truly
 
 NOTICE.
 
 Persons attempting to find a motive in this narrative will be prosecuted; persons attempting to find a moral in it will be banished; persons attempting to find a plot in it will be shot.
 
-BY ORDER OF THE AUTHOR PER G. G., CHIEF OF ORDNANCE.
+BY ORDER OF THE AUTHOR
+PER G. G., CHIEF OF ORDNANCE.
 
 EXPLANATORY
 
@@ -1733,7 +1906,8 @@ Well, there was a big outlandish parrot on each side of the clock, made out of s
 This table had a cover made out of beautiful oilcloth, with a red and blue spread-eagle painted on it, and a painted border all around. It come all the way from Philadelphia, they said. There was some books, too, piled up perfectly exact, on each corner of the table. One was a big family Bible full of pictures. One was Pilgrim’s Progress, about a man that left his family, it didn’t say why. I read considerable in it now and then. The statements was interesting, but tough. Another was Friendship’s Offering, full of beautiful stuff and poetry; but I didn’t read the poetry. Another was Henry Clay’s Speeches, and another was Dr.
 Gunn’s Family Medicine, which told you all about what to do if a body was sick or dead. There was a hymn book, and a lot of other books. And there was nice split-bottom chairs, and perfectly sound, too—not bagged down in the middle and busted, like an old basket.
 
-They had pictures hung on the walls—mainly Washingtons and Lafayettes, and battles, and Highland Marys, and one called “Signing the Declaration.” There was some that they called crayons, which one of the daughters which was dead made her own self when she was only fifteen years old. They was different from any pictures I ever see before—blacker, mostly, than is common. One was a woman in a slim black dress, belted small under the armpits, with bulges like a cabbage in the middle of the sleeves, and a large black scoop-shovel bonnet with a black veil, and white slim ankles crossed about with black tape, and very wee black slippers, like a chisel, and she was leaning pensive on a tombstone on her right elbow, under a weeping willow, and her other hand hanging down her side holding a white handkerchief and a reticule, and underneath the picture it said “Shall I Never See Thee More Alas.”
+They had pictures hung on the walls—mainly Washingtons and Lafayettes, and battles, and Highland Marys, and one called “Signing the
+Declaration.” There was some that they called crayons, which one of the daughters which was dead made her own self when she was only fifteen years old. They was different from any pictures I ever see before—blacker, mostly, than is common. One was a woman in a slim black dress, belted small under the armpits, with bulges like a cabbage in the middle of the sleeves, and a large black scoop-shovel bonnet with a black veil, and white slim ankles crossed about with black tape, and very wee black slippers, like a chisel, and she was leaning pensive on a tombstone on her right elbow, under a weeping willow, and her other hand hanging down her side holding a white handkerchief and a reticule, and underneath the picture it said “Shall I Never See Thee More Alas.”
 Another one was a young lady with her hair all combed up straight to the top of her head, and knotted there in front of a comb like a chair-back, and she was crying into a handkerchief and had a dead bird laying on its back in her other hand with its heels up, and underneath the picture it said “I Shall Never Hear Thy Sweet Chirrup More Alas.”
 There was one where a young lady was at a window looking up at the moon, and tears running down her cheeks; and she had an open letter in one hand with black sealing wax showing on one edge of it, and she was mashing a locket with a chain to it against her mouth, and underneath the picture it said “And Art Thou Gone Yes Thou Art Gone Alas.” These was all nice pictures, I reckon, but I didn’t somehow seem to take to them, because if ever I was down a little they always give me the fan-tods. Everybody was sorry she died, because she had laid out a lot more of these pictures to do, and a body could see by what she had done what they had lost. But I reckoned that with her disposition she was having a better time in the graveyard. She was at work on what they said was her greatest picture when she took sick, and every day and every night it was her prayer to be allowed to live till she got it done, but she never got the chance. It was a picture of a young woman in a long white gown, standing on the rail of a bridge all ready to jump off, with her hair all down her back, and looking up to the moon, with the tears running down her face, and she had two arms folded across her breast, and two arms stretched out in front, and two more reaching up towards the moon—and the idea was to see which pair would look best, and then scratch out all the other arms; but, as I was saying, she died before she got her mind made up, and now they kept this picture over the head of the bed in her room, and every time her birthday come they hung flowers on it. Other times it was hid with a little curtain. The young woman in the picture had a kind of a nice sweet face, but there was so many arms it made her look too spidery, seemed to me.
 
@@ -1798,7 +1972,8 @@ This was all there was of the family now, but there used to be more—three sons
 The old gentleman owned a lot of farms and over a hundred niggers.
 Sometimes a stack of people would come there, horseback, from ten or fifteen mile around, and stay five or six days, and have such junketings round about and on the river, and dances and picnics in the woods daytimes, and balls at the house nights. These people was mostly kinfolks of the family. The men brought their guns with them. It was a handsome lot of quality, I tell you.
 
-There was another clan of aristocracy around there—five or six families—mostly of the name of Shepherdson. They was as high-toned and well born and rich and grand as the tribe of Grangerfords. The Shepherdsons and Grangerfords used the same steamboat landing, which was about two mile above our house; so sometimes when I went up there with a lot of our folks I used to see a lot of the Shepherdsons there on their fine horses.
+There was another clan of aristocracy around there—five or six families—mostly of the name of Shepherdson. They was as high-toned and well born and rich and grand as the tribe of Grangerfords. The
+Shepherdsons and Grangerfords used the same steamboat landing, which was about two mile above our house; so sometimes when I went up there with a lot of our folks I used to see a lot of the Shepherdsons there on their fine horses.
 
 One day Buck and me was away out in the woods hunting, and heard a horse coming. We was crossing the road. Buck says:
 
@@ -1863,7 +2038,8 @@ Soon as I could get Buck down by the corn-cribs under the trees by ourselves, I 
 “I reckon he _warn’t_ a coward. Not by a blame’ sight. There ain’t a coward amongst them Shepherdsons—not a one. And there ain’t no cowards amongst the Grangerfords either. Why, that old man kep’ up his end in a fight one day for half an hour against three Grangerfords, and come out winner. They was all a-horseback; he lit off of his horse and got behind a little woodpile, and kep’ his horse before him to stop the bullets; but the Grangerfords stayed on their horses and capered around the old man, and peppered away at him, and he peppered away at them.
 Him and his horse both went home pretty leaky and crippled, but the Grangerfords had to be _fetched_ home—and one of ’em was dead, and another died the next day. No, sir; if a body’s out hunting for cowards he don’t want to fool away any time amongst them Shepherdsons, becuz they don’t breed any of that _kind_.”
 
-Next Sunday we all went to church, about three mile, everybody a-horseback. The men took their guns along, so did Buck, and kept them between their knees or stood them handy against the wall. The Shepherdsons done the same. It was pretty ornery preaching—all about brotherly love, and such-like tiresomeness; but everybody said it was a good sermon, and they all talked it over going home, and had such a powerful lot to say about faith and good works and free grace and preforeordestination, and I don’t know what all, that it did seem to me to be one of the roughest Sundays I had run across yet.
+Next Sunday we all went to church, about three mile, everybody a-horseback. The men took their guns along, so did Buck, and kept them between their knees or stood them handy against the wall. The
+Shepherdsons done the same. It was pretty ornery preaching—all about brotherly love, and such-like tiresomeness; but everybody said it was a good sermon, and they all talked it over going home, and had such a powerful lot to say about faith and good works and free grace and preforeordestination, and I don’t know what all, that it did seem to me to be one of the roughest Sundays I had run across yet.
 
 About an hour after dinner everybody was dozing around, some in their chairs and some in their rooms, and it got to be pretty dull. Buck and a dog was stretched out on the grass in the sun sound asleep. I went up to our room, and judged I would take a nap myself. I found that sweet Miss Sophia standing in her door, which was next to ours, and she took me in her room and shut the door very soft, and asked me if I liked her, and I said I did; and she asked me if I would do something for her and not tell anybody, and I said I would. Then she said she’d forgot her Testament, and left it in the seat at church between two other books, and would I slip out quiet and go there and fetch it to her, and not say nothing to nobody. I said I would. So I slid out and slipped off up the road, and there warn’t anybody at the church, except maybe a hog or two, for there warn’t any lock on the door, and hogs likes a puncheon floor in summer-time because it’s cool. If you notice, most folks don’t go to church only when they’ve got to; but a hog is different.
 
@@ -1921,7 +2097,8 @@ Says he:
 
 “Buck went off ’thout waking me up.”
 
-“Well, I reck’n he _did!_ Dey warn’t gwyne to mix you up in it. Mars Buck he loaded up his gun en ’lowed he’s gwyne to fetch home a Shepherdson or bust. Well, dey’ll be plenty un ’m dah, I reck’n, en you bet you he’ll fetch one ef he gits a chanst.”
+“Well, I reck’n he _did!_ Dey warn’t gwyne to mix you up in it. Mars Buck he loaded up his gun en ’lowed he’s gwyne to fetch home a
+Shepherdson or bust. Well, dey’ll be plenty un ’m dah, I reck’n, en you bet you he’ll fetch one ef he gits a chanst.”
 
 I took up the river road as hard as I could put. By-and-by I begin to hear guns a good ways off. When I come in sight of the log store and the woodpile where the steamboats lands, I worked along under the trees and brush till I got to a good place, and then I clumb up into the forks of a cottonwood that was out of reach, and watched. There was a wood-rank four foot high a little ways in front of the tree, and first I was going to hide behind that; but maybe it was luckier I didn’t.
 
@@ -2192,7 +2369,8 @@ The duke told him, and then says:
 
 “Hamlet’s which?”
 
-“Hamlet’s soliloquy, you know; the most celebrated thing in Shakespeare. Ah, it’s sublime, sublime! Always fetches the house. I haven’t got it in the book—I’ve only got one volume—but I reckon I can piece it out from memory. I’ll just walk up and down a minute, and see if I can call it back from recollection’s vaults.”
+“Hamlet’s soliloquy, you know; the most celebrated thing in
+Shakespeare. Ah, it’s sublime, sublime! Always fetches the house. I haven’t got it in the book—I’ve only got one volume—but I reckon I can piece it out from memory. I’ll just walk up and down a minute, and see if I can call it back from recollection’s vaults.”
 
 So he went to marching up and down, thinking, and frowning horrible every now and then; then he would hoist up his eyebrows; next he would squeeze his hand on his forehead and stagger back and kind of moan; next he would sigh, and next he’d let on to drop a tear. It was beautiful to see him. By-and-by he got it. He told us to give attention. Then he strikes a most noble attitude, with one leg shoved forwards, and his arms stretched away up, and his head tilted back, looking up at the sky; and then he begins to rip and rave and grit his teeth; and after that, all through his speech, he howled, and spread around, and swelled up his chest, and just knocked the spots out of any acting ever _I_ see before. This is the speech—I learned it, easy enough, while he was learning it to the king:
 
@@ -2233,7 +2411,14 @@ We struck it mighty lucky; there was going to be a circus there that afternoon, 
 Shaksperean Revival!!!
 Wonderful Attraction!
 For One Night Only!
-The world renowned tragedians, David Garrick the younger, of Drury Lane Theatre, London, and Edmund Kean the elder, of the Royal Haymarket Theatre, Whitechapel, Pudding Lane, Piccadilly, London, and the Royal Continental Theatres, in their sublime Shaksperean Spectacle entitled The Balcony Scene
+The world renowned tragedians,
+David Garrick the younger, of Drury Lane Theatre, London,
+and
+Edmund Kean the elder, of the Royal Haymarket Theatre,
+Whitechapel, Pudding Lane, Piccadilly, London, and the
+Royal Continental Theatres, in their sublime
+Shaksperean Spectacle entitled
+The Balcony Scene
 in
 Romeo and Juliet!!!
 
@@ -2382,9 +2567,14 @@ Well, that night we had _our_ show; but there warn’t only about twelve people 
 
 AT THE COURT HOUSE!
 FOR 3 NIGHTS ONLY!
-_The World-Renowned Tragedians_ DAVID GARRICK THE YOUNGER!
-AND EDMUND KEAN THE ELDER!
-_Of the London and Continental Theatres_, In their Thrilling Tragedy of THE KING’S CAMELOPARD
+_The World-Renowned Tragedians_
+DAVID GARRICK THE YOUNGER!
+AND
+EDMUND KEAN THE ELDER!
+_Of the London and Continental
+Theatres_,
+In their Thrilling Tragedy of
+THE KING’S CAMELOPARD
 OR
 THE ROYAL NONESUCH!!!
 _Admission 50 cents_.
@@ -2393,7 +2583,8 @@ Then at the bottom was the biggest line of all—which said:
 
 LADIES AND CHILDREN NOT ADMITTED.
 
-“There,” says he, “if that line don’t fetch them, I dont know Arkansaw!”
+“There,” says he, “if that line don’t fetch them, I dont know
+Arkansaw!”
 
 CHAPTER XXIII.
 
@@ -2609,7 +2800,8 @@ And the minute the words were out of his mouth somebody over in the crowd struck
 
 Then the king begins to work his jaw again, and says how him and his nieces would be glad if a few of the main principal friends of the family would take supper here with them this evening, and help set up with the ashes of the diseased; and says if his poor brother laying yonder could speak he knows who he would name, for they was names that was very dear to him, and mentioned often in his letters; and so he will name the same, to wit, as follows, vizz.:—Rev. Mr. Hobson, and Deacon Lot Hovey, and Mr. Ben Rucker, and Abner Shackleford, and Levi Bell, and Dr. Robinson, and their wives, and the widow Bartley.
 
-Rev. Hobson and Dr. Robinson was down to the end of the town a-hunting together—that is, I mean the doctor was shipping a sick man to t’other world, and the preacher was pinting him right. Lawyer Bell was away up to Louisville on business. But the rest was on hand, and so they all come and shook hands with the king and thanked him and talked to him; and then they shook hands with the duke and didn’t say nothing, but just kept a-smiling and bobbing their heads like a passel of sapheads whilst he made all sorts of signs with his hands and said “Goo-goo—goo-goo-goo” all the time, like a baby that can’t talk.
+Rev. Hobson and Dr. Robinson was down to the end of the town a-hunting together—that is, I mean the doctor was shipping a sick man to t’other world, and the preacher was pinting him right. Lawyer Bell was away up to Louisville on business. But the rest was on hand, and so they all come and shook hands with the king and thanked him and talked to him; and then they shook hands with the duke and didn’t say nothing, but just kept a-smiling and bobbing their heads like a passel of sapheads whilst he made all sorts of signs with his hands and said
+“Goo-goo—goo-goo-goo” all the time, like a baby that can’t talk.
 
 So the king he blattered along, and managed to inquire about pretty much everybody and dog in town, by his name, and mentioned all sorts of little things that happened one time or another in the town, or to George’s family, or to Peter. And he always let on that Peter wrote him the things; but that was a lie: he got every blessed one of them out of that young flathead that we canoed up to the steamboat.
 
@@ -3521,7 +3713,8 @@ It tells all about him, to a dot—paints him like a picture, and tells the plan
 
 I didn’t have none, so he left. I went to the raft, and set down in the wigwam to think. But I couldn’t come to nothing. I thought till I wore my head sore, but I couldn’t see no way out of the trouble. After all this long journey, and after all we’d done for them scoundrels, here it was all come to nothing, everything all busted up and ruined, because they could have the heart to serve Jim such a trick as that, and make him a slave again all his life, and amongst strangers, too, for forty dirty dollars.
 
-Once I said to myself it would be a thousand times better for Jim to be a slave at home where his family was, as long as he’d _got_ to be a slave, and so I’d better write a letter to Tom Sawyer and tell him to tell Miss Watson where he was. But I soon give up that notion for two things: she’d be mad and disgusted at his rascality and ungratefulness for leaving her, and so she’d sell him straight down the river again; and if she didn’t, everybody naturally despises an ungrateful nigger, and they’d make Jim feel it all the time, and so he’d feel ornery and disgraced. And then think of _me!_ It would get all around that Huck Finn helped a nigger to get his freedom; and if I was ever to see anybody from that town again I’d be ready to get down and lick his boots for shame. That’s just the way: a person does a low-down thing, and then he don’t want to take no consequences of it. Thinks as long as he can hide it, it ain’t no disgrace. That was my fix exactly. The more I studied about this, the more my conscience went to grinding me, and the more wicked and low-down and ornery I got to feeling. And at last, when it hit me all of a sudden that here was the plain hand of Providence slapping me in the face and letting me know my wickedness was being watched all the time from up there in heaven, whilst I was stealing a poor old woman’s nigger that hadn’t ever done me no harm, and now was showing me there’s One that’s always on the lookout, and ain’t a-going to allow no such miserable doings to go only just so fur and no further, I most dropped in my tracks I was so scared. Well, I tried the best I could to kinder soften it up somehow for myself by saying I was brung up wicked, and so I warn’t so much to blame; but something inside of me kept saying, “There was the Sunday-school, you could a gone to it; and if you’d a done it they’d a learnt you there that people that acts as I’d been acting about that nigger goes to everlasting fire.”
+Once I said to myself it would be a thousand times better for Jim to be a slave at home where his family was, as long as he’d _got_ to be a slave, and so I’d better write a letter to Tom Sawyer and tell him to tell Miss Watson where he was. But I soon give up that notion for two things: she’d be mad and disgusted at his rascality and ungratefulness for leaving her, and so she’d sell him straight down the river again; and if she didn’t, everybody naturally despises an ungrateful nigger, and they’d make Jim feel it all the time, and so he’d feel ornery and disgraced. And then think of _me!_ It would get all around that Huck Finn helped a nigger to get his freedom; and if I was ever to see anybody from that town again I’d be ready to get down and lick his boots for shame. That’s just the way: a person does a low-down thing, and then he don’t want to take no consequences of it. Thinks as long as he can hide it, it ain’t no disgrace. That was my fix exactly. The more I studied about this, the more my conscience went to grinding me, and the more wicked and low-down and ornery I got to feeling. And at last, when it hit me all of a sudden that here was the plain hand of
+Providence slapping me in the face and letting me know my wickedness was being watched all the time from up there in heaven, whilst I was stealing a poor old woman’s nigger that hadn’t ever done me no harm, and now was showing me there’s One that’s always on the lookout, and ain’t a-going to allow no such miserable doings to go only just so fur and no further, I most dropped in my tracks I was so scared. Well, I tried the best I could to kinder soften it up somehow for myself by saying I was brung up wicked, and so I warn’t so much to blame; but something inside of me kept saying, “There was the Sunday-school, you could a gone to it; and if you’d a done it they’d a learnt you there that people that acts as I’d been acting about that nigger goes to everlasting fire.”
 
 It made me shiver. And I about made up my mind to pray, and see if I couldn’t try to quit being the kind of a boy I was and be better. So I kneeled down. But the words wouldn’t come. Why wouldn’t they? It warn’t no use to try and hide it from Him. Nor from _me_, neither. I knowed very well why they wouldn’t come. It was because my heart warn’t right; it was because I warn’t square; it was because I was playing double. I was letting _on_ to give up sin, but away inside of me I was holding on to the biggest one of all. I was trying to make my mouth _say_ I would do the right thing and the clean thing, and go and write to that nigger’s owner and tell where he was; but deep down in me I knowed it was a lie, and He knowed it. You can’t pray a lie—I found that out.
 
@@ -3542,7 +3735,8 @@ It was awful thoughts and awful words, but they was said. And I let them stay sa
 Then I set to thinking over how to get at it, and turned over some considerable many ways in my mind; and at last fixed up a plan that suited me. So then I took the bearings of a woody island that was down the river a piece, and as soon as it was fairly dark I crept out with my raft and went for it, and hid it there, and then turned in. I slept the night through, and got up before it was light, and had my breakfast, and put on my store clothes, and tied up some others and one thing or another in a bundle, and took the canoe and cleared for shore.
 I landed below where I judged was Phelps’s place, and hid my bundle in the woods, and then filled up the canoe with water, and loaded rocks into her and sunk her where I could find her again when I wanted her, about a quarter of a mile below a little steam sawmill that was on the bank.
 
-Then I struck up the road, and when I passed the mill I see a sign on it, “Phelps’s Sawmill,” and when I come to the farm-houses, two or three hundred yards further along, I kept my eyes peeled, but didn’t see nobody around, though it was good daylight now. But I didn’t mind, because I didn’t want to see nobody just yet—I only wanted to get the lay of the land. According to my plan, I was going to turn up there from the village, not from below. So I just took a look, and shoved along, straight for town. Well, the very first man I see when I got there was the duke. He was sticking up a bill for the Royal Nonesuch—three-night performance—like that other time. _They_ had the cheek, them frauds! I was right on him before I could shirk. He looked astonished, and says:
+Then I struck up the road, and when I passed the mill I see a sign on it, “Phelps’s Sawmill,” and when I come to the farm-houses, two or three hundred yards further along, I kept my eyes peeled, but didn’t see nobody around, though it was good daylight now. But I didn’t mind, because I didn’t want to see nobody just yet—I only wanted to get the lay of the land. According to my plan, I was going to turn up there from the village, not from below. So I just took a look, and shoved along, straight for town. Well, the very first man I see when I got there was the duke. He was sticking up a bill for the Royal
+Nonesuch—three-night performance—like that other time. _They_ had the cheek, them frauds! I was right on him before I could shirk. He looked astonished, and says:
 
 “Hel-_lo!_ Where’d _you_ come from?” Then he says, kind of glad and eager, “Where’s the raft?—got her in a good place?”
 
@@ -4263,7 +4457,8 @@ Ther’s a spoon gone; and _that_ ain’t all. There was ten, and now ther’s o
 
 “Why, what else is gone, Sally?”
 
-“Ther’s six _candles_ gone—that’s what. The rats could a got the candles, and I reckon they did; I wonder they don’t walk off with the whole place, the way you’re always going to stop their holes and don’t do it; and if they warn’t fools they’d sleep in your hair, Silas—_you’d_ never find it out; but you can’t lay the _spoon_ on the rats, and that I _know_.”
+“Ther’s six _candles_ gone—that’s what. The rats could a got the candles, and I reckon they did; I wonder they don’t walk off with the whole place, the way you’re always going to stop their holes and don’t do it; and if they warn’t fools they’d sleep in your hair,
+Silas—_you’d_ never find it out; but you can’t lay the _spoon_ on the rats, and that I _know_.”
 
 “Well, Sally, I’m in fault, and I acknowledge it; I’ve been remiss; but I won’t let to-morrow go by without stopping up them holes.”
 
@@ -4703,7 +4898,8 @@ When we got home Aunt Sally was that glad to see me she laughed and cried both, 
 And the place was plum full of farmers and farmers’ wives, to dinner; and such another clack a body never heard. Old Mrs. Hotchkiss was the worst; her tongue was a-going all the time. She says:
 
 “Well, Sister Phelps, I’ve ransacked that-air cabin over, an’ I b’lieve the nigger was crazy. I says to Sister Damrell—didn’t I, Sister Damrell?—s’I, he’s crazy, s’I—them’s the very words I said. You all hearn me: he’s crazy, s’I; everything shows it, s’I. Look at that-air grindstone, s’I; want to tell _me_’t any cretur ’t’s in his right mind ’s a goin’ to scrabble all them crazy things onto a grindstone, s’I?
-Here sich ’n’ sich a person busted his heart; ’n’ here so ’n’ so pegged along for thirty-seven year, ’n’ all that—natcherl son o’ Louis somebody, ’n’ sich everlast’n rubbage. He’s plumb crazy, s’I; it’s what I says in the fust place, it’s what I says in the middle, ’n’ it’s what I says last ’n’ all the time—the nigger’s crazy—crazy ’s Nebokoodneezer, s’I.”
+Here sich ’n’ sich a person busted his heart; ’n’ here so ’n’ so pegged along for thirty-seven year, ’n’ all that—natcherl son o’ Louis somebody, ’n’ sich everlast’n rubbage. He’s plumb crazy, s’I; it’s what I says in the fust place, it’s what I says in the middle, ’n’ it’s what I says last ’n’ all the time—the nigger’s crazy—crazy ’s
+Nebokoodneezer, s’I.”
 
 “An’ look at that-air ladder made out’n rags, Sister Hotchkiss,” says old Mrs. Damrell; “what in the name o’ goodness _could_ he ever want of—”
 

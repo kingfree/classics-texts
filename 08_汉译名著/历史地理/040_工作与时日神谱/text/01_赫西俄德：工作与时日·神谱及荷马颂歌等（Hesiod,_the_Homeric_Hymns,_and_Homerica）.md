@@ -9,7 +9,7 @@ retrieved: "2026-12-30"
 converter: "build.mjs/gutenberg"
 note: "含《工作与时日》《神谱》希英对照"
 cleaned: "2026-12-30"
-clean_ops: "trailingWs,pageMarker,blankCollapse,reflow"
+clean_ops: "trailingWs,blankCollapse,reflow"
 src_sha256: "3c415b612d350e2eaed4fc5b118aca98f6656a8d34e6646b3fa1050888b73de9"
 ---
 
@@ -25,7 +25,8 @@ by Homer and Hesiod
 
 Contents
 
- PREPARER’S NOTE PREFACE
+ PREPARER’S NOTE
+ PREFACE
 
  INTRODUCTION
  General
@@ -152,7 +153,8 @@ The texts of the _Batrachomyomachia_ and of the _Contest of Homer and Hesiod_ ar
 
 Owing to the circumstances of the present time I have been prevented from giving to the _Introduction_ that full revision which I should have desired.
 
-Hugh G. Evelyn-White, Rampton, NR. Cambridge.
+Hugh G. Evelyn-White,
+Rampton, NR. Cambridge.
 _Sept_. 9_th_, 1914.
 
 INTRODUCTION
@@ -176,7 +178,8 @@ How did the continental school of epic poetry arise? There is little definite ma
 
 or
 
-“A rainbow in the morning Is the Shepherd’s warning.”
+“A rainbow in the morning
+Is the Shepherd’s warning.”
 
 Secondly and thirdly we may ascribe the rise of the new epic to the nature of the Boeotian people and, as already remarked, to a spirit of revolt against the old epic. The Boeotians, people of the class of which Hesiod represents himself to be the type, were essentially unromantic; their daily needs marked the general limit of their ideals, and, as a class, they cared little for works of fancy, for pathos, or for fine thought as such. To a people of this nature the Homeric epos would be inacceptable, and the post-Homeric epic, with its conventional atmosphere, its trite and hackneyed diction, and its insincere sentiment, would be anathema. We can imagine, therefore, that among such folk a settler, of Aeolic origin like Hesiod, who clearly was well acquainted with the Ionian epos, would naturally see that the only outlet for his gifts lay in applying epic poetry to new themes acceptable to his hearers.
 
@@ -207,7 +210,8 @@ The Hesiodic poems fall into two groups according as they are didactic (technica
 
 I. “The Works and Days”
 
-The poem consists of four main sections. (_a_) After the prelude, which Pausanias failed to find in the ancient copy engraved on lead seen by him on Mt. Helicon, comes a general exhortation to industry. It begins with the allegory of the two Strifes, who stand for wholesome Emulation and Quarrelsomeness respectively. Then by means of the Myth of Pandora the poet shows how evil and the need for work first arose, and goes on to describe the Five Ages of the World, tracing the gradual increase in evil, and emphasizing the present miserable condition of the world, a condition in which struggle is inevitable. Next, after the Fable of the Hawk and Nightingale, which serves as a condemnation of violence and injustice, the poet passes on to contrast the blessing which Righteousness brings to a nation, and the punishment which Heaven sends down upon the violent, and the section concludes with a series of precepts on industry and prudent conduct generally. (_b_) The second section shows how a man may escape want and misery by industry and care both in agriculture and in trading by sea. Neither subject, it should be carefully noted, is treated in any way comprehensively. (_c_) The third part is occupied with miscellaneous precepts relating mostly to actions of domestic and everyday life and conduct which have little or no connection with one another. (_d_) The final section is taken up with a series of notices on the days of the month which are favourable or unfavourable for agricultural and other operations.
+The poem consists of four main sections. (_a_) After the prelude, which Pausanias failed to find in the ancient copy engraved on lead seen by him on Mt. Helicon, comes a general exhortation to industry. It begins with the allegory of the two Strifes, who stand for wholesome Emulation and Quarrelsomeness respectively. Then by means of the Myth of Pandora the poet shows how evil and the need for work first arose, and goes on to describe the Five Ages of the World, tracing the gradual increase in evil, and emphasizing the present miserable condition of the world, a condition in which struggle is inevitable. Next, after the Fable of the Hawk and Nightingale, which serves as a condemnation of violence and injustice, the poet passes on to contrast the blessing which
+Righteousness brings to a nation, and the punishment which Heaven sends down upon the violent, and the section concludes with a series of precepts on industry and prudent conduct generally. (_b_) The second section shows how a man may escape want and misery by industry and care both in agriculture and in trading by sea. Neither subject, it should be carefully noted, is treated in any way comprehensively. (_c_) The third part is occupied with miscellaneous precepts relating mostly to actions of domestic and everyday life and conduct which have little or no connection with one another. (_d_) The final section is taken up with a series of notices on the days of the month which are favourable or unfavourable for agricultural and other operations.
 
 It is from the second and fourth sections that the poem takes its name.
 At first sight such a work seems to be a miscellany of myths, technical advice, moral precepts, and folklore maxims without any unifying principle; and critics have readily taken the view that the whole is a canto of fragments or short poems worked up by a redactor. Very probably Hesiod used much material of a far older date, just as Shakespeare used the _Gesta Romanorum_, old chronicles, and old plays; but close inspection will show that the _Works and Days_ has a real unity and that the picturesque title is somewhat misleading. The poem has properly no technical object at all, but is moral: its real aim is to show men how best to live in a difficult world. So viewed the four seemingly independent sections will be found to be linked together in a real bond of unity. Such a connection between the first and second sections is easily seen, but the links between these and the third and fourth are no less real: to make life go tolerably smoothly it is most important to be just and to know how to win a livelihood; but happiness also largely depends on prudence and care both in social and home life as well, and not least on avoidance of actions which offend supernatural powers and bring ill-luck. And finally, if your industry is to be fruitful, you must know what days are suitable for various kinds of work. This moral aim—as opposed to the currently accepted technical aim of the poem—explains the otherwise puzzling incompleteness of the instructions on farming and seafaring.
@@ -223,9 +227,11 @@ The poem closes with an invocation of the Muses to sing of the “tribe of women
 This conclusion served to link the _Theogony_ to what must have been a distinct poem, the _Catalogues of Women_. This work was divided into four (Suidas says five) books, the last one (or two) of which was known as the _Eoiae_ and may have been again a distinct poem: the curious title will be explained presently. The _Catalogues_ proper were a series of genealogies which traced the Hellenic race (or its more important peoples and families) from a common ancestor. The reason why women are so prominent is obvious: since most families and tribes claimed to be descended from a god, the only safe clue to their origin was through a mortal woman beloved by that god; and it has also been pointed out that _mutterrecht_ still left its traces in northern Greece in historical times.
 
 The following analysis (after Marckscheffel) 1108 will show the principle of its composition. From Prometheus and Pronoia sprang Deucalion and Pyrrha, the only survivors of the deluge, who had a son Hellen (frag. 1), the reputed ancestor of the whole Hellenic race. From the daughters of Deucalion sprang Magnes and Macedon, ancestors of the Magnesians and Macedonians, who are thus represented as cousins to the true Hellenic stock. Hellen had three sons, Dorus, Xuthus, and Aeolus, parents of the Dorian, Ionic and Aeolian races, and the offspring of these was then detailed. In one instance a considerable and characteristic section can be traced from extant fragments and notices:
-Salmoneus, son of Aeolus, had a daughter Tyro who bore to Poseidon two sons, Pelias and Neleus; the latter of these, king of Pylos, refused Heracles purification for the murder of Iphitus, whereupon Heracles attacked and sacked Pylos, killing amongst the other sons of Neleus Periclymenus, who had the power of changing himself into all manner of shapes. From this slaughter Neleus alone escaped (frags. 13, and 10-12). This summary shows the general principle of arrangement of the _Catalogues_: each line seems to have been dealt with in turn, and the monotony was relieved as far as possible by a brief relation of famous adventures connected with any of the personages—as in the case of Atalanta and Hippomenes (frag. 14). Similarly the story of the Argonauts appears from the fragments (37-42) to have been told in some detail.
+Salmoneus, son of Aeolus, had a daughter Tyro who bore to Poseidon two sons, Pelias and Neleus; the latter of these, king of Pylos, refused Heracles purification for the murder of Iphitus, whereupon Heracles attacked and sacked Pylos, killing amongst the other sons of Neleus Periclymenus, who had the power of changing himself into all manner of shapes. From this slaughter Neleus alone escaped (frags. 13, and 10-12). This summary shows the general principle of arrangement of the _Catalogues_: each line seems to have been dealt with in turn, and the monotony was relieved as far as possible by a brief relation of famous adventures connected with any of the personages—as in the case of Atalanta and Hippomenes (frag. 14). Similarly the story of the
+Argonauts appears from the fragments (37-42) to have been told in some detail.
 
-This tendency to introduce romantic episodes led to an important development. Several poems are ascribed to Hesiod, such as the _Epithalamium of Peleus and Thetis_, the _Descent of Theseus into Hades_, or the _Circuit of the Earth_ (which must have been connected with the story of Phineus and the Harpies, and so with the Argonaut-legend), which yet seem to have belonged to the _Catalogues_.
+This tendency to introduce romantic episodes led to an important development. Several poems are ascribed to Hesiod, such as the _Epithalamium of Peleus and Thetis_, the _Descent of Theseus into Hades_, or the _Circuit of the Earth_ (which must have been connected with the story of Phineus and the Harpies, and so with the
+Argonaut-legend), which yet seem to have belonged to the _Catalogues_.
 It is highly probable that these poems were interpolations into the _Catalogues_ expanded by later poets from more summary notices in the genuine Hesiodic work and subsequently detached from their contexts and treated as independent. This is definitely known to be true of the _Shield of Heracles_, the first 53 lines of which belong to the fourth book of the _Catalogues_, and almost certainly applies to other episodes, such as the _Suitors of Helen_ 1109, the _Daughters of Leucippus_, and the _Marriage of Ceyx_, which last Plutarch mentions as “interpolated in the works of Hesiod.”
 
 To the _Catalogues_, as we have said, was appended another work, the _Eoiae_. The title seems to have arisen in the following way 1110: the _Catalogues_ probably ended (ep. _Theogony_ 963 ff.) with some such passage as this: “But now, ye Muses, sing of the tribes of women with whom the Sons of Heaven were joined in love, women pre-eminent above their fellows in beauty, such as was Niobe (?).” Each succeeding heroine was then introduced by the formula “Or such as was...” (cp. frags. 88, 92, etc.). A large fragment of the _Eoiae_ is extant at the beginning of the _Shield of Heracles_, which may be mentioned here. The “supplement” (ll. 57-480) is nominally Heracles and Cycnus, but the greater part is taken up with an inferior description of the shield of Heracles, in imitation of the Homeric shield of Achilles (_Iliad_ xviii. 478 ff.). Nothing shows more clearly the collapse of the principles of the Hesiodic school than this ultimate servile dependence upon Homeric models.
@@ -244,7 +250,8 @@ There is no doubt that the _Works and Days_ is the oldest, as it is the most ori
 
 Literary Value of Homer
 
-Quintillian’s 1111 judgment on Hesiod that ‘he rarely rises to great heights... and to him is given the palm in the middle-class of speech’ is just, but is liable to give a wrong impression. Hesiod has nothing that remotely approaches such scenes as that between Priam and Achilles, or the pathos of Andromache’s preparations for Hector’s return, even as he was falling before the walls of Troy; but in matters that come within the range of ordinary experience, he rarely fails to rise to the appropriate level. Take, for instance, the description of the Iron Age (_Works and Days_, 182 ff.) with its catalogue of wrongdoings and violence ever increasing until Aidos and Nemesis are forced to leave mankind who thenceforward shall have ‘no remedy against evil’. Such occasions, however, rarely occur and are perhaps not characteristic of Hesiod’s genius: if we would see Hesiod at his best, in his most natural vein, we must turn to such a passage as that which he himself—according to the compiler of the _Contest of Hesiod and Homer_—selected as best in all his work, ‘When the Pleiades, Atlas’ daughters, begin to rise...’ (_Works and Days_, 383 ff.). The value of such a passage cannot be analysed: it can only be said that given such a subject, this alone is the right method of treatment.
+Quintillian’s 1111 judgment on Hesiod that ‘he rarely rises to great heights... and to him is given the palm in the middle-class of speech’ is just, but is liable to give a wrong impression. Hesiod has nothing that remotely approaches such scenes as that between Priam and
+Achilles, or the pathos of Andromache’s preparations for Hector’s return, even as he was falling before the walls of Troy; but in matters that come within the range of ordinary experience, he rarely fails to rise to the appropriate level. Take, for instance, the description of the Iron Age (_Works and Days_, 182 ff.) with its catalogue of wrongdoings and violence ever increasing until Aidos and Nemesis are forced to leave mankind who thenceforward shall have ‘no remedy against evil’. Such occasions, however, rarely occur and are perhaps not characteristic of Hesiod’s genius: if we would see Hesiod at his best, in his most natural vein, we must turn to such a passage as that which he himself—according to the compiler of the _Contest of Hesiod and Homer_—selected as best in all his work, ‘When the Pleiades, Atlas’ daughters, begin to rise...’ (_Works and Days_, 383 ff.). The value of such a passage cannot be analysed: it can only be said that given such a subject, this alone is the right method of treatment.
 
 Hesiod’s diction is in the main Homeric, but one of his charms is the use of quaint allusive phrases derived, perhaps, from a pre-Hesiodic peasant poetry: thus the season when Boreas blows is the time when ‘the Boneless One gnaws his foot by his fireless hearth in his cheerless house’; to cut one’s nails is ‘to sever the withered from the quick upon that which has five branches’; similarly the burglar is the ‘day-sleeper’, and the serpent is the ‘hairless one’. Very similar is his reference to seasons through what happens or is done in that season: ‘when the House-carrier, fleeing the Pleiades, climbs up the plants from the earth’, is the season for harvesting; or ‘when the artichoke flowers and the clicking grass-hopper, seated in a tree, pours down his shrill song’, is the time for rest.
 
@@ -256,7 +263,8 @@ The Ionic School of Epic poetry was, as we have seen, dominated by the Homeric t
 
 Of all this mass of epic poetry only the scantiest fragments survive; but happily Photius has preserved to us an abridgment of the synopsis made of each poem of the “Trojan Cycle” by Proclus, _i.e._ Eutychius Proclus of Sicca.
 
-The pre-Trojan poems of the Cycle may be noticed first. The _Titanomachy_, ascribed both to Eumelus of Corinth and to Arctinus of Miletus, began with a kind of Theogony which told of the union of Heaven and Earth and of their offspring the Cyclopes and the Hundred-handed Giants. How the poem proceeded we have no means of knowing, but we may suppose that in character it was not unlike the short account of the Titan War found in the Hesiodic _Theogony_ (617 ff.).
+The pre-Trojan poems of the Cycle may be noticed first. The _Titanomachy_, ascribed both to Eumelus of Corinth and to Arctinus of Miletus, began with a kind of Theogony which told of the union of Heaven and Earth and of their offspring the Cyclopes and the
+Hundred-handed Giants. How the poem proceeded we have no means of knowing, but we may suppose that in character it was not unlike the short account of the Titan War found in the Hesiodic _Theogony_ (617 ff.).
 
 What links bound the _Titanomachy_ to the Theben Cycle is not clear.
 This latter group was formed of three poems, the _Story of Oedipus_, the _Thebais_, and the _Epigoni_. Of the _Oedipodea_ practically nothing is known, though on the assurance of Athenaeus (vii. 277 E) that Sophocles followed the Epic Cycle closely in the plots of his plays, we may suppose that in outline the story corresponded closely to the history of Oedipus as it is found in the _Oedipus Tyrannus_. The _Thebais_ seems to have begun with the origin of the fatal quarrel between Eteocles and Polyneices in the curse called down upon them by their father in his misery. The story was thence carried down to the end of the expedition under Polyneices, Adrastus and Amphiarus against Thebes. The _Epigoni_ (ascribed to Antimachus of Teos) recounted the expedition of the “After-Born” against Thebes, and the sack of the city.
@@ -269,7 +277,9 @@ It has been assumed in the foregoing pages that the poems of the Trojan Cycle ar
 
 The earliest of the post-Homeric epics of Troy are apparently the _Aethiopis_ and the _Sack of Ilium_, both ascribed to Arctinus of Miletus who is said to have flourished in the first Olympiad (776 B.C.). He set himself to finish the tale of Troy, which, so far as events were concerned, had been left half-told by Homer, by tracing the course of events after the close of the _Iliad_. The _Aethiopis_ thus included the coming of the Amazon Penthesilea to help the Trojans after the fall of Hector and her death, the similar arrival and fall of the Aethiopian Memnon, the death of Achilles under the arrow of Paris, and the dispute between Odysseus and Aias for the arms of Achilles. The _Sack of Ilium_ 1113 as analysed by Proclus was very similar to Vergil’s version in _Aeneid_ ii, comprising the episodes of the wooden horse, of Laocoon, of Sinon, the return of the Achaeans from Tenedos, the actual Sack of Troy, the division of spoils and the burning of the city.
 
-Lesches or Lescheos (as Pausanias calls him) of Pyrrha or Mitylene is dated at about 660 B.C. In his _Little Iliad_ he undertook to elaborate the _Sack_ as related by Arctinus. His work included the adjudgment of the arms of Achilles to Odysseus, the madness of Aias, the bringing of Philoctetes from Lemnos and his cure, the coming to the war of Neoptolemus who slays Eurypylus, son of Telephus, the making of the wooden horse, the spying of Odysseus and his theft, along with Diomedes, of the Palladium: the analysis concludes with the admission of the wooden horse into Troy by the Trojans. It is known, however (Aristotle, _Poetics_, xxiii; Pausanias, x, 25-27), that the _Little Iliad_ also contained a description of the _Sack of Troy_. It is probable that this and other superfluous incidents disappeared after the Alexandrian arrangement of the poems in the Cycle, either as the result of some later recension, or merely through disuse. Or Proclus may have thought it unnecessary to give the accounts by Lesches and Arctinus of the same incident.
+Lesches or Lescheos (as Pausanias calls him) of Pyrrha or Mitylene is dated at about 660 B.C. In his _Little Iliad_ he undertook to elaborate the _Sack_ as related by Arctinus. His work included the adjudgment of the arms of Achilles to Odysseus, the madness of Aias, the bringing of Philoctetes from Lemnos and his cure, the coming to the war of
+Neoptolemus who slays Eurypylus, son of Telephus, the making of the wooden horse, the spying of Odysseus and his theft, along with
+Diomedes, of the Palladium: the analysis concludes with the admission of the wooden horse into Troy by the Trojans. It is known, however (Aristotle, _Poetics_, xxiii; Pausanias, x, 25-27), that the _Little Iliad_ also contained a description of the _Sack of Troy_. It is probable that this and other superfluous incidents disappeared after the Alexandrian arrangement of the poems in the Cycle, either as the result of some later recension, or merely through disuse. Or Proclus may have thought it unnecessary to give the accounts by Lesches and Arctinus of the same incident.
 
 The _Cyprian Lays_, ascribed to Stasinus of Cyprus 1114 (but also to Hegesinus of Salamis) was designed to do for the events preceding the action of the _Iliad_ what Arctinus had done for the later phases of the Trojan War. The _Cypria_ begins with the first causes of the war, the purpose of Zeus to relieve the overburdened earth, the apple of discord, the rape of Helen. Then follow the incidents connected with the gathering of the Achaeans and their ultimate landing in Troy; and the story of the war is detailed up to the quarrel between Achilles and Agamemnon with which the _Iliad_ begins.
 
@@ -335,7 +345,8 @@ Another poem, of which we know even less, is the _Cercopes_. These Cercopes (‘
 
 Finally there is the _Battle of the Frogs and Mice_. Here is told the story of the quarrel which arose between the two tribes, and how they fought, until Zeus sent crabs to break up the battle. It is a parody of the warlike epic, but has little in it that is really comic or of literary merit, except perhaps the list of quaint arms assumed by the warriors. The text of the poem is in a chaotic condition, and there are many interpolations, some of Byzantine date.
 
-Though popularly ascribed to Homer, its real author is said by Suidas to have been Pigres, a Carian, brother of Artemisia, ‘wife of Mausolus’, who distinguished herself at the battle of Salamis.
+Though popularly ascribed to Homer, its real author is said by Suidas to have been Pigres, a Carian, brother of Artemisia, ‘wife of
+Mausolus’, who distinguished herself at the battle of Salamis.
 
 Suidas is confusing the two Artemisias, but he may be right in attributing the poem to about 480 B.C.
 
@@ -513,11 +524,13 @@ Flach, Leipzig, 1874-8.
 
 Rzach, Leipzig, 1902 (larger edition), 1913 (smaller edition).
 
-On the Hesiodic poems generally the ordinary Histories of Greek Literature may be consulted, but especially the _Hist. de la Littérature Grecque_ I pp. 459 ff. of MM. Croiset. The summary account in Prof. Murray’s _Anc. Gk. Lit._ is written with a strong sceptical bias. Very valuable is the appendix to Mair’s translation (Oxford,
+On the Hesiodic poems generally the ordinary Histories of Greek Literature may be consulted, but especially the _Hist. de la
+Littérature Grecque_ I pp. 459 ff. of MM. Croiset. The summary account in Prof. Murray’s _Anc. Gk. Lit._ is written with a strong sceptical bias. Very valuable is the appendix to Mair’s translation (Oxford,
 1908) on _The Farmer’s Year in Hesiod_. Recent work on the Hesiodic
 poems is reviewed in full by Rzach in Bursian’s _Jahresberichte_ vols. 100 (1899) and 152 (1911).
 
-For the _Fragments_ of Hesiodic poems the work of Markscheffel, _Hesiodi Fragmenta_ (Leipzig, 1840), is most valuable: important also is Kinkel’s _Epicorum Graecorum Fragmenta_ I (Leipzig, 1877) and the editions of Rzach noticed above. For recently discovered papyrus fragments see Wilamowitz, _Neue Bruchstücke d. Hesiod Katalog_ (Sitzungsb. der k. preuss. Akad. fur Wissenschaft, 1900, pp. 839-851).
+For the _Fragments_ of Hesiodic poems the work of Markscheffel, _Hesiodi Fragmenta_ (Leipzig, 1840), is most valuable: important also is Kinkel’s _Epicorum Graecorum Fragmenta_ I (Leipzig, 1877) and the editions of Rzach noticed above. For recently discovered papyrus fragments see Wilamowitz, _Neue Bruchstücke d. Hesiod Katalog_
+(Sitzungsb. der k. preuss. Akad. fur Wissenschaft, 1900, pp. 839-851).
 A list of papyri belonging to lost Hesiodic works may here be added: all are the _Catalogues_.
 
 1) Berlin Papyri 7497 1201 (2nd cent.).—Frag. 7.
@@ -668,7 +681,8 @@ On Hesiod, the Hesiodic poems and the problems which these offer see Rzach’s m
 
 A discussion of the evidence for the date of Hesiod is to be found in _Journ. Hell. Stud._ xxxv, 85 ff. (T.W. Allen).
 
-Of translations of Hesiod the following may be noticed:—_The Georgicks of Hesiod_, by George Chapman, London, 1618; _The Works of Hesiod translated from the Greek_, by Thomas Coocke, London, 1728; _The Remains of Hesiod translated from the Greek into English Verse_, by Charles Abraham Elton; _The Works of Hesiod, Callimachus, and Theognis_, by the Rev. J. Banks, M.A.; “Hesiod”, by Prof. James Mair, Oxford, 19081203.
+Of translations of Hesiod the following may be noticed:—_The Georgicks of Hesiod_, by George Chapman, London, 1618; _The Works of Hesiod translated from the Greek_, by Thomas Coocke, London, 1728; _The Remains of Hesiod translated from the Greek into English Verse_, by Charles Abraham Elton; _The Works of Hesiod, Callimachus, and
+Theognis_, by the Rev. J. Banks, M.A.; “Hesiod”, by Prof. James Mair, Oxford, 19081203.
 
 HESIOD
 
@@ -771,7 +785,8 @@ Take care to lay these up beforehand at home.
 
 (ll. 502-503) While it is yet midsummer command your slaves: ‘It will not always be summer, build barns.’
 
-(ll. 504-535) Avoid the month Lenaeon 1321, wretched days, all of them fit to skin an ox, and the frosts which are cruel when Boreas blows over the earth. He blows across horse-breeding Thrace upon the wide sea and stirs it up, while earth and the forest howl. On many a high-leafed oak and thick pine he falls and brings them to the bounteous earth in mountain glens: then all the immense wood roars and the beasts shudder and put their tails between their legs, even those whose hide is covered with fur; for with his bitter blast he blows even through them although they are shaggy-breasted. He goes even through an ox’s hide; it does not stop him. Also he blows through the goat’s fine hair. But through the fleeces of sheep, because their wool is abundant, the keen wind Boreas pierces not at all; but it makes the old man curved as a wheel. And it does not blow through the tender maiden who stays indoors with her dear mother, unlearned as yet in the works of golden Aphrodite, and who washes her soft body and anoints herself with oil and lies down in an inner room within the house, on a winter’s day when the Boneless One 1322 gnaws his foot in his fireless house and wretched home; for the sun shows him no pastures to make for, but goes to and fro over the land and city of dusky men 1323, and shines more sluggishly upon the whole race of the Hellenes. Then the horned and unhorned denizens of the wood, with teeth chattering pitifully, flee through the copses and glades, and all, as they seek shelter, have this one care, to gain thick coverts or some hollow rock. Then, like the Three-legged One 1324 whose back is broken and whose head looks down upon the ground, like him, I say, they wander to escape the white snow.
+(ll. 504-535) Avoid the month Lenaeon 1321, wretched days, all of them fit to skin an ox, and the frosts which are cruel when Boreas blows over the earth. He blows across horse-breeding Thrace upon the wide sea and stirs it up, while earth and the forest howl. On many a high-leafed oak and thick pine he falls and brings them to the bounteous earth in mountain glens: then all the immense wood roars and the beasts shudder and put their tails between their legs, even those whose hide is covered with fur; for with his bitter blast he blows even through them although they are shaggy-breasted. He goes even through an ox’s hide; it does not stop him. Also he blows through the goat’s fine hair. But through the fleeces of sheep, because their wool is abundant, the keen wind Boreas pierces not at all; but it makes the old man curved as a wheel. And it does not blow through the tender maiden who stays indoors with her dear mother, unlearned as yet in the works of golden
+Aphrodite, and who washes her soft body and anoints herself with oil and lies down in an inner room within the house, on a winter’s day when the Boneless One 1322 gnaws his foot in his fireless house and wretched home; for the sun shows him no pastures to make for, but goes to and fro over the land and city of dusky men 1323, and shines more sluggishly upon the whole race of the Hellenes. Then the horned and unhorned denizens of the wood, with teeth chattering pitifully, flee through the copses and glades, and all, as they seek shelter, have this one care, to gain thick coverts or some hollow rock. Then, like the Three-legged One 1324 whose back is broken and whose head looks down upon the ground, like him, I say, they wander to escape the white snow.
 
 (ll. 536-563) Then put on, as I bid you, a soft coat and a tunic to the feet to shield your body,—and you should weave thick woof on thin warp.
 In this clothe yourself so that your hair may keep still and not bristle and stand upon end all over your body.
@@ -865,7 +880,8 @@ Proclus on Works and Days, 828: Some make the _Divination by Birds_, which Apoll
 
 THE ASTRONOMY
 
-Fragment #1—Athenaeus xi, p. 491 d: And the author of “The Astronomy”, which is attributed forsooth to Hesiod, always calls them (the Pleiades) Peleiades: ‘but mortals call them Peleiades’; and again, ‘the stormy Peleiades go down’; and again, ‘then the Peleiades hide away....’
+Fragment #1—Athenaeus xi, p. 491 d: And the author of “The Astronomy”, which is attributed forsooth to Hesiod, always calls them (the
+Pleiades) Peleiades: ‘but mortals call them Peleiades’; and again, ‘the stormy Peleiades go down’; and again, ‘then the Peleiades hide away....’
 
 Scholiast on Pindar, Nem. ii. 16: The Pleiades.... whose stars are these:—‘Lovely Teygata, and dark-faced Electra, and Alcyone, and bright Asterope, and Celaeno, and Maia, and Merope, whom glorious Atlas begot....’ ((LACUNA)) ‘In the mountains of Cyllene she (Maia) bare Hermes, the herald of the gods.’
 
@@ -899,7 +915,8 @@ THE IDAEAN DACTYLS
 
 Fragment #1—Pliny, Natural History vii. 56, 197: Hesiod says that those who are called the Idaean Dactyls taught the smelting and tempering of iron in Crete.
 
-Fragment #2—Clement, Stromateis i. 16. 75: Celmis, again, and Damnameneus, the first of the Idaean Dactyls, discovered iron in Cyprus; but bronze smelting was discovered by Delas, another Idaean, though Hesiod calls him Scythes 1501.
+Fragment #2—Clement, Stromateis i. 16. 75: Celmis, again, and
+Damnameneus, the first of the Idaean Dactyls, discovered iron in Cyprus; but bronze smelting was discovered by Delas, another Idaean, though Hesiod calls him Scythes 1501.
 
 THE THEOGONY
 
@@ -908,9 +925,11 @@ THE THEOGONY
 (ll. 26-28) ‘Shepherds of the wilderness, wretched things of shame, mere bellies, we know how to speak many false things as though they were true; but we know, when we will, to utter true things.’
 
 (ll. 29-35) So said the ready-voiced daughters of great Zeus, and they plucked and gave me a rod, a shoot of sturdy laurel, a marvellous thing, and breathed into me a divine voice to celebrate things that shall be and things there were aforetime; and they bade me sing of the race of the blessed gods that are eternally, but ever to sing of themselves both first and last. But why all this about oak or stone?
+1602
 
 (ll. 36-52) Come thou, let us begin with the Muses who gladden the great spirit of their father Zeus in Olympus with their songs, telling of things that are and that shall be and that were aforetime with consenting voice. Unwearying flows the sweet sound from their lips, and the house of their father Zeus the loud-thunderer is glad at the lily-like voice of the goddesses as it spread abroad, and the peaks of snowy Olympus resound, and the homes of the immortals. And they uttering their immortal voice, celebrate in song first of all the reverend race of the gods from the beginning, those whom Earth and wide Heaven begot, and the gods sprung of these, givers of good things.
-Then, next, the goddesses sing of Zeus, the father of gods and men, as they begin and end their strain, how much he is the most excellent among the gods and supreme in power. And again, they chant the race of men and strong giants, and gladden the heart of Zeus within Olympus,—the Olympian Muses, daughters of Zeus the aegis-holder.
+Then, next, the goddesses sing of Zeus, the father of gods and men, as they begin and end their strain, how much he is the most excellent among the gods and supreme in power. And again, they chant the race of men and strong giants, and gladden the heart of Zeus within
+Olympus,—the Olympian Muses, daughters of Zeus the aegis-holder.
 
 (ll. 53-74) Them in Pieria did Mnemosyne (Memory), who reigns over the hills of Eleuther, bear of union with the father, the son of Cronos, a forgetting of ills and a rest from sorrow. For nine nights did wise Zeus lie with her, entering her holy bed remote from the immortals. And when a year was passed and the seasons came round as the months waned, and many days were accomplished, she bare nine daughters, all of one mind, whose hearts are set upon song and their spirit free from care, a little way from the topmost peak of snowy Olympus. There are their bright dancing-places and beautiful homes, and beside them the Graces and Himerus (Desire) live in delight. And they, uttering through their lips a lovely voice, sing the laws of all and the goodly ways of the immortals, uttering their lovely voice. Then went they to Olympus, delighting in their sweet voice, with heavenly song, and the dark earth resounded about them as they chanted, and a lovely sound rose up beneath their feet as they went to their father. And he was reigning in heaven, himself holding the lightning and glowing thunderbolt, when he had overcome by might his father Cronos; and he distributed fairly to the immortals their portions and declared their privileges.
 
@@ -947,7 +966,8 @@ Also deadly Night bare Nemesis (Indignation) to afflict mortal men, and after he
 
 (ll. 233-239) And Sea begat Nereus, the eldest of his children, who is true and lies not: and men call him the Old Man because he is trusty and gentle and does not forget the laws of righteousness, but thinks just and kindly thoughts. And yet again he got great Thaumas and proud Phorcys, being mated with Earth, and fair-cheeked Ceto and Eurybia who has a heart of flint within her.
 
-(ll. 240-264) And of Nereus and rich-haired Doris, daughter of Ocean the perfect river, were born children 1611, passing lovely amongst goddesses, Ploto, Eucrante, Sao, and Amphitrite, and Eudora, and Thetis, Galene and Glauce, Cymothoe, Speo, Thoe and lovely Halie, and Pasithea, and Erato, and rosy-armed Eunice, and gracious Melite, and Eulimene, and Agaue, Doto, Proto, Pherusa, and Dynamene, and Nisaea, and Actaea, and Protomedea, Doris, Panopea, and comely Galatea, and lovely Hippothoe, and rosy-armed Hipponoe, and Cymodoce who with Cymatolege 1612 and Amphitrite easily calms the waves upon the misty sea and the blasts of raging winds, and Cymo, and Eione, and rich-crowned Alimede, and Glauconome, fond of laughter, and Pontoporea, Leagore, Euagore, and Laomedea, and Polynoe, and Autonoe, and Lysianassa, and Euarne, lovely of shape and without blemish of form, and Psamathe of charming figure and divine Menippe, Neso, Eupompe, Themisto, Pronoe, and Nemertes 1613 who has the nature of her deathless father. These fifty daughters sprang from blameless Nereus, skilled in excellent crafts.
+(ll. 240-264) And of Nereus and rich-haired Doris, daughter of Ocean the perfect river, were born children 1611, passing lovely amongst goddesses, Ploto, Eucrante, Sao, and Amphitrite, and Eudora, and Thetis, Galene and Glauce, Cymothoe, Speo, Thoe and lovely Halie, and Pasithea, and Erato, and rosy-armed Eunice, and gracious Melite, and Eulimene, and Agaue, Doto, Proto, Pherusa, and Dynamene, and Nisaea, and Actaea, and Protomedea, Doris, Panopea, and comely Galatea, and lovely Hippothoe, and rosy-armed Hipponoe, and Cymodoce who with Cymatolege 1612 and Amphitrite easily calms the waves upon the misty sea and the blasts of raging winds, and Cymo, and Eione, and rich-crowned Alimede, and Glauconome, fond of laughter, and Pontoporea, Leagore, Euagore, and Laomedea, and Polynoe, and Autonoe, and
+Lysianassa, and Euarne, lovely of shape and without blemish of form, and Psamathe of charming figure and divine Menippe, Neso, Eupompe, Themisto, Pronoe, and Nemertes 1613 who has the nature of her deathless father. These fifty daughters sprang from blameless Nereus, skilled in excellent crafts.
 
 (ll. 265-269) And Thaumas wedded Electra the daughter of deep-flowing Ocean, and she bare him swift Iris and the long-haired Harpies, Aello (Storm-swift) and Ocypetes (Swift-flier) who on their swift wings keep pace with the blasts of the winds and the birds; for quick as time they dart along.
 
@@ -985,7 +1005,8 @@ Then he took it in his hands and thrust it down into his belly: wretch! he knew 
 (ll. 492-506) After that, the strength and glorious limbs of the prince increased quickly, and as the years rolled on, great Cronos the wily was beguiled by the deep suggestions of Earth, and brought up again his offspring, vanquished by the arts and might of his own son, and he vomited up first the stone which he had swallowed last. And Zeus set it fast in the wide-pathed earth at goodly Pytho under the glens of Parnassus, to be a sign thenceforth and a marvel to mortal men 1620.
 And he set free from their deadly bonds the brothers of his father, sons of Heaven whom his father in his foolishness had bound. And they remembered to be grateful to him for his kindness, and gave him thunder and the glowing thunderbolt and lightening: for before that, huge Earth had hidden these. In them he trusts and rules over mortals and immortals.
 
-(ll. 507-543) Now Iapetus took to wife the neat-ankled mad Clymene, daughter of Ocean, and went up with her into one bed. And she bare him a stout-hearted son, Atlas: also she bare very glorious Menoetius and clever Prometheus, full of various wiles, and scatter-brained Epimetheus who from the first was a mischief to men who eat bread; for it was he who first took of Zeus the woman, the maiden whom he had formed. But Menoetius was outrageous, and far-seeing Zeus struck him with a lurid thunderbolt and sent him down to Erebus because of his mad presumption and exceeding pride. And Atlas through hard constraint upholds the wide heaven with unwearying head and arms, standing at the borders of the earth before the clear-voiced Hesperides; for this lot wise Zeus assigned to him. And ready-witted Prometheus he bound with inextricable bonds, cruel chains, and drove a shaft through his middle, and set on him a long-winged eagle, which used to eat his immortal liver; but by night the liver grew as much again everyway as the long-winged bird devoured in the whole day. That bird Heracles, the valiant son of shapely-ankled Alcmene, slew; and delivered the son of Iapetus from the cruel plague, and released him from his affliction—not without the will of Olympian Zeus who reigns on high, that the glory of Heracles the Theban-born might be yet greater than it was before over the plenteous earth. This, then, he regarded, and honoured his famous son; though he was angry, he ceased from the wrath which he had before because Prometheus matched himself in wit with the almighty son of Cronos. For when the gods and mortal men had a dispute at Mecone, even then Prometheus was forward to cut up a great ox and set portions before them, trying to befool the mind of Zeus. Before the rest he set flesh and inner parts thick with fat upon the hide, covering them with an ox paunch; but for Zeus he put the white bones dressed up with cunning art and covered with shining fat. Then the father of men and of gods said to him:
+(ll. 507-543) Now Iapetus took to wife the neat-ankled mad Clymene, daughter of Ocean, and went up with her into one bed. And she bare him a stout-hearted son, Atlas: also she bare very glorious Menoetius and clever Prometheus, full of various wiles, and scatter-brained
+Epimetheus who from the first was a mischief to men who eat bread; for it was he who first took of Zeus the woman, the maiden whom he had formed. But Menoetius was outrageous, and far-seeing Zeus struck him with a lurid thunderbolt and sent him down to Erebus because of his mad presumption and exceeding pride. And Atlas through hard constraint upholds the wide heaven with unwearying head and arms, standing at the borders of the earth before the clear-voiced Hesperides; for this lot wise Zeus assigned to him. And ready-witted Prometheus he bound with inextricable bonds, cruel chains, and drove a shaft through his middle, and set on him a long-winged eagle, which used to eat his immortal liver; but by night the liver grew as much again everyway as the long-winged bird devoured in the whole day. That bird Heracles, the valiant son of shapely-ankled Alcmene, slew; and delivered the son of Iapetus from the cruel plague, and released him from his affliction—not without the will of Olympian Zeus who reigns on high, that the glory of Heracles the Theban-born might be yet greater than it was before over the plenteous earth. This, then, he regarded, and honoured his famous son; though he was angry, he ceased from the wrath which he had before because Prometheus matched himself in wit with the almighty son of Cronos. For when the gods and mortal men had a dispute at Mecone, even then Prometheus was forward to cut up a great ox and set portions before them, trying to befool the mind of Zeus. Before the rest he set flesh and inner parts thick with fat upon the hide, covering them with an ox paunch; but for Zeus he put the white bones dressed up with cunning art and covered with shining fat. Then the father of men and of gods said to him:
 
 (ll. 543-544) ‘Son of Iapetus, most glorious of all lords, good sir, how unfairly you have divided the portions!’
 
@@ -1100,7 +1121,8 @@ And in the bitterness of his anger Zeus cast him into wide Tartarus.
 
 (ll. 1008-1010) And Cytherea with the beautiful crown was joined in sweet love with the hero Anchises and bare Aeneas on the peaks of Ida with its many wooded glens.
 
-(ll. 1011-1016) And Circe the daughter of Helius, Hyperion’s son, loved steadfast Odysseus and bare Agrius and Latinus who was faultless and strong: also she brought forth Telegonus by the will of golden Aphrodite. And they ruled over the famous Tyrenians, very far off in a recess of the holy islands.
+(ll. 1011-1016) And Circe the daughter of Helius, Hyperion’s son, loved steadfast Odysseus and bare Agrius and Latinus who was faultless and strong: also she brought forth Telegonus by the will of golden
+Aphrodite. And they ruled over the famous Tyrenians, very far off in a recess of the holy islands.
 
 (ll. 1017-1018) And the bright goddess Calypso was joined to Odysseus in sweet love, and bare him Nausithous and Nausinous.
 
@@ -1114,7 +1136,8 @@ Fragment #1—Scholiast on Apollonius Rhodius, Arg. iii. 1086: That Deucalion wa
 
 Fragment #2—Ioannes Lydus 1702, de Mens. i. 13: They came to call those who followed local manners Latins, but those who followed Hellenic customs Greeks, after the brothers Latinus and Graecus; as Hesiod says: ‘And in the palace Pandora the daughter of noble Deucalion was joined in love with father Zeus, leader of all the gods, and bare Graecus, staunch in battle.’
 
-Fragment #3—Constantinus Porphyrogenitus 1703, de Them. 2 p. 48B: The district Macedonia took its name from Macedon the son of Zeus and Thyia, Deucalion’s daughter, as Hesiod says: ‘And she conceived and bare to Zeus who delights in the thunderbolt two sons, Magnes and Macedon, rejoicing in horses, who dwell round about Pieria and Olympus.... ((LACUNA)) ....And Magnes again (begot) Dictys and godlike Polydectes.’
+Fragment #3—Constantinus Porphyrogenitus 1703, de Them. 2 p. 48B: The district Macedonia took its name from Macedon the son of Zeus and Thyia, Deucalion’s daughter, as Hesiod says: ‘And she conceived and bare to Zeus who delights in the thunderbolt two sons, Magnes and Macedon, rejoicing in horses, who dwell round about Pieria and
+Olympus.... ((LACUNA)) ....And Magnes again (begot) Dictys and godlike Polydectes.’
 
 Fragment #4—Plutarch, Mor. p. 747; Schol. on Pindar Pyth. iv. 263: ‘And from Hellen the war-loving king sprang Dorus and Xuthus and Aeolus delighting in horses. And the sons of Aeolus, kings dealing justice, were Cretheus, and Athamas, and clever Sisyphus, and wicked Salmoneus and overbold Perieres.’
 
@@ -1123,7 +1146,8 @@ Fragment #5—Scholiast on Apollonius Rhodius, Arg. iv. 266: Those who were desc
 Fragment #6—Scholiast on Apollonius Rhodius, Arg. i. 482: Aloiadae.
 Hesiod said that they were sons of Aloeus,—called so after him,—and of Iphimedea, but in reality sons of Poseidon and Iphimedea, and that Alus a city of Aetolia was founded by their father.
 
-Fragment #7—Berlin Papyri, No. 7497; Oxyrhynchus Papyri, 421 1704: (ll. 1-24) ‘....Eurynome the daughter of Nisus, Pandion’s son, to whom Pallas Athene taught all her art, both wit and wisdom too; for she was as wise as the gods. A marvellous scent rose from her silvern raiment as she moved, and beauty was wafted from her eyes. Her, then, Glaucus sought to win by Athena’s advising, and he drove oxen 1705 for her. But he knew not at all the intent of Zeus who holds the aegis. So Glaucus came seeking her to wife with gifts; but cloud-driving Zeus, king of the deathless gods, bent his head in oath that the.... son of Sisyphus should never have children born of one father 1706. So she lay in the arms of Poseidon and bare in the house of Glaucus blameless Bellerophon, surpassing all men in.... over the boundless sea. And when he began to roam, his father gave him Pegasus who would bear him most swiftly on his wings, and flew unwearying everywhere over the earth, for like the gales he would course along. With him Bellerophon caught and slew the fire-breathing Chimera. And he wedded the dear child of the great-hearted Iobates, the worshipful king.... lord (of).... and she bare....’
+Fragment #7—Berlin Papyri, No. 7497; Oxyrhynchus Papyri, 421 1704: (ll. 1-24) ‘....Eurynome the daughter of Nisus, Pandion’s son, to whom Pallas Athene taught all her art, both wit and wisdom too; for she was as wise as the gods. A marvellous scent rose from her silvern raiment as she moved, and beauty was wafted from her eyes. Her, then, Glaucus sought to win by Athena’s advising, and he drove oxen 1705 for her. But he knew not at all the intent of Zeus who holds the aegis. So Glaucus came seeking her to wife with gifts; but cloud-driving Zeus, king of the deathless gods, bent his head in oath that the.... son of Sisyphus should never have children born of one father 1706. So she lay in the arms of Poseidon and bare in the house of Glaucus blameless
+Bellerophon, surpassing all men in.... over the boundless sea. And when he began to roam, his father gave him Pegasus who would bear him most swiftly on his wings, and flew unwearying everywhere over the earth, for like the gales he would course along. With him Bellerophon caught and slew the fire-breathing Chimera. And he wedded the dear child of the great-hearted Iobates, the worshipful king.... lord (of).... and she bare....’
 
 Fragment #8—Scholiast on Apollonius Rhodes, Arg. iv. 57: Hesiod says that Endymion was the son of Aethlius the son of Zeus and Calyee, and received the gift from Zeus: ‘(To be) keeper of death for his own self when he was ready to die.’
 
@@ -1172,7 +1196,8 @@ Panhellenes sought them in marriage.
 
 Apollodorus, ii. 2.1.4: Acrisius was king of Argos and Proetus of Tiryns. And Acrisius had by Eurydice the daughter of Lacedemon, Danae; and Proetus by Stheneboea ‘Lysippe and Iphinoe and Iphianassa’. And these fell mad, as Hesiod states, because they would not receive the rites of Dionysus.
 
-Probus 1717 on Vergil, Eclogue vi. 48: These (the daughters of Proetus), because they had scorned the divinity of Juno, were overcome with madness, such that they believed they had been turned into cows, and left Argos their own country. Afterwards they were cured by Melampus, the son of Amythaon.
+Probus 1717 on Vergil, Eclogue vi. 48: These (the daughters of
+Proetus), because they had scorned the divinity of Juno, were overcome with madness, such that they believed they had been turned into cows, and left Argos their own country. Afterwards they were cured by Melampus, the son of Amythaon.
 
 Suidas, s.v.: 1718 ‘Because of their hideous wantonness they lost their tender beauty....’
 
@@ -1236,7 +1261,10 @@ Ephorus 1730 in Strabo, vii. 302: Hesiod, in the so-called Journey round the Ear
 
 Fragment #40A—(Cp. Fr. 43 and 44) Oxyrhynchus Papyri 1358 fr. 2 (3rd cent. A.D.): 1732 ((LACUNA—Slight remains of 7 lines))
 
-(ll. 8-35) ‘(The Sons of Boreas pursued the Harpies) to the lands of the Massagetae and of the proud Half-Dog men, of the Underground-folk and of the feeble Pygmies; and to the tribes of the boundless Black-skins and the Libyans. Huge Earth bare these to Epaphus—soothsaying people, knowing seercraft by the will of Zeus the lord of oracles, but deceivers, to the end that men whose thought passes their utterance 1733 might be subject to the gods and suffer harm—Aethiopians and Libyans and mare-milking Scythians. For verily Epaphus was the child of the almighty Son of Cronos, and from him sprang the dark Libyans, and high-souled Aethiopians, and the Underground-folk and feeble Pygmies. All these are the offspring of the lord, the Loud-thunderer. Round about all these (the Sons of Boreas) sped in darting flight.... ....of the well-horsed Hyperboreans—whom Earth the all-nourishing bare far off by the tumbling streams of deep-flowing Eridanus........of amber, feeding her wide-scattered offspring—and about the steep Fawn mountain and rugged Etna to the isle Ortygia and the people sprung from Laestrygon who was the son of wide-reigning Poseidon. Twice ranged the Sons of Boreas along this coast and wheeled round and about yearning to catch the Harpies, while they strove to escape and avoid them. And they sped to the tribe of the haughty Cephallenians, the people of patient-souled Odysseus whom in aftertime Calypso the queenly nymph detained for Poseidon. Then they came to the land of the lord the son of Ares........they heard. Yet still (the Sons of Boreas) ever pursued them with instant feet. So they (the Harpies) sped over the sea and through the fruitless air...’
+(ll. 8-35) ‘(The Sons of Boreas pursued the Harpies) to the lands of the Massagetae and of the proud Half-Dog men, of the Underground-folk and of the feeble Pygmies; and to the tribes of the boundless
+Black-skins and the Libyans. Huge Earth bare these to
+Epaphus—soothsaying people, knowing seercraft by the will of Zeus the lord of oracles, but deceivers, to the end that men whose thought passes their utterance 1733 might be subject to the gods and suffer harm—Aethiopians and Libyans and mare-milking Scythians. For verily Epaphus was the child of the almighty Son of Cronos, and from him sprang the dark Libyans, and high-souled Aethiopians, and the
+Underground-folk and feeble Pygmies. All these are the offspring of the lord, the Loud-thunderer. Round about all these (the Sons of Boreas) sped in darting flight.... ....of the well-horsed Hyperboreans—whom Earth the all-nourishing bare far off by the tumbling streams of deep-flowing Eridanus........of amber, feeding her wide-scattered offspring—and about the steep Fawn mountain and rugged Etna to the isle Ortygia and the people sprung from Laestrygon who was the son of wide-reigning Poseidon. Twice ranged the Sons of Boreas along this coast and wheeled round and about yearning to catch the Harpies, while they strove to escape and avoid them. And they sped to the tribe of the haughty Cephallenians, the people of patient-souled Odysseus whom in aftertime Calypso the queenly nymph detained for Poseidon. Then they came to the land of the lord the son of Ares........they heard. Yet still (the Sons of Boreas) ever pursued them with instant feet. So they (the Harpies) sped over the sea and through the fruitless air...’
 
 Fragment #40—Strabo, vii. p. 300: ‘The Aethiopians and Ligurians and mare-milking Scythians.’
 
@@ -1257,9 +1285,11 @@ Fragment #45—Scholiast on Apollonius Rhodius, Arg. iv. 284: But Hesiod says th
 Scholiast on Apollonius Rhodius, Arg. iv. 259: But Hesiod (says).... they came through the Ocean to Libya, and so, carrying the Argo, reached our sea.
 
 Fragment #46—Scholiast on Apollonius Rhodius, Arg. iii. 311:
-Apollonius, following Hesiod, says that Circe came to the island over against Tyrrhenia on the chariot of the Sun. And he called it Hesperian, because it lies toward the west.
+Apollonius, following Hesiod, says that Circe came to the island over against Tyrrhenia on the chariot of the Sun. And he called it
+Hesperian, because it lies toward the west.
 
-Fragment #47—Scholiast on Apollonius Rhodius, Arg. iv. 892: He (Apollonius) followed Hesiod who thus names the island of the Sirens: ‘To the island Anthemoessa (Flowery) which the son of Cronos gave them.’
+Fragment #47—Scholiast on Apollonius Rhodius, Arg. iv. 892: He
+(Apollonius) followed Hesiod who thus names the island of the Sirens: ‘To the island Anthemoessa (Flowery) which the son of Cronos gave them.’
 
 And their names are Thelxiope or Thelxinoe, Molpe and Aglaophonus 1736.
 
@@ -1297,7 +1327,10 @@ Fragment #60—Scholiast on Homer, Il. xvi. 175: ...whereas Hesiod and the rest 
 
 Fragment #61—Eustathius, Hom. 112. 44 sq: It should be observed that the ancient narrative hands down the account that Patroclus was even a kinsman of Achilles; for Hesiod says that Menoethius the father of Patroclus, was a brother of Peleus, so that in that case they were first cousins.
 
-Fragment #62—Scholiast on Pindar, Ol. x. 83: Some write ‘Serus the son of Halirrhothius’, whom Hesiod mentions: ‘He (begot) Serus and Alazygus, goodly sons.’ And Serus was the son of Halirrhothius Perieres’ son, and of Alcyone.
+Fragment #62—Scholiast on Pindar, Ol. x. 83: Some write ‘Serus the son
+of Halirrhothius’, whom Hesiod mentions: ‘He (begot) Serus and
+Alazygus, goodly sons.’ And Serus was the son of Halirrhothius
+Perieres’ son, and of Alcyone.
 
 Fragment #63—Pausanias 1740, ii. 26. 7: This oracle most clearly proves that Asclepius was not the son of Arsinoe, but that Hesiod or one of Hesiod’s interpolators composed the verses to please the Messenians.
 
@@ -1341,7 +1374,8 @@ Fragment #68—1742 Berlin Papyri, No. 9739: (ll. 1-10) ‘....Philoctetes sough
 
 (ll. 31-33)...to horse-taming Castor and prize-winning Polydeuces, desiring to be the husband of rich-haired Helen, though he had never seen her beauty, but because he heard the report of others.
 
-(ll. 34-41) And from Phylace two men of exceeding worth sought her to wife, Podarces son of Iphiclus, Phylacus’ son, and Actor’s noble son, overbearing Protesilaus. Both of them kept sending messages to Lacedaemon, to the house of wise Tyndareus, Oebalus’ son, and they offered many bridal-gifts, for great was the girl’s renown, brazen.... ....golden....
+(ll. 34-41) And from Phylace two men of exceeding worth sought her to wife, Podarces son of Iphiclus, Phylacus’ son, and Actor’s noble son, overbearing Protesilaus. Both of them kept sending messages to
+Lacedaemon, to the house of wise Tyndareus, Oebalus’ son, and they offered many bridal-gifts, for great was the girl’s renown, brazen.... ....golden....
 
 ((LACUNA))
 
@@ -1363,7 +1397,8 @@ Berlin Papyri, No. 10560: (ll. 52-54)...sought her to wife. And after golden-hai
 
 ((LACUNA—Thirteen lines lost.))
 
-(ll. 89-100) But of all who came for the maid’s sake, the lord Tyndareus sent none away, nor yet received the gift of any, but asked of all the suitors sure oaths, and bade them swear and vow with unmixed libations that no one else henceforth should do aught apart from him as touching the marriage of the maid with shapely arms; but if any man should cast off fear and reverence and take her by force, he bade all the others together follow after and make him pay the penalty. And they, each of them hoping to accomplish his marriage, obeyed him without wavering. But warlike Menelaus, the son of Atreus, prevailed against them all together, because he gave the greatest gifts.
+(ll. 89-100) But of all who came for the maid’s sake, the lord
+Tyndareus sent none away, nor yet received the gift of any, but asked of all the suitors sure oaths, and bade them swear and vow with unmixed libations that no one else henceforth should do aught apart from him as touching the marriage of the maid with shapely arms; but if any man should cast off fear and reverence and take her by force, he bade all the others together follow after and make him pay the penalty. And they, each of them hoping to accomplish his marriage, obeyed him without wavering. But warlike Menelaus, the son of Atreus, prevailed against them all together, because he gave the greatest gifts.
 
 (ll. 100-106) But Chiron was tending the son of Peleus, swift-footed Achilles, pre-eminent among men, on woody Pelion; for he was still a boy. For neither warlike Menelaus nor any other of men on earth would have prevailed in suit for Helen, if fleet Achilles had found her unwed. But, as it was, warlike Menelaus won her before.
 
@@ -1442,7 +1477,8 @@ Fragment #95—Scholiast on Homer, Iliad ii. 469: ‘Or like her (Antiope) whom 
 
 Fragment #96—Palaephatus 1761, c. 42: Of Zethus and Amphion. Hesiod and some others relate that they built the walls of Thebes by playing on the lyre.
 
-Fragment #97—Scholiast on Soph. Trach., 1167: (ll. 1-11) ‘There is a land Ellopia with much glebe and rich meadows, and rich in flocks and shambling kine. There dwell men who have many sheep and many oxen, and they are in number past telling, tribes of mortal men. And there upon its border is built a city, Dodona 1762; and Zeus loved it and (appointed) it to be his oracle, reverenced by men........And they (the doves) lived in the hollow of an oak. From them men of earth carry away all kinds of prophecy,—whosoever fares to that spot and questions the deathless god, and comes bringing gifts with good omens.’
+Fragment #97—Scholiast on Soph. Trach., 1167: (ll. 1-11) ‘There is a land Ellopia with much glebe and rich meadows, and rich in flocks and shambling kine. There dwell men who have many sheep and many oxen, and they are in number past telling, tribes of mortal men. And there upon its border is built a city, Dodona 1762; and Zeus loved it and
+(appointed) it to be his oracle, reverenced by men........And they (the doves) lived in the hollow of an oak. From them men of earth carry away all kinds of prophecy,—whosoever fares to that spot and questions the deathless god, and comes bringing gifts with good omens.’
 
 Fragment #98—Berlin Papyri, No. 9777: 1763 (ll. 1-22) ‘....strife....
 Of mortals who would have dared to fight him with the spear and charge against him, save only Heracles, the great-hearted offspring of Alcaeus? Such an one was (?) strong Meleager loved of Ares, the golden-haired, dear son of Oeneus and Althaea. From his fierce eyes there shone forth portentous fire: and once in high Calydon he slew the destroying beast, the fierce wild boar with gleaming tusks. In war and in dread strife no man of the heroes dared to face him and to approach and fight with him when he appeared in the forefront. But he was slain by the hands and arrows of Apollo 1764, while he was fighting with the Curetes for pleasant Calydon. And these others (Althaea) bare to Oeneus, Porthaon’s son; horse-taming Pheres, and Agelaus surpassing all others, Toxeus and Clymenus and godlike Periphas, and rich-haired Gorga and wise Deianeira, who was subject in love to mighty Heracles and bare him Hyllus and Glenus and Ctesippus and Odites. These she bare and in ignorance she did a fearful thing: when (she had received).... the poisoned robe that held black doom....’
@@ -1506,7 +1542,8 @@ Deeply indeed did he grieve afterwards in bearing the burden of his own mad foll
 
 (ll. 168-177) Also there were upon the shield droves of boars and lions who glared at each other, being furious and eager: the rows of them moved on together, and neither side trembled but both bristled up their manes. For already a great lion lay between them and two boars, one on either side, bereft of life, and their dark blood was dripping down upon the ground; they lay dead with necks outstretched beneath the grim lions. And both sides were roused still more to fight because they were angry, the fierce boars and the bright-eyed lions.
 
-(ll. 178-190) And there was the strife of the Lapith spearmen gathered round the prince Caeneus and Dryas and Peirithous, with Hopleus, Exadius, Phalereus, and Prolochus, Mopsus the son of Ampyce of Titaresia, a scion of Ares, and Theseus, the son of Aegeus, like unto the deathless gods. These were of silver, and had armour of gold upon their bodies. And the Centaurs were gathered against them on the other side with Petraeus and Asbolus the diviner, Arctus, and Ureus, and black-haired Mimas, and the two sons of silver, and they had pinetrees of gold in their hands, and they were rushing together as though they were alive and striking at one another hand to hand with spears and with pines.
+(ll. 178-190) And there was the strife of the Lapith spearmen gathered round the prince Caeneus and Dryas and Peirithous, with Hopleus, Exadius, Phalereus, and Prolochus, Mopsus the son of Ampyce of
+Titaresia, a scion of Ares, and Theseus, the son of Aegeus, like unto the deathless gods. These were of silver, and had armour of gold upon their bodies. And the Centaurs were gathered against them on the other side with Petraeus and Asbolus the diviner, Arctus, and Ureus, and black-haired Mimas, and the two sons of silver, and they had pinetrees of gold in their hands, and they were rushing together as though they were alive and striking at one another hand to hand with spears and with pines.
 
 (ll. 191-196) And on the shield stood the fleet-footed horses of grim Ares made gold, and deadly Ares the spoil-winner himself. He held a spear in his hands and was urging on the footmen: he was red with blood as if he were slaying living men, and he stood in his chariot. Beside him stood Fear and Flight, eager to plunge amidst the fighting men.
 
@@ -1550,7 +1587,8 @@ And they, horse-taming Cycnus and Ares, insatiable in war, came on together like
 
 (ll. 402-412) As two lions 1806 on either side of a slain deer spring at one another in fury, and there is a fearful snarling and a clashing also of teeth—like vultures with crooked talons and hooked beak that fight and scream aloud on a high rock over a mountain goat or fat wild-deer which some active man has shot with an arrow from the string, and himself has wandered away elsewhere, not knowing the place; but they quickly mark it and vehemently do keen battle about it—like these they two rushed upon one another with a shout.
 
-(ll. 413-423) Then Cycnus, eager to kill the son of almighty Zeus, struck upon his shield with a brazen spear, but did not break the bronze; and the gift of the god saved his foe. But the son of Amphitryon, mighty Heracles, with his long spear struck Cycnus violently in the neck beneath the chin, where it was unguarded between helm and shield. And the deadly spear cut through the two sinews; for the hero’s full strength lighted on his foe. And Cycnus fell as an oak falls or a lofty pine that is stricken by the lurid thunderbolt of Zeus; even so he fell, and his armour adorned with bronze clashed about him.
+(ll. 413-423) Then Cycnus, eager to kill the son of almighty Zeus, struck upon his shield with a brazen spear, but did not break the bronze; and the gift of the god saved his foe. But the son of
+Amphitryon, mighty Heracles, with his long spear struck Cycnus violently in the neck beneath the chin, where it was unguarded between helm and shield. And the deadly spear cut through the two sinews; for the hero’s full strength lighted on his foe. And Cycnus fell as an oak falls or a lofty pine that is stricken by the lurid thunderbolt of Zeus; even so he fell, and his armour adorned with bronze clashed about him.
 
 (ll. 424-442) Then the stout hearted son of Zeus let him be, and himself watched for the onset of manslaying Ares: fiercely he stared, like a lion who has come upon a body and full eagerly rips the hide with his strong claws and takes away the sweet life with all speed: his dark heart is filled with rage and his eyes glare fiercely, while he tears up the earth with his paws and lashes his flanks and shoulders with his tail so that no one dares to face him and go near to give battle. Even so, the son of Amphitryon, unsated of battle, stood eagerly face to face with Ares, nursing courage in his heart. And Ares drew near him with grief in his heart; and they both sprang at one another with a cry. As it is when a rock shoots out from a great cliff and whirls down with long bounds, careering eagerly with a roar, and a high crag clashes with it and keeps it there where they strike together; with no less clamour did deadly Ares, the chariot-borne, rush shouting at Heracles. And he quickly received the attack.
 
@@ -1591,9 +1629,11 @@ Hyllus, Heracles’ son.
 Fragment #5—Pausanias, ix. 40. 6: ‘And Phylas wedded Leipephile the daughter of famous Iolaus: and she was like the Olympians in beauty.
 She bare him a son Hippotades in the palace, and comely Thero who was like the beams of the moon. And Thero lay in the embrace of Apollo and bare horse-taming Chaeron of hardy strength.’
 
-Fragment #6—Scholiast on Pindar, Pyth. iv. 35: ‘Or like her in Hyria, careful-minded Mecionice, who was joined in the love of golden Aphrodite with the Earth-holder and Earth-Shaker, and bare Euphemus.’
+Fragment #6—Scholiast on Pindar, Pyth. iv. 35: ‘Or like her in Hyria, careful-minded Mecionice, who was joined in the love of golden
+Aphrodite with the Earth-holder and Earth-Shaker, and bare Euphemus.’
 
-Fragment #7—Pausanias, ix. 36. 7: ‘And Hyettus killed Molurus the dear son of Aristas in his house because he lay with his wife. Then he left his home and fled from horse-rearing Argos and came to Minyan Orchomenus. And the hero received him and gave him a portion of his goods, as was fitting.’
+Fragment #7—Pausanias, ix. 36. 7: ‘And Hyettus killed Molurus the dear son of Aristas in his house because he lay with his wife. Then he left his home and fled from horse-rearing Argos and came to Minyan
+Orchomenus. And the hero received him and gave him a portion of his goods, as was fitting.’
 
 Fragment #8—Pausanias, ii. 2. 3: But in the _Great Eoiae_ Peirene is represented to be the daughter of Oebalius.
 
@@ -1631,7 +1671,8 @@ Fragment #2—Tzetzes on Lycophron, 682: But now he is speaking of Teiresias, si
 
 ‘Father Zeus, would that you had given me a shorter span of life to be mine and wisdom of heart like that of mortal men! But now you have honoured me not even a little, though you ordained me to have a long span of life, and to live through seven generations of mortal kind.’
 
-Fragment #3—Scholiast on Homer, Odyssey, x. 494: They say that Teiresias saw two snakes mating on Cithaeron and that, when he killed the female, he was changed into a woman, and again, when he killed the male, took again his own nature. This same Teiresias was chosen by Zeus and Hera to decide the question whether the male or the female has most pleasure in intercourse. And he said:
+Fragment #3—Scholiast on Homer, Odyssey, x. 494: They say that
+Teiresias saw two snakes mating on Cithaeron and that, when he killed the female, he was changed into a woman, and again, when he killed the male, took again his own nature. This same Teiresias was chosen by Zeus and Hera to decide the question whether the male or the female has most pleasure in intercourse. And he said:
 
 ‘Of ten parts a man enjoys only one; but a woman’s sense enjoys all ten in full.’
 
@@ -1660,6 +1701,7 @@ Fragment #2—Scholiast on Apollonius Rhodius, Arg. iv. 816: The author of the �
 Fragment #3—Apollodorus, ii. 1.3.1: Hesiod and Acusilaus say that she (Io) was the daughter of Peiren. While she was holding the office of priestess of Hera, Zeus seduced her, and being discovered by Hera, touched the girl and changed her into a white cow, while he swore that he had no intercourse with her. And so Hesiod says that oaths touching the matter of love do not draw down anger from the gods: ‘And thereafter he ordained that an oath concerning the secret deeds of the Cyprian should be without penalty for men.’
 
 Fragment #4—Herodian in Stephanus of Byzantium: ‘(Zeus changed Io) in the fair island Abantis, which the gods, who are eternally, used to call Abantis aforetime, but Zeus then called it Euboea after the cow.’
+2202
 
 Fragment #5—Scholiast on Euripides, Phoen. 1116: ‘And (Hera) set a watcher upon her (Io), great and strong Argus, who with four eyes looks every way. And the goddess stirred in him unwearying strength: sleep never fell upon his eyes; but he kept sure watch always.’
 
@@ -1804,7 +1846,8 @@ Then she bade them go with all speed and invite the stranger to come for a measu
 
 (ll. 212-223) And of them all, well-girded Metaneira first began to speak: ‘Hail, lady! For I think you are not meanly but nobly born; truly dignity and grace are conspicuous upon your eyes as in the eyes of kings that deal justice. Yet we mortals bear perforce what the gods send us, though we be grieved; for a yoke is set upon our necks. But now, since you are come here, you shall have what I can bestow: and nurse me this child whom the gods gave me in my old age and beyond my hope, a son much prayed for. If you should bring him up until he reach the full measure of youth, any one of womankind that sees you will straightway envy you, so great reward would I give for his upbringing.’
 
-(ll. 224-230) Then rich-haired Demeter answered her: ‘And to you, also, lady, all hail, and may the gods give you good! Gladly will I take the boy to my breast, as you bid me, and will nurse him. Never, I ween, through any heedlessness of his nurse shall witchcraft hurt him nor yet the Undercutter 2508: for I know a charm far stronger than the Woodcutter, and I know an excellent safeguard against woeful witchcraft.’
+(ll. 224-230) Then rich-haired Demeter answered her: ‘And to you, also, lady, all hail, and may the gods give you good! Gladly will I take the boy to my breast, as you bid me, and will nurse him. Never, I ween, through any heedlessness of his nurse shall witchcraft hurt him nor yet the Undercutter 2508: for I know a charm far stronger than the
+Woodcutter, and I know an excellent safeguard against woeful witchcraft.’
 
 (ll. 231-247) When she had so spoken, she took the child in her fragrant bosom with her divine hands: and his mother was glad in her heart. So the goddess nursed in the palace Demophoon, wise Celeus’ goodly son whom well-girded Metaneira bare. And the child grew like some immortal being, not fed with food nor nourished at the breast: for by day rich-crowned Demeter would anoint him with ambrosia as if he were the offspring of a god and breathe sweetly upon him as she held him in her bosom. But at night she would hide him like a brand in the heart of the fire, unknown to his dear parents. And it wrought great wonder in these that he grew beyond his age; for he was like the gods face to face. And she would have made him deathless and unageing, had not well-girded Metaneira in her heedlessness kept watch by night from her sweet-smelling chamber and spied. But she wailed and smote her two hips, because she feared for her son and was greatly distraught in her heart; so she lamented and uttered winged words:
 
@@ -1894,7 +1937,8 @@ TO PYTHIAN APOLLO—
 
 (ll. 182-206) Leto’s all-glorious son goes to rocky Pytho, playing upon his hollow lyre, clad in divine, perfumed garments; and at the touch of the golden key his lyre sings sweet. Thence, swift as thought, he speeds from earth to Olympus, to the house of Zeus, to join the gathering of the other gods: then straightway the undying gods think only of the lyre and song, and all the Muses together, voice sweetly answering voice, hymn the unending gifts the gods enjoy and the sufferings of men, all that they endure at the hands of the deathless gods, and how they live witless and helpless and cannot find healing for death or defence against old age. Meanwhile the rich-tressed Graces and cheerful Seasons dance with Harmonia and Hebe and Aphrodite, daughter of Zeus, holding each other by the wrist. And among them sings one, not mean nor puny, but tall to look upon and enviable in mien, Artemis who delights in arrows, sister of Apollo. Among them sport Ares and the keen-eyed Slayer of Argus, while Apollo plays his lyre stepping high and featly and a radiance shines around him, the gleaming of his feet and close-woven vest. And they, even gold-tressed Leto and wise Zeus, rejoice in their great hearts as they watch their dear son playing among the undying gods.
 
-(ll. 207-228) How then shall I sing of you—though in all ways you are a worthy theme for song? Shall I sing of you as wooer and in the fields of love, how you went wooing the daughter of Azan along with god-like Ischys the son of well-horsed Elatius, or with Phorbas sprung from Triops, or with Ereutheus, or with Leucippus and the wife of Leucippus.... ((LACUNA)) ....you on foot, he with his chariot, yet he fell not short of Triops. Or shall I sing how at the first you went about the earth seeking a place of oracle for men, O far-shooting Apollo? To Pieria first you went down from Olympus and passed by sandy Lectus and Enienae and through the land of the Perrhaebi. Soon you came to Iolcus and set foot on Cenaeum in Euboea, famed for ships: you stood in the Lelantine plain, but it pleased not your heart to make a temple there and wooded groves. From there you crossed the Euripus, far-shooting Apollo, and went up the green, holy hills, going on to Mycalessus and grassy-bedded Teumessus, and so came to the wood-clad abode of Thebe; for as yet no man lived in holy Thebe, nor were there tracks or ways about Thebe’s wheat-bearing plain as yet.
+(ll. 207-228) How then shall I sing of you—though in all ways you are a worthy theme for song? Shall I sing of you as wooer and in the fields of love, how you went wooing the daughter of Azan along with god-like Ischys the son of well-horsed Elatius, or with Phorbas sprung from Triops, or with Ereutheus, or with Leucippus and the wife of
+Leucippus.... ((LACUNA)) ....you on foot, he with his chariot, yet he fell not short of Triops. Or shall I sing how at the first you went about the earth seeking a place of oracle for men, O far-shooting Apollo? To Pieria first you went down from Olympus and passed by sandy Lectus and Enienae and through the land of the Perrhaebi. Soon you came to Iolcus and set foot on Cenaeum in Euboea, famed for ships: you stood in the Lelantine plain, but it pleased not your heart to make a temple there and wooded groves. From there you crossed the Euripus, far-shooting Apollo, and went up the green, holy hills, going on to Mycalessus and grassy-bedded Teumessus, and so came to the wood-clad abode of Thebe; for as yet no man lived in holy Thebe, nor were there tracks or ways about Thebe’s wheat-bearing plain as yet.
 
 (ll. 229-238) And further still you went, O far-shooting Apollo, and came to Onchestus, Poseidon’s bright grove: there the new-broken colt distressed with drawing the trim chariot gets spirit again, and the skilled driver springs from his car and goes on his way. Then the horses for a while rattle the empty car, being rid of guidance; and if they break the chariot in the woody grove, men look after the horses, but tilt the chariot and leave it there; for this was the rite from the very first. And the drivers pray to the lord of the shrine; but the chariot falls to the lot of the god.
 
@@ -1931,7 +1975,8 @@ Against cruel death neither Typhoeus shall avail you nor ill-famed Chimera, but 
 (ll. 382-387) Thus spoke the lord, far-working Apollo, and pushed over upon her a crag with a shower of rocks, hiding her streams: and he made himself an altar in a wooded grove very near the clear-flowing stream.
 In that place all men pray to the great one by the name Telphusian, because he humbled the stream of holy Telphusa.
 
-(ll. 388-439) Then Phoebus Apollo pondered in his heart what men he should bring in to be his ministers in sacrifice and to serve him in rocky Pytho. And while he considered this, he became aware of a swift ship upon the wine-like sea in which were many men and goodly, Cretans from Cnossos 2510, the city of Minos, they who do sacrifice to the prince and announce his decrees, whatsoever Phoebus Apollo, bearer of the golden blade, speaks in answer from his laurel tree below the dells of Parnassus. These men were sailing in their black ship for traffic and for profit to sandy Pylos and to the men of Pylos. But Phoebus Apollo met them: in the open sea he sprang upon their swift ship, like a dolphin in shape, and lay there, a great and awesome monster, and none of them gave heed so as to understand 2511; but they sought to cast the dolphin overboard. But he kept shaking the black ship every way and make the timbers quiver. So they sat silent in their craft for fear, and did not loose the sheets throughout the black, hollow ship, nor lowered the sail of their dark-prowed vessel, but as they had set it first of all with oxhide ropes, so they kept sailing on; for a rushing south wind hurried on the swift ship from behind. First they passed by Malea, and then along the Laconian coast they came to Taenarum, sea-garlanded town and country of Helios who gladdens men, where the thick-fleeced sheep of the lord Helios feed continually and occupy a glad-some country. There they wished to put their ship to shore, and land and comprehend the great marvel and see with their eyes whether the monster would remain upon the deck of the hollow ship, or spring back into the briny deep where fishes shoal. But the well-built ship would not obey the helm, but went on its way all along Peloponnesus: and the lord, far-working Apollo, guided it easily with the breath of the breeze. So the ship ran on its course and came to Arena and lovely Argyphea and Thryon, the ford of Alpheus, and well-placed Aepy and sandy Pylos and the men of Pylos; past Cruni it went and Chalcis and past Dyme and fair Elis, where the Epei rule. And at the time when she was making for Pherae, exulting in the breeze from Zeus, there appeared to them below the clouds the steep mountain of Ithaca, and Dulichium and Same and wooded Zacynthus. But when they were passed by all the coast of Peloponnesus, then, towards Crisa, that vast gulf began to heave in sight which through all its length cuts off the rich isle of Pelops. There came on them a strong, clear west-wind by ordinance of Zeus and blew from heaven vehemently, that with all speed the ship might finish coursing over the briny water of the sea. So they began again to voyage back towards the dawn and the sun: and the lord Apollo, son of Zeus, led them on until they reached far-seen Crisa, land of vines, and into haven: there the sea-coursing ship grounded on the sands.
+(ll. 388-439) Then Phoebus Apollo pondered in his heart what men he should bring in to be his ministers in sacrifice and to serve him in rocky Pytho. And while he considered this, he became aware of a swift ship upon the wine-like sea in which were many men and goodly, Cretans from Cnossos 2510, the city of Minos, they who do sacrifice to the prince and announce his decrees, whatsoever Phoebus Apollo, bearer of the golden blade, speaks in answer from his laurel tree below the dells of Parnassus. These men were sailing in their black ship for traffic and for profit to sandy Pylos and to the men of Pylos. But Phoebus Apollo met them: in the open sea he sprang upon their swift ship, like a dolphin in shape, and lay there, a great and awesome monster, and none of them gave heed so as to understand 2511; but they sought to cast the dolphin overboard. But he kept shaking the black ship every way and make the timbers quiver. So they sat silent in their craft for fear, and did not loose the sheets throughout the black, hollow ship, nor lowered the sail of their dark-prowed vessel, but as they had set it first of all with oxhide ropes, so they kept sailing on; for a rushing south wind hurried on the swift ship from behind. First they passed by Malea, and then along the Laconian coast they came to Taenarum, sea-garlanded town and country of Helios who gladdens men, where the thick-fleeced sheep of the lord Helios feed continually and occupy a glad-some country. There they wished to put their ship to shore, and land and comprehend the great marvel and see with their eyes whether the monster would remain upon the deck of the hollow ship, or spring back into the briny deep where fishes shoal. But the well-built ship would not obey the helm, but went on its way all along
+Peloponnesus: and the lord, far-working Apollo, guided it easily with the breath of the breeze. So the ship ran on its course and came to Arena and lovely Argyphea and Thryon, the ford of Alpheus, and well-placed Aepy and sandy Pylos and the men of Pylos; past Cruni it went and Chalcis and past Dyme and fair Elis, where the Epei rule. And at the time when she was making for Pherae, exulting in the breeze from Zeus, there appeared to them below the clouds the steep mountain of Ithaca, and Dulichium and Same and wooded Zacynthus. But when they were passed by all the coast of Peloponnesus, then, towards Crisa, that vast gulf began to heave in sight which through all its length cuts off the rich isle of Pelops. There came on them a strong, clear west-wind by ordinance of Zeus and blew from heaven vehemently, that with all speed the ship might finish coursing over the briny water of the sea. So they began again to voyage back towards the dawn and the sun: and the lord Apollo, son of Zeus, led them on until they reached far-seen Crisa, land of vines, and into haven: there the sea-coursing ship grounded on the sands.
 
 (ll. 440-451) Then, like a star at noonday, the lord, far-working Apollo, leaped from the ship: flashes of fire flew from him thick and their brightness reached to heaven. He entered into his shrine between priceless tripods, and there made a flame to flare up bright, showing forth the splendour of his shafts, so that their radiance filled all Crisa, and the wives and well-girded daughters of the Crisaeans raised a cry at that outburst of Phoebus; for he cast great fear upon them all. From his shrine he sprang forth again, swift as a thought, to speed again to the ship, bearing the form of a man, brisk and sturdy, in the prime of his youth, while his broad shoulders were covered with his hair: and he spoke to the Cretans, uttering winged words:
 
@@ -2040,7 +2085,8 @@ And he bade them both to be of one mind and search for the cattle, and guiding H
 (ll. 397-404) Then the two all-glorious children of Zeus hastened both to sandy Pylos, and reached the ford of Alpheus, and came to the fields and the high-roofed byre where the beasts were cherished at night-time.
 Now while Hermes went to the cave in the rock and began to drive out the strong cattle, the son of Leto, looking aside, saw the cowhides on the sheer rock. And he asked glorious Hermes at once:
 
-(ll. 405-408) ‘How were you able, you crafty rogue, to flay two cows, new-born and babyish as you are? For my part, I dread the strength that will be yours: there is no need you should keep growing long, Cyllenian, son of Maia!’
+(ll. 405-408) ‘How were you able, you crafty rogue, to flay two cows, new-born and babyish as you are? For my part, I dread the strength that will be yours: there is no need you should keep growing long,
+Cyllenian, son of Maia!’
 
 (ll. 409-414) So saying, Apollo twisted strong withes with his hands meaning to bind Hermes with firm bands; but the bands would not hold him, and the withes of osier fell far from him and began to grow at once from the ground beneath their feet in that very place. And intertwining with one another, they quickly grew and covered all the wild-roving cattle by the will of thievish Hermes, so that Apollo was astonished as he gazed.
 
@@ -2192,7 +2238,8 @@ Once he used to wander over unmeasured tracts of land and sea at the bidding of 
 
 XVI. TO ASCLEPIUS
 
-(ll. 1-4) I begin to sing of Asclepius, son of Apollo and healer of sicknesses. In the Dotian plain fair Coronis, daughter of King Phlegyas, bare him, a great joy to men, a soother of cruel pangs.
+(ll. 1-4) I begin to sing of Asclepius, son of Apollo and healer of sicknesses. In the Dotian plain fair Coronis, daughter of King
+Phlegyas, bare him, a great joy to men, a soother of cruel pangs.
 
 (l. 5) And so hail to you, lord: in my song I make my prayer to thee!
 
@@ -2307,7 +2354,8 @@ XXXII. TO SELENE
 
 XXXIII. TO THE DIOSCURI
 
-(ll. 1-17) Bright-eyed Muses, tell of the Tyndaridae, the Sons of Zeus, glorious children of neat-ankled Leda, Castor the tamer of horses, and blameless Polydeuces. When Leda had lain with the dark-clouded Son of Cronos, she bare them beneath the peak of the great hill Taygetus,—children who are delivers of men on earth and of swift-going ships when stormy gales rage over the ruthless sea. Then the shipmen call upon the sons of great Zeus with vows of white lambs, going to the forepart of the prow; but the strong wind and the waves of the sea lay the ship under water, until suddenly these two are seen darting through the air on tawny wings. Forthwith they allay the blasts of the cruel winds and still the waves upon the surface of the white sea: fair signs are they and deliverance from toil. And when the shipmen see them they are glad and have rest from their pain and labour.
+(ll. 1-17) Bright-eyed Muses, tell of the Tyndaridae, the Sons of Zeus, glorious children of neat-ankled Leda, Castor the tamer of horses, and blameless Polydeuces. When Leda had lain with the dark-clouded Son of Cronos, she bare them beneath the peak of the great hill
+Taygetus,—children who are delivers of men on earth and of swift-going ships when stormy gales rage over the ruthless sea. Then the shipmen call upon the sons of great Zeus with vows of white lambs, going to the forepart of the prow; but the strong wind and the waves of the sea lay the ship under water, until suddenly these two are seen darting through the air on tawny wings. Forthwith they allay the blasts of the cruel winds and still the waves upon the surface of the white sea: fair signs are they and deliverance from toil. And when the shipmen see them they are glad and have rest from their pain and labour.
 
 (ll. 18-19) Hail, Tyndaridae, riders upon swift horses! Now I will remember you and another song also.
 
@@ -2414,7 +2462,8 @@ THE CYPRIA
 
 Fragment #1—Proclus, Chrestomathia, i: This 3001 is continued by the epic called _Cypria_ which is current is eleven books. Its contents are as follows.
 
-Zeus plans with Themis to bring about the Trojan war. Strife arrives while the gods are feasting at the marriage of Peleus and starts a dispute between Hera, Athena, and Aphrodite as to which of them is fairest. The three are led by Hermes at the command of Zeus to Alexandrus on Mount Ida for his decision, and Alexandrus, lured by his promised marriage with Helen, decides in favour of Aphrodite.
+Zeus plans with Themis to bring about the Trojan war. Strife arrives while the gods are feasting at the marriage of Peleus and starts a dispute between Hera, Athena, and Aphrodite as to which of them is fairest. The three are led by Hermes at the command of Zeus to
+Alexandrus on Mount Ida for his decision, and Alexandrus, lured by his promised marriage with Helen, decides in favour of Aphrodite.
 
 Then Alexandrus builds his ships at Aphrodite’s suggestion, and Helenus foretells the future to him, and Aphrodite order Aeneas to sail with him, while Cassandra prophesies as to what will happen afterwards.
 Alexandrus next lands in Lacedaemon and is entertained by the sons of Tyndareus, and afterwards by Menelaus in Sparta, where in the course of a feast he gives gifts to Helen.
@@ -2431,7 +2480,8 @@ When the expedition had mustered a second time at Aulis, Agamemnon, while at the
 
 Artemis, however, snatched her away and transported her to the Tauri, making her immortal, and putting a stag in place of the girl upon the altar.
 
-Next they sail as far as Tenedos: and while they are feasting, Philoctetes is bitten by a snake and is left behind in Lemnos because of the stench of his sore. Here, too, Achilles quarrels with Agamemnon because he is invited late. Then the Greeks tried to land at Ilium, but the Trojans prevent them, and Protesilaus is killed by Hector. Achilles then kills Cycnus, the son of Poseidon, and drives the Trojans back.
+Next they sail as far as Tenedos: and while they are feasting,
+Philoctetes is bitten by a snake and is left behind in Lemnos because of the stench of his sore. Here, too, Achilles quarrels with Agamemnon because he is invited late. Then the Greeks tried to land at Ilium, but the Trojans prevent them, and Protesilaus is killed by Hector. Achilles then kills Cycnus, the son of Poseidon, and drives the Trojans back.
 The Greeks take up their dead and send envoys to the Trojans demanding the surrender of Helen and the treasure with her. The Trojans refusing, they first assault the city, and then go out and lay waste the country and cities round about. After this, Achilles desires to see Helen, and Aphrodite and Thetis contrive a meeting between them. The Achaeans next desire to return home, but are restrained by Achilles, who afterwards drives off the cattle of Aeneas, and sacks Lyrnessus and Pedasus and many of the neighbouring cities, and kills Troilus. Patroclus carries away Lycaon to Lemnos and sells him as a slave, and out of the spoils Achilles receives Briseis as a prize, and Agamemnon Chryseis. Then follows the death of Palamedes, the plan of Zeus to relieve the Trojans by detaching Achilles from the Hellenic confederacy, and a catalogue of the Trojan allies.
 
 Fragment #2—Tzetzes, Chil. xiii. 638: Stasinus composed the _Cypria_ which the more part say was Homer’s work and by him given to Stasinus as a dowry with money besides.
@@ -2489,7 +2539,8 @@ Fragment #22—Clement of Alexandria, Stromateis vii. 2. 19: Again, Stasinus say
 
 THE AETHIOPIS
 
-Fragment #1—Proclus, Chrestomathia, ii: The _Cypria_, described in the preceding book, has its sequel in the _Iliad_ of Homer, which is followed in turn by the five books of the _Aethiopis_, the work of Arctinus of Miletus. Their contents are as follows. The Amazon Penthesileia, the daughter of Ares and of Thracian race, comes to aid the Trojans, and after showing great prowess, is killed by Achilles and buried by the Trojans. Achilles then slays Thersites for abusing and reviling him for his supposed love for Penthesileia. As a result a dispute arises amongst the Achaeans over the killing of Thersites, and Achilles sails to Lesbos and after sacrificing to Apollo, Artemis, and Leto, is purified by Odysseus from bloodshed.
+Fragment #1—Proclus, Chrestomathia, ii: The _Cypria_, described in the preceding book, has its sequel in the _Iliad_ of Homer, which is followed in turn by the five books of the _Aethiopis_, the work of Arctinus of Miletus. Their contents are as follows. The Amazon
+Penthesileia, the daughter of Ares and of Thracian race, comes to aid the Trojans, and after showing great prowess, is killed by Achilles and buried by the Trojans. Achilles then slays Thersites for abusing and reviling him for his supposed love for Penthesileia. As a result a dispute arises amongst the Achaeans over the killing of Thersites, and Achilles sails to Lesbos and after sacrificing to Apollo, Artemis, and Leto, is purified by Odysseus from bloodshed.
 
 Then Memnon, the son of Eos, wearing armour made by Hephaestus, comes to help the Trojans, and Thetis tells her son about Memnon.
 
@@ -2502,7 +2553,8 @@ Fragment #3—Scholiast on Pindar, Isth. iii. 53: The author of the _Aethiopis_ 
 
 THE LITTLE ILIAD
 
-Fragment #1—Proclus, Chrestomathia, ii: Next comes the _Little Iliad_ in four books by Lesches of Mitylene: its contents are as follows. The adjudging of the arms of Achilles takes place, and Odysseus, by the contriving of Athena, gains them. Aias then becomes mad and destroys the herd of the Achaeans and kills himself. Next Odysseus lies in wait and catches Helenus, who prophesies as to the taking of Troy, and Diomede accordingly brings Philoctetes from Lemnos. Philoctetes is healed by Machaon, fights in single combat with Alexandrus and kills him: the dead body is outraged by Menelaus, but the Trojans recover and bury it. After this Deiphobus marries Helen, Odysseus brings Neoptolemus from Scyros and gives him his father’s arms, and the ghost of Achilles appears to him.
+Fragment #1—Proclus, Chrestomathia, ii: Next comes the _Little Iliad_ in four books by Lesches of Mitylene: its contents are as follows. The adjudging of the arms of Achilles takes place, and Odysseus, by the contriving of Athena, gains them. Aias then becomes mad and destroys the herd of the Achaeans and kills himself. Next Odysseus lies in wait and catches Helenus, who prophesies as to the taking of Troy, and Diomede accordingly brings Philoctetes from Lemnos. Philoctetes is healed by Machaon, fights in single combat with Alexandrus and kills him: the dead body is outraged by Menelaus, but the Trojans recover and bury it. After this Deiphobus marries Helen, Odysseus brings
+Neoptolemus from Scyros and gives him his father’s arms, and the ghost of Achilles appears to him.
 
 Eurypylus the son of Telephus arrives to aid the Trojans, shows his prowess and is killed by Neoptolemus. The Trojans are now closely besieged, and Epeius, by Athena’s instruction, builds the wooden horse.
 Odysseus disfigures himself and goes in to Ilium as a spy, and there being recognized by Helen, plots with her for the taking of the city; after killing certain of the Trojans, he returns to the ships. Next he carries the Palladium out of Troy with help of Diomedes. Then after putting their best men in the wooden horse and burning their huts, the main body of the Hellenes sail to Tenedos. The Trojans, supposing their troubles over, destroy a part of their city wall and take the wooden horse into their city and feast as though they had conquered the Hellenes.
@@ -2556,16 +2608,20 @@ Fragment #13—Aristophanes, Lysistrata 155 and Scholiast: ‘Menelaus at least,
 
 Pausanias, x. 25. 8: Concerning Aethra Lesches relates that when Ilium was taken she stole out of the city and came to the Hellenic camp, where she was recognised by the sons of Theseus; and that Demophon asked her of Agamemnon. Agamemnon wished to grant him this favour, but he would not do so until Helen consented. And when he sent a herald, Helen granted his request.
 
-Fragment #14—Scholiast on Lycophr. Alex., 1268: ‘Then the bright son of bold Achilles led the wife of Hector to the hollow ships; but her son he snatched from the bosom of his rich-haired nurse and seized him by the foot and cast him from a tower. So when he had fallen bloody death and hard fate seized on Astyanax. And Neoptolemus chose out Andromache, Hector’s well-girded wife, and the chiefs of all the Achaeans gave her to him to hold requiting him with a welcome prize. And he put Aeneas3105, the famous son of horse-taming Anchises, on board his sea-faring ships, a prize surpassing those of all the Danaans.’
+Fragment #14—Scholiast on Lycophr. Alex., 1268: ‘Then the bright son of bold Achilles led the wife of Hector to the hollow ships; but her son he snatched from the bosom of his rich-haired nurse and seized him by the foot and cast him from a tower. So when he had fallen bloody death and hard fate seized on Astyanax. And Neoptolemus chose out Andromache, Hector’s well-girded wife, and the chiefs of all the Achaeans gave her to him to hold requiting him with a welcome prize. And he put
+Aeneas3105, the famous son of horse-taming Anchises, on board his sea-faring ships, a prize surpassing those of all the Danaans.’
 
 THE SACK OF ILIUM
 
 Fragment #1—Proclus, Chrestomathia, ii: Next come two books of the _Sack of Ilium_, by Arctinus of Miletus with the following contents.
-The Trojans were suspicious of the wooden horse and standing round it debated what they ought to do. Some thought they ought to hurl it down from the rocks, others to burn it up, while others said they ought to dedicate it to Athena. At last this third opinion prevailed. Then they turned to mirth and feasting believing the war was at an end. But at this very time two serpents appeared and destroyed Laocoon and one of his two sons, a portent which so alarmed the followers of Aeneas that they withdrew to Ida. Sinon then raised the fire-signal to the Achaeans, having previously got into the city by pretence. The Greeks then sailed in from Tenedos, and those in the wooden horse came out and fell upon their enemies, killing many and storming the city.
+The Trojans were suspicious of the wooden horse and standing round it debated what they ought to do. Some thought they ought to hurl it down from the rocks, others to burn it up, while others said they ought to dedicate it to Athena. At last this third opinion prevailed. Then they turned to mirth and feasting believing the war was at an end. But at this very time two serpents appeared and destroyed Laocoon and one of his two sons, a portent which so alarmed the followers of Aeneas that they withdrew to Ida. Sinon then raised the fire-signal to the
+Achaeans, having previously got into the city by pretence. The Greeks then sailed in from Tenedos, and those in the wooden horse came out and fell upon their enemies, killing many and storming the city.
 Neoptolemus kills Priam who had fled to the altar of Zeus Herceius (1);
-Menelaus finds Helen and takes her to the ships, after killing Deiphobus; and Aias the son of Ileus, while trying to drag Cassandra away by force, tears away with her the image of Athena. At this the Greeks are so enraged that they determine to stone Aias, who only escapes from the danger threatening him by taking refuge at the altar of Athena. The Greeks, after burning the city, sacrifice Polyxena at the tomb of Achilles: Odysseus murders Astyanax; Neoptolemus takes Andromache as his prize, and the remaining spoils are divided. Demophon and Acamas find Aethra and take her with them. Lastly the Greeks sail away and Athena plans to destroy them on the high seas.
+Menelaus finds Helen and takes her to the ships, after killing
+Deiphobus; and Aias the son of Ileus, while trying to drag Cassandra away by force, tears away with her the image of Athena. At this the Greeks are so enraged that they determine to stone Aias, who only escapes from the danger threatening him by taking refuge at the altar of Athena. The Greeks, after burning the city, sacrifice Polyxena at the tomb of Achilles: Odysseus murders Astyanax; Neoptolemus takes Andromache as his prize, and the remaining spoils are divided. Demophon and Acamas find Aethra and take her with them. Lastly the Greeks sail away and Athena plans to destroy them on the high seas.
 
-Fragment #2—Dionysus Halicarn, Rom. Antiq. i. 68: According to Arctinus, one Palladium was given to Dardanus by Zeus, and this was in Ilium until the city was taken. It was hidden in a secret place, and a copy was made resembling the original in all points and set up for all to see, in order to deceive those who might have designs against it.
+Fragment #2—Dionysus Halicarn, Rom. Antiq. i. 68: According to
+Arctinus, one Palladium was given to Dardanus by Zeus, and this was in Ilium until the city was taken. It was hidden in a secret place, and a copy was made resembling the original in all points and set up for all to see, in order to deceive those who might have designs against it.
 This copy the Achaeans took as a result of their plots.
 
 Fragment #3—Scholiast on Euripedes, Andromache 10: The Cyclic poet who composed the _Sack_ says that Astyanax was also hurled from the city wall.
@@ -2588,7 +2644,8 @@ Fragment #2—Argument to Euripides Medea: ‘Forthwith Medea made Aeson a sweet
 
 Fragment #3—Pausanias, i. 2: The story goes that Heracles was besieging Themiscyra on the Thermodon and could not take it; but Antiope, being in love with Theseus who was with Heracles on this expedition, betrayed the place. Hegias gives this account in his poem.
 
-Fragment #4—Eustathius, 1796. 45: The Colophonian author of the _Returns_ says that Telemachus afterwards married Circe, while Telegonus the son of Circe correspondingly married Penelope.
+Fragment #4—Eustathius, 1796. 45: The Colophonian author of the _Returns_ says that Telemachus afterwards married Circe, while
+Telegonus the son of Circe correspondingly married Penelope.
 
 Fragment #5—Clement of Alex. Strom., vi. 2. 12. 8: ‘For gifts beguile men’s minds and their deeds as well.’ 3301
 
@@ -2599,7 +2656,8 @@ At this Zeus was annoyed, but fulfilled his prayer because of his own promise; b
 
 THE TELEGONY
 
-Fragment #1—Proclus, Chrestomathia, ii: After the _Returns_ comes the _Odyssey_ of Homer, and then the _Telegony_ in two books by Eugammon of Cyrene, which contain the following matters. The suitors of Penelope are buried by their kinsmen, and Odysseus, after sacrificing to the Nymphs, sails to Elis to inspect his herds. He is entertained there by Polyxenus and receives a mixing bowl as a gift; the story of Trophonius and Agamedes and Augeas then follows. He next sails back to Ithaca and performs the sacrifices ordered by Teiresias, and then goes to Thesprotis where he marries Callidice, queen of the Thesprotians. A war then breaks out between the Thesprotians, led by Odysseus, and the Brygi. Ares routs the army of Odysseus and Athena engages with Ares, until Apollo separates them. After the death of Callidice Polypoetes, the son of Odysseus, succeeds to the kingdom, while Odysseus himself returns to Ithaca. In the meantime Telegonus, while travelling in search of his father, lands on Ithaca and ravages the island: Odysseus comes out to defend his country, but is killed by his son unwittingly.
+Fragment #1—Proclus, Chrestomathia, ii: After the _Returns_ comes the _Odyssey_ of Homer, and then the _Telegony_ in two books by Eugammon of Cyrene, which contain the following matters. The suitors of Penelope are buried by their kinsmen, and Odysseus, after sacrificing to the Nymphs, sails to Elis to inspect his herds. He is entertained there by Polyxenus and receives a mixing bowl as a gift; the story of Trophonius and Agamedes and Augeas then follows. He next sails back to Ithaca and performs the sacrifices ordered by Teiresias, and then goes to
+Thesprotis where he marries Callidice, queen of the Thesprotians. A war then breaks out between the Thesprotians, led by Odysseus, and the Brygi. Ares routs the army of Odysseus and Athena engages with Ares, until Apollo separates them. After the death of Callidice Polypoetes, the son of Odysseus, succeeds to the kingdom, while Odysseus himself returns to Ithaca. In the meantime Telegonus, while travelling in search of his father, lands on Ithaca and ravages the island: Odysseus comes out to defend his country, but is killed by his son unwittingly.
 Telegonus, on learning his mistake, transports his father’s body with Penelope and Telemachus to his mother’s island, where Circe makes them immortal, and Telegonus marries Penelope, and Telemachus Circe.
 
 Fragment #2—Eustathias, 1796. 35: The author of the _Telegony_, a
@@ -2625,7 +2683,8 @@ Fragment #4—Scholiast on Euripides Medea, 273: Didymus contrasts the following
 
 THE PHOCAIS
 
-Fragment #1—Pseudo-Herodotus, Life of Homer: While living with Thestorides, Homer composed the _Lesser Iliad_ and the _Phocais_; though the Phocaeans say that he composed the latter among them.
+Fragment #1—Pseudo-Herodotus, Life of Homer: While living with
+Thestorides, Homer composed the _Lesser Iliad_ and the _Phocais_; though the Phocaeans say that he composed the latter among them.
 
 THE MARGITES
 
@@ -2656,7 +2715,8 @@ THE BATTLE OF FROGS AND MICE
 
 (ll. 13-23) ‘Stranger, who are you? Whence come you to this shore, and who is he who begot you? Tell me all this truly and let me not find you lying. For if I find you worthy to be my friend, I will take you to my house and give you many noble gifts such as men give to their guests. I am the king Puff-jaw, and am honoured in all the pond, being ruler of the Frogs continually. The father that brought me up was Mud-man who mated with Waterlady by the banks of Eridanus. I see, indeed, that you are well-looking and stouter than the ordinary, a sceptred king and a warrior in fight; but, come, make haste and tell me your descent.’
 
-(ll. 24-55) Then Crumb-snatcher answered him and said: ‘Why do you ask my race, which is well-known amongst all, both men and gods and the birds of heaven? Crumb-snatcher am I called, and I am the son of Bread-nibbler—he was my stout-hearted father—and my mother was Quern-licker, the daughter of Ham-gnawer the king: she bare me in the mouse-hole and nourished me with food, figs and nuts and dainties of all kinds. But how are you to make me your friend, who am altogether different in nature? For you get your living in the water, but I am used to each such foods as men have: I never miss the thrice-kneaded loaf in its neat, round basket, or the thin-wrapped cake full of sesame and cheese, or the slice of ham, or liver vested in white fat, or cheese just curdled from sweet milk, or delicious honey-cake which even the blessed gods long for, or any of all those cates which cooks make for the feasts of mortal men, larding their pots and pans with spices of all kinds. In battle I have never flinched from the cruel onset, but plunged straight into the fray and fought among the foremost. I fear not man though he has a big body, but run along his bed and bite the tip of his toe and nibble at his heel; and the man feels no hurt and his sweet sleep is not broken by my biting. But there are two things I fear above all else the whole world over, the hawk and the ferret—for these bring great grief on me—and the piteous trap wherein is treacherous death. Most of all I fear the ferret of the keener sort which follows you still even when you dive down your hole. 3601 I gnaw no radishes and cabbages and pumpkins, nor feed on green leeks and parsley; for these are food for you who live in the lake.’
+(ll. 24-55) Then Crumb-snatcher answered him and said: ‘Why do you ask my race, which is well-known amongst all, both men and gods and the birds of heaven? Crumb-snatcher am I called, and I am the son of Bread-nibbler—he was my stout-hearted father—and my mother was
+Quern-licker, the daughter of Ham-gnawer the king: she bare me in the mouse-hole and nourished me with food, figs and nuts and dainties of all kinds. But how are you to make me your friend, who am altogether different in nature? For you get your living in the water, but I am used to each such foods as men have: I never miss the thrice-kneaded loaf in its neat, round basket, or the thin-wrapped cake full of sesame and cheese, or the slice of ham, or liver vested in white fat, or cheese just curdled from sweet milk, or delicious honey-cake which even the blessed gods long for, or any of all those cates which cooks make for the feasts of mortal men, larding their pots and pans with spices of all kinds. In battle I have never flinched from the cruel onset, but plunged straight into the fray and fought among the foremost. I fear not man though he has a big body, but run along his bed and bite the tip of his toe and nibble at his heel; and the man feels no hurt and his sweet sleep is not broken by my biting. But there are two things I fear above all else the whole world over, the hawk and the ferret—for these bring great grief on me—and the piteous trap wherein is treacherous death. Most of all I fear the ferret of the keener sort which follows you still even when you dive down your hole. 3601 I gnaw no radishes and cabbages and pumpkins, nor feed on green leeks and parsley; for these are food for you who live in the lake.’
 
 (ll. 56-64) Then Puff-jaw answered him with a smile: ‘Stranger you boast too much of belly-matters: we too have many marvels to be seen both in the lake and on the shore. For the Son of Chronos has given us Frogs the power to lead a double life, dwelling at will in two separate elements; and so we both leap on land and plunge beneath the water. If you would learn of all these things, ’tis easy done: just mount upon my back and hold me tight lest you be lost, and so you shall come rejoicing to my house.’
 
@@ -2668,7 +2728,8 @@ Now at first, while he still saw the land near by, he was pleased, and was delig
 (ll. 93-98) ‘Ah, Puff-jaw, you shall not go unpunished for this treachery! You threw me, a castaway, off your body as from a rock. Vile coward! On land you would not have been the better man, boxing, or wrestling, or running; but now you have tricked me and cast me in the water. Heaven has an avenging eye, and surely the host of Mice will punish you and not let you escape.’
 
 (ll. 99-109) With these words he breathed out his soul upon the water.
-But Lick-platter as he sat upon the soft bank saw him die and, raising a dreadful cry, ran and told the Mice. And when they heard of his fate, all the Mice were seized with fierce anger, and bade their heralds summon the people to assemble towards dawn at the house of Bread-nibbler, the father of hapless Crumb-snatcher who lay outstretched on the water face up, a lifeless corpse, and no longer near the bank, poor wretch, but floating in the midst of the deep. And when the Mice came in haste at dawn, Bread-nibbler stood up first, enraged at his son’s death, and thus he spoke.
+But Lick-platter as he sat upon the soft bank saw him die and, raising a dreadful cry, ran and told the Mice. And when they heard of his fate, all the Mice were seized with fierce anger, and bade their heralds summon the people to assemble towards dawn at the house of
+Bread-nibbler, the father of hapless Crumb-snatcher who lay outstretched on the water face up, a lifeless corpse, and no longer near the bank, poor wretch, but floating in the midst of the deep. And when the Mice came in haste at dawn, Bread-nibbler stood up first, enraged at his son’s death, and thus he spoke.
 
 (ll. 110-121) ‘Friends, even if I alone had suffered great wrong from the Frogs, assuredly this is a first essay at mischief for you all. And now I am pitiable, for I have lost three sons. First the abhorred ferret seized and killed one of them, catching him outside the hole; then ruthless men dragged another to his doom when by unheard-of arts they had contrived a wooden snare, a destroyer of Mice, which they call a trap. There was a third whom I and his dear mother loved well, and him Puff-jaw has carried out into the deep and drowned. Come, then, and let us arm ourselves and go out against them when we have arrayed ourselves in rich-wrought arms.’
 
@@ -2714,7 +2775,8 @@ Faultless Muck-coucher sprang upon Lick-platter and killed him with his spear an
 
 (ll. 252-259) And when Leeky saw him fallen forward, but still half alive, he pressed through those who fought in front and hurled a sharp reed at him; but the point of the spear was stayed and did not break his shield. Then noble Rueful, like Ares himself, struck his flawless head-piece made of four pots—he only among the Frogs showed prowess in the throng. But when he saw the other rush at him, he did not stay to meet the stout-hearted hero but dived down to the depths of the lake.
 
-(ll. 260-271) Now there was one among the Mice, Slice-snatcher, who excelled the rest, dear son of Gnawer the son of blameless Bread-stealer. He went to his house and bade his son take part in the war. This warrior threatened to destroy the race of Frogs utterly 3603, and splitting a chestnut-husk into two parts along the joint, put the two hollow pieces as armour on his paws: then straightway the Frogs were dismayed and all rushed down to the lake, and he would have made good his boast—for he had great strength—had not the Son of Cronos, the Father of men and gods, been quick to mark the thing and pitied the Frogs as they were perishing. He shook his head, and uttered this word:
+(ll. 260-271) Now there was one among the Mice, Slice-snatcher, who excelled the rest, dear son of Gnawer the son of blameless
+Bread-stealer. He went to his house and bade his son take part in the war. This warrior threatened to destroy the race of Frogs utterly 3603, and splitting a chestnut-husk into two parts along the joint, put the two hollow pieces as armour on his paws: then straightway the Frogs were dismayed and all rushed down to the lake, and he would have made good his boast—for he had great strength—had not the Son of Cronos, the Father of men and gods, been quick to mark the thing and pitied the Frogs as they were perishing. He shook his head, and uttered this word:
 
 (ll. 272-276) ‘Dear, dear, how fearful a deed do my eyes behold!
 Slice-snatcher makes no small panic rushing to and fro among the Frogs by the lake. Let us then make all haste and send warlike Pallas or even Ares, for they will stop his fighting, strong though he is.’
@@ -2882,6 +2944,7 @@ After these verses had been spoken, all the Hellenes called for Homer to be crow
 Then Homer:
 
 ‘The ranks stood firm about the two Aiantes, such that not even Ares would have scorned them had he met them, nor yet Athena who saves armies. For there the chosen best awaited the charge of the Trojans and noble Hector, making a fence of spears and serried shields. Shield closed with shield, and helm with helm, and each man with his fellow, and the peaks of their head-pieces with crests of horse-hair touched as they bent their heads: so close they stood together. The murderous battle bristled with the long, flesh-rending spears they held, and the flash of bronze from polished helms and new-burnished breast-plates and gleaming shields blinded the eyes. Very hard of heart would he have been, who could then have seen that strife with joy and felt no pang.’
+3704
 
 Here, again, the Hellenes applauded Homer admiringly, so far did the verses exceed the ordinary level; and demanded that he should be adjudged the winner. But the king gave the crown to Hesiod, declaring that it was right that he who called upon men to follow peace and husbandry should have the prize rather than one who dwelt on war and slaughter. In this way, then, we are told, Hesiod gained the victory and received a brazen tripod which he dedicated to the Muses with this inscription:
 
@@ -2938,7 +3001,8 @@ ENDNOTES
 
 1104 (return) [ T.W. Allen suggests that the conjured Delian and Pythian hymns to Apollo (_Homeric Hymns_ III) may have suggested this version of the story, the Pythian hymn showing strong continental influence.]
 
-1105 (return) [ She is said to have given birth to the lyrist Stesichorus.]
+1105 (return) [ She is said to have given birth to the lyrist
+Stesichorus.]
 
 1106 (return) [ See Kinkel _Epic. Graec. Frag._ i. 158 ff.]
 
@@ -2954,7 +3018,8 @@ ENDNOTES
 
 1112 (return) [ Odysseus appears to have been mentioned once only—and that casually—in the _Returns_.]
 
-1113 (return) [ M.M. Croiset note that the _Aethiopis_ and the _Sack_ were originally merely parts of one work containing lays (the Amazoneia, Aethiopis, Persis, etc.), just as the _Iliad_ contained various lays such as the Diomedeia.]
+1113 (return) [ M.M. Croiset note that the _Aethiopis_ and the _Sack_ were originally merely parts of one work containing lays (the
+Amazoneia, Aethiopis, Persis, etc.), just as the _Iliad_ contained various lays such as the Diomedeia.]
 
 1114 (return) [ No date is assigned to him, but it seems likely that he was either contemporary or slightly earlier than Lesches.]
 
@@ -3013,7 +3078,8 @@ ENDNOTES
 
 1320 (return) [ In March.]
 
-1321 (return) [ The latter part of January and earlier part of February.]
+1321 (return) [ The latter part of January and earlier part of
+February.]
 
 1322 (return) [ _i.e._ the octopus or cuttle.]
 
@@ -3136,7 +3202,8 @@ ENDNOTES
 
 1703 (return) [ Constantine VII. ‘Born in the Porphyry Chamber’, 905-959 A.D.]
 
-1704 (return) [ “Berlin Papyri”, 7497 (left-hand fragment) and “Oxyrhynchus Papyri”, 421 (right-hand fragment). For the restoration see “Class. Quart.” vii. 217-8.]
+1704 (return) [ “Berlin Papyri”, 7497 (left-hand fragment) and
+“Oxyrhynchus Papyri”, 421 (right-hand fragment). For the restoration see “Class. Quart.” vii. 217-8.]
 
 1705 (return) [ As the price to be given to her father for her: so in _Iliad_ xviii. 593 maidens are called ‘earners of oxen’. Possibly Glaucus, like Aias (fr. 68, ll. 55 ff.), raided the cattle of others.]
 
@@ -3161,7 +3228,8 @@ The curse of Aphrodite on the daughters of Tyndareus (fr. 67) may be compared.]
 
 1715 (return) [ Of Miletus, flourished about 520 B.C. His work, a mixture of history and geography, was used by Herodotus.]
 
-1716 (return) [ The Hesiodic story of the daughters of Proetus can be reconstructed from these sources. They were sought in marriage by all the Greeks (Pauhellenes), but having offended Dionysus (or, according to Servius, Juno), were afflicted with a disease which destroyed their beauty (or were turned into cows). They were finally healed by Melampus.]
+1716 (return) [ The Hesiodic story of the daughters of Proetus can be reconstructed from these sources. They were sought in marriage by all the Greeks (Pauhellenes), but having offended Dionysus (or, according to Servius, Juno), were afflicted with a disease which destroyed their beauty (or were turned into cows). They were finally healed by
+Melampus.]
 
 1717 (return) [ Fl. 56-88 A.D.: he is best known for his work on Vergil.]
 
@@ -3225,7 +3293,8 @@ Quart.” x. (1916) pp. 67-69.]
 
 1746 (return) [ _i.e._ the snake; as in _Works and Days_ l. 524, the “Boneless One” is the cuttle-fish.]
 
-1747 (return) [ c. 1110-1180 A.D. His chief work was a poem, “Chiliades”, in accentual verse of nearly 13,000 lines.]
+1747 (return) [ c. 1110-1180 A.D. His chief work was a poem,
+“Chiliades”, in accentual verse of nearly 13,000 lines.]
 
 1748 (return) [ According to this account Iphigeneia was carried by Artemis to the Taurie Chersonnese (the Crimea). The Tauri (Herodotus iv. 103) identified their maiden-goddess with Iphigeneia; but Euripides (_Iphigeneia in Tauris_) makes her merely priestess of the goddess.]
 
@@ -3242,7 +3311,8 @@ His date is c. 230 A.D.]
 
 1754 (return) [ Imitated by Vergil, “Aeneid” vii. 808, describing Camilla.]
 
-1755 (return) [ c. 600 A.D., a lecturer and grammarian of Constantinople.]
+1755 (return) [ c. 600 A.D., a lecturer and grammarian of
+Constantinople.]
 
 1756 (return) [ Priest of Apollo, and, according to Homer, discoverer of wine. Maronea in Thrace is said to have been called after him.]
 
@@ -3331,7 +3401,9 @@ Euripides, _Alcestis_, 1-8)]
 
 2511 (return) [ sc. that the dolphin was really Apollo.]
 
-2512 (return) [ The epithets are transferred from the god to his altar ‘Overlooking’ is especially an epithet of Zeus, as in Apollonius Rhodius ii. 1124.]
+2512 (return) [ The epithets are transferred from the god to his altar
+‘Overlooking’ is especially an epithet of Zeus, as in Apollonius
+Rhodius ii. 1124.]
 
 2513 (return) [ Pliny notices the efficacy of the flesh of a tortoise against withcraft. In _Geoponica_ i. 14. 8 the living tortoise is prescribed as a charm to preserve vineyards from hail.]
 
@@ -3395,7 +3467,8 @@ Hesiod, _Works and Days_ ll. 80-82, _Hymn to Aphrodite_ (v) l. 198. for the sign
 
 2606 (return) [ _i.e._ in protection.]
 
-2607 (return) [ This song is called by pseudo-Herodotus EIRESIONE. The word properly indicates a garland wound with wool which was worn at harvest-festivals, but came to be applied first to the harvest song and then to any begging song. The present is akin the Swallow-Song (XELIDONISMA), sung at the beginning of spring, and answered to the still surviving English May-Day songs. Cp. Athenaeus, viii. 360 B.]
+2607 (return) [ This song is called by pseudo-Herodotus EIRESIONE. The word properly indicates a garland wound with wool which was worn at harvest-festivals, but came to be applied first to the harvest song and then to any begging song. The present is akin the Swallow-Song
+(XELIDONISMA), sung at the beginning of spring, and answered to the still surviving English May-Day songs. Cp. Athenaeus, viii. 360 B.]
 
 2608 (return) [ The lice which they caught in their clothes they left behind, but carried home in their clothes those which they could not catch.]
 
@@ -3429,7 +3502,8 @@ Hesiod, _Works and Days_ ll. 80-82, _Hymn to Aphrodite_ (v) l. 198. for the sign
 
 3104 (return) [ _i.e._ the dead bodies in the picture.]
 
-3105 (return) [ According to this version Aeneas was taken to Pharsalia. Better known are the Homeric account (according to which Aeneas founded a new dynasty at Troy), and the legends which make him seek a new home in Italy.]
+3105 (return) [ According to this version Aeneas was taken to
+Pharsalia. Better known are the Homeric account (according to which Aeneas founded a new dynasty at Troy), and the legends which make him seek a new home in Italy.]
 
 3201 (return) [ sc. knowledge of both surgery and of drugs.]
 

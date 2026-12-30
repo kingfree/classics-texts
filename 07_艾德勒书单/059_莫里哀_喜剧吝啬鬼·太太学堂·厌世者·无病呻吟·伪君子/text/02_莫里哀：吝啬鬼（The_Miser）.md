@@ -938,7 +938,8 @@ JAC. (_aside_). A shrewd punishment that.
 
 HAR. (_to_ DAME CLAUDE.) Now you may go.
 
-SCENE II.--HARPAGON, CLÉANTE, ÉLISE, VALÈRE, MASTER JACQUES, BRINDAVOINE, LA MERLUCHE.
+SCENE II.--HARPAGON, CLÉANTE, ÉLISE, VALÈRE, MASTER JACQUES,
+BRINDAVOINE, LA MERLUCHE.
 
 HAR. To you, Brindavoine, and to you, La Merluche, belongs the duty of washing the glasses, and of giving to drink, but only when people are thirsty, and not according to the custom of certain impertinent lackeys, who urge them to drink, and put the idea into their heads when they are not thinking about it. Wait until you have been asked several times, and remember always to have plenty of water.
 
@@ -2097,7 +2098,8 @@ HAR. Has nothing been taken out?
 
 CLE. Nothing at all. Is it your intention to agree to this marriage, and to join your consent to that of her mother, who leaves her at liberty to do as she likes?
 
-MAR. (_to_ CLÉANTE). But you do not know that this consent is no longer sufficient, and that heaven has given me back a brother (_showing_ VALÈRE), at the same time that it has given me back a father (_showing_ ANSELME); and you have now to obtain me from him.
+MAR. (_to_ CLÉANTE). But you do not know that this consent is no longer sufficient, and that heaven has given me back a brother
+(_showing_ VALÈRE), at the same time that it has given me back a father (_showing_ ANSELME); and you have now to obtain me from him.
 
 ANS. Heaven, my dear children, has not restored you to me that I might oppose your wishes. Mr. Harpagon, you must be aware that the choice of a young girl is more likely to fall upon the son than upon the father.
 Come, now, do not force people to say to you what is unnecessary, and consent, as I do, to this double marriage.

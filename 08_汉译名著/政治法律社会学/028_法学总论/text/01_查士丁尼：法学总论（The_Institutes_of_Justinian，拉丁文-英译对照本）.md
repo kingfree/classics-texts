@@ -1314,7 +1314,9 @@ A new form of succession was added by a constitution of the Emperor Marcus, whic
 
 TITLE XII. OF UNIVERSAL SUCCESSIONS, NOW OBSOLETE, IN SALE OF GOODS UPON BANKRUPTCY, AND UNDER THE SC. CLAUDIANUM
 
-There were other kinds of universal succession in existence prior to that last before mentioned; for instance, the 'purchase of goods' which was introduced with many prolixities of form for the sale of insolvent debtors' estates, and which remained in use under the socalled 'ordinary' system of procedure. Later generations adopted the 'extraordinary' procedure, and accordingly sales of goods became obsolete along with the ordinary procedure of which they were a part.
+There were other kinds of universal succession in existence prior to that last before mentioned; for instance, the 'purchase of goods' which was introduced with many prolixities of form for the sale of insolvent debtors' estates, and which remained in use under the socalled
+'ordinary' system of procedure. Later generations adopted the
+'extraordinary' procedure, and accordingly sales of goods became obsolete along with the ordinary procedure of which they were a part.
 Creditors are now allowed to take possession of their debtor's property only by the order of a judge, and to dispose of it as to them seems most advantageous; all of which will appear more perfectly from the larger books of the Digest.
 
 1 There was too a miserable form of universal acquisition under the SC.

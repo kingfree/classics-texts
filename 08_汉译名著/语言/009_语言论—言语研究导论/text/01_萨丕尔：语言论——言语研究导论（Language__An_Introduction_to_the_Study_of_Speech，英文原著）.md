@@ -40,7 +40,8 @@ I desire to express my cordial appreciation of the friendly advice and helpful s
 
 EDWARD SAPIR.
 
-OTTAWA, ONT., April 8, 1921.
+OTTAWA, ONT.,
+April 8, 1921.
 
 CONTENTS
 
@@ -172,7 +173,8 @@ There is one fact that has frequently tended to prevent the recognition of langu
 The former kind of utterance is indeed instinctive, but it is non-symbolic; in other words, the sound of pain or the sound of joy does not, as such, indicate the emotion, it does not stand aloof, as it were, and announce that such and such an emotion is being felt. What it does is to serve as a more or less automatic overflow of the emotional energy; in a sense, it is part and parcel of the emotion itself.
 Moreover, such instinctive cries hardly constitute communication in any strict sense. They are not addressed to any one, they are merely overheard, if heard at all, as the bark of a dog, the sound of approaching footsteps, or the rustling of the wind is heard. If they convey certain ideas to the hearer, it is only in the very general sense in which any and every sound or even any phenomenon in our environment may be said to convey an idea to the perceiving mind. If the involuntary cry of pain which is conventionally represented by "Oh!" be looked upon as a true speech symbol equivalent to some such idea as "I am in great pain," it is just as allowable to interpret the appearance of clouds as an equivalent symbol that carries the definite message "It is likely to rain." A definition of language, however, that is so extended as to cover every type of inference becomes utterly meaningless.
 
-The mistake must not be made of identifying our conventional interjections (our oh! and ah! and sh!) with the instinctive cries themselves. These interjections are merely conventional fixations of the natural sounds. They therefore differ widely in various languages in accordance with the specific phonetic genius of each of these. As such they may be considered an integral portion of speech, in the properly cultural sense of the term, being no more identical with the instinctive cries themselves than such words as "cuckoo" and "kill-deer" are identical with the cries of the birds they denote or than Rossini's treatment of a storm in the overture to "William Tell" is in fact a storm. In other words, the interjections and sound-imitative words of normal speech are related to their natural prototypes as is art, a purely social or cultural thing, to nature. It may be objected that, though the interjections differ somewhat as we pass from language to language, they do nevertheless offer striking family resemblances and may therefore be looked upon as having grown up out of a common instinctive base. But their case is nowise different from that, say, of the varying national modes of pictorial representation. A Japanese picture of a hill both differs from and resembles a typical modern European painting of the same kind of hill. Both are suggested by and both "imitate" the same natural feature. Neither the one nor the other is the same thing as, or, in any intelligible sense, a direct outgrowth of, this natural feature. The two modes of representation are not identical because they proceed from differing historical traditions, are executed with differing pictorial techniques. The interjections of Japanese and English are, just so, suggested by a common natural prototype, the instinctive cries, and are thus unavoidably suggestive of each other. They differ, now greatly, now but little, because they are builded out of historically diverse materials or techniques, the respective linguistic traditions, phonetic systems, speech habits of the two peoples. Yet the instinctive cries as such are practically identical for all humanity, just as the human skeleton or nervous system is to all intents and purposes a "fixed," that is, an only slightly and "accidentally" variable, feature of man's organism.
+The mistake must not be made of identifying our conventional interjections (our oh! and ah! and sh!) with the instinctive cries themselves. These interjections are merely conventional fixations of the natural sounds. They therefore differ widely in various languages in accordance with the specific phonetic genius of each of these. As such they may be considered an integral portion of speech, in the properly cultural sense of the term, being no more identical with the instinctive cries themselves than such words as "cuckoo" and "kill-deer" are identical with the cries of the birds they denote or than Rossini's treatment of a storm in the overture to "William Tell" is in fact a storm. In other words, the interjections and sound-imitative words of normal speech are related to their natural prototypes as is art, a purely social or cultural thing, to nature. It may be objected that, though the interjections differ somewhat as we pass from language to language, they do nevertheless offer striking family resemblances and may therefore be looked upon as having grown up out of a common instinctive base. But their case is nowise different from that, say, of the varying national modes of pictorial representation. A Japanese picture of a hill both differs from and resembles a typical modern European painting of the same kind of hill. Both are suggested by and both "imitate" the same natural feature. Neither the one nor the other is the same thing as, or, in any intelligible sense, a direct outgrowth of, this natural feature. The two modes of representation are not identical because they proceed from differing historical traditions, are executed with differing pictorial techniques. The interjections of Japanese and English are, just so, suggested by a common natural prototype, the instinctive cries, and are thus unavoidably suggestive of each other. They differ, now greatly, now but little, because they are builded out of historically diverse materials or techniques, the respective linguistic traditions, phonetic systems, speech habits of the two peoples. Yet the instinctive cries as such are practically identical for all humanity, just as the human skeleton or nervous system is to all intents and purposes a "fixed," that is, an only slightly and
+"accidentally" variable, feature of man's organism.
 
 Interjections are among the least important of speech elements. Their discussion is valuable mainly because it can be shown that even they, avowedly the nearest of all language sounds to instinctive utterance, are only superficially of an instinctive nature. Were it therefore possible to demonstrate that the whole of language is traceable, in its ultimate historical and psychological foundations, to the interjections, it would still not follow that language is an instinctive activity. But, as a matter of fact, all attempts so to explain the origin of speech have been fruitless. There is no tangible evidence, historical or otherwise, tending to show that the mass of speech elements and speech processes has evolved out of the interjections. These are a very small and functionally insignificant proportion of the vocabulary of language; at no time and in no linguistic province that we have record of do we see a noticeable tendency towards their elaboration into the primary warp and woof of language. They are never more, at best, than a decorative edging to the ample, complex fabric.
 
@@ -229,7 +231,8 @@ We have more than once referred to the "elements of speech," by which we underst
 
 The true, significant elements of language are generally sequences of sounds that are either words, significant parts of words, or word groupings. What distinguishes each of these elements is that it is the outward sign of a specific idea, whether of a single concept or image or of a number of such concepts or images definitely connected into a whole. The single word may or may not be the simplest significant element we have to deal with. The English words _sing_, _sings_, _singing_, _singer_ each conveys a perfectly definite and intelligible idea, though the idea is disconnected and is therefore functionally of no practical value. We recognize immediately that these words are of two sorts. The first word, _sing_, is an indivisible phonetic entity conveying the notion of a certain specific activity. The other words all involve the same fundamental notion but, owing to the addition of other phonetic elements, this notion is given a particular twist that modifies or more closely defines it. They represent, in a sense, compounded concepts that have flowered from the fundamental one. We may, therefore, analyze the words _sings_, _singing_, and _singer_ as binary expressions involving a fundamental concept, a concept of subject matter (_sing_), and a further concept of more abstract order--one of person, number, time, condition, function, or of several of these combined.
 
-If we symbolize such a term as _sing_ by the algebraic formula A, we shall have to symbolize such terms as _sings_ and _singer_ by the formula A + b.[1] The element A may be either a complete and independent word (_sing_) or the fundamental substance, the so-called root or stem[2] or "radical element" (_sing-_) of a word. The element b (_-s_, _-ing_, _-er_) is the indicator of a subsidiary and, as a rule, a more abstract concept; in the widest sense of the word "form," it puts upon the fundamental concept a formal limitation. We may term it a "grammatical element" or affix. As we shall see later on, the grammatical element or the grammatical increment, as we had better put it, need not be suffixed to the radical element. It may be a prefixed element (like the _un-_ of _unsingable_), it may be inserted into the very body of the stem (like the _n_ of the Latin _vinco_ "I conquer" as contrasted with its absence in _vici_ "I have conquered"), it may be the complete or partial repetition of the stem, or it may consist of some modification of the inner form of the stem (change of vowel, as in _sung_ and _song_; change of consonant as in _dead_ and _death_; change of accent; actual abbreviation). Each and every one of these types of grammatical element or modification has this peculiarity, that it may not, in the vast majority of cases, be used independently but needs to be somehow attached to or welded with a radical element in order to convey an intelligible notion. We had better, therefore, modify our formula, A + b, to A + (b), the round brackets symbolizing the incapacity of an element to stand alone. The grammatical element, moreover, is not only non-existent except as associated with a radical one, it does not even, as a rule, obtain its measure of significance unless it is associated with a particular class of radical elements.
+If we symbolize such a term as _sing_ by the algebraic formula A, we shall have to symbolize such terms as _sings_ and _singer_ by the formula A + b.[1] The element A may be either a complete and independent word (_sing_) or the fundamental substance, the so-called root or stem[2] or "radical element" (_sing-_) of a word. The element b (_-s_, _-ing_, _-er_) is the indicator of a subsidiary and, as a rule, a more abstract concept; in the widest sense of the word "form," it puts upon the fundamental concept a formal limitation. We may term it a
+"grammatical element" or affix. As we shall see later on, the grammatical element or the grammatical increment, as we had better put it, need not be suffixed to the radical element. It may be a prefixed element (like the _un-_ of _unsingable_), it may be inserted into the very body of the stem (like the _n_ of the Latin _vinco_ "I conquer" as contrasted with its absence in _vici_ "I have conquered"), it may be the complete or partial repetition of the stem, or it may consist of some modification of the inner form of the stem (change of vowel, as in _sung_ and _song_; change of consonant as in _dead_ and _death_; change of accent; actual abbreviation). Each and every one of these types of grammatical element or modification has this peculiarity, that it may not, in the vast majority of cases, be used independently but needs to be somehow attached to or welded with a radical element in order to convey an intelligible notion. We had better, therefore, modify our formula, A + b, to A + (b), the round brackets symbolizing the incapacity of an element to stand alone. The grammatical element, moreover, is not only non-existent except as associated with a radical one, it does not even, as a rule, obtain its measure of significance unless it is associated with a particular class of radical elements.
 Thus, the _-s_ of English _he hits_ symbolizes an utterly different notion from the _-s_ of _books_, merely because _hit_ and _book_ are differently classified as to function. We must hasten to observe, however, that while the radical element may, on occasion, be identical with the word, it does not follow that it may always, or even customarily, be used as a word. Thus, the _hort-_ "garden" of such Latin forms as _hortus_, _horti_, and _horto_ is as much of an abstraction, though one yielding a more easily apprehended significance, than the _-ing_ of _singing_. Neither exists as an independently intelligible and satisfying element of speech. Both the radical element, as such, and the grammatical element, therefore, are reached only by a process of abstraction. It seemed proper to symbolize _sing-er_ as A + (b); _hort-us_ must be symbolized as (A) + (b).
 
 [Footnote 1: We shall reserve capitals for radical elements.]
@@ -250,7 +253,8 @@ A + B, the union of two (or more) independently occurring radical elements into 
 
 In actual use, of course, these five (or six) fundamental types may be indefinitely complicated in a number of ways. The (0) may have a multiple value; in other words, the inherent formal modification of the basic notion of the word may affect more than one category. In such a Latin word as _cor_ "heart," for instance, not only is a concrete concept conveyed, but there cling to the form, which is actually shorter than its own radical element (_cord-_), the three distinct, yet intertwined, formal concepts of singularity, gender classification (neuter), and case (subjective-objective). The complete grammatical formula for _cor_ is, then, A + (0) + (0) + (0), though the merely external, phonetic formula would be (A)--, (A) indicating the abstracted "stem" _cord-_, the minus sign a loss of material. The significant thing about such a word as _cor_ is that the three conceptual limitations are not merely expressed by implication as the word sinks into place in a sentence; they are tied up, for good and all, within the very vitals of the word and cannot be eliminated by any possibility of usage.
 
-Other complications result from a manifolding of parts. In a given word there may be several elements of the order A (we have already symbolized this by the type A + B), of the order (A), of the order b, and of the order (b). Finally, the various types may be combined among themselves in endless ways. A comparatively simple language like English, or even Latin, illustrates but a modest proportion of these theoretical possibilities. But if we take our examples freely from the vast storehouse of language, from languages exotic as well as from those that we are more familiar with, we shall find that there is hardly a possibility that is not realized in actual usage. One example will do for thousands, one complex type for hundreds of possible types. I select it from Paiute, the language of the Indians of the arid plateaus of southwestern Utah. The word _wii-to-kuchum-punku-rügani-yugwi-va-ntü-m(ü)_[5] is of unusual length even for its own language, but it is no psychological monster for all that. It means "they who are going to sit and cut up with a knife a black cow (_or_ bull)," or, in the order of the Indian elements, "knife-black-buffalo-pet-cut up-sit(plur.)-future-participle-animate plur." The formula for this word, in accordance with our symbolism, would be (F) + (E) + C + d + A + B + (g) + (h) + (i) + (0). It is the plural of the future participle of a compound verb "to sit and cut up"--A + B. The elements (g)--which denotes futurity--, (h)--a participial suffix--, and (i)--indicating the animate plural--are grammatical elements which convey nothing when detached. The formula (0) is intended to imply that the finished word conveys, in addition to what is definitely expressed, a further relational idea, that of subjectivity; in other words, the form can only be used as the subject of a sentence, not in an objective or other syntactic relation. The radical element A ("to cut up"), before entering into combination with the coördinate element B ("to sit"), is itself compounded with two nominal elements or element-groups--an instrumentally used stem (F) ("knife"), which may be freely used as the radical element of noun forms but cannot be employed as an absolute noun in its given form, and an objectively used group--(E) + C + d ("black cow _or_ bull"). This group in turn consists of an adjectival radical element (E) ("black"), which cannot be independently employed (the absolute notion of "black" can be rendered only as the participle of a verb: "black-be-ing"), and the compound noun C + d ("buffalo-pet"). The radical element C properly means "buffalo," but the element d, properly an independently occurring noun meaning "horse" (originally "dog" or "domesticated animal" in general), is regularly used as a quasi-subordinate element indicating that the animal denoted by the stem to which it is affixed is owned by a human being. It will be observed that the whole complex (F) + (E) + C + d + A + B is functionally no more than a verbal base, corresponding to the _sing-_ of an English form like _singing_; that this complex remains verbal in force on the addition of the temporal element (g)--this (g), by the way, must not be understood as appended to B alone, but to the whole basic complex as a unit--; and that the elements (h) + (i) + (0) transform the verbal expression into a formally well-defined noun.
+Other complications result from a manifolding of parts. In a given word there may be several elements of the order A (we have already symbolized this by the type A + B), of the order (A), of the order b, and of the order (b). Finally, the various types may be combined among themselves in endless ways. A comparatively simple language like English, or even Latin, illustrates but a modest proportion of these theoretical possibilities. But if we take our examples freely from the vast storehouse of language, from languages exotic as well as from those that we are more familiar with, we shall find that there is hardly a possibility that is not realized in actual usage. One example will do for thousands, one complex type for hundreds of possible types. I select it from Paiute, the language of the Indians of the arid plateaus of southwestern Utah. The word _wii-to-kuchum-punku-rügani-yugwi-va-ntü-m(ü)_[5] is of unusual length even for its own language, but it is no psychological monster for all that. It means "they who are going to sit and cut up with a knife a black cow (_or_ bull)," or, in the order of the Indian elements, "knife-black-buffalo-pet-cut up-sit(plur.)-future-participle-animate plur." The formula for this word, in accordance with our symbolism, would be (F) + (E) + C + d + A + B + (g) + (h) + (i) + (0). It is the plural of the future participle of a compound verb "to sit and cut up"--A + B. The elements (g)--which denotes futurity--, (h)--a participial suffix--, and (i)--indicating the animate plural--are grammatical elements which convey nothing when detached. The formula (0) is intended to imply that the finished word conveys, in addition to what is definitely expressed, a further relational idea, that of subjectivity; in other words, the form can only be used as the subject of a sentence, not in an objective or other syntactic relation. The radical element A ("to cut up"), before entering into combination with the coördinate element B ("to sit"), is itself compounded with two nominal elements or element-groups--an instrumentally used stem (F) ("knife"), which may be freely used as the radical element of noun forms but cannot be employed as an absolute noun in its given form, and an objectively used group--(E) + C + d ("black cow _or_ bull"). This group in turn consists of an adjectival radical element (E) ("black"), which cannot be independently employed (the absolute notion of "black" can be rendered only as the participle of a verb: "black-be-ing"), and the compound noun C + d ("buffalo-pet"). The radical element C properly means "buffalo," but the element d, properly an independently occurring noun meaning "horse" (originally "dog" or "domesticated animal" in general), is regularly used as a quasi-subordinate element indicating that the animal denoted by the stem to which it is affixed is owned by a human being. It will be observed that the whole complex
+(F) + (E) + C + d + A + B is functionally no more than a verbal base, corresponding to the _sing-_ of an English form like _singing_; that this complex remains verbal in force on the addition of the temporal element (g)--this (g), by the way, must not be understood as appended to B alone, but to the whole basic complex as a unit--; and that the elements (h) + (i) + (0) transform the verbal expression into a formally well-defined noun.
 
 [Footnote 5: In this and other examples taken from exotic languages I am forced by practical considerations to simplify the actual phonetic forms. This should not matter perceptibly, as we are concerned with form as such, not with phonetic content.]
 
@@ -292,7 +296,8 @@ THE SOUNDS OF LANGUAGE
 We have seen that the mere phonetic framework of speech does not constitute the inner fact of language and that the single sound of articulated speech is not, as such, a linguistic element at all. For all that, speech is so inevitably bound up with sounds and their articulation that we can hardly avoid giving the subject of phonetics some general consideration. Experience has shown that neither the purely formal aspects of a language nor the course of its history can be fully understood without reference to the sounds in which this form and this history are embodied. A detailed survey of phonetics would be both too technical for the general reader and too loosely related to our main theme to warrant the needed space, but we can well afford to consider a few outstanding facts and ideas connected with the sounds of language.
 
 The feeling that the average speaker has of his language is that it is built up, acoustically speaking, of a comparatively small number of distinct sounds, each of which is rather accurately provided for in the current alphabet by one letter or, in a few cases, by two or more alternative letters. As for the languages of foreigners, he generally feels that, aside from a few striking differences that cannot escape even the uncritical ear, the sounds they use are the same as those he is familiar with but that there is a mysterious "accent" to these foreign languages, a certain unanalyzed phonetic character, apart from the sounds as such, that gives them their air of strangeness. This naïve feeling is largely illusory on both scores. Phonetic analysis convinces one that the number of clearly distinguishable sounds and nuances of sounds that are habitually employed by the speakers of a language is far greater than they themselves recognize. Probably not one English speaker out of a hundred has the remotest idea that the _t_ of a word like _sting_ is not at all the same sound as the _t_ of _teem_, the latter _t_ having a fullness of "breath release" that is inhibited in the former case by the preceding _s_; that the _ea_ of _meat_ is of perceptibly shorter duration than the _ea_ of _mead_; or that the final _s_ of a word like _heads_ is not the full, buzzing _z_ sound of the _s_ in such a word as _please_. It is the frequent failure of foreigners, who have acquired a practical mastery of English and who have eliminated all the cruder phonetic shortcomings of their less careful brethren, to observe such minor distinctions that helps to give their English pronunciation the curiously elusive "accent" that we all vaguely feel.
-We do not diagnose the "accent" as the total acoustic effect produced by a series of slight but specific phonetic errors for the very good reason that we have never made clear to ourselves our own phonetic stock in trade. If two languages taken at random, say English and Russian, are compared as to their phonetic systems, we are more apt than not to find that very few of the phonetic elements of the one find an exact analogue in the other. Thus, the _t_ of a Russian word like _tam_ "there" is neither the English _t_ of _sting_ nor the English _t_ of _teem_. It differs from both in its "dental" articulation, in other words, in being produced by contact of the tip of the tongue with the upper teeth, not, as in English, by contact of the tongue back of the tip with the gum ridge above the teeth; moreover, it differs from the _t_ of _teem_ also in the absence of a marked "breath release" before the following vowel is attached, so that its acoustic effect is of a more precise, "metallic" nature than in English. Again, the English _l_ is unknown in Russian, which possesses, on the other hand, two distinct _l_-sounds that the normal English speaker would find it difficult exactly to reproduce--a "hollow," guttural-like _l_ and a "soft," palatalized _l_-sound that is only very approximately rendered, in English terms, as _ly_. Even so simple and, one would imagine, so invariable a sound as _m_ differs in the two languages. In a Russian word like _most_ "bridge" the _m_ is not the same as the _m_ of the English word _most_; the lips are more fully rounded during its articulation, so that it makes a heavier, more resonant impression on the ear. The vowels, needless to say, differ completely in English and Russian, hardly any two of them being quite the same.
+We do not diagnose the "accent" as the total acoustic effect produced by a series of slight but specific phonetic errors for the very good reason that we have never made clear to ourselves our own phonetic stock in trade. If two languages taken at random, say English and Russian, are compared as to their phonetic systems, we are more apt than not to find that very few of the phonetic elements of the one find an exact analogue in the other. Thus, the _t_ of a Russian word like _tam_ "there" is neither the English _t_ of _sting_ nor the English _t_ of _teem_. It differs from both in its "dental" articulation, in other words, in being produced by contact of the tip of the tongue with the upper teeth, not, as in English, by contact of the tongue back of the tip with the gum ridge above the teeth; moreover, it differs from the _t_ of _teem_ also in the absence of a marked "breath release" before the following vowel is attached, so that its acoustic effect is of a more precise,
+"metallic" nature than in English. Again, the English _l_ is unknown in Russian, which possesses, on the other hand, two distinct _l_-sounds that the normal English speaker would find it difficult exactly to reproduce--a "hollow," guttural-like _l_ and a "soft," palatalized _l_-sound that is only very approximately rendered, in English terms, as _ly_. Even so simple and, one would imagine, so invariable a sound as _m_ differs in the two languages. In a Russian word like _most_ "bridge" the _m_ is not the same as the _m_ of the English word _most_; the lips are more fully rounded during its articulation, so that it makes a heavier, more resonant impression on the ear. The vowels, needless to say, differ completely in English and Russian, hardly any two of them being quite the same.
 
 I have gone into these illustrative details, which are of little or no specific interest for us, merely in order to provide something of an experimental basis to convince ourselves of the tremendous variability of speech sounds. Yet a complete inventory of the acoustic resources of all the European languages, the languages nearer home, while unexpectedly large, would still fall far short of conveying a just idea of the true range of human articulation. In many of the languages of Asia, Africa, and aboriginal America there are whole classes of sounds that most of us have no knowledge of. They are not necessarily more difficult of enunciation than sounds more familiar to our ears; they merely involve such muscular adjustments of the organs of speech as we have never habituated ourselves to. It may be safely said that the total number of possible sounds is greatly in excess of those actually in use. Indeed, an experienced phonetician should have no difficulty in inventing sounds that are unknown to objective investigation. One reason why we find it difficult to believe that the range of possible speech sounds is indefinitely large is our habit of conceiving the sound as a simple, unanalyzable impression instead of as the resultant of a number of distinct muscular adjustments that take place simultaneously. A slight change in any one of these adjustments gives us a new sound which is akin to the old one, because of the continuance of the other adjustments, but which is acoustically distinct from it, so sensitive has the human ear become to the nuanced play of the vocal mechanism.
 Another reason for our lack of phonetic imagination is the fact that, while our ear is delicately responsive to the sounds of speech, the muscles of our speech organs have early in life become exclusively accustomed to the particular adjustments and systems of adjustment that are required to produce the traditional sounds of the language. All or nearly all other adjustments have become permanently inhibited, whether through inexperience or through gradual elimination. Of course the power to produce these inhibited adjustments is not entirely lost, but the extreme difficulty we experience in learning the new sounds of foreign languages is sufficient evidence of the strange rigidity that has set in for most people in the voluntary control of the speech organs. The point may be brought home by contrasting the comparative lack of freedom of voluntary speech movements with the all but perfect freedom of voluntary gesture.[10] Our rigidity in articulation is the price we have had to pay for easy mastery of a highly necessary symbolism. One cannot be both splendidly free in the random choice of movements and selective with deadly certainty.[11]
@@ -329,7 +334,8 @@ Vowels, whether nasalized or not, are normally voiced sounds; in not a few langu
 
 [Transcriber's note: Footnote 18 refers to line 1014.]
 
-The remaining oral sounds are generally grouped together as "consonants." In them the stream of breath is interfered with in some way, so that a lesser resonance results, and a sharper, more incisive quality of tone. There are four main types of articulation generally recognized within the consonantal group of sounds. The breath may be completely stopped for a moment at some definite point in the oral cavity. Sounds so produced, like _t_ or _d_ or _p_, are known as "stops" or "explosives."[19] Or the breath may be continuously obstructed through a narrow passage, not entirely checked. Examples of such "spirants" or "fricatives," as they are called, are _s_ and _z_ and _y_.
+The remaining oral sounds are generally grouped together as
+"consonants." In them the stream of breath is interfered with in some way, so that a lesser resonance results, and a sharper, more incisive quality of tone. There are four main types of articulation generally recognized within the consonantal group of sounds. The breath may be completely stopped for a moment at some definite point in the oral cavity. Sounds so produced, like _t_ or _d_ or _p_, are known as "stops" or "explosives."[19] Or the breath may be continuously obstructed through a narrow passage, not entirely checked. Examples of such "spirants" or "fricatives," as they are called, are _s_ and _z_ and _y_.
 The third class of consonants, the "laterals," are semi-stopped. There is a true stoppage at the central point of articulation, but the breath is allowed to escape through the two side passages or through one of them. Our English _d_, for instance, may be readily transformed into _l_, which has the voicing and the position of _d_, merely by depressing the sides of the tongue on either side of the point of contact sufficiently to allow the breath to come through. Laterals are possible in many distinct positions. They may be unvoiced (the Welsh _ll_ is an example) as well as voiced. Finally, the stoppage of the breath may be rapidly intermittent; in other words, the active organ of contact--generally the point of the tongue, less often the uvula[20]--may be made to vibrate against or near the point of contact.
 These sounds are the "trills" or "rolled consonants," of which the normal English _r_ is a none too typical example. They are well developed in many languages, however, generally in voiced form, sometimes, as in Welsh and Paiute, in unvoiced form as well.
 
@@ -363,7 +369,8 @@ IV
 
 FORM IN LANGUAGE: GRAMMATICAL PROCESSES
 
-The question of form in language presents itself under two aspects. We may either consider the formal methods employed by a language, its "grammatical processes," or we may ascertain the distribution of concepts with reference to formal expression. What are the formal patterns of the language? And what types of concepts make up the content of these formal patterns? The two points of view are quite distinct. The English word _unthinkingly_ is, broadly speaking, formally parallel to the word _reformers_, each being built up on a radical element which may occur as an independent verb (_think_, _form_), this radical element being preceded by an element (_un-_, _re-_) that conveys a definite and fairly concrete significance but that cannot be used independently, and followed by two elements (_-ing_, _-ly_; _-er_, _-s_) that limit the application of the radical concept in a relational sense. This formal pattern--(b) + A + (c) + (d)[26]--is a characteristic feature of the language. A countless number of functions may be expressed by it; in other words, all the possible ideas conveyed by such prefixed and suffixed elements, while tending to fall into minor groups, do not necessarily form natural, functional systems. There is no logical reason, for instance, why the numeral function of _-s_ should be formally expressed in a manner that is analogous to the expression of the idea conveyed by _-ly_. It is perfectly conceivable that in another language the concept of manner (_-ly_) may be treated according to an entirely different pattern from that of plurality. The former might have to be expressed by an independent word (say, _thus unthinking_), the latter by a prefixed element (say, _plural[27]-reform-er_). There are, of course, an unlimited number of other possibilities. Even within the confines of English alone the relative independence of form and function can be made obvious. Thus, the negative idea conveyed by _un-_ can be just as adequately expressed by a suffixed element (_-less_) in such a word as _thoughtlessly_. Such a twofold formal expression of the negative function would be inconceivable in certain languages, say Eskimo, where a suffixed element would alone be possible. Again, the plural notion conveyed by the _-s_ of _reformers_ is just as definitely expressed in the word _geese_, where an utterly distinct method is employed. Furthermore, the principle of vocalic change (_goose_--_geese_) is by no means confined to the expression of the idea of plurality; it may also function as an indicator of difference of time (e.g., _sing_--_sang_, _throw_--_threw_). But the expression in English of past time is not by any means always bound up with a change of vowel.
+The question of form in language presents itself under two aspects. We may either consider the formal methods employed by a language, its "grammatical processes," or we may ascertain the distribution of concepts with reference to formal expression. What are the formal patterns of the language? And what types of concepts make up the content of these formal patterns? The two points of view are quite distinct. The English word _unthinkingly_ is, broadly speaking, formally parallel to the word _reformers_, each being built up on a radical element which may occur as an independent verb (_think_, _form_), this radical element being preceded by an element (_un-_, _re-_) that conveys a definite and fairly concrete significance but that cannot be used independently, and followed by two elements (_-ing_, _-ly_; _-er_, _-s_) that limit the application of the radical concept in a relational sense. This formal pattern--(b) + A + (c) + (d)[26]--is a characteristic feature of the language. A countless number of functions may be expressed by it; in other words, all the possible ideas conveyed by such prefixed and suffixed elements, while tending to fall into minor groups, do not necessarily form natural, functional systems. There is no logical reason, for instance, why the numeral function of _-s_ should be formally expressed in a manner that is analogous to the expression of the idea conveyed by _-ly_. It is perfectly conceivable that in another language the concept of manner (_-ly_) may be treated according to an entirely different pattern from that of plurality. The former might have to be expressed by an independent word (say, _thus unthinking_), the latter by a prefixed element (say, _plural[27]-reform-er_). There are, of course, an unlimited number of other possibilities. Even within the confines of English alone the relative independence of form and function can be made obvious. Thus, the negative idea conveyed by _un-_ can be just as adequately expressed by a suffixed element (_-less_) in such a word as _thoughtlessly_. Such a twofold formal expression of the negative function would be inconceivable in certain languages, say Eskimo, where a suffixed element would alone be possible. Again, the plural notion conveyed by the _-s_ of _reformers_ is just as definitely expressed in the word _geese_, where an utterly distinct method is employed. Furthermore, the principle of vocalic change
+(_goose_--_geese_) is by no means confined to the expression of the idea of plurality; it may also function as an indicator of difference of time (e.g., _sing_--_sang_, _throw_--_threw_). But the expression in English of past time is not by any means always bound up with a change of vowel.
 In the great majority of cases the same idea is expressed by means of a distinct suffix (_die-d_, _work-ed_). Functionally, _died_ and _sang_ are analogous; so are _reformers_ and _geese_. Formally, we must arrange these words quite otherwise. Both _die-d_ and _re-form-er-s_ employ the method of suffixing grammatical elements; both _sang_ and _geese_ have grammatical form by virtue of the fact that their vowels differ from the vowels of other words with which they are closely related in form and meaning (_goose_; _sing_, _sung_).
 
 [Footnote 26: For the symbolism, see chapter II.]
@@ -648,7 +655,8 @@ Logically there is an impassable gulf between I and IV, but the illogical, metap
 
 There are, of course, also not a few instances of transitions between groups I and II and I and III, as well as of the less radical one between II and III. To the first of these transitions belongs that whole class of examples in which the independent word, after passing through the preliminary stage of functioning as the secondary or qualifying element in a compound, ends up by being a derivational affix pure and simple, yet without losing the memory of its former independence. Such an element and concept is the _full_ of _teaspoonfull_, which hovers psychologically between the status of an independent, radical concept (compare _full_) or of a subsidiary element in a compound (cf. _brim-full_) and that of a simple suffix (cf. _dutiful_) in which the primary concreteness is no longer felt. In general, the more highly synthetic our linguistic type, the more difficult and even arbitrary it becomes to distinguish groups I and II.
 
-Not only is there a gradual loss of the concrete as we pass through from group I to group IV, there is also a constant fading away of the feeling of sensible reality within the main groups of linguistic concepts themselves. In many languages it becomes almost imperative, therefore, to make various sub-classifications, to segregate, for instance, the more concrete from the more abstract concepts of group II. Yet we must always beware of reading into such abstracter groups that purely formal, relational feeling that we can hardly help associating with certain of the abstracter concepts which, with us, fall in group III, unless, indeed, there is clear evidence to warrant such a reading in. An example or two should make clear these all-important distinctions.[66] In Nootka we have an unusually large number of derivational affixes (expressing concepts of group II). Some of these are quite material in content (e.g., "in the house," "to dream of"), others, like an element denoting plurality and a diminutive affix, are far more abstract in content. The former type are more closely welded with the radical element than the latter, which can only be suffixed to formations that have the value of complete words. If, therefore, I wish to say "the small fires in the house"--and I can do this in one word--I must form the word "fire-in-the-house," to which elements corresponding to "small," our plural, and "the" are appended. The element indicating the definiteness of reference that is implied in our "the" comes at the very end of the word. So far, so good. "Fire-in-the-house-the" is an intelligible correlate of our "the house-fire."[67] But is the Nootka correlate of "the small fires in the house" the true equivalent of an English "_the house-firelets_"?[68] By no means. First of all, the plural element precedes the diminutive in Nootka: "fire-in-the-house-plural-small-the," in other words "the house-fires-let," which at once reveals the important fact that the plural concept is not as abstractly, as relationally, felt as in English. A more adequate rendering would be "the house-fire-several-let," in which, however, "several" is too gross a word, "-let" too choice an element ("small" again is too gross). In truth we cannot carry over into English the inherent feeling of the Nootka word, which seems to hover somewhere between "the house-firelets" and "the house-fire-several-small." But what more than anything else cuts off all possibility of comparison between the English _-s_ of "house-firelets" and the "-several-small" of the Nootka word is this, that in Nootka neither the plural nor the diminutive affix corresponds or refers to anything else in the sentence. In English "the house-firelets burn" (not "burns"), in Nootka neither verb, nor adjective, nor anything else in the proposition is in the least concerned with the plurality or the diminutiveness of the fire. Hence, while Nootka recognizes a cleavage between concrete and less concrete concepts within group II, the less concrete do not transcend the group and lead us into that abstracter air into which our plural _-s_ carries us. But at any rate, the reader may object, it is something that the Nootka plural affix is set apart from the concreter group of affixes; and may not the Nootka diminutive have a slenderer, a more elusive content than our _-let_ or _-ling_ or the German _-chen_ or _-lein?_[69]
+Not only is there a gradual loss of the concrete as we pass through from group I to group IV, there is also a constant fading away of the feeling of sensible reality within the main groups of linguistic concepts themselves. In many languages it becomes almost imperative, therefore, to make various sub-classifications, to segregate, for instance, the more concrete from the more abstract concepts of group II. Yet we must always beware of reading into such abstracter groups that purely formal, relational feeling that we can hardly help associating with certain of the abstracter concepts which, with us, fall in group III, unless, indeed, there is clear evidence to warrant such a reading in. An example or two should make clear these all-important distinctions.[66] In Nootka we have an unusually large number of derivational affixes (expressing concepts of group II). Some of these are quite material in content (e.g., "in the house," "to dream of"), others, like an element denoting plurality and a diminutive affix, are far more abstract in content. The former type are more closely welded with the radical element than the latter, which can only be suffixed to formations that have the value of complete words. If, therefore, I wish to say "the small fires in the house"--and I can do this in one word--I must form the word
+"fire-in-the-house," to which elements corresponding to "small," our plural, and "the" are appended. The element indicating the definiteness of reference that is implied in our "the" comes at the very end of the word. So far, so good. "Fire-in-the-house-the" is an intelligible correlate of our "the house-fire."[67] But is the Nootka correlate of "the small fires in the house" the true equivalent of an English "_the house-firelets_"?[68] By no means. First of all, the plural element precedes the diminutive in Nootka: "fire-in-the-house-plural-small-the," in other words "the house-fires-let," which at once reveals the important fact that the plural concept is not as abstractly, as relationally, felt as in English. A more adequate rendering would be "the house-fire-several-let," in which, however, "several" is too gross a word, "-let" too choice an element ("small" again is too gross). In truth we cannot carry over into English the inherent feeling of the Nootka word, which seems to hover somewhere between "the house-firelets" and "the house-fire-several-small." But what more than anything else cuts off all possibility of comparison between the English _-s_ of "house-firelets" and the "-several-small" of the Nootka word is this, that in Nootka neither the plural nor the diminutive affix corresponds or refers to anything else in the sentence. In English "the house-firelets burn" (not "burns"), in Nootka neither verb, nor adjective, nor anything else in the proposition is in the least concerned with the plurality or the diminutiveness of the fire. Hence, while Nootka recognizes a cleavage between concrete and less concrete concepts within group II, the less concrete do not transcend the group and lead us into that abstracter air into which our plural _-s_ carries us. But at any rate, the reader may object, it is something that the Nootka plural affix is set apart from the concreter group of affixes; and may not the Nootka diminutive have a slenderer, a more elusive content than our _-let_ or _-ling_ or the German _-chen_ or _-lein?_[69]
 
 [Footnote 66: It is precisely the failure to feel the "value" or "tone," as distinct from the outer significance, of the concept expressed by a given grammatical element that has so often led students to misunderstand the nature of languages profoundly alien to their own. Not everything that calls itself "tense" or "mode" or "number" or "gender" or "person" is genuinely comparable to what we mean by these terms in Latin or French.]
 
@@ -720,7 +728,8 @@ The essence of the principle is simply this, that words (elements) that belong t
 
 [Footnote 88: As in Bantu or Chinook.]
 
-In Chinook there is a more far-reaching concord between noun, whether subject or object, and verb. Every noun is classified according to five categories--masculine, feminine, neuter,[89] dual, and plural. "Woman" is feminine, "sand" is neuter, "table" is masculine. If, therefore, I wish to say "The woman put the sand on the table," I must place in the verb certain class or gender prefixes that accord with corresponding noun prefixes. The sentence reads then, "The (fem.)-woman she (fem.)-it (neut.)-it (masc.)-on-put the (neut.)-sand the (masc.)-table." If "sand" is qualified as "much" and "table" as "large," these new ideas are expressed as abstract nouns, each with its inherent class-prefix ("much" is neuter or feminine, "large" is masculine) and with a possessive prefix referring to the qualified noun. Adjective thus calls to noun, noun to verb. "The woman put much sand on the large table," therefore, takes the form: "The (fem.)-woman she (fem.)-it (neut.)-it (masc.)-on-put the (fem.)-thereof (neut.)-quantity the (neut.)-sand the (masc.)-thereof (masc.)-largeness the (masc.)-table." The classification of "table" as masculine is thus three times insisted on--in the noun, in the adjective, and in the verb. In the Bantu languages,[90] the principle of concord works very much as in Chinook. In them also nouns are classified into a number of categories and are brought into relation with adjectives, demonstratives, relative pronouns, and verbs by means of prefixed elements that call off the class and make up a complex system of concordances. In such a sentence as "That fierce lion who came here is dead," the class of "lion," which we may call the animal class, would be referred to by concording prefixes no less than six times,--with the demonstrative ("that"), the qualifying adjective, the noun itself, the relative pronoun, the subjective prefix to the verb of the relative clause, and the subjective prefix to the verb of the main clause ("is dead"). We recognize in this insistence on external clarity of reference the same spirit as moves in the more familiar _illum bonum dominum_.
+In Chinook there is a more far-reaching concord between noun, whether subject or object, and verb. Every noun is classified according to five categories--masculine, feminine, neuter,[89] dual, and plural. "Woman" is feminine, "sand" is neuter, "table" is masculine. If, therefore, I wish to say "The woman put the sand on the table," I must place in the verb certain class or gender prefixes that accord with corresponding noun prefixes. The sentence reads then, "The (fem.)-woman she (fem.)-it (neut.)-it (masc.)-on-put the (neut.)-sand the (masc.)-table." If "sand" is qualified as "much" and "table" as "large," these new ideas are expressed as abstract nouns, each with its inherent class-prefix ("much" is neuter or feminine, "large" is masculine) and with a possessive prefix referring to the qualified noun. Adjective thus calls to noun, noun to verb. "The woman put much sand on the large table," therefore, takes the form: "The (fem.)-woman she (fem.)-it (neut.)-it
+(masc.)-on-put the (fem.)-thereof (neut.)-quantity the (neut.)-sand the (masc.)-thereof (masc.)-largeness the (masc.)-table." The classification of "table" as masculine is thus three times insisted on--in the noun, in the adjective, and in the verb. In the Bantu languages,[90] the principle of concord works very much as in Chinook. In them also nouns are classified into a number of categories and are brought into relation with adjectives, demonstratives, relative pronouns, and verbs by means of prefixed elements that call off the class and make up a complex system of concordances. In such a sentence as "That fierce lion who came here is dead," the class of "lion," which we may call the animal class, would be referred to by concording prefixes no less than six times,--with the demonstrative ("that"), the qualifying adjective, the noun itself, the relative pronoun, the subjective prefix to the verb of the relative clause, and the subjective prefix to the verb of the main clause ("is dead"). We recognize in this insistence on external clarity of reference the same spirit as moves in the more familiar _illum bonum dominum_.
 
 [Footnote 89: Perhaps better "general." The Chinook "neuter" may refer to persons as well as things and may also be used as a plural.
 "Masculine" and "feminine," as in German and French, include a great number of inanimate nouns.]
@@ -796,7 +805,8 @@ Relatively to French, it is still fairly synthetic, at least in certain aspects.
 
 [Footnote 103: The former process is demonstrable for English, French, Danish, Tibetan, Chinese, and a host of other languages. The latter tendency may be proven, I believe, for a number of American Indian languages, e.g., Chinook, Navaho. Underneath their present moderately polysynthetic form is discernible an analytic base that in the one case may be roughly described as English-like, in the other, Tibetan-like.]
 
-We now come to the difference between an "inflective" and an "agglutinative" language. As I have already remarked, the distinction is a useful, even a necessary, one, but it has been generally obscured by a number of irrelevancies and by the unavailing effort to make the terms cover all languages that are not, like Chinese, of a definitely isolating cast. The meaning that we had best assign to the term "inflective" can be gained by considering very briefly what are some of the basic features of Latin and Greek that have been looked upon as peculiar to the inflective languages. First of all, they are synthetic rather than analytic. This does not help us much. Relatively to many another language that resembles them in broad structural respects, Latin and Greek are not notably synthetic; on the other hand, their modern descendants, Italian and Modern Greek, while far more analytic[104] than they, have not departed so widely in structural outlines as to warrant their being put in a distinct major group. An inflective language, we must insist, may be analytic, synthetic, or polysynthetic.
+We now come to the difference between an "inflective" and an
+"agglutinative" language. As I have already remarked, the distinction is a useful, even a necessary, one, but it has been generally obscured by a number of irrelevancies and by the unavailing effort to make the terms cover all languages that are not, like Chinese, of a definitely isolating cast. The meaning that we had best assign to the term "inflective" can be gained by considering very briefly what are some of the basic features of Latin and Greek that have been looked upon as peculiar to the inflective languages. First of all, they are synthetic rather than analytic. This does not help us much. Relatively to many another language that resembles them in broad structural respects, Latin and Greek are not notably synthetic; on the other hand, their modern descendants, Italian and Modern Greek, while far more analytic[104] than they, have not departed so widely in structural outlines as to warrant their being put in a distinct major group. An inflective language, we must insist, may be analytic, synthetic, or polysynthetic.
 
 [Footnote 104: This applies more particularly to the Romance group:
 Italian, Spanish, Portuguese, French, Roumanian. Modern Greek is not so clearly analytic.]
@@ -813,7 +823,8 @@ What is true of fusion is equally true of the "symbolic" processes.[105] There a
 [Transcriber's note: Footnote 105 refers to the paragraph beginning on line 4081.]
 
 It is necessary to understand that fusion of the radical element and the affix may be taken in a broader psychological sense than I have yet indicated. If every noun plural in English were of the type of _book_: _books_, if there were not such conflicting patterns as _deer_: _deer_, _ox_: _oxen_, _goose_: _geese_ to complicate the general form picture of plurality, there is little doubt that the fusion of the elements _book_ and _-s_ into the unified word _books_ would be felt as a little less complete than it actually is. One reasons, or feels, unconsciously about the matter somewhat as follows:--If the form pattern represented by the word _books_ is identical, as far as use is concerned, with that of the word _oxen_, the pluralizing elements _-s_ and _-en_ cannot have quite so definite, quite so autonomous, a value as we might at first be inclined to suppose. They are plural elements only in so far as plurality is predicated of certain selected concepts. The words _books_ and _oxen_ are therefore a little other than mechanical combinations of the symbol of a thing (_book_, _ox_) and a clear symbol of plurality.
-There is a slight psychological uncertainty or haze about the juncture in _book-s_ and _ox-en_. A little of the force of _-s_ and _-en_ is anticipated by, or appropriated by, the words _book_ and _ox_ themselves, just as the conceptual force of _-th_ in _dep-th_ is appreciably weaker than that of _-ness_ in _good-ness_ in spite of the functional parallelism between _depth_ and _goodness_. Where there is uncertainty about the juncture, where the affixed element cannot rightly claim to possess its full share of significance, the unity of the complete word is more strongly emphasized. The mind must rest on something. If it cannot linger on the constituent elements, it hastens all the more eagerly to the acceptance of the word as a whole. A word like _goodness_ illustrates "agglutination," _books_ "regular fusion," _depth_ "irregular fusion," _geese_ "symbolic fusion" or "symbolism."[106]
+There is a slight psychological uncertainty or haze about the juncture in _book-s_ and _ox-en_. A little of the force of _-s_ and _-en_ is anticipated by, or appropriated by, the words _book_ and _ox_ themselves, just as the conceptual force of _-th_ in _dep-th_ is appreciably weaker than that of _-ness_ in _good-ness_ in spite of the functional parallelism between _depth_ and _goodness_. Where there is uncertainty about the juncture, where the affixed element cannot rightly claim to possess its full share of significance, the unity of the complete word is more strongly emphasized. The mind must rest on something. If it cannot linger on the constituent elements, it hastens all the more eagerly to the acceptance of the word as a whole. A word like _goodness_ illustrates "agglutination," _books_ "regular fusion," _depth_ "irregular fusion," _geese_ "symbolic fusion" or
+"symbolism."[106]
 
 [Footnote 106: The following formulae may prove useful to those that are mathematically inclined. Agglutination: c = a + b; regular fusion: c = a + (b - x) + x; irregular fusion: c = (a - x) + (b - y) + (x + y); symbolism: c = (a - x) + x. I do not wish to imply that there is any mystic value in the process of fusion. It is quite likely to have developed as a purely mechanical product of phonetic forces that brought about irregularities of various sorts.]
 
@@ -845,7 +856,8 @@ B. Such as express concepts of groups I, II, and IV; in other words, languages t
 
 C. Such as express concepts of groups I and III;[111] in other words, languages in which the syntactic relations are expressed in necessary connection with concepts that are not utterly devoid of concrete significance but that do not, apart from such mixture, possess the power to modify the significance of their radical elements by means of affixes or internal changes.[112] These are the _Mixed-relational non-deriving languages_ or _Simple Mixed-relational languages_.
 
-D. Such as express concepts of groups I, II, and III; in other words, languages in which the syntactic relations are expressed in mixed form, as in C, and that also possess the power to modify the significance of their radical elements by means of affixes or internal changes. These are the _Mixed-relational deriving languages_ or _Complex Mixed-relational languages_. Here belong the "inflective" languages that we are most familiar with as well as a great many "agglutinative" languages, some "polysynthetic," others merely synthetic.
+D. Such as express concepts of groups I, II, and III; in other words, languages in which the syntactic relations are expressed in mixed form, as in C, and that also possess the power to modify the significance of their radical elements by means of affixes or internal changes. These are the _Mixed-relational deriving languages_ or _Complex
+Mixed-relational languages_. Here belong the "inflective" languages that we are most familiar with as well as a great many "agglutinative" languages, some "polysynthetic," others merely synthetic.
 
 [Footnote 110: I am eliminating entirely the possibility of compounding two or more radical elements into single words or word-like phrases (see pages 67-70). To expressly consider compounding in the present survey of types would be to complicate our problem unduly. Most languages that possess no derivational affixes of any sort may nevertheless freely compound radical elements (independent words). Such compounds often have a fixity that simulates the unity of single words.]
 
@@ -865,9 +877,12 @@ This conceptual classification of languages, I must repeat, does not attempt to 
 II. Mixed-relational _/  C. Simple
     Languages         \_ D. Complex
 
-The classification is too sweeping and too broad for an easy, descriptive survey of the many varieties of human speech. It needs to be amplified. Each of the types A, B, C, D may be subdivided into an agglutinative, a fusional, and a symbolic sub-type, according to the prevailing method of modification of the radical element. In type A we distinguish in addition an isolating sub-type, characterized by the absence of all affixes and modifications of the radical element. In the isolating languages the syntactic relations are expressed by the position of the words in the sentence. This is also true of many languages of type B, the terms "agglutinative," "fusional," and "symbolic" applying in their case merely to the treatment of the derivational, not the relational, concepts. Such languages could be termed "agglutinative-isolating," "fusional-isolating" and "symbolic-isolating."
+The classification is too sweeping and too broad for an easy, descriptive survey of the many varieties of human speech. It needs to be amplified. Each of the types A, B, C, D may be subdivided into an agglutinative, a fusional, and a symbolic sub-type, according to the prevailing method of modification of the radical element. In type A we distinguish in addition an isolating sub-type, characterized by the absence of all affixes and modifications of the radical element. In the isolating languages the syntactic relations are expressed by the position of the words in the sentence. This is also true of many languages of type B, the terms "agglutinative," "fusional," and "symbolic" applying in their case merely to the treatment of the derivational, not the relational, concepts. Such languages could be termed "agglutinative-isolating," "fusional-isolating" and
+"symbolic-isolating."
 
-This brings up the important general consideration that the method of handling one group of concepts need not in the least be identical with that used for another. Compound terms could be used to indicate this difference, if desired, the first element of the compound referring to the treatment of the concepts of group II, the second to that of the concepts of groups III and IV. An "agglutinative" language would normally be taken to mean one that agglutinates all of its affixed elements or that does so to a preponderating extent. In an "agglutinative-fusional" language the derivational elements are agglutinated, perhaps in the form of prefixes, while the relational elements (pure or mixed) are fused with the radical element, possibly as another set of prefixes following the first set or in the form of suffixes or as part prefixes and part suffixes. By a "fusional-agglutinative" language we would understand one that fuses its derivational elements but allows a greater independence to those that indicate relations. All these and similar distinctions are not merely theoretical possibilities, they can be abundantly illustrated from the descriptive facts of linguistic morphology. Further, should it prove desirable to insist on the degree of elaboration of the word, the terms "analytic," "synthetic," and "polysynthetic" can be added as descriptive terms. It goes without saying that languages of type A are necessarily analytic and that languages of type C also are prevailingly analytic and are not likely to develop beyond the synthetic stage.
+This brings up the important general consideration that the method of handling one group of concepts need not in the least be identical with that used for another. Compound terms could be used to indicate this difference, if desired, the first element of the compound referring to the treatment of the concepts of group II, the second to that of the concepts of groups III and IV. An "agglutinative" language would normally be taken to mean one that agglutinates all of its affixed elements or that does so to a preponderating extent. In an
+"agglutinative-fusional" language the derivational elements are agglutinated, perhaps in the form of prefixes, while the relational elements (pure or mixed) are fused with the radical element, possibly as another set of prefixes following the first set or in the form of suffixes or as part prefixes and part suffixes. By a
+"fusional-agglutinative" language we would understand one that fuses its derivational elements but allows a greater independence to those that indicate relations. All these and similar distinctions are not merely theoretical possibilities, they can be abundantly illustrated from the descriptive facts of linguistic morphology. Further, should it prove desirable to insist on the degree of elaboration of the word, the terms "analytic," "synthetic," and "polysynthetic" can be added as descriptive terms. It goes without saying that languages of type A are necessarily analytic and that languages of type C also are prevailingly analytic and are not likely to develop beyond the synthetic stage.
 
 But we must not make too much of terminology. Much depends on the relative emphasis laid on this or that feature or point of view. The method of classifying languages here developed has this great advantage, that it can be refined or simplified according to the needs of a particular discussion. The degree of synthesis may be entirely ignored; "fusion" and "symbolism" may often be combined with advantage under the head of "fusion"; even the difference between agglutination and fusion may, if desired, be set aside as either too difficult to draw or as irrelevant to the issue. Languages, after all, are exceedingly complex historical structures. It is of less importance to put each language in a neat pigeon-hole than to have evolved a flexible method which enables us to place it, from two or three independent standpoints, relatively to another language. All this is not to deny that certain linguistic types are more stable and frequently represented than others that are just as possible from a theoretical standpoint. But we are too ill-informed as yet of the structural spirit of great numbers of languages to have the right to frame a classification that is other than flexible and experimental.
 
@@ -976,7 +991,8 @@ Such a purely technical classification of languages as the current one into "iso
 
 [Footnote 117: Such, in other words, as can be shown by documentary or comparative evidence to have been derived from a common source. See Chapter VII.]
 
-The illustrative material gathered in the table is far too scanty to serve as a real basis of proof, but it is highly suggestive as far as it goes. The only changes of conceptual type within groups of related languages that are to be gleaned from the table are of B to A (Shilluk as contrasted with Ewe;[118] Classical Tibetan as contrasted with Modern Tibetan and Chinese) and of D to C (French as contrasted with Latin[119]). But types A : B and C : D are respectively related to each other as a simple and a complex form of a still more fundamental type (pure-relational, mixed-relational). Of a passage from a pure-relational to a mixed-relational type or _vice versa_ I can give no convincing examples.
+The illustrative material gathered in the table is far too scanty to serve as a real basis of proof, but it is highly suggestive as far as it goes. The only changes of conceptual type within groups of related languages that are to be gleaned from the table are of B to A (Shilluk as contrasted with Ewe;[118] Classical Tibetan as contrasted with Modern Tibetan and Chinese) and of D to C (French as contrasted with
+Latin[119]). But types A : B and C : D are respectively related to each other as a simple and a complex form of a still more fundamental type (pure-relational, mixed-relational). Of a passage from a pure-relational to a mixed-relational type or _vice versa_ I can give no convincing examples.
 
 [Footnote 118: These are far-eastern and far-western representatives of the "Soudan" group recently proposed by D. Westermann. The genetic relationship between Ewe and Shilluk is exceedingly remote at best.]
 
@@ -1028,7 +1044,8 @@ When we set it up, we merely say, in effect, that thus far we can go and no fart
 
 [Footnote 127: "Dialect" in contrast to an accepted literary norm is a use of the term that we are not considering.]
 
-[Footnote 128: Spoken in France and Spain in the region of the Pyrenees.]
+[Footnote 128: Spoken in France and Spain in the region of the
+Pyrenees.]
 
 We must return to the conception of "drift" in language. If the historical changes that take place in a language, if the vast accumulation of minute modifications which in time results in the complete remodeling of the language, are not in essence identical with the individual variations that we note on every hand about us, if these variations are born only to die without a trace, while the equally minute, or even minuter, changes that make up the drift are forever imprinted on the history of the language, are we not imputing to this history a certain mystical quality? Are we not giving language a power to change of its own accord over and above the involuntary tendency of individuals to vary the norm? And if this drift of language is not merely the familiar set of individual variations seen in vertical perspective, that is historically, instead of horizontally, that is in daily experience, what is it? Language exists only in so far as it is actually used--spoken and heard, written and read. What significant changes take place in it must exist, to begin with, as individual variations. This is perfectly true, and yet it by no means follows that the general drift of language can be understood[129] from an exhaustive descriptive study of these variations alone. They themselves are random phenomena,[130] like the waves of the sea, moving backward and forward in purposeless flux. The linguistic drift has direction. In other words, only those individual variations embody it or carry it which move in a certain direction, just as only certain wave movements in the bay outline the tide. The drift of a language is constituted by the unconscious selection on the part of its speakers of those individual variations that are cumulative in some special direction. This direction may be inferred, in the main, from the past history of the language. In the long run any new feature of the drift becomes part and parcel of the common, accepted speech, but for a long time it may exist as a mere tendency in the speech of a few, perhaps of a despised few. As we look about us and observe current usage, it is not likely to occur to us that our language has a "slope," that the changes of the next few centuries are in a sense prefigured in certain obscure tendencies of the present and that these changes, when consummated, will be seen to be but continuations of changes that have been already effected. We feel rather that our language is practically a fixed system and that what slight changes are destined to take place in it are as likely to move in one direction as another. The feeling is fallacious. Our very uncertainty as to the impending details of change makes the eventual consistency of their direction all the more impressive.
 
@@ -1059,7 +1076,8 @@ But the drift away from _whom_ has still other determinants. The words _who_ and
 These three conflicts--on the score of form grouping, of rhetorical emphasis, and of order--are supplemented by a fourth difficulty. The emphatic _whom_, with its heavy build (half-long vowel followed by labial consonant), should contrast with a lightly tripping syllable immediately following. In _whom did_, however, we have an involuntary retardation that makes the locution sound "clumsy." This clumsiness is a phonetic verdict, quite apart from the dissatisfaction due to the grammatical factors which we have analyzed. The same prosodic objection does not apply to such parallel locutions as _what did_ and _when did_.
 The vowels of _what_ and _when_ are shorter and their final consonants melt easily into the following _d_, which is pronounced in the same tongue position as _t_ and _n_. Our instinct for appropriate rhythms makes it as difficult for us to feel content with _whom did_ as for a poet to use words like _dreamed_ and _hummed_ in a rapid line. Neither common feeling nor the poet's choice need be at all conscious. It may be that not all are equally sensitive to the rhythmic flow of speech, but it is probable that rhythm is an unconscious linguistic determinant even with those who set little store by its artistic use. In any event the poet's rhythms can only be a more sensitive and stylicized application of rhythmic tendencies that are characteristic of the daily speech of his people.
 
-We have discovered no less than four factors which enter into our subtle disinclination to say "Whom did you see?" The uneducated folk that says "Who did you see?" with no twinge of conscience has a more acute flair for the genuine drift of the language than its students. Naturally the four restraining factors do not operate independently. Their separate energies, if we may make bold to use a mechanical concept, are "canalized" into a single force. This force or minute embodiment of the general drift of the language is psychologically registered as a slight hesitation in using the word _whom_. The hesitation is likely to be quite unconscious, though it may be readily acknowledged when attention is called to it. The analysis is certain to be unconscious, or rather unknown, to the normal speaker.[136] How, then, can we be certain in such an analysis as we have undertaken that all of the assigned determinants are really operative and not merely some one of them?
+We have discovered no less than four factors which enter into our subtle disinclination to say "Whom did you see?" The uneducated folk that says "Who did you see?" with no twinge of conscience has a more acute flair for the genuine drift of the language than its students. Naturally the four restraining factors do not operate independently. Their separate energies, if we may make bold to use a mechanical concept, are
+"canalized" into a single force. This force or minute embodiment of the general drift of the language is psychologically registered as a slight hesitation in using the word _whom_. The hesitation is likely to be quite unconscious, though it may be readily acknowledged when attention is called to it. The analysis is certain to be unconscious, or rather unknown, to the normal speaker.[136] How, then, can we be certain in such an analysis as we have undertaken that all of the assigned determinants are really operative and not merely some one of them?
 Certainly they are not equally powerful in all cases. Their values are variable, rising and falling according to the individual and the locution.[137] But that they really exist, each in its own right, may sometimes be tested by the method of elimination. If one or other of the factors is missing and we observe a slight diminution in the corresponding psychological reaction ("hesitation" in our case), we may conclude that the factor is in other uses genuinely positive. The second of our four factors applies only to the interrogative use of _whom_, the fourth factor applies with more force to the interrogative than to the relative. We can therefore understand why a sentence like _Is he the man whom you referred to?_ though not as idiomatic as _Is he the man (that) you referred to?_ (remember that it sins against counts one and three), is still not as difficult to reconcile with our innate feeling for English expression as _Whom did you see?_ If we eliminate the fourth factor from the interrogative usage,[138] say in _Whom are you looking at?_ where the vowel following _whom_ relieves this word of its phonetic weight, we can observe, if I am not mistaken, a lesser reluctance to use the _whom_. _Who are you looking at?_ might even sound slightly offensive to ears that welcome _Who did you see?_
 
 [Footnote 136: Students of language cannot be entirely normal in their attitude towards their own speech. Perhaps it would be better to say "naïve" than "normal."]
@@ -1080,7 +1098,8 @@ We may venture to surmise that while _whom_ will ultimately disappear from Engli
 It is hardly necessary to say that the particular drifts involved in the use of _whom_ are of interest to us not for their own sake but as symptoms of larger tendencies at work in the language. At least three drifts of major importance are discernible. Each of these has operated for centuries, each is at work in other parts of our linguistic mechanism, each is almost certain to continue for centuries, possibly millennia. The first is the familiar tendency to level the distinction between the subjective and the objective, itself but a late chapter in the steady reduction of the old Indo-European system of syntactic cases.
 This system, which is at present best preserved in Lithuanian,[139] was already considerably reduced in the old Germanic language of which English, Dutch, German, Danish, and Swedish are modern dialectic forms.
 The seven Indo-European cases (nominative genitive, dative, accusative, ablative, locative, instrumental) had been already reduced to four (nominative genitive, dative, accusative). We know this from a careful comparison of and reconstruction based on the oldest Germanic dialects of which we still have records (Gothic, Old Icelandic, Old High German, Anglo-Saxon). In the group of West Germanic dialects, for the study of which Old High German, Anglo-Saxon, Old Frisian, and Old Saxon are our oldest and most valuable sources, we still have these four cases, but the phonetic form of the case syllables is already greatly reduced and in certain paradigms particular cases have coalesced. The case system is practically intact but it is evidently moving towards further disintegration. Within the Anglo-Saxon and early Middle English period there took place further changes in the same direction. The phonetic form of the case syllables became still further reduced and the distinction between the accusative and the dative finally disappeared.
-The new "objective" is really an amalgam of old accusative and dative forms; thus, _him_, the old dative (we still say _I give him the book_, not "abbreviated" from _I give to him_; compare Gothic _imma_, modern German _ihm_), took over the functions of the old accusative (Anglo-Saxon _hine_; compare Gothic _ina_, Modern German _ihn_) and dative. The distinction between the nominative and accusative was nibbled away by phonetic processes and morphological levelings until only certain pronouns retained distinctive subjective and objective forms.
+The new "objective" is really an amalgam of old accusative and dative forms; thus, _him_, the old dative (we still say _I give him the book_, not "abbreviated" from _I give to him_; compare Gothic _imma_, modern German _ihm_), took over the functions of the old accusative
+(Anglo-Saxon _hine_; compare Gothic _ina_, Modern German _ihn_) and dative. The distinction between the nominative and accusative was nibbled away by phonetic processes and morphological levelings until only certain pronouns retained distinctive subjective and objective forms.
 
 [Footnote 139: Better, indeed, than in our oldest Latin and Greek records. The old Indo-Iranian languages alone (Sanskrit, Avestan) show an equally or more archaic status of the Indo-European parent tongue as regards case forms.]
 
@@ -1123,7 +1142,8 @@ LANGUAGE AS A HISTORICAL PRODUCT: PHONETIC LAW
 
 I have preferred to take up in some detail the analysis of our hesitation in using a locution like "Whom did you see?" and to point to some of the English drifts, particular and general, that are implied by this hesitation than to discuss linguistic change in the abstract. What is true of the particular idiom that we started with is true of everything else in language. Nothing is perfectly static. Every word, every grammatical element, every locution, every sound and accent is a slowly changing configuration, molded by the invisible and impersonal drift that is the life of language. The evidence is overwhelming that this drift has a certain consistent direction. Its speed varies enormously according to circumstances that it is not always easy to define. We have already seen that Lithuanian is to-day nearer its Indo-European prototype than was the hypothetical Germanic mother-tongue five hundred or a thousand years before Christ. German has moved more slowly than English; in some respects it stands roughly midway between English and Anglo-Saxon, in others it has of course diverged from the Anglo-Saxon line. When I pointed out in the preceding chapter that dialects formed because a language broken up into local segments could not move along the same drift in all of these segments, I meant of course that it could not move along identically the same drift. The general drift of a language has its depths. At the surface the current is relatively fast. In certain features dialects drift apart rapidly. By that very fact these features betray themselves as less fundamental to the genius of the language than the more slowly modifiable features in which the dialects keep together long after they have grown to be mutually alien forms of speech. But this is not all. The momentum of the more fundamental, the pre-dialectic, drift is often such that languages long disconnected will pass through the same or strikingly similar phases. In many such cases it is perfectly clear that there could have been no dialectic interinfluencing.
 
-These parallelisms in drift may operate in the phonetic as well as in the morphological sphere, or they may affect both at the same time. Here is an interesting example. The English type of plural represented by _foot_: _feet_, _mouse_: _mice_ is strictly parallel to the German _Fuss_: _Füsse_, _Maus_: _Mäuse_. One would be inclined to surmise that these dialectic forms go back to old Germanic or West-Germanic alternations of the same type. But the documentary evidence shows conclusively that there could have been no plurals of this type in primitive Germanic. There is no trace of such vocalic mutation ("umlaut") in Gothic, our most archaic Germanic language. More significant still is the fact that it does not appear in our oldest Old High German texts and begins to develop only at the very end of the Old High German period (circa 1000 A.D.). In the Middle High German period the mutation was carried through in all dialects. The typical Old High German forms are singular _fuoss_, plural _fuossi_;[145] singular _mus_, plural _musi_. The corresponding Middle High German forms are _fuoss_, _füesse_; _mus_, _müse_. Modern German _Fuss_: _Füsse_, _Maus_: _Mäuse_ are the regular developments of these medieval forms. Turning to Anglo-Saxon, we find that our modern English forms correspond to _fot_, _fet_; _mus_, _mys_.[146] These forms are already in use in the earliest English monuments that we possess, dating from the eighth century, and thus antedate the Middle High German forms by three hundred years or more. In other words, on this particular point it took German at least three hundred years to catch up with a phonetic-morphological drift[147] that had long been under way in English. The mere fact that the affected vowels of related words (Old High German _uo_, Anglo-Saxon _o_) are not always the same shows that the affection took place at different periods in German and English.[148] There was evidently some general tendency or group of tendencies at work in early Germanic, long before English and German had developed as such, that eventually drove both of these dialects along closely parallel paths.
+These parallelisms in drift may operate in the phonetic as well as in the morphological sphere, or they may affect both at the same time. Here is an interesting example. The English type of plural represented by _foot_: _feet_, _mouse_: _mice_ is strictly parallel to the German _Fuss_: _Füsse_, _Maus_: _Mäuse_. One would be inclined to surmise that these dialectic forms go back to old Germanic or West-Germanic alternations of the same type. But the documentary evidence shows conclusively that there could have been no plurals of this type in primitive Germanic. There is no trace of such vocalic mutation
+("umlaut") in Gothic, our most archaic Germanic language. More significant still is the fact that it does not appear in our oldest Old High German texts and begins to develop only at the very end of the Old High German period (circa 1000 A.D.). In the Middle High German period the mutation was carried through in all dialects. The typical Old High German forms are singular _fuoss_, plural _fuossi_;[145] singular _mus_, plural _musi_. The corresponding Middle High German forms are _fuoss_, _füesse_; _mus_, _müse_. Modern German _Fuss_: _Füsse_, _Maus_: _Mäuse_ are the regular developments of these medieval forms. Turning to Anglo-Saxon, we find that our modern English forms correspond to _fot_, _fet_; _mus_, _mys_.[146] These forms are already in use in the earliest English monuments that we possess, dating from the eighth century, and thus antedate the Middle High German forms by three hundred years or more. In other words, on this particular point it took German at least three hundred years to catch up with a phonetic-morphological drift[147] that had long been under way in English. The mere fact that the affected vowels of related words (Old High German _uo_, Anglo-Saxon _o_) are not always the same shows that the affection took place at different periods in German and English.[148] There was evidently some general tendency or group of tendencies at work in early Germanic, long before English and German had developed as such, that eventually drove both of these dialects along closely parallel paths.
 
 [Footnote 145: I have changed the Old and Middle High German orthography slightly in order to bring it into accord with modern usage. These purely orthographical changes are immaterial. The _u_ of _mus_ is a long vowel, very nearly like the _oo_ of English _moose_.]
 
@@ -1209,7 +1229,8 @@ VIII. _fut_ (rhymes with _boot_): _fit_; _mous_: _meis_ (Shakespeare)
   IX. _fut_: _fit_; _maus_: _mais_
    X. _fut_ (rhymes with _put_): _fit_; _maus_: _mais_ (English of 1900)
 
-It will not be necessary to list the phonetic laws that gradually differentiated the modern German equivalents of the original West Germanic forms from their English cognates. The following table gives a rough idea of the form sequences in German:[156]
+It will not be necessary to list the phonetic laws that gradually differentiated the modern German equivalents of the original West Germanic forms from their
+English cognates. The following table gives a rough idea of the form sequences in German:[156]
 
 [Footnote 156: After I. the numbers are not meant to correspond chronologically to those of the English table. The orthography is again roughly phonetic.]
 
@@ -1315,7 +1336,8 @@ When the early Germanic peoples of northern Europe first learned of wine-culture
 [Footnote 165: For we still name our new scientific instruments and patent medicines from Greek and Latin.]
 
 Are there resistances of a more intimate nature to the borrowing of words? It is generally assumed that the nature and extent of borrowing depend entirely on the historical facts of culture relation; that if German, for instance, has borrowed less copiously than English from Latin and French it is only because Germany has had less intimate relations than England with the culture spheres of classical Rome and France. This is true to a considerable extent, but it is not the whole truth. We must not exaggerate the physical importance of the Norman invasion nor underrate the significance of the fact that Germany's central geographical position made it peculiarly sensitive to French influences all through the Middle Ages, to humanistic influences in the latter fifteenth and early sixteenth centuries, and again to the powerful French influences of the seventeenth and eighteenth centuries.
-It seems very probable that the psychological attitude of the borrowing language itself towards linguistic material has much to do with its receptivity to foreign words. English has long been striving for the completely unified, unanalyzed word, regardless of whether it is monosyllabic or polysyllabic. Such words as _credible_, _certitude_, _intangible_ are entirely welcome in English because each represents a unitary, well-nuanced idea and because their formal analysis (_cred-ible_, _cert-itude_, _in-tang-ible_) is not a necessary act of the unconscious mind (_cred-_, _cert-_, and _tang-_ have no real existence in English comparable to that of _good-_ in _goodness_). A word like _intangible_, once it is acclimated, is nearly as simple a psychological entity as any radical monosyllable (say _vague_, _thin_, _grasp_). In German, however, polysyllabic words strive to analyze themselves into significant elements. Hence vast numbers of French and Latin words, borrowed at the height of certain cultural influences, could not maintain themselves in the language. Latin-German words like _kredibel_ "credible" and French-German words like _reussieren_ "to succeed" offered nothing that the unconscious mind could assimilate to its customary method of feeling and handling words. It is as though this unconscious mind said: "I am perfectly willing to accept _kredibel_ if you will just tell me what you mean by _kred-_." Hence German has generally found it easier to create new words out of its own resources, as the necessity for them arose.
+It seems very probable that the psychological attitude of the borrowing language itself towards linguistic material has much to do with its receptivity to foreign words. English has long been striving for the completely unified, unanalyzed word, regardless of whether it is monosyllabic or polysyllabic. Such words as _credible_, _certitude_, _intangible_ are entirely welcome in English because each represents a unitary, well-nuanced idea and because their formal analysis
+(_cred-ible_, _cert-itude_, _in-tang-ible_) is not a necessary act of the unconscious mind (_cred-_, _cert-_, and _tang-_ have no real existence in English comparable to that of _good-_ in _goodness_). A word like _intangible_, once it is acclimated, is nearly as simple a psychological entity as any radical monosyllable (say _vague_, _thin_, _grasp_). In German, however, polysyllabic words strive to analyze themselves into significant elements. Hence vast numbers of French and Latin words, borrowed at the height of certain cultural influences, could not maintain themselves in the language. Latin-German words like _kredibel_ "credible" and French-German words like _reussieren_ "to succeed" offered nothing that the unconscious mind could assimilate to its customary method of feeling and handling words. It is as though this unconscious mind said: "I am perfectly willing to accept _kredibel_ if you will just tell me what you mean by _kred-_." Hence German has generally found it easier to create new words out of its own resources, as the necessity for them arose.
 
 The psychological contrast between English and German as regards the treatment of foreign material is a contrast that may be studied in all parts of the world. The Athabaskan languages of America are spoken by peoples that have had astonishingly varied cultural contacts, yet nowhere do we find that an Athabaskan dialect has borrowed at all freely[166] from a neighboring language. These languages have always found it easier to create new words by compounding afresh elements ready to hand. They have for this reason been highly resistant to receiving the linguistic impress of the external cultural experiences of their speakers. Cambodgian and Tibetan offer a highly instructive contrast in their reaction to Sanskrit influence. Both are analytic languages, each totally different from the highly-wrought, inflective language of India.
 Cambodgian is isolating, but, unlike Chinese, it contains many polysyllabic words whose etymological analysis does not matter. Like English, therefore, in its relation to French and Latin, it welcomed immense numbers of Sanskrit loan-words, many of which are in common use to-day. There was no psychological resistance to them. Classical Tibetan literature was a slavish adaptation of Hindu Buddhist literature and nowhere has Buddhism implanted itself more firmly than in Tibet, yet it is strange how few Sanskrit words have found their way into the language. Tibetan was highly resistant to the polysyllabic words of Sanskrit because they could not automatically fall into significant syllables, as they should have in order to satisfy the Tibetan feeling for form. Tibetan was therefore driven to translating the great majority of these Sanskrit words into native equivalents. The Tibetan craving for form was satisfied, though the literally translated foreign terms must often have done violence to genuine Tibetan idiom. Even the proper names of the Sanskrit originals were carefully translated, element for element, into Tibetan; e.g., _Suryagarbha_ "Sun-bosomed" was carefully Tibetanized into _Nyi-mai snying-po_ "Sun-of heart-the, the heart (or essence) of the sun." The study of how a language reacts to the presence of foreign words--rejecting them, translating them, or freely accepting them--may throw much valuable light on its innate formal tendencies.
@@ -1361,7 +1383,8 @@ We can only say, with reasonable certainty, that such and such languages are des
 [Transcriber's note: Footnote 173 refers to the paragraph beginning on line 5037.]
 
 I cannot but suspect that many of the more significant distributions of morphological similarities are to be explained as just such vestiges.
-The theory of "borrowing" seems totally inadequate to explain those fundamental features of structure, hidden away in the very core of the linguistic complex, that have been pointed out as common, say, to Semitic and Hamitic, to the various Soudanese languages, to Malayo-Polynesian and Mon-Khmer[174] and Munda,[175] to Athabaskan and Tlingit and Haida. We must not allow ourselves to be frightened away by the timidity of the specialists, who are often notably lacking in the sense of what I have called "contrastive perspective."
+The theory of "borrowing" seems totally inadequate to explain those fundamental features of structure, hidden away in the very core of the linguistic complex, that have been pointed out as common, say, to Semitic and Hamitic, to the various Soudanese languages, to
+Malayo-Polynesian and Mon-Khmer[174] and Munda,[175] to Athabaskan and Tlingit and Haida. We must not allow ourselves to be frightened away by the timidity of the specialists, who are often notably lacking in the sense of what I have called "contrastive perspective."
 
 [Footnote 174: A group of languages spoken in southeastern Asia, of which Khmer (Cambodgian) is the best known representative.]
 
@@ -1400,11 +1423,13 @@ Again, to the east of the Scandinavians are non-Germanic members of the race--th
 
 We cannot stop here. The geographical position of the Germanic languages is such[183] as to make it highly probable that they represent but an outlying transfer of an Indo-European dialect (possibly a Celto-Italic prototype) to a Baltic people speaking a language or a group of languages that was alien to Indo-European.[184] Not only, then, is English not spoken by a unified race at present but its prototype, more likely than not, was originally a foreign language to the race with which English is more particularly associated. We need not seriously entertain the idea that English or the group of languages to which it belongs is in any intelligible sense the expression of race, that there are embedded in it qualities that reflect the temperament or "genius" of a particular breed of human beings.
 
-[Footnote 183: By working back from such data as we possess we can make it probable that these languages were originally confined to a comparatively small area in northern Germany and Scandinavia. This area is clearly marginal to the total area of distribution of the Indo-European-speaking peoples. Their center of gravity, say 1000 B.C., seems to have lain in southern Russia.]
+[Footnote 183: By working back from such data as we possess we can make it probable that these languages were originally confined to a comparatively small area in northern Germany and Scandinavia. This area is clearly marginal to the total area of distribution of the
+Indo-European-speaking peoples. Their center of gravity, say 1000 B.C., seems to have lain in southern Russia.]
 
 [Footnote 184: While this is only a theory, the technical evidence for it is stronger than one might suppose. There are a surprising number of common and characteristic Germanic words which cannot be connected with known Indo-European radical elements and which may well be survivals of the hypothetical pre-Germanic language; such are _house_, _stone_, _sea_, _wife_ (German _Haus_, _Stein_, _See_, _Weib_).]
 
-Many other, and more striking, examples of the lack of correspondence between race and language could be given if space permitted. One instance will do for many. The Malayo-Polynesian languages form a well-defined group that takes in the southern end of the Malay Peninsula and the tremendous island world to the south and east (except Australia and the greater part of New Guinea). In this vast region we find represented no less than three distinct races--the Negro-like Papuans of New Guinea and Melanesia, the Malay race of Indonesia, and the Polynesians of the outer islands. The Polynesians and Malays all speak languages of the Malayo-Polynesian group, while the languages of the Papuans belong partly to this group (Melanesian), partly to the unrelated languages ("Papuan") of New Guinea.[185] In spite of the fact that the greatest race cleavage in this region lies between the Papuans and the Polynesians, the major linguistic division is of Malayan on the one side, Melanesian and Polynesian on the other.
+Many other, and more striking, examples of the lack of correspondence between race and language could be given if space permitted. One instance will do for many. The Malayo-Polynesian languages form a well-defined group that takes in the southern end of the Malay Peninsula and the tremendous island world to the south and east (except Australia and the greater part of New Guinea). In this vast region we find represented no less than three distinct races--the Negro-like Papuans of New Guinea and Melanesia, the Malay race of Indonesia, and the
+Polynesians of the outer islands. The Polynesians and Malays all speak languages of the Malayo-Polynesian group, while the languages of the Papuans belong partly to this group (Melanesian), partly to the unrelated languages ("Papuan") of New Guinea.[185] In spite of the fact that the greatest race cleavage in this region lies between the Papuans and the Polynesians, the major linguistic division is of Malayan on the one side, Melanesian and Polynesian on the other.
 
 [Footnote 185: Only the easternmost part of this island is occupied by Melanesian-speaking Papuans.]
 
@@ -1431,7 +1456,8 @@ The southernmost Eskimo of Alaska were assimilated in culture to their Tlingit n
 
 [Footnote 191: The supersession of one language by another is of course not truly a matter of linguistic assimilation.]
 
-But surely, the wary reader will object, there must be some relation between language and culture, and between language and at least that intangible aspect of race that we call "temperament". Is it not inconceivable that the particular collective qualities of mind that have fashioned a culture are not precisely the same as were responsible for the growth of a particular linguistic morphology? This question takes us into the heart of the most difficult problems of social psychology. It is doubtful if any one has yet attained to sufficient clarity on the nature of the historical process and on the ultimate psychological factors involved in linguistic and cultural drifts to answer it intelligently. I can only very briefly set forth my own views, or rather my general attitude. It would be very difficult to prove that "temperament", the general emotional disposition of a people[192], is basically responsible for the slant and drift of a culture, however much it may manifest itself in an individual's handling of the elements of that culture. But granted that temperament has a certain value for the shaping of culture, difficult though it be to say just how, it does not follow that it has the same value for the shaping of language. It is impossible to show that the form of a language has the slightest connection with national temperament. Its line of variation, its drift, runs inexorably in the channel ordained for it by its historic antecedents; it is as regardless of the feelings and sentiments of its speakers as is the course of a river of the atmospheric humors of the landscape. I am convinced that it is futile to look in linguistic structure for differences corresponding to the temperamental variations which are supposed to be correlated with race. In this connection it is well to remember that the emotional aspect of our psychic life is but meagerly expressed in the build of language[193].
+But surely, the wary reader will object, there must be some relation between language and culture, and between language and at least that intangible aspect of race that we call "temperament". Is it not inconceivable that the particular collective qualities of mind that have fashioned a culture are not precisely the same as were responsible for the growth of a particular linguistic morphology? This question takes us into the heart of the most difficult problems of social psychology. It is doubtful if any one has yet attained to sufficient clarity on the nature of the historical process and on the ultimate psychological factors involved in linguistic and cultural drifts to answer it intelligently. I can only very briefly set forth my own views, or rather my general attitude. It would be very difficult to prove that
+"temperament", the general emotional disposition of a people[192], is basically responsible for the slant and drift of a culture, however much it may manifest itself in an individual's handling of the elements of that culture. But granted that temperament has a certain value for the shaping of culture, difficult though it be to say just how, it does not follow that it has the same value for the shaping of language. It is impossible to show that the form of a language has the slightest connection with national temperament. Its line of variation, its drift, runs inexorably in the channel ordained for it by its historic antecedents; it is as regardless of the feelings and sentiments of its speakers as is the course of a river of the atmospheric humors of the landscape. I am convinced that it is futile to look in linguistic structure for differences corresponding to the temperamental variations which are supposed to be correlated with race. In this connection it is well to remember that the emotional aspect of our psychic life is but meagerly expressed in the build of language[193].
 
 [Footnote 192: "Temperament" is a difficult term to work with. A great deal of what is loosely charged to national "temperament" is really nothing but customary behavior, the effect of traditional ideals of conduct. In a culture, for instance, that does not look kindly upon demonstrativeness, the natural tendency to the display of emotion becomes more than normally inhibited. It would be quite misleading to argue from the customary inhibition, a cultural fact, to the native temperament. But ordinarily we can get at human conduct only as it is culturally modified. Temperament in the raw is a highly elusive thing.]
 
@@ -1464,7 +1490,8 @@ Language is the medium of literature as marble or bronze or clay are the materia
 [Footnote 197: The question of the transferability of art productions seems to me to be of genuine theoretic interest. For all that we speak of the sacrosanct uniqueness of a given art work, we know very well, though we do not always admit it, that not all productions are equally intractable to transference. A Chopin étude is inviolate; it moves altogether in the world of piano tone. A Bach fugue is transferable into another set of musical timbres without serious loss of esthetic significance. Chopin plays with the language of the piano as though no other language existed (the medium "disappears"); Bach speaks the language of the piano as a handy means of giving outward expression to a conception wrought in the generalized language of tone.]
 
 There is really no mystery in the distinction. It can be clarified a little by comparing literature with science. A scientific truth is impersonal, in its essence it is untinctured by the particular linguistic medium in which it finds expression. It can as readily deliver its message in Chinese[198] as in English. Nevertheless it must have some expression, and that expression must needs be a linguistic one. Indeed the apprehension of the scientific truth is itself a linguistic process, for thought is nothing but language denuded of its outward garb. The proper medium of scientific expression is therefore a generalized language that may be defined as a symbolic algebra of which all known languages are translations. One can adequately translate scientific literature because the original scientific expression is itself a translation. Literary expression is personal and concrete, but this does not mean that its significance is altogether bound up with the accidental qualities of the medium. A truly deep symbolism, for instance, does not depend on the verbal associations of a particular language but rests securely on an intuitive basis that underlies all linguistic expression. The artist's "intuition," to use Croce's term, is immediately fashioned out of a generalized human experience--thought and feeling--of which his own individual experience is a highly personalized selection. The thought relations in this deeper level have no specific linguistic vesture; the rhythms are free, not bound, in the first instance, to the traditional rhythms of the artist's language. Certain artists whose spirit moves largely in the non-linguistic (better, in the generalized linguistic) layer even find a certain difficulty in getting themselves expressed in the rigidly set terms of their accepted idiom.
-One feels that they are unconsciously striving for a generalized art language, a literary algebra, that is related to the sum of all known languages as a perfect mathematical symbolism is related to all the roundabout reports of mathematical relations that normal speech is capable of conveying. Their art expression is frequently strained, it sounds at times like a translation from an unknown original--which, indeed, is precisely what it is. These artists--Whitmans and Brownings--impress us rather by the greatness of their spirit than the felicity of their art. Their relative failure is of the greatest diagnostic value as an index of the pervasive presence in literature of a larger, more intuitive linguistic medium than any particular language.
+One feels that they are unconsciously striving for a generalized art language, a literary algebra, that is related to the sum of all known languages as a perfect mathematical symbolism is related to all the roundabout reports of mathematical relations that normal speech is capable of conveying. Their art expression is frequently strained, it sounds at times like a translation from an unknown original--which, indeed, is precisely what it is. These artists--Whitmans and
+Brownings--impress us rather by the greatness of their spirit than the felicity of their art. Their relative failure is of the greatest diagnostic value as an index of the pervasive presence in literature of a larger, more intuitive linguistic medium than any particular language.
 
 [Footnote 198: Provided, of course, Chinese is careful to provide itself with the necessary scientific vocabulary. Like any other language, it can do so without serious difficulty if the need arises.]
 
@@ -1497,7 +1524,8 @@ Float float one reed out Middle-Kingdom.
 
 [Footnote 202: A province of Manchuria.]
 
-These twenty-eight syllables may be clumsily interpreted: "At the mouth of the Yangtsze River, as the sun is about to sink, I look north toward Liao-Tung but do not see my home. The steam-whistle shrills several times on the boundless expanse where meet sky and earth. The steamer, floating gently like a hollow reed, sails out of the Middle Kingdom."[203] But we must not envy Chinese its terseness unduly. Our more sprawling mode of expression is capable of its own beauties, and the more compact luxuriance of Latin style has its loveliness too.
+These twenty-eight syllables may be clumsily interpreted: "At the mouth of the Yangtsze River, as the sun is about to sink, I look north toward Liao-Tung but do not see my home. The steam-whistle shrills several times on the boundless expanse where meet sky and earth. The steamer, floating gently like a hollow reed, sails out of the Middle
+Kingdom."[203] But we must not envy Chinese its terseness unduly. Our more sprawling mode of expression is capable of its own beauties, and the more compact luxuriance of Latin style has its loveliness too.
 There are almost as many natural ideals of literary style as there are languages. Most of these are merely potential, awaiting the hand of artists who will never come. And yet in the recorded texts of primitive tradition and song there are many passages of unique vigor and beauty.
 The structure of the language often forces an assemblage of concepts that impresses us as a stylistic discovery. Single Algonkin words are like tiny imagist poems. We must be careful not to exaggerate a freshness of content that is at least half due to our freshness of approach, but the possibility is indicated none the less of utterly alien literary styles, each distinctive with its disclosure of the search of the human spirit for beautiful form.
 
@@ -1526,37 +1554,78 @@ _Note_. Italicized entries are names of languages or groups of languages.
 
 A
 
-Abbreviation of stem, Accent, stress,
+Abbreviation of stem,
+Accent, stress,
   as grammatical process,
   importance of,
-  metrical value of "Accent," "Adam's apple," Adjective, Affixation, Affixing languages, African languages, pitch in, Agglutination, Agglutinative languages, Agglutinative-fusional, Agglutinative-isolating, _Algonkin_ languages (N. Amer.), Alpine race, Analogical leveling, Analytic tendency, Angles, _Anglo-Saxon_, Anglo-Saxon:
+  metrical value of
+"Accent,"
+"Adam's apple,"
+Adjective,
+Affixation,
+Affixing languages,
+African languages, pitch in,
+Agglutination,
+Agglutinative languages,
+Agglutinative-fusional,
+Agglutinative-isolating, _Algonkin_ languages (N. Amer.),
+Alpine race,
+Analogical leveling,
+Analytic tendency,
+Angles, _Anglo-Saxon_,
+Anglo-Saxon:
   culture,
-  race, _Annamite_ (S.E. Asia), _Apache_ (N. Amer.), _Arabic_, _Armenian_, Art,
+  race, _Annamite_ (S.E. Asia), _Apache_ (N. Amer.), _Arabic_, _Armenian_,
+Art,
   language as,
-  transferability of, Articulation:
+  transferability of,
+Articulation:
   ease of,
-  types of, drift toward, Articulations:
+  types of, drift toward,
+Articulations:
   laryngeal,
   manner of consonantal,
   nasal,
   oral,
   place of consonantal,
   vocalic, _Aryan_. See _Indo-European_.
-Aspect, Association of concepts and speech elements, Associations fundamental to speech, _Athabaskan_ languages (N. Amer.), Athabaskans, cultures of, _Attic_ dialect, Attribution, Auditory cycle in language, Australian culture, _Avestan_,
+Aspect,
+Association of concepts and speech elements,
+Associations fundamental to speech, _Athabaskan_ languages (N. Amer.),
+Athabaskans, cultures of, _Attic_ dialect,
+Attribution,
+Auditory cycle in language,
+Australian culture, _Avestan_,
 
 B
 
-Bach, Baltic race, _Bantu_ languages (Africa), Bantus, _Basque_ (Pyrenees), _Bengali_ (India), _Berber_. See _Hamitic_.
-Bohemians, _Bontoc Igorot_ (Philippines), Borrowing, morphological, Borrowing, word,
+Bach,
+Baltic race, _Bantu_ languages (Africa),
+Bantus, _Basque_ (Pyrenees), _Bengali_ (India), _Berber_. See _Hamitic_.
+Bohemians, _Bontoc Igorot_ (Philippines),
+Borrowing, morphological,
+Borrowing, word,
   phonetic adaptation in,
-  resistances to, _Breton_, Bronchial tubes, Browning, Buddhism, influence of, _Burmese_, _Bushman_ (S. Africa), Bushmen,
+  resistances to, _Breton_,
+Bronchial tubes,
+Browning,
+Buddhism, influence of, _Burmese_, _Bushman_ (S. Africa),
+Bushmen,
 
 C
 
-_Cambodgian_ (S.E. Asia), Carlyle, _Carrier_ (British Columbia), Case,
+_Cambodgian_ (S.E. Asia),
+Carlyle, _Carrier_ (British Columbia),
+Case,
   See _Attribution_; _Object_; _Personal relations_; _Subject_.
-Case-system, history of, Caucasus, languages of, Celtic. See _Celts_. _Celtic_ languages, Celts,
-  Brythonic, "Cerebral" articulations, Chaucer, English of, _Chimariko_ (N. California), _Chinese_:
+Case-system, history of,
+Caucasus, languages of,
+Celtic. See _Celts_.
+_Celtic_ languages,
+Celts,
+  Brythonic,
+"Cerebral" articulations,
+Chaucer, English of, _Chimariko_ (N. California), _Chinese_:
   absence of affixes,
   analytic character,
   attribution,
@@ -1576,14 +1645,21 @@ Case-system, history of, Caucasus, languages of, Celtic. See _Celts_. _Celtic_ l
   verse,
   word duplication,
   word order, _Chinook_ (N. Amer.), _Chipewyan_ (N. Amer.),
-  C. Indians, Chopin, Christianity, influence of, Chukchi, Classification:
+  C. Indians,
+Chopin,
+Christianity, influence of,
+Chukchi,
+Classification:
   of concepts, rigid,
   of linguistic types,
   See _Structure, linguistic_.
-"Clicks," Composition,
+"Clicks,"
+Composition,
   absence of, in certain languages,
   types of,
-  word order as related to, Concepts, Concepts, grammatical:
+  word order as related to,
+Concepts,
+Concepts, grammatical:
   analysis of, in sentence,
   classification of,
   concrete,
@@ -1602,25 +1678,39 @@ Case-system, history of, Caucasus, languages of, Celtic. See _Celts_. _Celtic_ l
   types of,
   typical categories of,
   See _Structure, linguistic_.
-Concord, Concrete concepts. See _Concepts_.
-Conflict, Consonantal change, Consonants,
-  combinations of, Coördinate sentences, _Corean_, Croce, Benedetto, Culture,
+Concord,
+Concrete concepts. See _Concepts_.
+Conflict,
+Consonantal change,
+Consonants,
+  combinations of,
+Coördinate sentences, _Corean_,
+Croce, Benedetto,
+Culture,
   language and,
   language as aspect of,
   language, race and,
-  reflection of history of, in language, Culture areas,
+  reflection of history of, in language,
+Culture areas,
 
 D
 
-_Danish_, Demonstrative ideas, Dental articulations, Derivational concepts. See _Concepts_.
-Determinative structure, Dialects:
+_Danish_,
+Demonstrative ideas,
+Dental articulations,
+Derivational concepts. See _Concepts_.
+Determinative structure,
+Dialects:
   causes of,
   compromise between,
   distinctness of,
   drifts in, diverging,
   drifts in, parallel,
   splitting up of,
-  unity of, Diffusion, morphological, Diphthongs, Drift, linguistic,
+  unity of,
+Diffusion, morphological,
+Diphthongs,
+Drift, linguistic,
   components of,
   determinants of, in English,
   direction of,
@@ -1633,7 +1723,8 @@ Duplication of words, _Dutch_,
 
 E
 
-Elements of speech, Emotion, expression of:
+Elements of speech,
+Emotion, expression of:
   involuntary,
   linguistic, _English_:
   agentive suffix,
@@ -1696,13 +1787,23 @@ Elements of speech, Emotion, expression of:
   verb, syntactic relations of,
   verse,
   vocalic change,
-  word and element, analysis of, _English, Middle_, English people, _Eskimo_, Eskimos, _Ewe_ (Guinea coast, Africa), Expiratory sounds, "Explosives,"
+  word and element, analysis of, _English, Middle_,
+English people, _Eskimo_,
+Eskimos, _Ewe_ (Guinea coast, Africa),
+Expiratory sounds,
+"Explosives,"
 
 F
 
-Faucal position, Feeling-tones of words, Fijians, _Finnish_, Finns, _Flemish_, "Foot, feet" (English), history of, Form, cultural,
+Faucal position,
+Feeling-tones of words,
+Fijians, _Finnish_,
+Finns, _Flemish_,
+"Foot, feet" (English), history of,
+Form, cultural,
   feeling of language for,
-  "inner," Form, linguistic:
+  "inner,"
+Form, linguistic:
   conservatism of,
   differences of, mechanical origin of,
   elaboration of, reasons for,
@@ -1714,7 +1815,8 @@ Faucal position, Feeling-tones of words, Fijians, _Finnish_, Finns, _Flemish_, "
   See _Structure, linguistic_.
 Form-classes,
   See _Gender_.
-Formal units of speech, "Formlessness, inner," _Fox_ (N. Amer.), _French_:
+Formal units of speech,
+"Formlessness, inner," _Fox_ (N. Amer.), _French_:
   analytical tendency,
   esthetic qualities,
   gender,
@@ -1726,13 +1828,24 @@ Formal units of speech, "Formlessness, inner," _Fox_ (N. Amer.), _French_:
   stress,
   structure,
   tense forms,
-  verse, French, Norman, French people, Freud, Fricatives, _Frisian_, _Ful_ (Soudan), Function, independence of form and, Functional units of speech, Fusion, Fusional languages,
+  verse,
+French, Norman,
+French people,
+Freud,
+Fricatives, _Frisian_, _Ful_ (Soudan),
+Function, independence of form and,
+Functional units of speech,
+Fusion,
+Fusional languages,
   See _Fusion_.
-Fusional-agglutinative, Fusional-isolating, "Fuss, Füsse" (German), history of,
+Fusional-agglutinative,
+Fusional-isolating,
+"Fuss, Füsse" (German), history of,
 
 G
 
-_Gaelic_, Gender, _German_:
+_Gaelic_,
+Gender, _German_:
   French influence on,
   grammatical
   concepts in sentence,
@@ -1744,8 +1857,16 @@ _Gaelic_, Gender, _German_:
   sounds,
   tense forms,
   "umlaut,"
-  unanalyzable words, resistance to, _German, High_, _German, Middle High_, _German, Old High_, _Germanic_ languages, _Germanic, West_, Germans, Gesture languages, Ginneken, Jac van, Glottal cords,
-  action of, Glottal stop, _Gothic_, Grammar, Grammatical element, Grammatical concepts. See _Concepts, grammatical_.
+  unanalyzable words, resistance to, _German, High_, _German, Middle High_, _German, Old High_, _Germanic_ languages, _Germanic, West_,
+Germans,
+Gesture languages,
+Ginneken, Jac van,
+Glottal cords,
+  action of,
+Glottal stop, _Gothic_,
+Grammar,
+Grammatical element,
+Grammatical concepts. See _Concepts, grammatical_.
 Grammatical processes:
   classified by, languages,
   particular, development by each language of,
@@ -1766,7 +1887,13 @@ Grammatical processes:
 
 H
 
-_Haida_ (British Columbia), _Hamitic_ languages (N. Africa), _Hausa_ (Soudan), _Hebrew_, Heine, Hesitation, History, linguistic, _Hokan_ languages (N. Amer.), _Hottentot_ (S. Africa), Hudson, W.H., Humming, _Hupa_ (N. California), Hupa Indians,
+_Haida_ (British Columbia), _Hamitic_ languages (N. Africa), _Hausa_ (Soudan), _Hebrew_,
+Heine,
+Hesitation,
+History, linguistic, _Hokan_ languages (N. Amer.), _Hottentot_ (S. Africa),
+Hudson, W.H.,
+Humming, _Hupa_ (N. California),
+Hupa Indians,
 
 I
 
@@ -1778,11 +1905,19 @@ Indians, American, languages of,
       _Nahuatl_; _Nass_; _Navaho_; _Nootka_; _Ojibwa_; _Paiute_;
       _Sahaptin_; _Salinan_; _Shasta_; _Siouan_; _Sioux_; _Takelma_;
       _Tlingit_; _Tsimshian_; _Washo_; _Yana_; _Yokuts_; _Yurok_.
-_Indo-Chinese_ languages, _Indo-European_, _Indo-Iranian_ languages, Infixes, Inflection. See _Inflective languages_.
-Inflective languages, Influence:
+_Indo-Chinese_ languages, _Indo-European_, _Indo-Iranian_ languages,
+Infixes,
+Inflection. See _Inflective languages_.
+Inflective languages,
+Influence:
   cultural, reflected in language,
   morphological, of alien language,
-  phonetic, of alien language, Inspiratory sounds, Interjections, Irish, _Irish_, _Iroquois_ (N. Amer.), Isolating languages, _Italian_, "Its," history of,
+  phonetic, of alien language,
+Inspiratory sounds,
+Interjections,
+Irish, _Irish_, _Iroquois_ (N. Amer.),
+Isolating languages, _Italian_,
+"Its," history of,
 
 J
 
@@ -1798,7 +1933,8 @@ Knowledge, source of, as grammatical category, _Koine_, _Kwakiutl_ (British Colu
 
 L
 
-Labial trills, Language:
+Labial trills,
+Language:
   associations in,
   associations underlying elements of,
   auditory cycle in,
@@ -1826,7 +1962,9 @@ Labial trills, Language:
   thought and,
   universality of,
   variability of,
-  volition expressed in, Larynx, Lateral sounds, _Latin_:
+  volition expressed in,
+Larynx,
+Lateral sounds, _Latin_:
   attribution,
   concord,
   infixing,
@@ -1845,55 +1983,97 @@ Labial trills, Language:
   syntactic nature of sentence,
   synthetic character,
   verse,
-  word and element in, analysis of, _Lettish_, Leveling, phonetic,
+  word and element in, analysis of, _Lettish_,
+Leveling, phonetic,
   See _Analogical leveling_.
 Lips,
-  action of, Literature:
+  action of,
+Literature:
   compensations in, formal,
   language and,
   levels in, linguistic,
   medium of, language as,
-  science and, Literature, determinants of:
+  science and,
+Literature, determinants of:
   linguistic,
   metrical,
   morphological,
-  phonetic, _Lithuanian_, Localism, Localization of speech, _Loucheux_ (N. Amer.),
-  L. Indians, Lungs, Luther, German of,
+  phonetic, _Lithuanian_,
+Localism,
+Localization of speech, _Loucheux_ (N. Amer.),
+  L. Indians,
+Lungs,
+Luther, German of,
 
 M
 
 _Malay_,
-  M. race, _Malayan_, _Malayo-Polynesian_ languages, _Manchu_, _Manx_, "Maus, Mäuse" (German), history of, Mediterranean race, _Melanesian_ languages, Meter. See _Verse_.
-Milton, Mixed-relational languages,
+  M. race, _Malayan_, _Malayo-Polynesian_ languages, _Manchu_, _Manx_,
+"Maus, Mäuse" (German), history of,
+Mediterranean race, _Melanesian_ languages,
+Meter. See _Verse_.
+Milton,
+Mixed-relational languages,
   complex,
-  simple, Modality, _Mon-Khmer_ (S.E. Asia), Moore, George, Morphological features, diffusion of, Morphology. See _Structure, linguistic_.
-"Mouse, mice" (English), history of, _Munda_ languages (E. India), Murmuring, Mutation, vocalic,
+  simple,
+Modality, _Mon-Khmer_ (S.E. Asia),
+Moore, George,
+Morphological features, diffusion of,
+Morphology. See _Structure, linguistic_.
+"Mouse, mice" (English), history of, _Munda_ languages (E. India),
+Murmuring,
+Mutation, vocalic,
 
 N
 
-_Nahuatl_ (Mexico), Nasal sounds, "Nasal twang," Nasalized stops, _Nass_ (British Columbia), Nationality, _Navaho_ (Arizona, New Mexico),
-  N. Indians, Nietzsche, _Nootka_ (Vancouver Id.), Nose,
-  action of, Noun, Nouns, classification of, Number,
+_Nahuatl_ (Mexico),
+Nasal sounds,
+"Nasal twang,"
+Nasalized stops,
+_Nass_ (British Columbia),
+Nationality,
+_Navaho_ (Arizona, New Mexico),
+  N. Indians,
+Nietzsche,
+_Nootka_ (Vancouver Id.),
+Nose,
+  action of,
+Noun,
+Nouns, classification of,
+Number,
   See _Plurality_.
 
 O
 
 Object,
   See _Personal relations_.
-_Ojibwa_ (N, Amer.), Onomatopoetic theory of origin of speech, Oral sounds, Order, word,
+_Ojibwa_ (N, Amer.),
+Onomatopoetic theory of origin of speech,
+Oral sounds,
+Order, word,
   composition as related to,
   fixed, English tendency,
   sentence molded by,
-  significance of, fundamental, Organs of speech,
+  significance of, fundamental,
+Organs of speech,
   action of,
 
 P
 
-_Paiute_ (N. Amer.), Palate,
+_Paiute_ (N. Amer.),
+Palate,
   action of soft,
-  articulations of, _Pali_ (India), _Papuan_ languages, Papuans, Parts of speech, Pattern:
+  articulations of, _Pali_ (India), _Papuan_ languages,
+Papuans,
+Parts of speech,
+Pattern:
   formal,
-  phonetic, _Persian_, Person, Personal relations, Phonetic adaptation, Phonetic diffusion, Phonetic law:
+  phonetic, _Persian_,
+Person,
+Personal relations,
+Phonetic adaptation,
+Phonetic diffusion,
+Phonetic law:
   basis of,
   direction of,
   examples of,
@@ -1905,16 +2085,28 @@ _Paiute_ (N. Amer.), Palate,
   See _Leveling, phonetic_; _Pattern, phonetic_.
 Phonetic processes,
   form caused by, differences of,
-  parallel drifts in, Pitch, grammatical use of,
+  parallel drifts in,
+Pitch, grammatical use of,
   metrical use of,
   production of,
-  significant differences in, Plains Indians, gesture language of, "Plattdeutsch," Plurality:
+  significant differences in,
+Plains Indians, gesture language of,
+"Plattdeutsch,"
+Plurality:
   classification of concept of, variable,
   a concrete relational category,
   a derivational or radical concept,
   expression of, multiple,
   See _Number_.
-Poles, _Polynesian_, Polynesians, Polysynthetic languages, _Portuguese_, Predicate, Prefixes, Prefixing languages, Preposition, Psycho-physical aspect of speech, Pure-relational languages,
+Poles, _Polynesian_,
+Polynesians,
+Polysynthetic languages, _Portuguese_,
+Predicate,
+Prefixes,
+Prefixing languages,
+Preposition,
+Psycho-physical aspect of speech,
+Pure-relational languages,
   complex,
   simple,
 
@@ -1923,7 +2115,8 @@ Q
 Qualifying concepts. See _Concepts, derivational_.
 Quality:
   of speech sounds,
-  of individual's voice, Quantity of speech sounds,
+  of individual's voice,
+Quantity of speech sounds,
 
 R
 
@@ -1932,25 +2125,47 @@ Race,
   language and, theoretical relation between,
   language as correlated with, English,
   language, culture and, correspondence between,
-  language, culture and, independence of, Radical concepts. See _Concepts_.
-Radical element, Radical word, "Reading from the lips," Reduplication, Reference, definite and indefinite, Repetition of stem,
+  language, culture and, independence of,
+Radical concepts. See _Concepts_.
+Radical element,
+Radical word,
+"Reading from the lips,"
+Reduplication,
+Reference, definite and indefinite,
+Repetition of stem,
   See _Reduplication_.
-Repression of impulse, Rhyme, Rolled consonants, _Romance_ languages, Root, _Roumanian_, Rounded vowels, _Russian_,
+Repression of impulse,
+Rhyme,
+Rolled consonants,
+_Romance_ languages,
+Root,
+_Roumanian_,
+Rounded vowels,
+_Russian_,
 
 S
 
-_Sahaptin_ languages (N. Amer.), _Salinan_ (S.W. California), _Sanskrit_ (India), Sarcee Indians, _Saxon_:
+_Sahaptin_ languages (N. Amer.), _Salinan_ (S.W. California), _Sanskrit_ (India),
+Sarcee Indians, _Saxon_:
   _Low_,
   _Old_,
-  _Upper_, Saxons, _Scandinavian_,
+  _Upper_,
+Saxons, _Scandinavian_,
   See _Danish_; _Icelandic_; _Swedish_.
-Scandinavians, Scotch, _Scotch, Lowland_, _Semitic languages_, Sentence,
+Scandinavians,
+Scotch, _Scotch, Lowland_, _Semitic languages_,
+Sentence,
   binding words into, methods of,
   stress in, influence of,
-  word-order in, Sequence. See _Order of words_.
+  word-order in,
+Sequence. See _Order of words_.
 Shakespeare:
   art of,
-  English of, _Shasta_ (N. California), _Shilh_ (Morocco), _Shilluk_ (Nile headwaters), _Siamese_, Singing, _Siouan_ languages (N. Amer.), _Sioux_ (Dakota), _Slavic_ languages, Slavs, _Somali_ (E. Africa), _Soudanese_ languages, Sound-imitative words, Sounds of speech,
+  English of, _Shasta_ (N. California), _Shilh_ (Morocco), _Shilluk_ (Nile headwaters), _Siamese_,
+Singing, _Siouan_ languages (N. Amer.), _Sioux_ (Dakota), _Slavic_ languages,
+Slavs, _Somali_ (E. Africa), _Soudanese_ languages,
+Sound-imitative words,
+Sounds of speech,
   adjustments involved in, muscular,
   adjustments involved in certain, inhibition of,
   basic importance of,
@@ -1963,12 +2178,19 @@ Shakespeare:
   place in phonetic pattern of,
   production of,
   values of, psychological,
-  variability of, _Spanish_, Speech. See _Language_.
-Spirants, Splitting of sounds, Stem, Stock, linguistic, Stopped consonants (_or_ stops), Stress. See _Accent_.
+  variability of, _Spanish_,
+Speech. See _Language_.
+Spirants,
+Splitting of sounds,
+Stem,
+Stock, linguistic,
+Stopped consonants (_or_ stops),
+Stress. See _Accent_.
 Structure, linguistic,
   conservatism of,
   differences of,
-  intuitional forms of, Structure, linguistic, types of:
+  intuitional forms of,
+Structure, linguistic, types of:
   classification of, by character of concepts,
   by degree of fusion,
   by degree of synthesis,
@@ -1979,9 +2201,25 @@ Structure, linguistic,
   examples of,
   mixed,
   reality of,
-  validity of conceptual, historical test of, Style, Subject,
+  validity of conceptual, historical test of,
+Style,
+Subject,
   See _Personal relations_.
-Subject of discourse, Suffixes, Suffixing, Suffixing languages, Survivals, morphological, _Swedish_, Swinburne, Swiss, French, Syllabifying, Symbolic languages, Symbolic processes, Symbolic-fusional, Symbolic-isolating, Symons, Syntactic adhesions, Syntactic relations:
+Subject of discourse,
+Suffixes,
+Suffixing,
+Suffixing languages,
+Survivals, morphological, _Swedish_,
+Swinburne,
+Swiss, French,
+Syllabifying,
+Symbolic languages,
+Symbolic processes,
+Symbolic-fusional,
+Symbolic-isolating,
+Symons,
+Syntactic adhesions,
+Syntactic relations:
   primary methods of expressing,
   transfer of values in,
   See _Concepts, relational_; _Concord_; _Order, word_; _Personal
@@ -1990,23 +2228,39 @@ Synthetic tendency,
 
 T
 
-_Takelma_ (S.W. Oregon), Teeth,
-  articulations of, Telegraph code, Temperament, Tense, Teutonic race. See _Baltic race_.
-Thinking, types of, Thought, relation of language to, Throat,
-  articulations of, _Tibetan_, Time. See _Tense_.
+_Takelma_ (S.W. Oregon),
+Teeth,
+  articulations of,
+Telegraph code,
+Temperament,
+Tense,
+Teutonic race. See _Baltic race_.
+Thinking, types of,
+Thought, relation of language to,
+Throat,
+  articulations of,
+_Tibetan_,
+Time. See _Tense_.
 _Tlingit_ (S. Alaska),
-  T. Indians, Tongue,
-  action of, Transfer, types of linguistic, Trills, _Tsimshian_ (British Columbia),
+  T. Indians,
+Tongue,
+  action of,
+Transfer, types of linguistic,
+Trills,
+_Tsimshian_ (British Columbia),
   See _Nass_.
-_Turkish_, Types, linguistic, change of,
+_Turkish_,
+Types, linguistic, change of,
   See _Structure, linguistic_.
 
 U
 
-_Ugro-Finnic_, "Umlaut." See _Mutation, vocalic_.
+_Ugro-Finnic_,
+"Umlaut." See _Mutation, vocalic_.
 United States:
   culture in,
-  race in, _Ural-Altaic_ languages, Uvula,
+  race in, _Ural-Altaic_ languages,
+Uvula,
 
 V
 
@@ -2014,30 +2268,46 @@ Values:
   "hesitation,"
   morphologic,
   phonetic,
-  variability in, of components of drift, Variations, linguistic:
+  variability in, of components of drift,
+Variations, linguistic:
   dialect,
   historical,
-  individual, Verb,
-  syntactic relations expressed in, Verhaeren, Verse:
+  individual,
+Verb,
+  syntactic relations expressed in,
+Verhaeren,
+Verse:
   accentual,
   linguistic determinants of,
   quantitative,
-  syllabic, Vocalic change,
+  syllabic,
+Vocalic change,
   See _Mutation, vocalic_.
-Voice, production of, Voiced sounds, Voiceless:
+Voice, production of,
+Voiced sounds,
+Voiceless:
   laterals,
   nasals,
   sounds,
   trills,
-  vowels, "Voicelessness," production of, Volition expressed in speech, Vowels,
+  vowels,
+"Voicelessness," production of,
+Volition expressed in speech,
+Vowels,
 
 W
 
-Walking, a biological function, _Washo_ (Nevada), _Welsh_, Westermann, D., Whisper, Whitman, "Whom," use and drift of, Word,
+Walking, a biological function, _Washo_ (Nevada), _Welsh_,
+Westermann, D.,
+Whisper,
+Whitman,
+"Whom," use and drift of,
+Word,
   definition of,
   syntactic origin of complex,
   "twilight" type of,
-  types of, formal, Written language,
+  types of, formal,
+Written language,
 
 Y
 

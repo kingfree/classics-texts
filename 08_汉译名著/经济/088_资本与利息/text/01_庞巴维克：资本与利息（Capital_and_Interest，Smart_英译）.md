@@ -9,7 +9,7 @@ retrieved: "2026-12-30"
 converter: "build.mjs/txt"
 note: "原文为德文；此据 1890 年英译"
 cleaned: "2026-12-30"
-clean_ops: "trailingWs,pageMarker,blankCollapse,reflow"
+clean_ops: "trailingWs,blankCollapse,reflow"
 src_sha256: "17e65fd91ad8a4d6c4e845fc1e156ee0add0a8706e263a6710373c1e9bac7c46"
 ---
 
@@ -32,9 +32,11 @@ BY
 
 WILLIAM   SMAKT,  M.A.
 
-LECTURER  ON  POLITICAL  ECONOMY  IN  QUEEN  MARGARET  COLLEGE GLASGOW
+LECTURER  ON  POLITICAL  ECONOMY  IN  QUEEN  MARGARET  COLLEGE
+GLASGOW
 
-NEW  YORK BRENTANO'S
+NEW  YORK
+BRENTANO'S
 
 1922,
 
@@ -281,7 +283,8 @@ Limitation  of  the  subject  to  Interest  proper       .  .  .  10
 
 BOOK  I
 
-The  Development  of  the  Problem CHATTER  I
+The  Development  of  the  Problem
+CHATTER  I
 
 THE    OPPOSITION   TO    INTEREST    IN    CLASSICAL    AND    MEDIAEVAL    TIMES
 
@@ -290,6 +293,8 @@ Loan  interest,  or  Usury,  as  evidently  income  without  labour, was  discus
 The  first  period — a  rather  barren  one,  extending  to  the  eighteenth century — is  taken  up  with  the  struggle  for  and against  usury  ......  14-15
 
 xxii  ANALYTICAL    TABLE  OF  CON-TENTS
+
+PAGE
 
 Dislike  of  interest  shown  in  all  undeveloped  stages  of  industry   .  15
 
@@ -352,6 +357,8 @@ Bacon  sees  in  interest  an  economical  necessity,  but  only  tolerates it  
 In  the  seventeenth  century  there  is  great  development  of  theory, especially  in  the  mercantile  Netherlands.  Grotius  theoretically condemns  interest  .....  34
 
 ANALYTICAL    TABLE  OF  CONTENTS  xxiii
+
+PAGE
 
 but  practically  allows  it.  A  few  years  later  the  tide  fairly  turns
 
@@ -517,6 +524,8 @@ a  cost  ;  but  says  nothing  as  to  its  origin      .  .  .  96— f>"'
 
 xxvi  ANAL  YTICAL    TABLE   OF  CONTENTS
 
+PAGE
+
 M'Culloch   finds   that   value   is   determined   by  labour   alone,
 capital  being  only  the  product  of  previous  labour  ;  includes profit  among  costs ;  and  at  the  same  time  defines  profit  as  a
 surplus  ....  ...     97-98
@@ -577,6 +586,8 @@ Surplus  Value  may  conceivably  be  explained  from  productive power  by  asc
 
 ANALYTICAL   TABLE   OF  CONTENTS  xxvii
 
+PAGE
+
 Corresponding  to  these  explanations  are  three  groups  of  theories  :
 (1)  The  Naive  Productivity  theory  ;   (2)  the  Indirect  Pro-
 ductivity theories ;  (3)  the  Use  theories          .  118-119
@@ -634,6 +645,8 @@ Summary  :  failure  of  this  theory  in  either  form  to  explain  Value,
 and  therefore  Surplus  Value  .  .  .  .140
 
 xxviii  ANALYTICAL    TABLE   OF  CONTENTS
+
+PAGE
 
 It  connects  the  undeniable  fact  that  capital  is  productive,  and that  products  of  capitalist  industry,  as  a  rule,  have  value, with  the  phenomenon  of  surplus  value  which  also  appears in  capitalist  production,  and  capital  is  made  the  cause  of surplus  value  .  .  .  .  .  .141
 
@@ -713,7 +726,8 @@ Summary :  interest  is  the  difference  between  the  minuend (product)  and  
 
 BOOK   III
 
-The  Use  Theories CHAPTER  I
+The  Use  Theories
+CHAPTER  I
 
 THE    USB    OF   CAPITAL
 
@@ -746,6 +760,8 @@ But  goods  of  transitory  material,  when  combined  and  transformed by  manu
 
 ANALYTICAL    TABLE   OF  CONTENTS  xxxi
 
+PAGE
+
 In  production,  besides  the  sacrifices  of  existent  wealth  (material and  tools),  and  besides  labour  (manual  and  intellectual),  there is  thus  another  sacrifice,  the  Uses  of  fixed  and  floating  capital over  the  period  of  production.  Immediately  that  any  form of  capital  is  engaged  in  production,  the  disposal  of  it  in  any other  way  is  made  impossible  ;  it  enters,  with  its  exchange value,  into  the  product,  and  is  suspended  till  the  sale  of  the product.  Thus  what  is  paid  for  in  the  product  is  not  simply the  renunciation  of  the  immediate  consumption  of  wealth, but  a  new  use,  consisting  in  the  holding  together  of  the technical  elements  of  the  product  .  .  .  196-198
 
 Superiority  of  this  to  Say's  outline.     Some  inconsistencies  .          199
@@ -773,6 +789,8 @@ of  late  years,  in  Geld  und  Kredit,  conceives  of  the  Use  as  quite dis
 c
 
 xxxii  ANALYTICAL    TABLE  OF  CONTENTS
+
+PAGE
 
 Menger,  who  represents  the  highest  point  of  the  Use  theory, bases  it  on  a  complete  theory  of  value.  His  great  law  :  the value  of  goods  of  higher  rank  (means  of  production)  is  determined by  the  value  of  goods  of  lower  rank  (products)  209-211
 
@@ -806,6 +824,8 @@ The  character  of  material  "goods,"  as  distinct  from  material "  things,"
 The  function  of  goods,  then,  consists  in  the  forth-putting  of  their available  energy,  and  the  use  of  goods  consists  in  the  receiving of  useful  results  from  this  forth-putting  of  energy  .  220
 
 ANALYTICAL    TABLE  Of  CONTENTS  xxxiii
+
+PAGE
 
 This  is  strictly  an  economic  as  well  as  a  physical  conception  ;  its
 
@@ -918,7 +938,8 @@ The  mistake  has  lain  in  considering  that  £100  replaced  now,  is the  f
 
 The  true  conception  of  the  loan:  it  is  a  real  exchange  of  present goods  against  future  goods ;  the  capital  replaced  pltis  interest is  the  full  equivalent  of  the  capital  loaned  .  .  .  259
 
-CHAPTER  X MENGER'S  CONCEPTION  OF  USE
+CHAPTER  X
+MENGER'S  CONCEPTION  OF  USE
 
 "  Disposal  over  goods  for  a  period  of  time,"  as  an  independent
 
@@ -975,6 +996,8 @@ Principal  defect  of  Senior's  theory  :  that  he  represents  interest  as
 an  independent  sacrifice  in  addition  to  labour-sacrifice  .          278
 
 ANALYTICAL    TABLE   OF  CONTENTS  xxxvii
+
+PAGE
 
 A  concrete  example :  a  rustic,  choosing  to  fish  instead  of  shoot or  gather  fruit,  may  estimate  his  sacrifice  in  terms,  either  of the  labour  undergone,  or  the  gratification  intermitted  .  278
 
@@ -1062,7 +1085,8 @@ Similarly,  the  permission  of  interest  may  possibly  be  the  most effectiv
 
 BOOK  VI
 
-The  Exploitation  Theory CHAPTER  I
+The  Exploitation  Theory
+CHAPTER  I
 
 HISTORICAL   SURVEY
 
@@ -1227,6 +1251,8 @@ Criticising  the  theory  as  a  whole,  even  if  it  were  granted  that  it e
 
 xlii  ANALYTICAL    TABLE   OF  CONTENTS
 
+PAGE
+
 be  found  incapable  of  explaining  interest  on  capital  invested in  materials  ;  this  is  easily  proved  where  capital  is  large  and workers  few,  as  in  pearl-stringing  .  .  .  363-364
 
 But  most  clearly  by  the  good  old  illustration  of  the  maturing
@@ -1309,7 +1335,8 @@ well  as  to  the  head  ;  (2)  the  weakness  of  its  critics  .  391
 
 BOOK  VII
 
-Minor  Systems CHAPTER  I
+Minor  Systems
+CHAPTER  I
 
 THE    ECLECTICS
 
@@ -1965,8 +1992,10 @@ assent"  (non  talia  ut  a-ssensum  cxtorqucanf).  But,  on  the other  hand,  
 
 Thus  Grotius  takes  a  hesitating  middle  course  between  the old  and  the  new  doctrine.2
 
-Undecided  views  like  these  were  speedily  left  behind.  In a  few  years  more  others  openly  threw  overboard  not  only  the rational  basis  of  the  prohibition  as  he  had  done,  but  the prohibition  itself.  The  decisive  point  was  reached  shortly before  the  year  1640.  As  if  the  barriers  of  long  restraint had  all  been  torn  down  in  one  day,  a  perfect  flood  of writings  broke  out  in  which  interest  was  defended  with the  utmost  vigour,  and  the  flood  did  not  fall  till  the  principle of  interest,  in  the  Netherlands  at  least,  had  conquered. In  this  abundant  literature  the  first  place,  both  in time  and  rank,  was  taken  by  the  celebrated  Claudius Salmasius.  Of  his  writings,  which  from  1638  followed each  other  at  short  intervals,  the  most  important  are  :
-De  Usuris,  1638;  De  Modo  Usurarum,  1639;  De  Foenore Trapezitico,  1640.  To  these  may  be  added  some  shorter controversial  writings  that  appeared  under  the  pseudonym of  Alexius  a  Massalia  :  Diatriba  de  Mutuo  :  mutuum esse  alienationem,  1640.3  These  writings  almost  by
+Undecided  views  like  these  were  speedily  left  behind.  In a  few  years  more  others  openly  threw  overboard  not  only  the rational  basis  of  the  prohibition  as  he  had  done,  but  the prohibition  itself.  The  decisive  point  was  reached  shortly before  the  year  1640.  As  if  the  barriers  of  long  restraint had  all  been  torn  down  in  one  day,  a  perfect  flood  of writings  broke  out  in  which  interest  was  defended  with the  utmost  vigour,  and  the  flood  did  not  fall  till  the  principle of  interest,  in  the  Netherlands  at  least,  had  conquered. In  this  abundant  literature  the  first  place,  both  in time  and  rank,  was  taken  by  the  celebrated  Claudius
+Salmasius.  Of  his  writings,  which  from  1638  followed each  other  at  short  intervals,  the  most  important  are  :
+De  Usuris,  1638;  De  Modo  Usurarum,  1639;  De  Foenore
+Trapezitico,  1640.  To  these  may  be  added  some  shorter controversial  writings  that  appeared  under  the  pseudonym of  Alexius  a  Massalia  :  Diatriba  de  Mutuo  :  mutuum esse  alienationem,  1640.3  These  writings  almost  by
 
 1  De  Jure  Pacis  ac  Belli,  book  ii.  cap.  xii.  pp.  20,  21.
 
@@ -2172,7 +2201,8 @@ How  strange  in  the  meantime  the  once  widespread  doctrine of  the  canoni
 
 arguments  of  the  ancient  writers  and  of  the  canonists  are  only mentioned  to  afford  welcome  matter  for  witty  remarks,  and Aristotle,  as  the  discoverer  of  the  argument  of  the  sterility  of money,  is  bantered  in  the  words :  "  As  fate  would  have  it,  that great  philosopher,  with  all  his  industry  and  all  his  penetration, notwithstanding  the  great  number  of  pieces  of  money  that  had passed  through  his  hands  (more  perhaps  than  ever  passed through  the  hands  of  philosopher  before  or  since),  and  notwithstanding the  enormous  pains  he  had  bestowed  on  the  subject of  generation,  had  never  been  able  to  discover  in  any  piece  of money  any  orgats  for  generating  any  other  such  piece."
 
-Italy  stood  immediately  under  the  eye  of  the  Eoman Church.  But  Italy  was  the  country  in  Europe  that  earliest attained  a  great  position  in  trade  and  commerce ;  and  on  that account  it  was  bound  to  be  the  first  to  find  the  pressure  of  the canon  prohibition  unbearable.  The  general  attitude  towards it  may  be  explained  by  two  considerations ;  that  nowhere  in Europe  did  the  prohibition  of  interest  remain  in  fact  more inoperative,  and  that  nowhere  in  Europe  was  it  so  late  before the  theorists  ventured  to  oppose  the  Church's  statute.
+Italy  stood  immediately  under  the  eye  of  the  Eoman
+Church.  But  Italy  was  the  country  in  Europe  that  earliest attained  a  great  position  in  trade  and  commerce ;  and  on  that account  it  was  bound  to  be  the  first  to  find  the  pressure  of  the canon  prohibition  unbearable.  The  general  attitude  towards it  may  be  explained  by  two  considerations ;  that  nowhere  in Europe  did  the  prohibition  of  interest  remain  in  fact  more inoperative,  and  that  nowhere  in  Europe  was  it  so  late  before the  theorists  ventured  to  oppose  the  Church's  statute.
 
 Everything  that  could  be  done  to  evade  the  formally  valid prohibition  was  done ;  and  it  seems  that  these  attempts  were sufficiently  successful  for  all  the  requirements  of  practical  life.
 The  most  convenient  forms  of  evasion  were  offered  by  the  traffic in  bills,  which  had  its  home  in  Italy,  and  by  the  stipulation  of interesse  for  "  indemnification."  The  temporal  legislation  offered ready  and  willing  assistance  to  such  evasion  from  a  very  early period  by  allowing  the  interest  to  be  arranged  beforehand,  at  a fixed  rate  of  percentage  on  the  capital  lent.  It  only  fixed a  maximum  which  could  not  be  exceeded.1
@@ -2308,7 +2338,8 @@ the  hiring  of  any  durable  thing  like  a  diamond.  "  What ! "  he says,  
 
 But  a  moment  later  Turgot  himself  does  not  hesitate  at metaphysical  abstraction  and  legal  hair-splitting.  To  refute the  argument  that  the  debtor  becomes  proprietor  of  the borrowed  money,  and  that  its  use  consequently  belongs  to him,  he  makes  out  a  property  in  the  value  of  the  money,  and distinguishes  it  from  the  property  in  the  piece  of  metal ;  the latter  of  course  passing  over  to  the  debtor,  the  former  remaining behind  with  the  creditor.
 
-Very  remarkable,  finally,  are  some  passages  in  which Turgot,  following  Galiani's  example,  emphasises  the  influence of  time  on  the  valuation  of  goods.  In  one  place  he  draws  the parallel  already  familiar  to  us  between  exchange  and  loans.
+Very  remarkable,  finally,  are  some  passages  in  which
+Turgot,  following  Galiani's  example,  emphasises  the  influence of  time  on  the  valuation  of  goods.  In  one  place  he  draws  the parallel  already  familiar  to  us  between  exchange  and  loans.
 Just  as  in  exchange  transactions  we  give  less  money  in  one place  to  receive  a  greater  sum  in  another  place,  so  in  the  loan we  give  less  money  at  one  point  of  time  to  receive  more money  at  another  point  of  time.  The  reason  of  both  phenomena is,  that  the  difference  of  time,  like  that  of  place,  indicates a  real  difference  in  the  value  of  money  (§  23).  On  another occasion  he  alludes  to  the  notorious  difference  that  exists  between the  value  of  a  present  sum  and  the  value  of  a  sum only  obtainable  at  a  future  period  (§  27);  and  a  little  later  he exclaims:  "If  these  gentlemen  suppose  that  a  sum  of  1000 francs  and  a  promise  of  1000  francs  possess  exactly  the  same value,  they  put  forward  a  still  more  absurd  supposition;  for if  these  two  things  were  of  equal  value,  why  should  any  one borrow  at  all  ? "
 
 Unfortunately,  however,  Turgot  has  not  followed  out  this pregnant  idea.  It  is,  I  might  say,  thrown  in  with  his  other arguments,  without  having  any  organic  connection  with  them ; indeed,  properly  speaking,  it  stands  in  opposition  to  them.  For if  interest  and  the  replacement  of  capital  only  make  up  together
@@ -2814,7 +2845,8 @@ It  has,  it  need  scarcely  be  said,  no  validity  whatever  for  those who,
 
 I  ask,  therefore,  Assuming  the  correctness  of  the  rent theory  and  of  the  wage  fund  theory,  is  the  rate  of  profit,  or, for  that  matter,  the  existence  of  profit,  explained  by  Eicardo's theory  ?
 
-The  answer  will  be  in  the  negative,  and  that  because Eicardo  has  mistaken  what  are  simply  accompanying  circumstances of  the  phenomenon  for  its  cause.  The  matter  stands thus.
+The  answer  will  be  in  the  negative,  and  that  because
+Eicardo  has  mistaken  what  are  simply  accompanying  circumstances of  the  phenomenon  for  its  cause.  The  matter  stands thus.
 
 It  is  quite  right  to  say  that  wage,  profit,  and  return  of production  do,  after  deduction  of  possible  land -rent,  stand in  an  iron  connection.  It  is  quite  right  to  say  that  the  profit of  capital  can  never  amount  to  more,  and  never  to  less,  than the  difference  between  return  and  wage.  But  it  is  false  to interpret  this  connection  as  implying  that  the  amount  of  the return  and  the  amount  of  the  wage  are  the  determining,  and the  amount  of  profit  simply  the  determined.  Just  as  plausibly as  Eicardo  has  explained  the  rate  of  profit  as  a  result  of  the rate  of  wages  might  he  have  explained  the  rate  of  wages as  a  result  of  the  rate  of  profit.  He  has  not  done  so  because he  rightly  recognised  that  the  rate  of  wages  rests  on  independent grounds,  and  grounds  peculiar  to  the  factor,  labour.
 But  what  Eicardo  recognised  in  the  case  of  wages  he  has overlooked  in  the  case  of  profit.  Profit,  too,  has  grounds  that determine  its  amount  arising  out  of  circumstances  peculiar  to itself.  Capital  does  not  simply  take  what  remains  over ;  it knows  how  to  exact  its  own  proper  share.  Now  an  efficient explanation  of  profit  would  have  to  bring  into  prominence just  those  considerations  that  appear  on  the  side  of  the  factor "  capital,"  and  prevent  the  absorption  of  profit  by  wages  just as  effectually  as,  e.g.  the  labourer's  necessary  subsistence prevents  the  absorption  of  wages  by  interest.  But  Eicardo entirely  fails  to  give  this  prominence  to  the  specific  grounds that  determine  the  rate  of  interest.
@@ -2861,7 +2893,8 @@ But  the  impression  we  get  that  Ricardo  held  this  decided opinion  is  n
 
 have  represented  the  "  labour  principle "  as  Ricardo's  real opinion,  and  the  capitalist  modification  which  he  conceded as  simply  an  illogical  conclusion.1
 
-Thus  also  on  the  question  whence  profit  comes  we  see Ricardo  take  an  undecided  position ;  not  hesitating  so  markedly as  his  master,  Adam  Smith,  but  undecided  enough  to  warrant his  retention  in  the  ranks  of  the  Colourless  theorists.
+Thus  also  on  the  question  whence  profit  comes  we  see
+Ricardo  take  an  undecided  position ;  not  hesitating  so  markedly as  his  master,  Adam  Smith,  but  undecided  enough  to  warrant his  retention  in  the  ranks  of  the  Colourless  theorists.
 
 Ricardo's  great  contemporary,  Malthus,  has  not  expressed himself  much  more  distinctly  than  Ricardo  on  the  subject  of interest.  Yet  there  are  certain  expressions  in  his  writings which  allow  us  to  separate  him  from  the  entirely  Colourless writers,  and  class  him  among  the  Productivity  theorists.
 
@@ -2972,7 +3005,8 @@ Profit  is  simply  a  self-explanatory  and  necessary  fact.  The price  of  c
 
 If  on  one  occasion  M'Leod  describes  the  origin  of  loan interest,  the  immediate  circumstances  of  the  illustration  in which  he  does  so  are  selected  in  such  a  way  that  the  obtaining of  an  "  increase "  from  the  capital  lent  admits  of  being  represented as  a  natural  self  -  intelligible  thing,  requiring  no explanation.  He  makes  the  capitalist  lend  seed  and  sheep,2 but  even  where  the  capital  lent  is  one  that  does  not  consist  of naturally  fruitful  objects,  he  considers  the  emergence  of  an increase  as  equally  self-explanatory.  That  any  one  should think  otherwise — that  any  one  should  even  doubt  the  justifiability of  profit,  he  appears,  in  spite  of  the  wide  dissemination of  socialistic  ideas  in  his  time,  to  have  no  suspicion.  To  him it  is  perfectly  clear  that  "  when  a  man  employs  his  own  capital in  trade  he  is  entitled  to  retain  for  his  own  use  all  the  profit resulting  from  such  operations,  whether  these  profits  be  20  per cent,  100  per  cent,  or  1000  per  cent ;  and  if  any  one  of superior  powers  of  invention  were  to  employ  his  capital  in producing  a  machine,  he  might  realise  immense  profits  and accumulate  a  splendid  fortune,  and  no  one  in  the  ordinary possession  of  their  senses  would  grudge  it  him."  J
 
-At  the  same  time  M'Leod  plays  the  severe  critic  on  other interest  theories.  He  rejects  the  doctrine  that  profit  is  a constituent  of  the  costs  of  production.*  He  controverts Pdcardo's  statement  that  the  height  of  profit  is  limited  by the  height  of  wages.5  He  condemns  alike  M'Culloch's  strange Labour  theory  and  Senior's  acute  Abstinence  theory.6  And  yet these  critical  attacks  never  seem  to  have  suggested  to  him  one single  view  which  might  be  put  in  place  of  the  opinions  he rejects.
+At  the  same  time  M'Leod  plays  the  severe  critic  on  other interest  theories.  He  rejects  the  doctrine  that  profit  is  a constituent  of  the  costs  of  production.*  He  controverts
+Pdcardo's  statement  that  the  height  of  profit  is  limited  by the  height  of  wages.5  He  condemns  alike  M'Culloch's  strange Labour  theory  and  Senior's  acute  Abstinence  theory.6  And  yet these  critical  attacks  never  seem  to  have  suggested  to  him  one single  view  which  might  be  put  in  place  of  the  opinions  he rejects.
 
 1  Elements,  pp.  ~6,  77,  81,  202,  226,  etc.  -  Ibid.  p.  62.
 
@@ -3019,7 +3053,8 @@ This  accumulated  labour  also  must  bear  a  rent,  the  rente mobiliere,  co
 
 But  as  to  why  labour  accumulated  in  these  three  forms should  bear  rent  we  are  told  almost  nothing  by  Canard.  Landrent  he  accepts  as  a  natural  fact  not  requiring  explanation.1 In  the  same  way  he  treats  the  rente  industrielle,  contenting himself  with  saying  that  "  skilled  labour "  must  produce  the rent  of  the  capital  that  has  been  devoted  to  the  acquisition of  knowledge  (p.  10).  And  for  the  rente  mobiliere,  our  interest on  capital,  he  lays  down  a  proposition  which  explains  nothing, and  embellishes  it  with  details  evidently  intended  to  accompany an  explanation.  "  Commerce,  accordingly,  like  the  other two  sources  of  rent,  presupposes  an  accumulation  of  superfluous labour  which  must,  in  consequence,  bear  a  rent "  (qui  doit  par consequent  produire  une  rente),  p.  12.  But  there  is  nothing whatever  to  justify  this  par  consequent,  unless  Canard,  perhaps, considers  that  the  bare  fact  of  labour  having  been  accumulated is  sufficient  ground  for  its  obtaining  a  rent;  and  so  far  he  has not  said  so.  He  has  certainly  said  that  all  rents  are  traceable to  accumulated  labour,  but  he  has  not  said  that  all  accumulated labour  must  bear  a  rent — a  proposition  which,  in  any  case,  is quite  different  from  the  other,  and  would  have  been  a  matter for  proof  as  well  as  assertion.
 
-If  we  take  an  analysis  which  follows  later  (p.  13),  to the  effect  that  all  three  kinds  of  rent  must  stand  equal  in importance,  then  undoubtedly  we  can  make  out  a  certain foundation  for  interest,  although  Canard  has  not  put  it  into words ;  a  foundation  which  would  agree  in  essence  with Turgot's  Fructification  theory.  If  it  is  a  natural  fact  that capital  invested  in  land  bears  rent,  then  all  capitals  otherwise invested  must  bear  rent,  or  else  everybody  would  invest in  land.  But  if  this  be  Canard's  explanation—  and  it  may at  least  be  read  between  the  lines — we  have  already,  when
+If  we  take  an  analysis  which  follows  later  (p.  13),  to the  effect  that  all  three  kinds  of  rent  must  stand  equal  in importance,  then  undoubtedly  we  can  make  out  a  certain foundation  for  interest,  although  Canard  has  not  put  it  into words ;  a  foundation  which  would  agree  in  essence  with
+Turgot's  Fructification  theory.  If  it  is  a  natural  fact  that capital  invested  in  land  bears  rent,  then  all  capitals  otherwise invested  must  bear  rent,  or  else  everybody  would  invest in  land.  But  if  this  be  Canard's  explanation—  and  it  may at  least  be  read  between  the  lines — we  have  already,  when
 
 1  "The  earth  has  only  been  cultivated  bccai  se  i  ;  product  was  able,  not  o.  Ay to  compensate  the  annual  labour  of  cultivation,  but  also  to  recompense  the advances  of  labour  which  its  first  and  original  cultivation  cost.  This  superfluity it  is  which  forms  the  rent  of  land  "  (p.  5).
 
@@ -3279,7 +3314,8 @@ Between  the  two  views  there  is  a  strong  and  real  antagonism,— strong
 
 The  one  treats  the  phenomenon  of  interest  as  above  all  a problem  of  production ;  the  other  treats  it  as  a  problem  of distribution.  The  one  finishes  its  explanation  by  referring simply  to  a  fact  of  production :  capital  produces  surplus  value, therefore  there  is  surplus  value,  and  there  is  no  occasion  for further  question.  The  other  theory  only  rests  by  the  way  on the  co-operation  of  capital  in  production,  which  it  of  course presupposes.  It  finds  its  centre  of  gravity,  however,  in  the social  formations  of  value  aud  price.  By  his  first  view,  Say stands  in  the  rank  of  the  pure  Productivity  theorists;  by his  second  he  opens  the  series  of  the  very  interesting  and important  Use  theories.
 
-Following  the  plan  of  statement  indicated,  I  pass  over Say's  Use  theory  in  the  meantime,  to  consider  the  development taken  by  the  Naive  Productivity  theory  after  him.
+Following  the  plan  of  statement  indicated,  I  pass  over
+Say's  Use  theory  in  the  meantime,  to  consider  the  development taken  by  the  Naive  Productivity  theory  after  him.
 
 Of  development  in  the  strict  sense  of  the  word  we  need scarcely  speak.  The  most  conspicuous  feature  of  the  Naive Productivity  theories  is  the  silence  in  which  they  pass  over the  causal  relation  between  the  productive  power  of  capital and  its  asserted  effect,  the  "  surplus  value "  of  products.
 Thus  there  is  no  substance  to  develop,  and  the  historical course  of  these  theories,  therefore,  is  nothing  but  a  somewhat monotonous  series  of  variations  on  the  simple  idea  that  capital produces  surplus  value.  No  true  development  is  to  be  looked for  till  the  succeeding  stage — that  of  the  Indirect  Productivity theories.
@@ -3293,7 +3329,9 @@ CHAP,  ii  SCHON,  RIEDEL  127
 labour,  and  interest  on  capital — in  explanatory  connection with  the  three  factors  of  production.  A  few  writers  who  do so  in  an  undecided  kind  of  wayv  and  add  ideas  taken  from theories  which  trace  interest  to  a  different  origin,  have  been already  mentioned  in  the  chapter  on  the  Colourless  theories.
 
 But  it  was  not  long  before  Say's  conception  was  applied  with more  definiteness  to  the  explanation  of  interest.  The  first  to  do so  was  Schon.1  The  explanation  he  gives  is  very  short.  He first  claims  for  capital,  in  fairly  modest  words,  the  character  of being  a  "third  and  distinct  source  of  wealth,  although  an indirect  source"  (p.  47).  But  at  the  same  time  he  considers  it proved  and  evident  that  capital  must  produce  a  "rent."  For "  the  produce  belongs  originally  to  those  who  co-operated towards  its  making"  (p.  82),  and  "it  is  clear  that  the  national produce  must  set  aside  as  many  distinct  rents  as  there  are categories  of  productive  powers  and  instruments"  (p.  87).
-Any  further  proof  is,  very  characteristically,  not  considered necessary.  Even  the  opportunity  he  gets  when  attacking Adam  Smith  does  not  draw  from  him  any  more  detailed  reasoning for  his  own  view.  He  contents  himself  with  blaming Adam  Smith,  in  general  terms,  for  only  considering  the  immediate workers  as  taking  part  in  production,  and  overlooking the  productive  character  of  capital  and  land — an  oversight which  led  him  into  the  mistake  of  thinking  that  the  rent  of capital  has  its  cause  in  a  curtailment  of  the  wages  of  labour (p.  85).
+Any  further  proof  is,  very  characteristically,  not  considered necessary.  Even  the  opportunity  he  gets  when  attacking
+Adam  Smith  does  not  draw  from  him  any  more  detailed  reasoning for  his  own  view.  He  contents  himself  with  blaming
+Adam  Smith,  in  general  terms,  for  only  considering  the  immediate workers  as  taking  part  in  production,  and  overlooking the  productive  character  of  capital  and  land — an  oversight which  led  him  into  the  mistake  of  thinking  that  the  rent  of capital  has  its  cause  in  a  curtailment  of  the  wages  of  labour (p.  85).
 
 Eiedel  gives  the  new  doctrine  with  more  detail  and  with greater  distinctness.2  He  devotes  to  its  statement  a  special paragraph  to  which  he  gives  the  title  "  Productivity  of  Capital," and  in  the  course  of  this  he  expresses  himself  as  follows  :  "  The productivity  which  capital  when  employed  universally  possesses is  manifest  on  observation  of  the  fact  that  material  values which  have  been  employed,  with  a  view  to  production,  in aiding  nature  and  labour,  are,  as  a  rule,  not  only  replaced,  but assist  towards  a  surplus  of  material  values,  which  surplus  could not  be  brought  into  existence  without  them.  .  .  .  The  product of  capital  is  to  be  regarded  as  that  which  in  any  case  results from  an  employment  of  capital  towards  the  origination  of
 
@@ -3328,10 +3366,12 @@ K
 
 he  calls  special  attention  to  the  fact  that,  in  the  fixing of  the  price  for  the  use  of  the  boat,  the  150  days' privatiou  of  the  fisherman  who  saved  w-ii.d  be  a  weighty consideration ;  and  he  says  that  interest  might  be  called  a payment  for  abstinence  in  the  same  way  as  the  wage  of  labour is  called  a  payment  for  industry.  In  other  respects  too  there are  many  ill  concealed  contradictions.  Among  other  things, it  agrees  very  badly  with  the  productive  power  of  capital which  Eoscher  assumes  to  be  self-evident,  when  in  §  183  he declares  the  "use  value  of  capital  to  be  in  most  cases synonymous  with  the  skill  of  the  labourer  and  the  richness  of the  natural  powers  which  are  connected  with  it"
 
-Evidently  the  authority  which  the  respected  name  of Koscher  enjoys  among  German  economists  has  stood  him  in good  stead  with  his  interest  theory.  If  what  I  have  said  be correct,  his  theory  has  a  very  modest  claim  indeed  to  the cardinal  theoretic  virtues  of  unity,  logic,  and  throughness ;  yet it  has  met  with  acceptance  and  imitation  in  many  quarters.1
+Evidently  the  authority  which  the  respected  name  of
+Koscher  enjoys  among  German  economists  has  stood  him  in good  stead  with  his  interest  theory.  If  what  I  have  said  be correct,  his  theory  has  a  very  modest  claim  indeed  to  the cardinal  theoretic  virtues  of  unity,  logic,  and  throughness ;  yet it  has  met  with  acceptance  and  imitation  in  many  quarters.1
 
 In  France  Say's  Productivity  theory  obtained  as  much popularity  as  in  Germany.  It  became  unmistakably  the fashionable  theory,  and  even  the  violent  attacks  made  on  it after  1840  by  the  socialists,  especially  by  Proudhon,  did  but little  to  prevent  its  spread.  It  is  singular,  however,  that  it was  seldom  accepted  simpliciter  by  the  French  writers.
-Almost  all. who  adopted  it  added  on  elements  taken  from  one or  even  more  theories  inconsistent  with  it.  This  was  the  case — to  name  only  a  few  of  the  most  influential  writers — with  Rossi and  Molinari,  with  Josef  Gamier,  and  quite  lately  with Cauwes  and  Leroy-Beaulieu.
+Almost  all. who  adopted  it  added  on  elements  taken  from  one or  even  more  theories  inconsistent  with  it.  This  was  the  case — to  name  only  a  few  of  the  most  influential  writers — with  Rossi and  Molinari,  with  Josef  Gamier,  and  quite  lately  with
+Cauwes  and  Leroy-Beaulieu.
 
 1  I  venture  to  pass  over  a  goodly  number  of  German  writers  who  since  Roscher'a time  have  simply  repeated  the  doctrine  of  the  productive  power  of  capital,  without adding  anything  to  it.  Of  these  Friedrich  Kleinwachter  may  be  mentioned  as one  who  has  worked  at  the  doctrine,  if  not  with  much  more  success,  at  least with  greater  thoroughness  and  care.  See  "Beitrag  zum  Lehre  vom  Eapital" (Hildebrand's  Jahrbucher,  vol.  ix.  1867,  pp.  310-326,  369-421)  and  his  contribution to  Schonberg's  Handbuch.  In  the  same  category  may  be  put  Schulze-Delitzsch.  For  his  views,  which,  like  Roscher's,  are  somewhat  eclectic,  and  not free  from  contradictions,  see  his  Kapitel  zu  einem  Deutschen  Arbeiterkatechismus, Leipzig,  1863,  p.  24.
 
@@ -3541,7 +3581,8 @@ This  phenomenon,  however,  Lauderdale  explains,  should not  mislead  us.  It
 
 In  this  way  Lauderdale  thinks  he  has  satisfactorily  established that  the  cause  and  source  of  profit  lies  in  a  saving  of labour,  or  of  the  wages  of  labour.
 
-Has  he  really  succeeded  in  establishing  this  ?  Has Lauderdale  in  the  foregoing  passages  really  explained  the origin  of  interest  ?  A  careful  examination  of  his  arguments will  very  soon  enable  us  to  answer  this  question  in  the negative.
+Has  he  really  succeeded  in  establishing  this  ?  Has
+Lauderdale  in  the  foregoing  passages  really  explained  the origin  of  interest  ?  A  careful  examination  of  his  arguments will  very  soon  enable  us  to  answer  this  question  in  the negative.
 
 No  fault  can  be  found  with  the  starting-point  that  he takes  for  his  argument.  It  is — to  continue  Lauderdale's  own illustration — quite  correct  to  say  that  one  man  with  a  knitting loom  may  turn  out  as  many  stockings  in  a  day  as  six  hand knitters.  It  is  quite  correct,  also,  to  say  that,  where  the  loom is  an  object  of  monopoly,  its  owner  may  easily  secure  for  its
 
@@ -3673,7 +3714,8 @@ It  is  from  such  pictures  that  we  have  to  put  together  Carey's theory.
 
 He  deals  with  our  subject  ostensibly  in  the  forty -first chapter  of  his  Principles,  under  the  title,  "  Wages,  Profit,  and Interest"  After  a  few  introductory  words  the  following picture  occurs  in  the  first  paragraph : —
 
-"Friday  had  no  canoe,  nor  had  he  acquired  the  mental capital  required  for  producing  such  an  instrument.  Had Crusoe  owned  one,  and  had  Friday  desired  to  borrow  it,  the former  might  thus  have  answered  him —
+"Friday  had  no  canoe,  nor  had  he  acquired  the  mental capital  required  for  producing  such  an  instrument.  Had
+Crusoe  owned  one,  and  had  Friday  desired  to  borrow  it,  the former  might  thus  have  answered  him —
 
 " '  Fish  abound  at  some  little  distance  from  the  shore, whereas  they  are  scarce  in  our  immediate  neighbourhood.
 Working  without  the  help  of  my  canoe,  you  will  scarcely,  with all  your  labour,  obtain  the  food  required  for  the  preservation of  life ;  whereas,  with  it,  you  will,  with  half  your  time,  take as  many  fish  as  will  supply  us  both.  Give  me  three-fourths of  all  you  take,  and  you  shall  have  the  remainder  for  your services.  This  will  secure  you  an  abundant  supply  of  food, leaving  much  of  your  time  unoccupied,  to  be  applied  to  giving yourself  better  shelter  and  better  clothing.'
@@ -4144,7 +4186,8 @@ HISTORICAL    STATEMENT
 
 THE  development  of  the  Use  theory  is  associated  for  the  most part  with  three  names.  J.  B.  Say  first  suggested  it ;  Hermann worked  out  the  nature  and  essence  of  the  Uses,  and  so  put the  theory  on  a  firm  foundation ;  Menger  gave  it  the  most complete  form  of  which,  in  my  opinion,  it  is  capable.  All  the writers  that  come  between  take  one  or  other  of  these  as  their model,  and  although  some  of  them  are  well  worthy  of attention,  they  are  of  secondary  importance  to  those  just mentioned.
 
-There  are  two  things  that  strike  us  in  looking  over  the list  of  these  writers.  The  first  is  that,  with  the  single  exception of  Say,  the  working  out  of  the  Use  theory  has  been  done entirely  by  German  science.  And  the  other  is  that  in Germany  this  theory  seems  to  have  attracted  the  marked preference  of  our  most  thorough  and  acute  thinkers.  At  least we  find  represented  here  a  remarkable  number  of  the  best names  in  German  science.
+There  are  two  things  that  strike  us  in  looking  over  the list  of  these  writers.  The  first  is  that,  with  the  single  exception of  Say,  the  working  out  of  the  Use  theory  has  been  done entirely  by  German  science.  And  the  other  is  that  in
+Germany  this  theory  seems  to  have  attracted  the  marked preference  of  our  most  thorough  and  acute  thinkers.  At  least we  find  represented  here  a  remarkable  number  of  the  best names  in  German  science.
 
 We  have  already  considered  at  length  the  doctrine  of  Say, the  founder  of  this  school.1  In  his  writings  Productivity theory  and  Use  theory  grow  up  side  by  side ;  so  much  so that  neither  seems  to  come  before  or  be  subordinate  to  the other ;  and  the  historian  of  theory  has  no  alternative  but  to consider  Say  as  the  representative  of  both  theories.  As basis  for  what  follows  I  shall  recapitulate  very  briefly  the line  of  thought  followed  in  such  of  his  ideas  as  belong  properly to  the  Use  theory.
 
@@ -4399,7 +4442,8 @@ quantity,  speaking  generally,  is  of  no  importance.  Or  does  he mean  the
 
 In  Germany  many  writers  of  note  have  accepted  Hermann's Use  theory,  and  given  it  their  strong  support.
 
-One  very  clear-headed  follower  of  his  is  Bernhardi.1 Without  developing  the  theory  any  further, — for  he  contents himself  with  quoting  Hermann's  doctrine  incidentally,  and expressing  agreement  with  it,2 — he  shows  his  originality  and profound  thinking  by  a  number  of  fine  criticisms,  directed principally  against  the  English  school.3  He  has,  too,  a  word  of censure  for  the  school  that  stands  at  the  opposite  extreme,  the blind  Productivity  theorists,  with  their  "  strange  contradiction  " of  ascribing  to  the  dead  tool  an  independent  living  activity  (p.
+One  very  clear-headed  follower  of  his  is  Bernhardi.1
+Without  developing  the  theory  any  further, — for  he  contents himself  with  quoting  Hermann's  doctrine  incidentally,  and expressing  agreement  with  it,2 — he  shows  his  originality  and profound  thinking  by  a  number  of  fine  criticisms,  directed principally  against  the  English  school.3  He  has,  too,  a  word  of censure  for  the  school  that  stands  at  the  opposite  extreme,  the blind  Productivity  theorists,  with  their  "  strange  contradiction  " of  ascribing  to  the  dead  tool  an  independent  living  activity  (p.
 307).
 
 Mangoldt  again  takes  the  same  ground  as  Hermann,  and diverges  from  him  only  in  unimportant  particulars.  Thus  he gives  even  less  importance  to  the  "  productivity  of  capital "  in the  formation  of  interest.4  He  would  go  so  far  as  abolish  that expression  as  incorrect,  although  he  does  not  scruple  to  use  it himself  "  for  the  sake  of  brevity."5  Thus,  too,  where  Hermann puts  the  height  of  interest  in  inverse  ratio  to  the  productivity of  capital,  Mangoldt  puts  it  in  direct  ratio ;  indeed,  he  accepts Thlinen's  formula,  and  puts  it  in  direct  ratio  to  the  "last applied  dose  of  capital."
@@ -4434,7 +4478,8 @@ explicitly  admits  that  in  the  use,  besides  the  personal  element, there 
 
 Even  in  his  later  systematic  work,  the  Bau  und  Leben  des sozialen  Korpers}  Schaffle's  views  have  not  developed  into a  completely  clear  and  consistent  theory.  While  he  has got  beyond  the  old  Use  theory  in  one  respect,  in  another  he has  come  nearer  to  it.  In  the  Bau  und  Leben  he  always  looks upon  interest  as  a  "  return  to  the  use  (Nutzwng)  of  capital," which  use  at  all  times  maintains  an  economical  value.  In this  he  gives  up  the  subjective  meaning  of  use,  and  now  treats it  unambiguously  as  a  purely  objective  element  contributed by  goods.  He  speaks  of  the  uses  as  "  functions  of  goods,"  as "  equivalents  of  useful  materials  in  living  labour,"  as  "  living energies  of  impersonal  social  substance."  Even  in  the  socialist state  this  objective  use  would  retain  its  independent  value, and  thereby  preserve  its  capacity  to  yield  interest.  The phenomenon  of  interest  can  only  disappear  if,  in  the  socialist state,  the  community,  as  sole  owner  of  capital,  should  contribute the  valuable  use  of  capital  gratuitously ;  in  which  case  the return  from  it  would  go  to  the  advantage  of  the  entire  social body  (iii.  p.  491).  On  the  other  hand,  Schaffle  rather  diverges from  the  old  Use  theory  in  not  acknowledging  the  use  of capital  as  an  ultimate  and  original  element  in  production,  and in  tracing  all  costs  of  production  to  labour  alone  (iii.  pp.  273, 274).  But  in  doing  so  he  chances  on  another  line  of explanation,  which  I  shall  have  to  discuss  at  length  in  another connection.
 
-While  these  followers  of  Hermann  have  not  developed his  theory  so  much  as  broadened  it,  Knies  may  fairly  claim  to have  improved  it  in  some  essential  respects.  He  has  made no  change  in  its  fundamental  ideas,  but  he  has  given  these fundamental  ideas  a  much  clearer  and  more  unambiguous expression  than  Hermann  himself  gave  them.  That  Hermann's theory  was  very  much  in  want  of  such  improvement  was 1  Second  edition,  Tubingen,  1881.
+While  these  followers  of  Hermann  have  not  developed his  theory  so  much  as  broadened  it,  Knies  may  fairly  claim  to have  improved  it  in  some  essential  respects.  He  has  made no  change  in  its  fundamental  ideas,  but  he  has  given  these fundamental  ideas  a  much  clearer  and  more  unambiguous expression  than  Hermann  himself  gave  them.  That  Hermann's theory  was  very  much  in  want  of  such  improvement  was
+1  Second  edition,  Tubingen,  1881.
 
 HISTORY  OF  THE  USE  THEORY  BOOK  in
 
@@ -4507,7 +4552,8 @@ which  I  have  given  in  very  condensed  form  in  the  text,  I  must  refer
 
 To  this  Menger  gives  the  following  acute  answer.1
 
-The  transformation  of  means  of  production  into  products (or,  shortly,  Production)  always  demands  a  certain  period  of time,  sometimes  long,  sometimes  short.  For  the  purposes  of production  it  is  necessary  that  a  person  should  not  only  have the  productive  goods  at  his  disposal  for  a  single  moment  inside that  period  of  time,  but  should  retain  them  at  his  disposal and  bind  them  together  in  the  process  of  production  over  the whole  period  of  time.  One  of  the  conditions  of  production, therefore,  is  this :  the  disposal  over  quantities  of  real  capital during  definite  periods  of  time.  .It  is  in  this  Disposal  that Menger  places  the  essential  nature  of  the  use  of  capital.
+The  transformation  of  means  of  production  into  products
+(or,  shortly,  Production)  always  demands  a  certain  period  of time,  sometimes  long,  sometimes  short.  For  the  purposes  of production  it  is  necessary  that  a  person  should  not  only  have the  productive  goods  at  his  disposal  for  a  single  moment  inside that  period  of  time,  but  should  retain  them  at  his  disposal and  bind  them  together  in  the  process  of  production  over  the whole  period  of  time.  One  of  the  conditions  of  production, therefore,  is  this :  the  disposal  over  quantities  of  real  capital during  definite  periods  of  time.  .It  is  in  this  Disposal  that Menger  places  the  essential  nature  of  the  use  of  capital.
 
 The  use  of  capital,  or  the  disposal  over  capital,  thus  described, in  so  far  as  it  is  in  demand  and  is  not  to  be  had  in sufficient  quantity,  may  now  obtain  a  value,  or,  in  other  words, may  become  an  economical  good.  When  this  happens, — as  is usually  the  case, — then,  over  and  above  the  other  means  of production  employed  in  the  making  of  a  concrete  product  (over and  above,  e.g.  the  raw  materials,  auxiliary  materials,  labour,  and so  on),  there  enters  into  the  sum  of  value  contained  in  the anticipated  product,  the  disposal  over  those  goods  that  are required  for  the  production,  or  the  use  of  capital.  And since,  on  that  account,  in  this  sum  of  value  there  must remain  something  for  the  economical  good  we  have  called  "  use of  capital,"  the  other  means  of  production  cannot  account  for the  full  amount  of  the  value  of  the  anticipated  product.  This is  the  origin  of  the  difference  in  value  between  the  concrete capital  thrown  into  production  and  the  product ;  and  this  at the  same  time  is  the  origin  of  interest.2
 
@@ -4810,7 +4856,8 @@ CHAP,  vii     CRITICISM:  SAY,  SCHAFFLE,  HERMANN          233
 
 of  the  subjective  interpretations  of  his  earlier  work,  which  are inconsistent  with  the  character  of  the  Use  theory,  and  which have  been  quietly  withdrawn  in  the  latest  edition  of  his  Bau und  Lehen.  In  the  later  work,  however,  he  calls  goods  "  stores of  useful  energies"  (iii.  p.  258),  and  he  calls  uses  "functions of  goods,"  "equivalents  of  useful  materials  in  living labour"  (iii.  pp.  258,  259),  "living  energies  of  impersonal social  substance"  (p.  313).  This  is  all  quite  correct;  but  the function  of  goods,  the  forthputting  of  useful  energies,  is nothing  else  than  our  Material  Services,  and  these,  as  we have  shown,  find  their  equivalent  not  in  net  interest,  as Schaffle  assumes,  but  in  gross  interest,  or,  in  the  case  of  perishable goods,  in  their  capital  value.  Say  and  Schaffle,  therefore, have  misunderstood  what  it  was  they  had  to  prove,  and  their arguments  are  therefore  entirely  beside  the  mark.
 
-The  way  in  which  Hermann  arrives  at  his  independent "  use  "  (Nutzung)  has  quite  a  psychological  interest.
+The  way  in  which  Hermann  arrives  at  his  independent
+"  use  "  (Nutzung)  has  quite  a  psychological  interest.
 
 His  first  introduction  of  the  conception  occurs  when speaking  of  the  use  of  durable  goods.  "  Land,  dwellings,  tools, books,  money,  have  durable  use  value.  Their  use,  for  the time  that  they  last,  may  be  conceived  of  as  a  good  in  itself, and  may  obtain  for  itself  an  exchange  value  which  we  call interest." l  Here  no  special  evidence  is  adduced  for  the existence  of  an  independent  use  possessing  an  independent value,  and  indeed  there  is  no  need  to  prove  it;  every  one knows  that,  as  a  fact,  the  use  of  a  piece  of  ground,  or  the use  of  a  house,  can  be  independently  valued  and  sold.  But what  must  be  emphasised  is,  that  the  thing  which  every reader  will  understand  in  this  connection,  and  must  understand, as  use,  is  the  gross  use  of  durable  goods ;  the  basis  of  rent  in the  case  of  land,  of  hire  in  the  case  of  houses — the  same  thing, in  short,  as  we  have  called  the  material  services  of  goods.
 Further,  the  independent  existence  of  this  "  use "  alongside of  the  good  that  renders  the  use,  is  only  explained  by  the fact  that  the  use  in  question  does  not  exhaust  the  good  itself.
@@ -4943,7 +4990,8 @@ stances,  cannot  part  with  this  cwt.,  and  is  not  inclined  to  exchange 
 In  this  proposition  the  kind  of  use  that  is  thought  of, and,  in  the  nature  of  things,  the  only  kind  that  can  be  thought of,  is  quite  correctly  indicated  as  the  Vcrbrauch  of  the  good.
 Then  he  continues  :  "  He  might  of  course  very  well  allow  himself to  transfer  the  Gebraucli  of  it  to  some  one  else  for  the  next six  months,  if  only  at  the  expiry  of  that  time  he  could  get back  his  good."
 
-Here  begins  the  ambiguity.  What  is  the  meaning  of Gebrauch  here  ?  Does  it  mean  Vcrbrauch  ?  Or  does  it  mean a  kind  of  Nutzung  that  lasts  over  a  period  of  six  months  ?
+Here  begins  the  ambiguity.  What  is  the  meaning  of
+Gebrauch  here  ?  Does  it  mean  Vcrbrauch  ?  Or  does  it  mean a  kind  of  Nutzung  that  lasts  over  a  period  of  six  months  ?
 Obviously  the  Gebrauch  is  conceivable  only  as  the  Vcrbrauch, but  the  words  "  Gebrauck  for  the  next  six  months  "  are  calculated to  suggest  a  durable  Gebrauch,  and  with  this  begins  the quid  pro  quo.
 
 Now  follows  the  third  proposition  :  "  Say  then  that  there another  man  who  desires  the  corn,  but  cannot  barter  for  it or  buy  it.  He  will  point  out  that  he  could  not  get  any  Nutzung from  the  corn,  as  a  perishable  good,  unless  through  the Verbraucli  of  the  corn  itself,  say  as  seed ;  but  that  he  would be  able  to  replace  another  cwt.  from  the  harvest  obtained  by means  of  this  Nutzung  transferred  to  him.  The  owner  ma}' find  this  perfectly  satisfactory  for  his  economical  interests,  since the  transaction  here  refers  to  a  fungible  good."
@@ -4981,7 +5029,8 @@ THE    INDEPENDENT    USE  :     ITS    UNTENABLE    CONCLUSIONS
 
 IT  is  customary  among  the  Use  theorists,  and  even  among others,1  to  make  a  distinction  between  a  gross  Nutzung,  which is  the  basis  of  gross  interest  (rent  or  hire),  and  a  net  Nutzung, which  is  the  basis  of  net  interest.  It  is  singular  enough  that we  have  all  been  in  the  habit  of  innocently  repeating  this distinction,  without  it  ever  occurring  to  any  one  that  there was  in  it  an  irreconcilable  contradiction.
 
-If  we  are  to  believe  the  unanimous  assurance  of  our theorists,  Nutzung  should  be  taken  as  synonymous  with Gebrauch  in  the  objective  sense  of  the  word.  Now,  if  there is  a  net  and  a  gross  Nutzung,  are  we  to  understand  that  there are  two  Nutzungen,  two  Gebrauche  of-  the  same  good — not,  it must  be  remembered,  two  successive  or  two  alternative  kinds of  Gebrauch,  but  two  simultaneous  cumulative  Gebrauche  that
+If  we  are  to  believe  the  unanimous  assurance  of  our theorists,  Nutzung  should  be  taken  as  synonymous  with
+Gebrauch  in  the  objective  sense  of  the  word.  Now,  if  there is  a  net  and  a  gross  Nutzung,  are  we  to  understand  that  there are  two  Nutzungen,  two  Gebrauche  of-  the  same  good — not,  it must  be  remembered,  two  successive  or  two  alternative  kinds of  Gebrauch,  but  two  simultaneous  cumulative  Gebrauche  that
 
 1  It  is  as  well  to  put  it  in  so  many  words  that,  in  this  polemic  on  the  conception of  Use,  I  am  in  opposition,  not  only  to  the  Use  theorists  properly  so  called, but  to  almost  the  entire  literature  of  political  economy.  The  conception  of the  Use  of  capital  which  I  dispute  is  that  commonly  accepted  since  the day  of  Salmasius.  Even  writers  who  explain  the  origin  of  interest  by  quite different  theories  —  e.g.  Roscher,  by  the  Productivity  theory ;  or  Senior, by  the  Abstinence  theory ;  or  Courcelle  -  Seneuil  or  Wagner,  by  the  Labour theory — always  conceive  of  loan  interest  as  a  remuneration  for  a  transferred  Use or  Usage  of  capital,  and  occasionally  they  conceive  even  of  natural  interest  as a  result  of  the  same  use  or  usage.  The  only  distinction  between  them  and  the Use  theorists  properly  so  called  is  this,  that  the  former  employ  these  expressions naively,  using  terms  that  have  become  popular,  and  do  not  trouble  themselves as  to  the  premises  and  conclusions  of  the  Use  conception,  —  which sometimes  entirely  contradict  the  rest  of  their  interest  theory  ;  while  the Use  theorists  build  their  distinctive  theory  on  the  conclusions  of  that  conception. The  almost  universal  acceptance  of  Nthe  error  I  am  opposing  may  further justify  my  prolixity.
 
@@ -5205,7 +5254,8 @@ CHAPTEE  I
 
 SENIOR'S  STATEMENT  OF  THE  THEORY
 
-N.  W.  SENIOR  must  be  regarded  as  the  founder  of  the Abstinence  theory.  It  appeared  first  in  his  lectures  delivered before  the  University  of  Oxford,  and  later  in  his  Outlines  of the  Science  of  Political  Economy*
+N.  W.  SENIOR  must  be  regarded  as  the  founder  of  the
+Abstinence  theory.  It  appeared  first  in  his  lectures  delivered before  the  University  of  Oxford,  and  later  in  his  Outlines  of the  Science  of  Political  Economy*
 
 Rightly  to  estimate  Senior's  theory  we  must  for  a  moment recall  the  position  which  the  doctrine  of  interest  held  in England  about  the  year  1830.
 
@@ -5277,7 +5327,8 @@ T
 274  THE  ABSTINENCE  TtfEORY  BOOK  iv
 
 way  the  blunder  which  Malthus  had  committed  in  putting profit  among  costs.  But  not  content  with  criticising,  he  explains very  beautifully  how  Malthus  had  fallen  into  the  mistake.
-Malthus  had  rightly  perceived  that,  beyond  the  sacrifice  of labour,  there  is  another  sacrifice  made  in  production.  But  since there  was  no  term  by  which  to  designate  it,  he  had  called  the sacrifice  by  the  name  of  its  compensation,  in  the  same  way  as many  people  call  wage  of  labour  (which  is  the  compensation for  the  sacrifice  of  labour)  a  constituent  part  of  cost,  instead of  calling  the  labour  itself  by  that  name.  Torrens,  again,  who had  already  blamed  Malthus  for  his  mistake,  had  himself committed  a  sin  of  omission.  He  had  rightly  eliminated "  profit "  from  the  costs  of  production,  but  was  himself  quite unable  to  fill  the  gap.
+Malthus  had  rightly  perceived  that,  beyond  the  sacrifice  of labour,  there  is  another  sacrifice  made  in  production.  But  since there  was  no  term  by  which  to  designate  it,  he  had  called  the sacrifice  by  the  name  of  its  compensation,  in  the  same  way  as many  people  call  wage  of  labour  (which  is  the  compensation for  the  sacrifice  of  labour)  a  constituent  part  of  cost,  instead of  calling  the  labour  itself  by  that  name.  Torrens,  again,  who had  already  blamed  Malthus  for  his  mistake,  had  himself committed  a  sin  of  omission.  He  had  rightly  eliminated
+"  profit "  from  the  costs  of  production,  but  was  himself  quite unable  to  fill  the  gap.
 
 CHAPTER   II
 
@@ -5420,7 +5471,8 @@ far,  then,  as  Senior  makes  his  theory  of  interest  an  integral  part of
 
 Senior's  Abstinence  theory  has  obtained  great  popularity among  those  economists  who  are  favourably  disposed  to interest.  It  seems  to  me,  however,  that  this  popularity  has been  due,  not  so  much  to  its  superiority  as  a  theory,  as  that  it came  in  the  nick  of  time  to  support  interest  against  the  severe attacks  that  had  been  made  on  it.  I  draw  this  inference  from the  peculiar  circumstance  that  the  vast  majority  of  its  later advocates  do  not  profess  it  exclusively,  but  only  add  elements of  the  Abstinence  theory  in  an  eclectic  way  to  other  theories favourable  to  interest.  This  is  a  line  of  conduct  which  points, on  the  one  hand,  to  a  certain  undervaluing  of  the  strength  of its  position  as  a  theory ;  its  advocates  do  not  hesitate  to  discredit it  rather  rudely  by  piling  up  along  with  it  a  great  many heterogeneous  and  contradictory  explanations.  And,  on  the  other hand,  it  points  to  a  preference  for  that  practical  and  political standpoint  which  is  satisfied  if  only  a  sufficient  number  of reasons  are  brought  forward  to  prove  the  legitimacy  of  interest, although  it  should  be  at  the  expense  both  of  unity  and  logic.
 
-Thus  we  shall  meet  the  majority  of  the  followers  of  Senior among  the  eclectics.  I  may  name,  provisionally,  among English  economists,  John  Stuart  Mill  and  the  acute  Jevons; among  French  writers,  Rossi,  Molinari,  and  Josef  Gamier; among  Germans,  particularly  Eoscher  and  his  numerous  following ;  then  Schiiz  and  Max  Wirth.
+Thus  we  shall  meet  the  majority  of  the  followers  of  Senior among  the  eclectics.  I  may  name,  provisionally,  among
+English  economists,  John  Stuart  Mill  and  the  acute  Jevons; among  French  writers,  Rossi,  Molinari,  and  Josef  Gamier; among  Germans,  particularly  Eoscher  and  his  numerous  following ;  then  Schiiz  and  Max  Wirth.
 
 Among  those  writers  who  hold  by  the  Abstinence  theory pure  and  simple,  I  merely  name  the  most  prominent.  Cairnes places  himself  essentially  at  Senior's  standpoint  in  his  spirited treatment  of  the  costs  of  production.1  The  Swiss  economist Cherbuliez 2  explains  interest  to  be  a  remuneration  for  the "  efforts  of  abstinence,"  and  so  stands  on  the  boundary  line
 
@@ -5617,9 +5669,11 @@ CHAP,  i  COURCELLE-SENEUIL  303
 
 £50  ;  that  the  artisan,  who  suffers  pain  and  saves  £50 thereby,  gets  the  sum  of  £52  for  "muscular  labour"  and "  labour  of  saving "  together  ?  A  theory  which  pronounces interest  to  be  wages  of  labour  must  undertake  to  make  its explanation  more  exact.  Instead  of  this,  the  nice  question of  the  rate  of  interest  is  simply  dismissed  by  Courcelle  with a  general  reference  to  the  great  law  of  supply  and  demand.
 
-Without  meaning  to  be  ironical,  one  might  say  that Courcelle  would  have  had  almost  as  much  justification, theoretically  speaking,  if  he  had  pronounced  the  bodily  labour of  pocketing  the  interest,  or  of  cutting  the  coupons,  to  be  the ground  and  basis  of  interest.  These  also  are  "  labours  "  which the  capitalist  performs,  and  if  it  should  be  thought  strange  that, according  to  the  law  of  supply  and  demand,  this  sort  of  labour is  paid  at  such  an  unusually  high  rate,  it  is  scarcely  more strange  than  the  fact  we  have  just  been  considering — that  the intellectual  labour  of  inheriting  a  million  of  money  is  annually paid  by  so  many  thousands  of  pounds.  One  might  say  of  this latter  kind  of  labour,  So  few  people  have  the  "  wish  and  the ability "  to  lay  up  millions  of  capital,  that,  in  the  existing demand  for  capital,  the  wages  of  such  people  must  be  very high;  and  similarly  it  might  be  said  of  the  former,  So  very  few people  have  the  "  wish  and  the  ability  "  to  pocket  thousands of  pounds  in  interest.  Of  "  wish  "  there  will  be  no  lack  in either  case;  but  of  ability — well,  that  rests  in  both  cases principally  on  the  fact  of  a  person  being  so  fortunate  as  to possess  a  million  of  capital !
+Without  meaning  to  be  ironical,  one  might  say  that
+Courcelle  would  have  had  almost  as  much  justification, theoretically  speaking,  if  he  had  pronounced  the  bodily  labour of  pocketing  the  interest,  or  of  cutting  the  coupons,  to  be  the ground  and  basis  of  interest.  These  also  are  "  labours  "  which the  capitalist  performs,  and  if  it  should  be  thought  strange  that, according  to  the  law  of  supply  and  demand,  this  sort  of  labour is  paid  at  such  an  unusually  high  rate,  it  is  scarcely  more strange  than  the  fact  we  have  just  been  considering — that  the intellectual  labour  of  inheriting  a  million  of  money  is  annually paid  by  so  many  thousands  of  pounds.  One  might  say  of  this latter  kind  of  labour,  So  few  people  have  the  "  wish  and  the ability "  to  lay  up  millions  of  capital,  that,  in  the  existing demand  for  capital,  the  wages  of  such  people  must  be  very high;  and  similarly  it  might  be  said  of  the  former,  So  very  few people  have  the  "  wish  and  the  ability  "  to  pocket  thousands of  pounds  in  interest.  Of  "  wish  "  there  will  be  no  lack  in either  case;  but  of  ability — well,  that  rests  in  both  cases principally  on  the  fact  of  a  person  being  so  fortunate  as  to possess  a  million  of  capital !
 
-If  after  what  has  been  said  a  direct  refutation  of Courcelle's  Labour  theory  still  seems  necessary,  let  me  put  the following  case.  A  capitalist  lends  a  manufacturer  £100,000  at 5  per  cent  for  a  year.  The  manufacturer  employs  the  £1 00,000 productively,  and  by  doing  so  receives  a  profit  of  £6000.
+If  after  what  has  been  said  a  direct  refutation  of
+Courcelle's  Labour  theory  still  seems  necessary,  let  me  put  the following  case.  A  capitalist  lends  a  manufacturer  £100,000  at 5  per  cent  for  a  year.  The  manufacturer  employs  the  £1 00,000 productively,  and  by  doing  so  receives  a  profit  of  £6000.
 From  this  he  deducts  £5000  as  interest  due  to  the capitalist,  and  keeps  £1000  as  undertaker's  profit  to  himself.
 According  to  Courcelle  the  £5000  which  the  capitalist receives  are  the  wage  for  providing  for  future  wants,  and  for the  act  of  will  which  resists  the  temptation  to  consume  the £100,000  immediately  —  an  act  of  will  directed  to  the refraining  from  enjoyment.  But  has  not  the  manufacturer performed  exactly  the  same,  or  even  a  greater  labour  ?  Was
 
@@ -5644,7 +5698,8 @@ A  slight  approach  to  Courcelle's  Labour  theory  is  to  be found  in  a  f
 
 THE   GERMAN   GROUP
 
-The  idea  that  in  France  afforded  material  for  a  very artificial  and  elaborate  theory  of  interest  has  been  made use  of — of  course  on  freer  lines — by  a  prominent  school  of German  economists,  the  Katheder  Socialists,  to  use  a  term which  has  been  acclimatised.4  The  Labour  theory  of  the German  Katheder  Socialists  is,  however,  only  loosely  connected with  the  French  theory  in  having  the  same  fundamental  idea.
+The  idea  that  in  France  afforded  material  for  a  very artificial  and  elaborate  theory  of  interest  has  been  made use  of — of  course  on  freer  lines — by  a  prominent  school  of German  economists,  the  Katheder  Socialists,  to  use  a  term which  has  been  acclimatised.4  The  Labour  theory  of  the
+German  Katheder  Socialists  is,  however,  only  loosely  connected with  the  French  theory  in  having  the  same  fundamental  idea.
 Both  in  origin  and  in  manner  of  development  it  is  entirely independent.
 
 The  origin  of  the  German  Labour  theory  may  be  found  in a  somewhat  incidental  remark  that  occurs  in  one  of  the
@@ -5802,7 +5857,8 @@ See  above,  p.  45.  3  See  above,  p.  46.
 
 about  the  twentieth  year  of  this  century.  Among  the  first  to give  it  explicit  statement — in  a  history  of  theory  I  leave  out of  account  the  "  practical "  communists,  whose  efforts,  of  course, were  based  on  similar  ideas — were  Hodgskin  in  England  and Sismondi  in  France.
 
-Hodgskin's  writings — a  little  known  Popular  Political Economy  and  an  anonymous  publication  under  the  significant title  "  Labour  defended  against  the  Claims  of  Capital " T — do not  seem  to  have  had  any  extensive  influence.  Thus  Sismondi becomes  all  the  more  important  in  the  development  of  the theory.
+Hodgskin's  writings — a  little  known  Popular  Political
+Economy  and  an  anonymous  publication  under  the  significant title  "  Labour  defended  against  the  Claims  of  Capital " T — do not  seem  to  have  had  any  extensive  influence.  Thus  Sismondi becomes  all  the  more  important  in  the  development  of  the theory.
 
 In  naming  Sismondi  as  representative  of  the  Exploitation theory,  I  must  do  so  with  a  certain  reservation.  It  is  that, although  his  theory  contains  all  the  other  essential  features of  that  system,  he  expresses  no  condemnatory  opinion  on interest.  He  is  the  writer  of  a  transition  period.  Though really  acquiescing  in  the  new  theory,  he  has  not  yet  broken with  the  old  so  completely  as  to  accept  all  the  very  extreme conclusions  of  the  new  position.
 
@@ -5918,7 +5974,8 @@ In  criticising  this  theory  several  courses  were  open  to  me.
 I  might  have  criticised  all  its  representatives  individually.
 This  would  certainly  have  been  the  most  accurate  way,  but  the strong  resemblance  between  individual  statements  would  have led  to  superfluous  and  extremely  wearisome  repetitions.  Or, without  going  into  individual  statements,  I  might  have  directed my  criticism  against  the  general  scheme  that  these  individual statements  really  have  in  common.  In  doing  so,  however, there  would  have  been  a  double  difficulty.  On  the  one  hand, I  should  have  encountered  the  danger  of  making  too  little account  of  certain  individual  variations  in  the  doctrine,  and  on the  other  hand,  if  this  had  been  avoided,  I  should  certainly not  have  escaped  the  reproach  of  making  too  light  of  the subject,  and  of  directing  my  criticism  against  a  wilful caricature,  instead  of  against  the  real  doctrine.  I  decided, therefore,  to  take  a  third  course ;  to  select  those  individual statements  that  appear  to  me  the  best  and  most  complete,  and to  submit  them  to  a  separate  criticism.
 
-For  this  purpose  I  have  chosen  the  statements  of  the Exploitation  theory  given  by  Rodbertus  and  Marx.  They  are the  only  ones  that  offer  anything  like  a  firm  and  coherent foundation.  While  that  of  Rodbertus  is  to  my  mind  the  best, that  of  Marx  is  the  one  which  has  won  most  general  acceptance, and  the  one  which  may  to  a  certain  extent  be  regarded  as  the official  system  of  the  Socialism  of  to-day.  In  subjecting  these two  to  a  close  examination  I  think  I  am  taking  the  Exploitation theory  on  its  strongest  side,  remembering  that  fine  saying of  Knies,  "  He  that  would  be  victorious  on  the  field  of scientific  research  must  let  his  adversary  advance  fully  armed and  in  all  his  strength."  l
+For  this  purpose  I  have  chosen  the  statements  of  the
+Exploitation  theory  given  by  Rodbertus  and  Marx.  They  are the  only  ones  that  offer  anything  like  a  firm  and  coherent foundation.  While  that  of  Rodbertus  is  to  my  mind  the  best, that  of  Marx  is  the  one  which  has  won  most  general  acceptance, and  the  one  which  may  to  a  certain  extent  be  regarded  as  the official  system  of  the  Socialism  of  to-day.  In  subjecting  these two  to  a  close  examination  I  think  I  am  taking  the  Exploitation theory  on  its  strongest  side,  remembering  that  fine  saying of  Knies,  "  He  that  would  be  victorious  on  the  field  of scientific  research  must  let  his  adversary  advance  fully  armed and  in  all  his  strength."  l
 
 To  avoid  misunderstandings,  one  more  remark  before beginning.  The  purpose  of  the  following  pages  is  to  criticise the  Exploitation  theory  exclusively  as  a  theory ;  that  is  to  say, to  investigate  whether  the  causes  of  the  economic  phenomenon of  interest  really  consist  in  those  circumstances  which  the  Exploitation theory  asserts  to  be  its  originating  causes.  It  is  not
 
@@ -6090,7 +6147,8 @@ notice  of  them  only  in  so  far  as  labour  has  completed  the work  of  n
 Xow  this  is  simply  false.  Even  purely  natural  goods have  a  place  in  economic  consideration,  provided  only  they are  scarce  as  compared  with  the  need  for  them.  If  a  lump  of solid  gold  in  the  shape  of  a  meteoric  stone  falls  on  a  man's field,  is  it  not  to  be  economically  considered  ?  Or  if  a  silver mine,  is  discovered  by  chance  on  his  estate,  is  the  silver  not to  be  economically  considered  ?  Will  the  owner  of  the  field really  pay  no  attention  to  the  gold  and  silver  given  him  by nature,  or  give  them  away,  or  waste  them,  simply  because  they were  bestowed  on  him  by  nature  without  exertion  on  his  part  ?
 Will  he  not  preserve  them  just  as  carefully  as  he  would  gold and  silver  that  he  had  earned  by  the  labour  of  his  hands ; place  them  in  security  from  the  greed  of  others ;  cautiously convert  them  into  money  in  the  market — in  short,  treat  them economically  ?  And  again,  is  it  true  that  economy  has  regard to  those  goods  which  have  cost  labour  only  in  so  far  as  labour has  completed  the  work  of  nature  ?  If  that  were  the  case, men  acting  economically  would  have  to  put  a  cask  of  the most  exquisite  Rhine  wine  on  the  same  level  with  a  cask  of well -made  but  naturally  inferior  country  wine,  for  human labour  has  done  pretty  much  the  same  for  both.  That,  notwithstanding this,  the  Rhine  wine  is  often  valued  economically at  ten  times  the  amount  of  the  other,  is  a  striking  confutation of  Rodbertus's  theorem  at  the  hands  of  everyday  experience.
 
-All  this  is  so  obvious  that  we  might  fairly  expect Rodbertus  to  have  taken  every  precaution  to  guard  this,  his first  and  most  important  fundamental  proposition,  against  such objections.  In  this  expectation,  however,  we  are  disappointed.
+All  this  is  so  obvious  that  we  might  fairly  expect
+Rodbertus  to  have  taken  every  precaution  to  guard  this,  his first  and  most  important  fundamental  proposition,  against  such objections.  In  this  expectation,  however,  we  are  disappointed.
 With  peculiar  carelessness  he  is  content  on  almost  every occasion  to  assert  this  proposition  in  the  tone  of  an  axiom.
 Sometimes  he  appeals  on  its  behalf  to  the  authority  of  Adam Smith  and  Ricardo,  and  only  on  one  single  occasion  does  he  say anything  that  might  be  construed  as  an  attempt  to  give  it uny  real  foundation.
 
@@ -6116,7 +6174,8 @@ not  the  final  motive  for  our  economic  conduct.  In  the last  resort  we 
 
 Finally,  the  position  taken  by  Eodbertus  becomes  entirely untenable  when  he  adds  that  goods  are  to  be  regarded  as  the products  of  material  manual  labour  alone.  This  principle  would forbid  even  direct  intellectual  guidance  of  labour  from  being recognised  as  having  any  productive  function,  and  would  lead to  an  amount  of  internal  contradiction  and  false  conclusion that  leaves  no  doubt  of  its  incorrectness.  This,  however,  has been  shown  by  Knies  in  such  a  striking  way  that  it  would be  mere  superfluous  iteration  to  dwell  further  on  the  point.1
 
-Thus  in  the  very  first  proposition  he  has  laid  down Rodbertus  comes  into  collision  with  fact.  To  be  entirely just,  however,  I  must  here  make  one  concession  which  Knies, as  representing  the  Use  theory,  was  unable  to  make.  I  admit that,  in  confuting  this  fundamental  principle,  the  whole  of Rodbertus's  interest  theory  has  not  been  confuted.  The  proposition is  wrong ;  not,  however,  because  it  mistakes  the  part played  by  capital  in  the  production  of  goods,  but  because  it mistakes  the  part  played  by  nature.
+Thus  in  the  very  first  proposition  he  has  laid  down
+Rodbertus  comes  into  collision  with  fact.  To  be  entirely just,  however,  I  must  here  make  one  concession  which  Knies, as  representing  the  Use  theory,  was  unable  to  make.  I  admit that,  in  confuting  this  fundamental  principle,  the  whole  of Rodbertus's  interest  theory  has  not  been  confuted.  The  proposition is  wrong ;  not,  however,  because  it  mistakes  the  part played  by  capital  in  the  production  of  goods,  but  because  it mistakes  the  part  played  by  nature.
 
 I  believe  with  Rodbertus  that,  if  we  consider  the  result  of all  the  stages  of  production  as  a  whole,  capital  cannot  maintain an  independent  place  among  the  costs  of  production.  It  is not  exclusively  "  previous  labour,"  as  Rodbertus  thinks,  but  it
 
@@ -6553,7 +6612,8 @@ commodities  are  only  definite  amounts  of  congealed  labour time."1
 
 Later  on  I  shall  try  to  estimate  the  value  of  these  fundamental principles  which  Marx  puts  forward  on  the  subject  of value.  In  the  meantime  I  go  on  to  his  theory  of  interest.
 
-Marx  finds  the  problem  of  interest  in  the  following phenomenon.  The  usual  circulation  of  commodities  carried  on by  the  medium  of  exchange,  money,  proceeds  in  this  way  :  one man  sells  the  commodity  which  he  possesses  for  money,  in order  to  buy  with  the  money  another  commodity  which  he requires  for  his  own  purposes.  This  course  of  circulation may  be  expressed  by  the  formula,  Commodity  —  Money  — Commodity.  The  starting  point  and  the  finishing  point  of the  circulation  is  a  commodity,  though  the  two  commodities be  of  different  kinds.
+Marx  finds  the  problem  of  interest  in  the  following phenomenon.  The  usual  circulation  of  commodities  carried  on by  the  medium  of  exchange,  money,  proceeds  in  this  way  :  one man  sells  the  commodity  which  he  possesses  for  money,  in order  to  buy  with  the  money  another  commodity  which  he requires  for  his  own  purposes.  This  course  of  circulation may  be  expressed  by  the  formula,  Commodity  —  Money  —
+Commodity.  The  starting  point  and  the  finishing  point  of the  circulation  is  a  commodity,  though  the  two  commodities be  of  different  kinds.
 
 "  But  by  the  side  of  this  form  of  exchange  we  find  another and  specifically  different  form,  namely,  Money — Commodity — Money;  the  transformation  of  money  into  a  commodity  and  the transformation  back  again  of  the  commodity  into  money — buying in  order  to  sell.  Money  that  in  its  movement  describes  this circulation  becomes  capital,  and  is  already  capital  when  it  is dedicated  to  be  used  in  this  way.  ...  In  the  simple  circulation of  commodities  the  two  extremes  have  the  same  economic  form.
 They  are  both  commodities.  They  are  also  of  the  same  value.
@@ -6661,7 +6721,8 @@ CHAP,  in  VALUE  AND   TROUBLE  379
 
 or  the  "imposed,"  are  we  to  understand  as  determining  the real  value  ?
 
-In  short,  the  celebrated  passage  where  our  old  master Adam  Smith  introduces  the  Labour  Principle  into  the  theory of  value  is  as  far  as  possible  from  being  the  great  and  well grounded  scientific  principle  it  has  usually  been  considered.
+In  short,  the  celebrated  passage  where  our  old  master
+Adam  Smith  introduces  the  Labour  Principle  into  the  theory of  value  is  as  far  as  possible  from  being  the  great  and  well grounded  scientific  principle  it  has  usually  been  considered.
 It  does  not  of  itself  carry  conviction.  It  is  not  supported by  a  particle  of  evidence.  It  has  the  slovenly  dress  and  the slovenly  character  of  a  popular  expression.  Finally,  it  contradicts itself.  That,  notwithstanding  this,  it  found  general acceptance  is  due,  in  my  opinion,  to  the  coincidence  of  two circumstances ;  first,  that  an  Adam  Smith  said  it,  and,  second, that  he  said  it  without  adducing  any  evidence  for  it.  If  Adam Smith  had  but  addressed  a  single  word  in  its  proof  to  the intelligence  of  his  readers,  instead  of  simply  appealing  to  their immediate  impressions,  they  would  have  insisted  upon  putting the  evidence  before  the  bar  of  their  intelligence,  and  then  the absence  of  all  real  argument  would  infallibly  have  shown itself.  It  is  only  by  taking  people  by  surprise  that  such propositions  can  win  acceptance.
 
 Let  us  see  what  Adam  Smith,  and  after  him,  Kicardo,  says further.  "  Labour  was  the  first  price — the  original  purchase money  that  was  paid  for  all  things."  This  proposition  is comparatively  inoffensive,  but  it  has  no  bearing  on  the principle  of  value.
@@ -7024,7 +7085,8 @@ The  more  abundantly  a  coun-try  is  supplied  with  capital, the  greater  i
 Thus  the  advantage  conferred  on  production  by  the  last addition  of  capital  determines  the  height  of  the  usual  rate of  interest  in  the  country.
 
 The  resemblance  of  this  line  of  thought  to  that  of  the German  Thiinen  is  obvious.  It  presents  the  same  weak points  to  criticism.  Like  Thiinen,  Jevons  too  lightly  identifies the  "  surplus  in  products  "  with  the  "  surplus  in  value."
-What  his  statement  seems  actually  to  point  to  is  an "  increment  of  produce "  due  to  the  assistance  of  the  last increment  of  capital.  But  that  this  surplus  in  produce indicates  at  the  same  time  a  surplus  in  value  over  the capital  consumed  in  the  investment,  Jevons  has  nowhere proved.  To  illustrate  by  a  concrete  case.  It  is  easy  to understand  that  a  man  employing  imperfect,  but  quickly made  machinery,  may  produce  in  a  year's  time  1000  pieces of  a  particular  class  of  goods,  and  by  employing  machinery which  is  more  perfect,  but  takes  longer  to  make,  may  produce in  the  same  time  1200  pieces  of  the  goods.  But  there is  nothing  here  to  show  that  the  difference  of  200  pieces must  be  a  net  surplus  in  value.  Two  things  might  prevent its  being  so.  (1)  It  might  be  that  the  more  perfect machinery  to  which  the  increment  of  200  pieces  is  due should  obtain  so  high  a  value  on  account  of  this  capability that  the  increment  of  200  pieces  is  absorbed  by  the  amount set  aside  for  depreciation.  (2)  It  is  conceivable  that  the  new method  of  production,  which  gives  these  good  results,  might be  employed  so  extensively  that  the  increased  supply  of  pro-
+What  his  statement  seems  actually  to  point  to  is  an
+"  increment  of  produce "  due  to  the  assistance  of  the  last increment  of  capital.  But  that  this  surplus  in  produce indicates  at  the  same  time  a  surplus  in  value  over  the capital  consumed  in  the  investment,  Jevons  has  nowhere proved.  To  illustrate  by  a  concrete  case.  It  is  easy  to understand  that  a  man  employing  imperfect,  but  quickly made  machinery,  may  produce  in  a  year's  time  1000  pieces of  a  particular  class  of  goods,  and  by  employing  machinery which  is  more  perfect,  but  takes  longer  to  make,  may  produce in  the  same  time  1200  pieces  of  the  goods.  But  there is  nothing  here  to  show  that  the  difference  of  200  pieces must  be  a  net  surplus  in  value.  Two  things  might  prevent its  being  so.  (1)  It  might  be  that  the  more  perfect machinery  to  which  the  increment  of  200  pieces  is  due should  obtain  so  high  a  value  on  account  of  this  capability that  the  increment  of  200  pieces  is  absorbed  by  the  amount set  aside  for  depreciation.  (2)  It  is  conceivable  that  the  new method  of  production,  which  gives  these  good  results,  might be  employed  so  extensively  that  the  increased  supply  of  pro-
 
 1  P.  266.     Jevons  puts  the  same  formula  in  other  ways  that  need  not  be
 specified  here.
@@ -7155,7 +7217,8 @@ But  besides  this,  in  the  same  chapter,  under  the  heading of  profit,  M
 
 labourers  on  condition  of  receiving  the  produce,  he  has  some of  it  remaining  for  himself  after  replacing  his  advances.  To vary  the  form  of  the  theorem :  the  reason  why  capital  yields a  profit  is  because  food,  clothing,  materials,  and  tools  last longer  than  the  time  which  was  required  to  produce  them ; so  that  if  a  capitalist  supplies  a  party  of  labourers  with  these things,  on  condition  of  receiving  all  they  produce,  they  will, in  addition  to  reproducing  their  own  necessaries  and  instruments, have  a  portion  of  their  time  remaining  to  work  for  the capitalist."  Here  the  cause  of  profit  is  found,  not  in  a  productive power  of  capital,  nor  in  the  necessity  of  compensating the  capitalist's  abstinence  as  a  special  sacrifice,  but  simply  in this,  that  "labour  produces  more  than  is  required  for  its support " ;  that  "  the  workers  have  a  portion  of  their  time remaining  to  work  for  the  capitalist "  :  in  a  word,  profit  is explained  according  to  the  Exploitation  theory,  as  an  appropriation by  the  capitalist  of  the  surplus  value  created  by labour.
 
-A  similar  middle  course,  on  the  boundary  line  between Capitalism  and  Socialism,  is  taken  by  the  German  Katheder Socialists.  The  result  in  this  case  also  is  not  seldom  an eclecticism,  but  it  is  an  eclecticism  which  ends  more  in  agreement with  the  Exploitation  theory  than  was  the  case  with MilL  I  shall  only  mention  here  the  Katheder  Socialist  whom we  have  already  met  repeatedly  in  the  course  of  this  work, Schaffle.
+A  similar  middle  course,  on  the  boundary  line  between
+Capitalism  and  Socialism,  is  taken  by  the  German  Katheder Socialists.  The  result  in  this  case  also  is  not  seldom  an eclecticism,  but  it  is  an  eclecticism  which  ends  more  in  agreement with  the  Exploitation  theory  than  was  the  case  with MilL  I  shall  only  mention  here  the  Katheder  Socialist  whom we  have  already  met  repeatedly  in  the  course  of  this  work, Schaffle.
 
 In  those  writings  of  Schaffle  where  he  treats  of  our subject  three  clear  and  distinct  currents  of  thought  may  be traced.  In  the  first  Schaffle  follows  Hermann's  Use  theory, which  he  weakens  as  a  theory  by  the  subjective  colouring  he gives  to  the  conception  of  Use — so  bringing  it  nearer  to  the second  of  his  theories.  The  first  current  predominates  in  the Gesellschaftliche  System  der  nwnschlichcn  Wirthschaft,  and  has left  evident  traces  even  in  the  Bau  und  Leben.1  The  second current  takes  the  direction  of  making  interest  a  kind  of  professional income,  an  income  which  is  drawn  by  the  capitalist for  certain  services  he  renders.  This  conception,  which  had already  appeared  in  the  Gesellschaftliche  System,  is  explicitly confirmed  in  the  Bau  und  Lebcn.2  But,  finally,  by  the  side  of 1  See  above,  p.  206.  2  See  above,  p.  306.
 

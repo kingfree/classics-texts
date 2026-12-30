@@ -89,7 +89,8 @@ EN AMÉRIQUE.
 
 PREMIÈRE PARTIE.
 
-INFLUENCE DE LA DÉMOCRATIE SUR LE MOUVEMENT INTELLECTUEL AUX ÉTATS-UNIS.
+INFLUENCE DE LA DÉMOCRATIE SUR LE MOUVEMENT INTELLECTUEL AUX
+ÉTATS-UNIS.
 
 CHAPITRE I.
 
@@ -385,7 +386,8 @@ Ce que j'ai dit précédemment que l'égalité porte les hommes à des idées tr
 
 L'on ne peut disconvenir que le christianisme lui-même n'ait en quelque façon subi cette influence qu'exerce l'état social et politique sur les croyances religieuses.
 
-Au moment où la religion chrétienne a paru sur la terre, la Providence, qui, sans doute, préparait le monde pour sa venue, avait réuni une grande partie de l'espèce humaine, comme un immense troupeau, sous le sceptre des Césars. Les hommes qui composaient cette multitude différaient beaucoup les uns des autres; mais ils avaient cependant ce point commun qu'ils obéissaient tous aux mêmes lois; et chacun d'eux était si faible et si petit par rapport à la grandeur du prince, qu'ils paraissaient tous égaux quand on venait à les comparer à lui.
+Au moment où la religion chrétienne a paru sur la terre, la
+Providence, qui, sans doute, préparait le monde pour sa venue, avait réuni une grande partie de l'espèce humaine, comme un immense troupeau, sous le sceptre des Césars. Les hommes qui composaient cette multitude différaient beaucoup les uns des autres; mais ils avaient cependant ce point commun qu'ils obéissaient tous aux mêmes lois; et chacun d'eux était si faible et si petit par rapport à la grandeur du prince, qu'ils paraissaient tous égaux quand on venait à les comparer à lui.
 
 Il faut reconnaître que cet état nouveau et particulier de l'humanité dut disposer les hommes à recevoir les vérités générales que le christianisme enseigne, et sert à expliquer la manière facile et rapide avec laquelle il pénétra alors dans l'esprit humain.
 
@@ -514,7 +516,8 @@ Mais en même temps que les Américains étaient naturellement portés à ne dem
 
 En tête des nations éclairées de l'ancien monde, les habitants des États-Unis en distinguaient particulièrement une à laquelle les unissaient étroitement une origine commune et des habitudes analogues. Ils trouvaient chez ce peuple des savants célèbres, d'habiles artistes, de grands écrivains, et ils pouvaient recueillir les trésors de l'intelligence, sans avoir besoin de travailler à les amasser.
 
-Je ne puis consentir à séparer l'Amérique de l'Europe, malgré l'Océan qui les divise. Je considère le peuple des États-Unis comme la portion du peuple anglais chargée d'exploiter les forêts du Nouveau-Monde; tandis que le reste de la nation, pourvue de plus de loisirs et moins préoccupée des soins matériels de la vie, peut se livrer à la pensée et développer en tous sens l'esprit humain.
+Je ne puis consentir à séparer l'Amérique de l'Europe, malgré l'Océan qui les divise. Je considère le peuple des États-Unis comme la portion du peuple anglais chargée d'exploiter les forêts du
+Nouveau-Monde; tandis que le reste de la nation, pourvue de plus de loisirs et moins préoccupée des soins matériels de la vie, peut se livrer à la pensée et développer en tous sens l'esprit humain.
 
 La situation des Américains est donc entièrement exceptionnelle, et il est à croire qu'aucun peuple démocratique n'y sera jamais placé.
 Leur origine toute puritaine, leurs habitudes uniquement commerciales, le pays même qu'ils habitent et qui semble détourner leur intelligence de l'étude des sciences, des lettres et des arts; le voisinage de l'Europe qui leur permet de ne point les étudier sans retomber dans la barbarie; mille causes particulières dont je n'ai pu faire connaître que les principales, ont dû concentrer d'une manière singulière l'esprit américain dans le soin des choses purement matérielles. Les passions, les besoins, l'éducation, les circonstances, tout semble, en effet, concourir pour pencher l'habitant des États-Unis vers la terre. La religion seule lui fait, de temps en temps, lever des regards passagers et distraits vers le ciel.
@@ -638,7 +641,8 @@ Parce que la civilisation romaine est morte à la suite de l'invasion des barbar
 
 Si les lumières qui nous éclairent venaient jamais à s'éteindre, elles s'obscurciraient peu à peu, et comme d'elles-mêmes. À force de se renfermer dans l'application, on perdrait de vue les principes, et quand on aurait entièrement oublié les principes, on suivrait mal les méthodes qui en dérivent; on ne pourrait plus en inventer de nouvelles, et l'on emploierait sans intelligence et sans art de savants procédés qu'on ne comprendrait plus.
 
-Lorsque les Européens abordèrent, il y a trois cents ans, à la Chine, ils y trouvèrent presque tous les arts parvenus à un certain degré de perfection, et ils s'étonnèrent, qu'étant arrivés à ce point, on n'eût pas été plus avant. Plus tard, ils découvrirent les vestiges de quelques hautes connaissances qui s'étaient perdues. La nation était industrielle; la plupart des méthodes scientifiques s'étaient conservées dans son sein; mais la science elle-même n'y existait plus. Cela leur expliqua l'espèce d'immobilité singulière dans laquelle ils avaient trouvé l'esprit de ce peuple. Les Chinois, en suivant la trace de leurs pères, avaient oublié les raisons qui avaient dirigé ceux-ci. Ils se servaient encore de la formule sans en rechercher le sens; ils gardaient l'instrument et ne possédaient plus l'art de le modifier et de le reproduire. Les Chinois ne pouvaient donc rien changer. Ils devaient renoncer à améliorer. Ils étaient forcés d'imiter toujours et en tout leurs pères, pour ne pas se jeter dans des ténèbres impénétrables, s'ils s'écartaient un instant du chemin que ces derniers avaient tracé. La source des connaissances humaines était presque tarie; et, bien que le fleuve coulât encore, il ne pouvait plus grossir ses ondes ou changer son cours.
+Lorsque les Européens abordèrent, il y a trois cents ans, à la
+Chine, ils y trouvèrent presque tous les arts parvenus à un certain degré de perfection, et ils s'étonnèrent, qu'étant arrivés à ce point, on n'eût pas été plus avant. Plus tard, ils découvrirent les vestiges de quelques hautes connaissances qui s'étaient perdues. La nation était industrielle; la plupart des méthodes scientifiques s'étaient conservées dans son sein; mais la science elle-même n'y existait plus. Cela leur expliqua l'espèce d'immobilité singulière dans laquelle ils avaient trouvé l'esprit de ce peuple. Les Chinois, en suivant la trace de leurs pères, avaient oublié les raisons qui avaient dirigé ceux-ci. Ils se servaient encore de la formule sans en rechercher le sens; ils gardaient l'instrument et ne possédaient plus l'art de le modifier et de le reproduire. Les Chinois ne pouvaient donc rien changer. Ils devaient renoncer à améliorer. Ils étaient forcés d'imiter toujours et en tout leurs pères, pour ne pas se jeter dans des ténèbres impénétrables, s'ils s'écartaient un instant du chemin que ces derniers avaient tracé. La source des connaissances humaines était presque tarie; et, bien que le fleuve coulât encore, il ne pouvait plus grossir ses ondes ou changer son cours.
 
 Cependant la Chine subsistait paisiblement, depuis des siècles; ses conquérants avaient pris ses moeurs; l'ordre y régnait. Un sorte de bien-être matériel s'y laissait apercevoir de tous côtés. Les révolutions y étaient très-rares, et la guerre pour ainsi dire inconnue.
 
@@ -747,7 +751,8 @@ On trouve d'abord une multitude de traités élémentaires destinés à donner l
 
 Au milieu de toutes ces obscures productions de l'esprit humain, apparaissent les oeuvres plus remarquables d'un petit nombre d'auteurs seulement qui sont connus des Européens ou qui devraient l'être.
 
-Quoique l'Amérique soit peut-être de nos jours le pays civilisé où l'on s'occupe le moins de littérature, il s'y rencontre cependant une grande quantité d'individus qui s'intéressent aux choses de l'esprit, et qui en font sinon l'étude de toute leur vie, du moins le charme de leurs loisirs. Mais c'est l'Angleterre qui fournit à ceux-ci, la plupart des livres qu'ils réclament. Presque tous les grands ouvrages anglais sont reproduits aux États-Unis. Le génie littéraire de la Grande-Bretagne darde encore ses rayons jusqu'au fond des forêts du Nouveau-Monde. Il n'y a guère de cabane de pionnier où l'on ne rencontre quelques tomes dépareillés de Shakespeare. Je me rappelle avoir lu pour la première fois le drame féodal d'Henri V dans une log-house.
+Quoique l'Amérique soit peut-être de nos jours le pays civilisé où l'on s'occupe le moins de littérature, il s'y rencontre cependant une grande quantité d'individus qui s'intéressent aux choses de l'esprit, et qui en font sinon l'étude de toute leur vie, du moins le charme de leurs loisirs. Mais c'est l'Angleterre qui fournit à ceux-ci, la plupart des livres qu'ils réclament. Presque tous les grands ouvrages anglais sont reproduits aux États-Unis. Le génie littéraire de la Grande-Bretagne darde encore ses rayons jusqu'au fond des forêts du Nouveau-Monde. Il n'y a guère de cabane de pionnier où l'on ne rencontre quelques tomes dépareillés de
+Shakespeare. Je me rappelle avoir lu pour la première fois le drame féodal d'Henri V dans une log-house.
 
 Non seulement les Américains vont puiser chaque jour dans les trésors de la littérature anglaise, mais on peut dire avec vérité qu'ils trouvent la littérature de l'Angleterre sur leur propre sol.
 Parmi le petit nombre d'hommes qui s'occupent aux États-Unis à composer des oeuvres de littérature la plupart sont Anglais par le fond et surtout par la forme. Ils transportent ainsi au milieu de la démocratie les idées et les usages littéraires qui ont cours chez la nation aristocratique qu'ils ont prise pour modèle. Ils peignent avec des couleurs empruntées des moeurs étrangères; ne représentant presque jamais dans sa réalité le pays qui les a vus naître, ils y sont rarement populaires.
@@ -881,7 +886,8 @@ Si ce que j'ai dit précédemment, à propos des lettres en général, a été b
 
 Les auteurs américains vivent plus, à vrai dire, en Angleterre que dans leur propre pays, puisqu'ils étudient sans cesse les écrivains anglais, et les prennent chaque jour pour modèle. Il n'en est pas ainsi de la population elle-même: celle-ci est soumise plus immédiatement aux causes particulières qui peuvent agir sur les États-Unis. Ce n'est donc point au langage écrit, mais au langage parlé, qu'il faut faire attention, si l'on veut apercevoir les modifications que l'idiome d'un peuple aristocratique peut subir en devenant la langue d'une démocratie.
 
-Des Anglais instruits et appréciateurs plus compétents de ces nuances délicates que je ne puis l'être moi-même, m'ont souvent assuré que les classes éclairées des États-Unis différaient notablement, par leur langage, des classes éclairées de la Grande-Bretagne.
+Des Anglais instruits et appréciateurs plus compétents de ces nuances délicates que je ne puis l'être moi-même, m'ont souvent assuré que les classes éclairées des États-Unis différaient notablement, par leur langage, des classes éclairées de la
+Grande-Bretagne.
 
 Ils ne se plaignaient pas seulement de ce que les Américains avaient mis en usage beaucoup de mots nouveaux; la différence et l'éloignement des pays eût suffi pour l'expliquer; mais de ce que ces mots nouveaux étaient particulièrement empruntés, soit au jargon des partis, soit aux arts mécaniques, ou à la langue des affaires.
 Ils ajoutaient que les anciens mots anglais étaient souvent pris par les Américains dans une acception nouvelle. Ils disaient enfin que les habitants des États-Unis entremêlaient fréquemment les styles d'une manière singulière, et qu'ils plaçaient quelquefois ensemble des mots qui, dans le langage de la mère-patrie, avaient coutume de s'éviter.
@@ -1123,7 +1129,8 @@ Les peuples démocratiques n'ont qu'une estime fort médiocre pour l'érudition,
 
 Aussi, quand les héros et les moeurs de l'antiquité sont reproduits souvent sur la scène, et qu'on a soin d'y rester très-fidèle aux traditions antiques, cela suffit pour en conclure que les classes démocratiques ne dominent point encore au théâtre.
 
-Racine s'excuse fort humblement dans la préface de _Britannicus_ d'avoir fait entrer Junie au nombre des vestales, où, selon Aulu-Gelle, dit-il, «on ne recevait personne au-dessous de six ans, ni au-dessus de dix.» Il est à croire qu'il n'eût pas songé à s'accuser ou à se défendre d'un pareil crime s'il avait écrit de nos jours.
+Racine s'excuse fort humblement dans la préface de _Britannicus_ d'avoir fait entrer Junie au nombre des vestales, où, selon
+Aulu-Gelle, dit-il, «on ne recevait personne au-dessous de six ans, ni au-dessus de dix.» Il est à croire qu'il n'eût pas songé à s'accuser ou à se défendre d'un pareil crime s'il avait écrit de nos jours.
 
 Un semblable fait m'éclaire, non seulement sur l'état de la littérature dans les temps où il a lieu, mais encore sur celui de la société elle-même. Un théâtre démocratique ne prouve point que la nation est en démocratie, car comme nous venons de le voir, dans les aristocraties mêmes il peut arriver que les goûts démocratiques influent sur la scène; mais, quand l'esprit de l'aristocratie règne seul au théâtre, cela démontre invinciblement que la société tout entière est aristocratique, et l'on peut hardiment en conclure que cette même classe érudite et lettrée, qui dirige les auteurs, commande les citoyens et mène les affaires.
 
@@ -1269,7 +1276,8 @@ Il n'est pour ainsi dire pas de membre du congrès qui consente à rentrer dans 
 
 Quelque chose d'analogue se fera toujours voir, je pense, dans les assemblées publiques des démocraties.
 
-D'heureuses circonstances et de bonnes lois pourraient parvenir à attirer dans la législature d'un peuple démocratique des hommes beaucoup plus remarquables que ceux qui sont envoyés par les Américains au congrès; mais on n'empêchera jamais les hommes médiocres qui s'y trouvent de s'y exposer complaisamment, et de tous les côtés au grand jour.
+D'heureuses circonstances et de bonnes lois pourraient parvenir à attirer dans la législature d'un peuple démocratique des hommes beaucoup plus remarquables que ceux qui sont envoyés par les
+Américains au congrès; mais on n'empêchera jamais les hommes médiocres qui s'y trouvent de s'y exposer complaisamment, et de tous les côtés au grand jour.
 
 Le mal ne me paraît pas entièrement guérissable, parce qu'il ne tient pas seulement au règlement de l'assemblée, mais à sa constitution et à celle même du pays.
 
@@ -1497,7 +1505,8 @@ Je ne veux point parler de ces associations politiques à l'aide desquelles les 
 
 Les associations politiques qui existent aux États-Unis ne forment qu'un détail au milieu de l'immense tableau que l'ensemble des associations y présente.
 
-Les Américains de tous les âges, de toutes les conditions, de tous les esprits, s'unissent sans cesse. Non seulement ils ont des associations commerciales et industrielles auxquelles tous prennent part; mais ils en ont encore de mille autres espèces: de religieuses, de morales, de graves, de futiles, de fort générales et de très-particulières, d'immenses et de fort petites; les Américains s'associent pour donner des fêtes, fonder des séminaires, bâtir des auberges, élever des églises, répandre des livres, envoyer des missionnaires aux antipodes; ils créent de cette manière des hôpitaux, des prisons, des écoles. S'agit-il enfin de mettre en lumière une vérité, ou de développer un sentiment par l'appui d'un grand exemple: ils s'associent. Partout où, à la tête d'une entreprise nouvelle, vous voyez en France le gouvernement, et en Angleterre un grand seigneur, comptez que vous apercevrez aux États-Unis une association.
+Les Américains de tous les âges, de toutes les conditions, de tous les esprits, s'unissent sans cesse. Non seulement ils ont des associations commerciales et industrielles auxquelles tous prennent part; mais ils en ont encore de mille autres espèces: de religieuses, de morales, de graves, de futiles, de fort générales et de très-particulières, d'immenses et de fort petites; les Américains s'associent pour donner des fêtes, fonder des séminaires, bâtir des auberges, élever des églises, répandre des livres, envoyer des missionnaires aux antipodes; ils créent de cette manière des hôpitaux, des prisons, des écoles. S'agit-il enfin de mettre en lumière une vérité, ou de développer un sentiment par l'appui d'un grand exemple: ils s'associent. Partout où, à la tête d'une entreprise nouvelle, vous voyez en France le gouvernement, et en Angleterre un grand seigneur, comptez que vous apercevrez aux
+États-Unis une association.
 
 J'ai rencontré en Amérique des sortes d'associations dont je confesse que je n'avais pas même l'idée, et j'ai souvent admiré l'art infini avec lequel les habitants des États-Unis parvenaient à fixer un but commun aux efforts d'un grand nombre d'hommes, et à les y faire marcher librement.
 
@@ -1698,7 +1707,8 @@ Dans les pays démocratiques, les associations politiques forment pour ainsi dir
 Ils ont, au contraire, une bienveillance naturelle pour les associations civiles, parce qu'ils ont aisément découvert que celles-ci, au lieu de diriger l'esprit des citoyens vers les affaires publiques, servent à l'en distraire, et, les engageant de plus en plus dans des projets qui ne peuvent s'accomplir sans la paix publique, les détournent des révolutions. Mais ils ne prennent point garde que les associations politiques multiplient et facilitent prodigieusement les associations civiles, et qu'en évitant un mal dangereux ils se privent d'un remède efficace.
 Lorsque vous voyez les Américains s'associer librement, chaque jour, dans le but de faire prévaloir une opinion politique, d'élever un homme d'État au gouvernement, ou d'arracher la puissance à un autre, vous avez de la peine à comprendre que des hommes si indépendants ne tombent pas à tous moments dans la licence.
 
-Si vous venez, d'autre part, à considérer le nombre infini d'entreprises industrielles qui se poursuivent en commun aux États-Unis, et que vous aperceviez de tous côtés les Américains travaillant sans relâche à l'exécution de quelque dessein important et difficile, que la moindre révolution pourrait confondre, vous concevez aisément pourquoi ces gens si bien occupés ne sont point tentés de troubler l'État ni de détruire un repos public dont ils profitent.
+Si vous venez, d'autre part, à considérer le nombre infini d'entreprises industrielles qui se poursuivent en commun aux
+États-Unis, et que vous aperceviez de tous côtés les Américains travaillant sans relâche à l'exécution de quelque dessein important et difficile, que la moindre révolution pourrait confondre, vous concevez aisément pourquoi ces gens si bien occupés ne sont point tentés de troubler l'État ni de détruire un repos public dont ils profitent.
 
 Est-ce assez d'apercevoir ces choses séparément, et ne faut-il pas découvrir le noeud caché qui les lie? C'est au sein des associations politiques que les Américains de tous les états, de tous les esprits et de tous les âges prennent chaque jour le goût général de l'association, et se familiarisent à son emploi. Là, ils se voient en grand nombre, se parlent, s'entendent, et s'animent en commun à toutes sortes d'entreprises. Ils transportent ensuite dans la vie civile les notions qu'ils ont ainsi acquises, et les font servir à mille usages.
 
@@ -1794,7 +1804,8 @@ Si un pareil homme a foi dans la religion qu'il professe, il ne lui en coûtera 
 
 Que s'il a conçu des doutes sur l'objet de ses espérances, il ne s'y laissera point aisément arrêter, et il jugera qu'il est sage de hasarder quelques uns des biens de ce monde pour conserver ses droits à l'immense héritage qu'on lui promet dans l'autre.
 
-«De se tromper en croyant la religion chrétienne vraie, a dit Pascal, il n'y a pas grand'chose à perdre; mais quel malheur de se tromper en la croyant fausse!»
+«De se tromper en croyant la religion chrétienne vraie, a dit
+Pascal, il n'y a pas grand'chose à perdre; mais quel malheur de se tromper en la croyant fausse!»
 
 Les Américains n'affectent point une indifférence grossière pour l'autre vie; ils ne mettent pas un puéril orgueil à mépriser des périls auxquels ils espèrent se soustraire.
 
@@ -1839,7 +1850,8 @@ C'est de là qu'elle gagne les rangs supérieurs de la société et descend jusq
 
 Je n'ai pas rencontré, en Amérique, de si pauvre citoyen qui ne jetât un regard d'espérance et d'envie sur les jouissances des riches, et dont l'imagination ne se saisît à l'avance des biens que le sort s'obstinait à lui refuser.
 
-D'un autre côté, je n'ai jamais aperçu chez les riches des États-Unis ce superbe dédain pour le bien-être matériel qui se montre quelquefois jusque dans le sein des aristocraties les plus opulentes et les plus dissolues.
+D'un autre côté, je n'ai jamais aperçu chez les riches des
+États-Unis ce superbe dédain pour le bien-être matériel qui se montre quelquefois jusque dans le sein des aristocraties les plus opulentes et les plus dissolues.
 
 La plupart de ces riches ont été pauvres; ils ont senti l'aiguillon du besoin; ils ont longtemps combattu une fortune ennemie, et, maintenant que la victoire est remportée, les passions qui ont accompagné la lutte lui survivent; ils restent comme enivrés au milieu de ces petites jouissances qu'ils ont poursuivies quarante ans.
 
@@ -2011,7 +2023,8 @@ Ceux-ci parlent seuls au nom d'une foule absente ou inattentive; seuls ils agiss
 
 Jusqu'à présent, les Américains ont évité avec bonheur tous les écueils que je viens d'indiquer; et en cela ils méritent véritablement qu'on les admire.
 
-Il n'y a peut-être pas de pays sur la terre où l'on rencontre moins d'oisifs qu'en Amérique, et où tous ceux qui travaillent soient plus enflammés à la recherche du bien-être. Mais si la passion des Américains pour les jouissances matérielles est violente, du moins elle n'est point aveugle, et la raison, impuissante à la modérer, la dirige.
+Il n'y a peut-être pas de pays sur la terre où l'on rencontre moins d'oisifs qu'en Amérique, et où tous ceux qui travaillent soient plus enflammés à la recherche du bien-être. Mais si la passion des
+Américains pour les jouissances matérielles est violente, du moins elle n'est point aveugle, et la raison, impuissante à la modérer, la dirige.
 
 Un Américain s'occupe de ses intérêts privés comme s'il était seul dans le monde, et, le moment d'après, il se livre à la chose publique comme s'il les avait oubliés. Il paraît tantôt animé de la cupidité la plus égoïste, et tantôt du patriotisme le plus vif. Le coeur humain ne saurait se diviser de cette manière. Les habitants des États-Unis témoignent alternativement une passion si forte et si semblable pour leur bien-être et leur liberté, qu'il est à croire que ces passions s'unissent et se confondent dans quelque endroit de leur âme. Les Américains voient, en effet, dans leur liberté le meilleur instrument et la plus grande garantie de leur bien-être.
 Ils aiment ces deux choses l'une par l'autre. Ils ne pensent donc point que se mêler du public ne soit pas leur affaire; ils croient, au contraire, que leur principale affaire est de s'assurer par eux-mêmes un gouvernement qui leur permette d'acquérir les biens qu'ils désirent, et qui ne leur défende pas de goûter en paix ceux qu'ils ont acquis.
@@ -2335,7 +2348,8 @@ TABLE.
 
 PREMIÈRE PARTIE.
 
-_Influence de la Démocratie sur le Mouvement intellectuel aux États-Unis._
+_Influence de la Démocratie sur le Mouvement intellectuel aux
+États-Unis._
 
     CHAPITRE I.--De la méthode philosophique des Américains.         1
 

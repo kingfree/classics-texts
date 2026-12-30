@@ -9,7 +9,7 @@ retrieved: "2026-12-30"
 converter: "build.mjs/url"
 note: "GRETIL 文件：sa_zira-upaniSad.txt；Atharva 系小奧義書"
 cleaned: "2026-12-30"
-clean_ops: "trailingWs,blankCollapse,reflow"
+clean_ops: "trailingWs,blankCollapse"
 src_sha256: "c4a4209168f15626cdd7ce47bcacdb1fb9e4880c7fe4a6b1a853b5ca352af958"
 ---
 
@@ -44,7 +44,11 @@ src_sha256: "c4a4209168f15626cdd7ce47bcacdb1fb9e4880c7fe4a6b1a853b5ca352af958"
 ## Notes:
    This file has been created by mass conversion of GRETIL's Sanskrit corpus from sirup_u.htm. Due to the heterogeneity of the sources the header markup might be suboptimal. For the sake of transparency the header of the legacy file is documented in the note element below:
 
-	 Sira-Upanisad (= Atharvasira-Upanisad) Based on the edition by Ramamaya Tarkaratna In: The Atharvana-Upanishads. Calcutta: Ganesha Press, 1872 (Bibliotheca Indica ; 76) Input by Oliver Hellwig
+	 Sira-Upanisad (= Atharvasira-Upanisad)
+Based on the edition by Ramamaya Tarkaratna
+In: The Atharvana-Upanishads. Calcutta: Ganesha Press, 1872
+(Bibliotheca Indica ; 76)
+Input by Oliver Hellwig
 
 ## Revisions:
    - 2020-07-31: TEI encoding by mass conversion of GRETIL's Sanskrit corpus
@@ -123,9 +127,11 @@ atha kasmād ucyate oṃkāraḥ yasmād uccāryamāṇa eva prāṇān ūrdhvam
 
 eko ha devaḥ pradiśo 'nu sarvāḥ pūrvo ha jātaḥ sa u garbha antaḥ / sa eva jātaḥ sa janiṣyamāṇaḥ pratyaṅjanās tiṣṭhati sarvatomukhaḥ / eko rudro na dvitīyāya tasmai ya imāṃl lokān īśata īśānībhiḥ / pratyaṅjanās tiṣṭhati saṃcukocāntakāle saṃsṛjya viśvā bhuvanāni goptā / yo yoniṃ yonim adhitiṣṭhaty eko yenedaṃ sarvaṃ vicarati sarvam / tam īśānaṃ varadaṃ devam īḍyaṃ nicāyyemāṃ śāntim atyantam eti / kṣamāṃ hitvā hetujālasya mūlaṃ buddhyā saṃcitaṃ sthāpayitvā tu rudro rudram ekatvam āhuḥ / śāśvataṃ vai purāṇam iṣam ūrjeṇa paśavo 'nunāmayantaṃ mṛtyupāśān / tad etenātmann etenārdhacaturthena mātreṇa śāntiṃ saṃsṛjati paśupāśavimokṣaṇam yā sā prathamā mātrā brahmadevatyā raktā varṇena yas tāṃ dhyāyate nityaṃ sa gacched brahmapadam / yā sā dvitīyā mātrā viṣṇudevatyā kṛṣṇā varṇena yas tāṃ dhyāyate nityaṃ sa gacched vaiṣṇavaṃ padam / yā sā tṛtīyā mātrā īśānadevatyā kapilā varṇena yas tāṃ dhyāyate nityaṃ sa gacched aiśānaṃ padam / yā sārdhacaturthī mātrā sarvadevatyāvyaktībhūtā khaṃ vicarati śuddhā sphaṭikasaṃnibhā varṇena yas tāṃ dhyāyate nityaṃ sa gacchet padam anāmayam / tad etad upāsīta munayo vāgvadanti na tasya grahaṇam ayaṃ panthā vihita uttareṇa yena devā yānti yena pitaro yena ṛṣayaḥ param aparaṃ parāyaṇaṃ ceti //(SirUp_36)
 
-bālāgramātraṃ hṛdayasya madhye viśvaṃ devaṃ jātarūpaṃ vareṇyam / tam ātmasthaṃ ye tu paśyanti dhīrās teṣāṃ śāntir bhavati netareṣām // SirUp_37
+bālāgramātraṃ hṛdayasya madhye viśvaṃ devaṃ jātarūpaṃ vareṇyam /
+tam ātmasthaṃ ye tu paśyanti dhīrās teṣāṃ śāntir bhavati netareṣām // SirUp_37
 
-yasmin krodhaṃ yāṃ ca tṛṣṇāṃ kṣamāṃ cākṣamāṃ hitvā hetujālasya mūlam / buddhyā saṃcitaṃ sthāpayitvā tu rudre rudram ekatvam āhuḥ // SirUp_38
+yasmin krodhaṃ yāṃ ca tṛṣṇāṃ kṣamāṃ cākṣamāṃ hitvā hetujālasya mūlam /
+buddhyā saṃcitaṃ sthāpayitvā tu rudre rudram ekatvam āhuḥ // SirUp_38
 
 rudro hi śāśvatena vai purāṇeneṣam ūrjeṇa tapasā niyantāgnir iti bhasma vāyar iti bhasma jalam iti bhasma sthalam iti bhasma vyomam iti bhasma sarvaṃ ha vā idaṃ bhasma mana etāni cakṣūṃṣi yasmād vratam idaṃ pāśupataṃ yad bhasmanāṅgāni saṃspṛśet tasmād brahma tad etat pāśupataṃ paśupāśavimokṣaṇāya //(SirUp_39)
 
@@ -133,7 +139,8 @@ yo 'gnau rudro yo 'psv antar ya oṣadhīr vīrudha āviveśa / ya imā viśvā 
 
 tad vā atharvaṇaḥ śiro devakośaḥ samujjhitaḥ / tat prāṇo 'bhirakṣati śiro 'ntam atho manaḥ / na ca divo devajanena guptā na cāntarikṣāṇi na ca bhūma imāḥ yasminn idaṃ sarvam otaprotaṃ tasmād anyaṃ na paraṃ kiṃca nāsti //(SirUp_41)
 
-na tasmāt pūrvaṃ na paraṃ tad asti na bhūtaṃ nota bhavyaṃ yad āsīt / sahasrapād ekamūrdhnā vyāptaṃ sa evedam āvarīvartti bhūtam // SirUp_42
+na tasmāt pūrvaṃ na paraṃ tad asti na bhūtaṃ nota bhavyaṃ yad āsīt /
+sahasrapād ekamūrdhnā vyāptaṃ sa evedam āvarīvartti bhūtam // SirUp_42
 
 akṣarāt saṃjāyate kālaḥ kālād vyāpaka ucyate //(SirUp_43)
 

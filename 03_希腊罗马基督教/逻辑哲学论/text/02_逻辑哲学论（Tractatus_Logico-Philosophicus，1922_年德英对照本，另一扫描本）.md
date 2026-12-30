@@ -23,11 +23,13 @@ Call
 16)
 No. 78%
 
-International Library of Psychology Philosophy and Scientific Method
+International Library of Psychology
+Philosophy and Scientific Method
 
 Tractatus Logico-Philosophicus
 
-International Library of Psychology Philosophy and Scientific Method
+International Library of Psychology
+Philosophy and Scientific Method
 
 GENERAL EDITOR . C. K. OGDEN, M.A. (Magdalene College, Cambridge)
 
@@ -98,12 +100,14 @@ PLATO’s PHAEDO A ‘ : A : : : : ; . by R.S. Biuckx
 * Asterisks denote that other books by the same author are included in this series.
 A complete list will be found at the end of the volume.
 
-‘Tractatus Logico-Philosophicus
+‘Tractatus
+Logico-Philosophicus
 
 By
 LUDWIG WITTGENSTEIN
 
-With an Introduction by BERTRAND RUSSELL, F.R.S.
+With an Introduction by
+BERTRAND RUSSELL, F.R.S.
 
 LONDON
 ROUTLEDGE & KEGAN PAUL LTD
@@ -145,9 +149,11 @@ By BERTRAND RUSSELL
 
 MR WITTGENSTEIN’S Tractatus Logico-Philosophicus, whether or not it prove to give the ultimate truth on the matters with which it deals, certainly deserves, by its breadth and scope and profundity, to be considered an important event in the philosophical world. Starting from the principles of Symbolism and the relations which are necessary between words and things in any language, it applies the result of this inquiry to various departments of traditional philosophy, showing in each case how traditional philosophy and traditional solutions arise out of ignorance of the principles of Symbolism and out of misuse of language.
 
-The logical structure of propositions and the nature of logical inference are first dealt with. Thence we pass successively to Theory of Knowledge, Principles of Physics, Ethics, and finally the Mystical (das Mystische).
+The logical structure of propositions and the nature of logical inference are first dealt with. Thence we pass successively to Theory of Knowledge, Principles of Physics,
+Ethics, and finally the Mystical (das Mystische).
 
-In order to understand Mr Wittgenstein’s book, it is necessary to realize what is the problem with which he is concerned. In the part of his theory which deals with Symbolism he is concerned with the conditions which would have to be fulfilled by a logically perfect language.
+In order to understand Mr Wittgenstein’s book, it is necessary to realize what is the problem with which he is concerned. In the part of his theory which deals with
+Symbolism he is concerned with the conditions which would have to be fulfilled by a logically perfect language.
 There are various problems as regards languagew First, there is the problem what actually occurs in our minds when we use language with the intention of meaning something by it; this problem belongs to psychology.
 Secondly, there is the problem as to what is the relation subsisting between thoughts, words, or sentences, and that which they refer to or mean; this problem belongs to epistemology. Thirdly, there is the problem of using sentences so as to convey truth rather than falsehood ;
 
@@ -155,7 +161,9 @@ Secondly, there is the problem as to what is the relation subsisting between tho
 
 INTRODUCTION
 
-this belongs to the special sciences dealing with the subject-matter of the sentences in question. Fourthly, there is the question: what relation must one fact (such as a sentence) have to another in order to be capadle of being a symbol for that other? This last is a logical question, and is the one with which Mr Wittgenstein is concerned. He is concerned with the conditions for accurate Symbolism,‘ z.e. for Symbolism in which a sentence ‘‘means” something quite definite. In practice, language is always more or less vague, so that what we assert is never quite precise. Thus, logic has two problems to deal with in regard to Symbolism: (1) the conditions for sense rather than nonsense in combinations of symbols; (2) the conditions for uniqueness of meaning or reference in symbols or combinations of symbols. A logically perfect language has rules of syntax which prevent nonsense, and has single symbols which always have a definite and unique meaning. Mr Wittgenstein is concerned with the conditions for a logically perfect language—not that any language is logically perfect, or that we believe ourselves capable, here and now, of constructing a logically perfect language, but that the whole function of language is to have meaning, and it only fulfils this function in proportion as it approaches to the ideal language which we postulate.
+this belongs to the special sciences dealing with the subject-matter of the sentences in question. Fourthly, there is the question: what relation must one fact (such as a sentence) have to another in order to be capadle of being a symbol for that other? This last is a logical question, and is the one with which Mr Wittgenstein is concerned. He is concerned with the conditions for accurate
+Symbolism,‘ z.e. for Symbolism in which a sentence
+‘‘means” something quite definite. In practice, language is always more or less vague, so that what we assert is never quite precise. Thus, logic has two problems to deal with in regard to Symbolism: (1) the conditions for sense rather than nonsense in combinations of symbols; (2) the conditions for uniqueness of meaning or reference in symbols or combinations of symbols. A logically perfect language has rules of syntax which prevent nonsense, and has single symbols which always have a definite and unique meaning. Mr Wittgenstein is concerned with the conditions for a logically perfect language—not that any language is logically perfect, or that we believe ourselves capable, here and now, of constructing a logically perfect language, but that the whole function of language is to have meaning, and it only fulfils this function in proportion as it approaches to the ideal language which we postulate.
 
 The essential business of language is to assert or deny facts. Given the syntax of a language, the meaning of a sentence is determinate as soon as the meaning of the component words is known. In order that a certain sentence should assert a certain fact there must, however the language may be constructed, be something in common between the structure of the sentence and the structure of the fact. This is perhaps the most fundamental thesis of Mr Wittgenstein’s theory. That which has to be in common between the sentence and the fact cannot, so he contends, be itself in turn sazd in language. It can, in his phraseology, only be shown, not said, for whatever we may say will still need to have the same structure.
 
@@ -163,7 +171,10 @@ The essential business of language is to assert or deny facts. Given the syntax 
 
 INTRODUCTION
 
-The first requisite of an ideal language would be that there should be one name for every simple, and never the same name for two different simples. A name is a simple symbol in the sense that it has no parts which are themselves symbols. In a logically perfect language nothing that is not simple will have a simple symbol. The symbol for the whole will be a ‘‘ complex,” containing the symbols for the parts. In speaking of a ‘‘complex’”’ we are, as will appear later, sinning against the rules of philosophical grammar, but this is unavoidable at the outset. ‘‘ Most propositions and questions that have been written about philosophical matters are not false but senseless. We cannot, therefore, answer questions of this kind at all, but only state their senselessness. Most questions and propositions of the philosopher result from the fact that we do not understand the logic of our language. They are of the same kind as the question whether the Good is more or less identical than the Beautiful” (4.003). What is complex in the world is a fact. Facts which are not compounded of other facts are what Mr Wittgenstein calls Sachverhalte, whereas a fact which may consist of two or more facts is called a Zatsache: thus, for example, ‘*Socrates is wise” is a Sachverhalt, as wellasa Tatsache, whereas ‘‘Socrates is wise and Plato is his pupil” is a Tatsache but not a Sachverhalt.
+The first requisite of an ideal language would be that there should be one name for every simple, and never the same name for two different simples. A name is a simple symbol in the sense that it has no parts which are themselves symbols. In a logically perfect language nothing that is not simple will have a simple symbol. The symbol for the whole will be a ‘‘ complex,” containing the symbols for the parts. In speaking of a ‘‘complex’”’ we are, as will appear later, sinning against the rules of philosophical grammar, but this is unavoidable at the outset. ‘‘ Most propositions and questions that have been written about philosophical matters are not false but senseless. We cannot, therefore, answer questions of this kind at all, but only state their senselessness. Most questions and propositions of the philosopher result from the fact that we do not understand the logic of our language. They are of the same kind as the question whether the Good is more or less identical than the Beautiful” (4.003). What is complex in the world is a fact. Facts which are not compounded of other facts are what Mr Wittgenstein calls
+Sachverhalte, whereas a fact which may consist of two or more facts is called a Zatsache: thus, for example,
+‘*Socrates is wise” is a Sachverhalt, as wellasa Tatsache, whereas ‘‘Socrates is wise and Plato is his pupil” is a
+Tatsache but not a Sachverhalt.
 
 He compares linguistic expression to projection in geometry. A geometrical figure may be projected in many ways: each of these ways corresponds to a different language, but the projective properties of the original figure remain unchanged whichever of these ways may be adopted. These projective properties correspond to that which in his theory the proposition and the fact must have in common, if the proposition is to assert the fact.
 
@@ -174,7 +185,8 @@ It is impossible, for example, to make a statement about two men (assuming for t
 
 INTRODUCTION
 
-if you are going to assert a relation between the two men it will be necessary that the sentence in which you make the assertion shall establish a relation between the two names. If we say ‘‘ Plato loves Socrates,” the word ‘*loves’’ which occurs between the word ‘‘ Plato” and the word ‘‘Socrates”’ establishes a certain relation between these two words, and it is owing to this fact that our sentence is able to assert a relation between the person’s name by the words ‘‘ Plato” and ‘‘ Socrates.” ‘‘ We must not say, the complex sign ‘a0’ says ‘a stands in a certain relation R to 4’; but we must say, that ‘a’ stands in a certain relation to ‘6’ says that a R 6”
+if you are going to assert a relation between the two men it will be necessary that the sentence in which you make the assertion shall establish a relation between the two names. If we say ‘‘ Plato loves Socrates,” the word
+‘*loves’’ which occurs between the word ‘‘ Plato” and the word ‘‘Socrates”’ establishes a certain relation between these two words, and it is owing to this fact that our sentence is able to assert a relation between the person’s name by the words ‘‘ Plato” and ‘‘ Socrates.” ‘‘ We must not say, the complex sign ‘a0’ says ‘a stands in a certain relation R to 4’; but we must say, that ‘a’ stands in a certain relation to ‘6’ says that a R 6”
 (3.1432).
 
 Mr Wittgenstein begins his theory of Symbolism with the statement (2.1): ‘‘ We make to ourselves pictures of facts.” A picture, he says, is a model of the reality, and to the objects in the reality correspond the elements of the picture: the picture itself is a fact. The fact that things have a certain relation to each other is represented by the fact that in the picture its elements have a certain relation to one another. ‘‘In the picture and the pictured there must be something identical in order that the one can be a picture of the other at all. What the picture must have in common with reality in order to be able to represent it after its manner—rightly or falsely—is its form of representation ” (2.161, 2.17).
@@ -195,8 +207,10 @@ II
 
 INTRODUCTION
 
-contain no such parts; for example: ‘‘Socrates was a wise Athenian,” consists of the two facts, ‘‘ Socrates was wise,” and ‘‘Socrates was an Athenian.” A fact which has no parts that are facts is called by Mr Wittgenstein a Sackverhalt. This is the same thing that he calls an atomic fact.
-An atomic fact, although it contains no parts that are facts, nevertheless does contain parts. If we may regard ‘‘ Socrates is wise”? as an atomic fact we perceive that it contains the constituents ‘‘Socrates” and ‘‘ wise.” If an atomic fact is analysed as fully as possibly (theoretical, not practical possibility is meant) the constituents finally reached may be called ‘‘simples” or ‘‘ objects.” It is not contended by Wittgenstein that we can actually isolate the simple or have empirical knowledge of it. It is a logical necessity demanded by theory, like an electron.
+contain no such parts; for example: ‘‘Socrates was a wise
+Athenian,” consists of the two facts, ‘‘ Socrates was wise,” and ‘‘Socrates was an Athenian.” A fact which has no parts that are facts is called by Mr Wittgenstein a Sackverhalt. This is the same thing that he calls an atomic fact.
+An atomic fact, although it contains no parts that are facts, nevertheless does contain parts. If we may regard
+‘‘ Socrates is wise”? as an atomic fact we perceive that it contains the constituents ‘‘Socrates” and ‘‘ wise.” If an atomic fact is analysed as fully as possibly (theoretical, not practical possibility is meant) the constituents finally reached may be called ‘‘simples” or ‘‘ objects.” It is not contended by Wittgenstein that we can actually isolate the simple or have empirical knowledge of it. It is a logical necessity demanded by theory, like an electron.
 His ground for maintaining that there must be simples is that every complex presupposes a fact. It is not necessarily assumed that the complexity of facts is finite ; even if every fact consisted of an infinite number of atomic facts and if every atomic fact consisted of an infinite number of objects there would still be objects and atomic facts (4.2211). The assertion that there is a certain complex reduces to the assertion that its constituents are related in a certain way, which is the assertion of a fact: thus if we give a name to the complex the name only has meaning in virtue of the truth of a certain proposition, namely the proposition asserting the relatedness of the constituents of the complex. Thus the naming of complexes presupposes propositions, while propositions presupposes the naming of simples. In this way the naming of simples is shown to be what is logically first in logic.
 
 The world is fully described if all atomic facts are known, together with the fact that these are all of them.
@@ -206,22 +220,29 @@ I2
 
 INTRODUCTION
 
-can theoretically be inferred. A proposition (true or false) asserting an atomic fact is called an atomic proposition. All atomic propositions are logically independent of each other. No atomic proposition implies any other Or is inconsistent with any other. Thus the whole business of logical inference is concerned with propositions which are not atomic. Such propositions may be called molecular.
+can theoretically be inferred. A proposition (true or false) asserting an atomic fact is called an atomic proposition. All atomic propositions are logically independent of each other. No atomic proposition implies any other
+Or is inconsistent with any other. Thus the whole business of logical inference is concerned with propositions which are not atomic. Such propositions may be called molecular.
 
 Wittgenstein’s theory of molecular propositions turns upon his theory of the construction of truth-functions.
 
-A truth-function of a proposition ~ is a proposition containing # and such that its truth or falsehood depends only upon the truth or falsehood of ~, and similarly a truth-function of several propositions ~, g, r.. . 1S one containing ~, g, r .. . and such that its truth or falsehood depends only upon the truth or falsehood of ~P:} 9,7... It might seem at first sight as though there were other functions of propositions besides truth-functions ; such, for example, would be ‘‘ A believes #,” for in general A will believe some true propositions and some false ones: unless he is an exceptionally gifted individual, we cannot infer that is true from the fact that he believes it or that / is false from the fact that he does not believe it. Other apparent exceptions would be such as “‘p is a very complex proposition” or ‘‘~ is a proposition about Socrates.” Mr Wittgenstein maintains, however, for reasons which will appear presently, that such exceptions are only apparent, and that every function of a proposition is really a truth-function. It follows that if we can define truth-functions generally, we can obtain a general definition of all propositions in terms of the original set of atomic propositions. This Wittgenstein proceeds to do.
+A truth-function of a proposition ~ is a proposition containing # and such that its truth or falsehood depends only upon the truth or falsehood of ~, and similarly a truth-function of several propositions ~, g, r.. . 1S one containing ~, g, r .. . and such that its truth or falsehood depends only upon the truth or falsehood of ~P:} 9,7... It might seem at first sight as though there were other functions of propositions besides truth-functions ; such, for example, would be ‘‘ A believes #,” for in general
+A will believe some true propositions and some false ones: unless he is an exceptionally gifted individual, we cannot infer that is true from the fact that he believes it or that / is false from the fact that he does not believe it. Other apparent exceptions would be such as “‘p is a very complex proposition” or ‘‘~ is a proposition about
+Socrates.” Mr Wittgenstein maintains, however, for reasons which will appear presently, that such exceptions are only apparent, and that every function of a proposition is really a truth-function. It follows that if we can define truth-functions generally, we can obtain a general definition of all propositions in terms of the original set of atomic propositions. This Wittgenstein proceeds to do.
 
-It has been shown by Dr Sheffer (7vans. Am. Math. Soc., Vol. XIV. pp. 481-488) that all truth-functions of a given set of propositions can be constructed out of either of the two functions ‘‘ not-f or not-¢” or ‘‘not-p and not-g.”
+It has been shown by Dr Sheffer (7vans. Am. Math. Soc.,
+Vol. XIV. pp. 481-488) that all truth-functions of a given set of propositions can be constructed out of either of the two functions ‘‘ not-f or not-¢” or ‘‘not-p and not-g.”
 Wittgenstein makes use of the latter, assuming a know-
 
 13
 
 INTRODUCTION
 
-ledge of Dr Sheffer’s work. The manner in which other truth-functions are constructed out of ‘‘not-f and not-¢” is easy to see. ‘‘Not-p and not-p” is equivalent to ‘‘not-~,” hence we obtain a definition of negation in terms of our primitive function: hence we can define ‘‘7 or g,” since this is the negation of ‘‘not-p and not-g,” ze. of our primitive function. The development of other truthfunctions out of ‘‘not-p” and ‘‘g or g” is given in detail at the beginning of Principia Mathematica. This gives all that is wanted when the propositions which are arguments to our truth-function are given by enumeration. Wittgenstein, however, by a very interesting analysis succeeds in extending the process to general propositions, z.e. to cases where the propositions which are arguments to our truthfunction are not given by enumeration but are given as all those satisfying some condition. For example, let /@ be a propositional function (z.e. a function whose values are propositions), such as ‘‘z is human ’”’—then the various values of fx form a set of propositions. We may extend the idea ‘‘not-f and not-¢”’ so as to apply to simultaneous denial of all the propositions which are values of fr. In this way we arrive at the proposition which is ordinarily represented in mathematical logic by the words ‘‘ fr is false for all values of x.’ The negation of this would be the proposition ‘‘ there is at least one x for which /* is true’’ which is represented by ‘‘(qx)./x.” If we had Started with not-/ instead of /* we should have arrived at the proposition ‘‘7% is true for all values of x” which is represented by ‘‘(z). /%.”” Wittgenstein’s method of dealing with general propositions [z.e. ‘‘(x)./” and
+ledge of Dr Sheffer’s work. The manner in which other truth-functions are constructed out of ‘‘not-f and not-¢” is easy to see. ‘‘Not-p and not-p” is equivalent to
+‘‘not-~,” hence we obtain a definition of negation in terms of our primitive function: hence we can define ‘‘7 or g,” since this is the negation of ‘‘not-p and not-g,” ze. of our primitive function. The development of other truthfunctions out of ‘‘not-p” and ‘‘g or g” is given in detail at the beginning of Principia Mathematica. This gives all that is wanted when the propositions which are arguments to our truth-function are given by enumeration. Wittgenstein, however, by a very interesting analysis succeeds in extending the process to general propositions, z.e. to cases where the propositions which are arguments to our truthfunction are not given by enumeration but are given as all those satisfying some condition. For example, let /@ be a propositional function (z.e. a function whose values are propositions), such as ‘‘z is human ’”’—then the various values of fx form a set of propositions. We may extend the idea ‘‘not-f and not-¢”’ so as to apply to simultaneous denial of all the propositions which are values of fr. In this way we arrive at the proposition which is ordinarily represented in mathematical logic by the words ‘‘ fr is false for all values of x.’ The negation of this would be the proposition ‘‘ there is at least one x for which /* is true’’ which is represented by ‘‘(qx)./x.” If we had
+Started with not-/ instead of /* we should have arrived at the proposition ‘‘7% is true for all values of x” which is represented by ‘‘(z). /%.”” Wittgenstein’s method of dealing with general propositions [z.e. ‘‘(x)./” and
 ‘‘(qr).fx”| differs from previous methods by the fact
-that the generality comes only in specifying the set of propositions concerned, and when this has been done the building up of truth-functions proceeds exactly as it would in the case of a finite number of enumerated arguments WAG). ts Wes
+that the generality comes only in specifying the set of propositions concerned, and when this has been done the building up of truth-functions proceeds exactly as it would in the case of a finite number of enumerated arguments
+WAG). ts Wes
 
 Mr Wittgenstein’s explanation of his symbolism at this point is not quite fully given in the text. The symbol
 
@@ -268,19 +289,23 @@ possible for two things to have exactly the same properties.
 INTRODUCTION
 
 If this does not in fact happen that is an accidental characteristic of the world, not a logically necessary characteristic, and accidental characteristics of the world must, of course, not be admitted into the structure of logic. Mr Wittgenstein accordingly banishes identity and adopts the convention that different letters are to mean different things. In practice, identity is needed as between a name and a description or between two descriptions. It is needed for such propositions as ‘‘ Socrates is the philosopher who drank the hemlock,” or ‘‘ The even prime is the next number after 1.” For such uses of identity it is easy to provide on Wittgenstein’s system.
-The rejection of identity removes one method of speaking of the totality of things, and it will be found that any other method that may be suggested is equally fallacious: so, at least, Wittgenstein contends and, I think, rightly. This amounts to saying that ‘‘ object” is a pseudo-concept. To say ‘‘% is an object” is to say nothing. It follows from this that we cannot make such statements as ‘‘there are more than three objects in the world,” or ‘‘there are an infinite number of objects in the world.” Objects can only be mentioned in connexion with some definite property. Wecan say ‘‘ there are more than three objects which are human,” or ‘‘there are more than three objects which are red,” for in these statements the word object can be replaced by a variable in the language of logic, the variable being one which satisfies in the first case the function ‘‘z is human”; in the second the function ‘‘x is red.” But when we attempt to say ‘there are more than three objects,” this substitution of the variable for the word ‘‘object’’ becomes impossible, and the proposition is therefore seen to be meaningless.
-We here touch one instance of Wittgenstein’s fundamental thesis, that it is impossible to say anything about the world as a whole, and that whatever can be said has to be about bounded portions of the world. This view may have been originally suggested by notation, and if so, that is much in its favour, for a good notation has 17 B
+The rejection of identity removes one method of speaking of the totality of things, and it will be found that any other method that may be suggested is equally fallacious: so, at least, Wittgenstein contends and, I think, rightly. This amounts to saying that ‘‘ object” is a pseudo-concept. To say ‘‘% is an object” is to say nothing. It follows from this that we cannot make such statements as ‘‘there are more than three objects in the world,” or ‘‘there are an infinite number of objects in the world.” Objects can only be mentioned in connexion with some definite property. Wecan say ‘‘ there are more than three objects which are human,” or ‘‘there are more than three objects which are red,” for in these statements the word object can be replaced by a variable in the language of logic, the variable being one which satisfies in the first case the function ‘‘z is human”; in the second the function ‘‘x is red.” But when we attempt to say
+‘there are more than three objects,” this substitution of the variable for the word ‘‘object’’ becomes impossible, and the proposition is therefore seen to be meaningless.
+We here touch one instance of Wittgenstein’s fundamental thesis, that it is impossible to say anything about the world as a whole, and that whatever can be said has to be about bounded portions of the world. This view may have been originally suggested by notation, and if so, that is much in its favour, for a good notation has
+17 B
 
 INTRODUCTION
 
 a subtlety and suggestiveness which at times make it seem almost like a live teacher. Notational irregularities are often the first sign of philosophical errors, and a perfect notation would be a substitute for thought.
-But although notation may have first suggested to Mr Wittgenstein the limitation of logic to things within the world as opposed to the world as a whole, yet the view, once suggested, is seen to have much else to recommend it. Whether it is ultimately true I do not, for my part, profess to know. In this Introduction I am concerned to expound it, not to pronounce upon it.
+But although notation may have first suggested to
+Mr Wittgenstein the limitation of logic to things within the world as opposed to the world as a whole, yet the view, once suggested, is seen to have much else to recommend it. Whether it is ultimately true I do not, for my part, profess to know. In this Introduction I am concerned to expound it, not to pronounce upon it.
 According to this view we could only say things about the world as a whole if we could get outside the world, if, that is to say, it ceased to be for us the whole world.
 Our world may be bounded for some superior being who can survey it from above, but for us, however finite it may be, it cannot have a boundary, since it has nothing outside it. Wittgenstein uses, as an analogy, the field of vision. Our field of vision does not, for us, have a visual boundary, just because there is nothing outside it, and in like manner our logical world has no logical boundary because our logic knows of nothing outside it.
 These considerations lead him to a somewhat curious discussion of Solipsism. Logic, he says, fills the world.
 The boundaries of the world are also its boundaries. In logic, therefore, we cannot say, there is this and this in the world, but not that, for to say so would apparently presuppose that we exclude certain possibilities, and this cannot be the case, since it would require that logic should go beyond the boundaries of the world as if it could contemplate these boundaries from the other side also. What we cannot think we cannot think, therefore we also cannot say what we cannot think.
 
-This, he says, gives the key to Solipsism. What Solipsism intends is quite correct, but this cannot be said, it can only be shown. That the world is my world appears in the fact that the boundaries of language (the
+This, he says, gives the key to Solipsism. What
+Solipsism intends is quite correct, but this cannot be said, it can only be shown. That the world is my world appears in the fact that the boundaries of language (the
 
 only language I understand) indicate the boundaries of
 18
@@ -294,7 +319,9 @@ We must take up next the question of molecular propositions which are at first s
 Wittgenstein introduces this subject in the statement of his position, namely, that all molecular functions are truth-functions. He says (5.54): ‘‘In the general propositional form, propositions occur in a proposition only as bases of truth-operations.” At first sight, he goes on to explain, it seems as if a proposition could also oecur in other ways, e.g. ‘‘A believes ~.” Here it seems superficially as if the proposition g stood in a sort of relation to the object A. ‘‘ But it is clear that ‘A believes that p, ‘A thinks ~,’ ‘A says f’ are of the form ‘f says p’; and here we have no co-ordination of a fact and an object, but a co-ordination of facts by means of a co-ordination of their objects ” (5.542).
 
 What Mr Wittgenstein says here is said so shortly that its point is not likely to be clear to those who have not in mind the controversies with which he is concerned.
-The theory with which he is disagreeing will be found in my articles on the nature of truth and falsehood in Philosophical Essays and Proceedings of the Aristotelian Society, 1906-7. The problem at issue is the problem of the logical form of belief, z.e. what is the schema representing what occurs when a man believes. Of course, the problem applies not only to belief, but also to a host of other mental phenomena which may be called propositional attitudes: doubting, considering, desiring, etc. In all these cases it seems natural to express the phenomenon in the form ‘‘A doubts f,” ‘‘A desires 7,” etc., which makes it appear as though we were dealing with a relation between a person and a proposition. This cannot, of course, be the ultimate analysis, since persons are fictions and so are propositions, except in the sense in which they are facts on their own account. A proposition, considered
+The theory with which he is disagreeing will be found in my articles on the nature of truth and falsehood in
+Philosophical Essays and Proceedings of the Aristotelian
+Society, 1906-7. The problem at issue is the problem of the logical form of belief, z.e. what is the schema representing what occurs when a man believes. Of course, the problem applies not only to belief, but also to a host of other mental phenomena which may be called propositional attitudes: doubting, considering, desiring, etc. In all these cases it seems natural to express the phenomenon in the form ‘‘A doubts f,” ‘‘A desires 7,” etc., which makes it appear as though we were dealing with a relation between a person and a proposition. This cannot, of course, be the ultimate analysis, since persons are fictions and so are propositions, except in the sense in which they are facts on their own account. A proposition, considered
 
 EQ
 
@@ -309,7 +336,8 @@ INTRODUCTION
 
 perhaps help to suggest the point of view which I am trying to indicate, to say that in the cases we have been considering the proposition occurs as a fact, not as a proposition. Such a statement, however, must not be taken too literally. The real point is that in believing, desiring, etc., what is logically fundamental is the relation of a proposition considered as a fact, to the fact which makes it true or false, and that this relation of two facts is reducible to a relation of their constituents. Thus the proposition does not occur at all in the same sense in which it occurs in a truth-function.
 
-There are some respects, in which, as it seems to me, Mr Wittgenstein’s theory stands in need of greater technical development. This applies in particular to his theory of number (6.02 ff.) which, as it stands, is only capable of dealing with finite numbers. No logic can be considered adequate until it has been shown to be capable of dealing with transfinite numbers. I do not think there is anything in Mr Wittgenstein’s system to make it impossible for him to fill this lacuna.
+There are some respects, in which, as it seems to me,
+Mr Wittgenstein’s theory stands in need of greater technical development. This applies in particular to his theory of number (6.02 ff.) which, as it stands, is only capable of dealing with finite numbers. No logic can be considered adequate until it has been shown to be capable of dealing with transfinite numbers. I do not think there is anything in Mr Wittgenstein’s system to make it impossible for him to fill this lacuna.
 
 More interesting than such questions of comparative detail is Mr Wittgenstein’s attitude towards the mystical.
 His attitude upon this grows naturally out of his doctrine in pure logic, according to which the logical proposition is a picture (true or false) of the fact, and has in common with the fact a certain structure. It is this common structure which makes it capable of being a picture of the fact, but the structure cannot itself be put into words,: since it is a structure of words, as well as of the facts to which they refer. Everything, therefore, which is involved in the very idea of the expressiveness of language must remain incapable of being expressed in language, and is, therefore, inexpressible in a perfectly precise sense. This inexpressible contains, according to Mr Wittgenstein, the whole of logic and philosophy. The right method of teaching philosophy, he says, would be to confine oneself to propositions of the sciences, stated with all possible clearness and exactness, leaving philosophical assertions
@@ -319,16 +347,23 @@ His attitude upon this grows naturally out of his doctrine in pure logic, accord
 INTRODUCTION
 
 to the learner, and proving to him, whenever he made them, that they are meaningless. It is true that the fate of Socrates might befall a man who attempted this method of teaching, but we are not to be deterred by that fear, if it is the only right method. It is not this that causes some hesitation in accepting Mr Wittgenstein’s position, in spite of the very powerful arguments which he brings to its support. What causes hesitation is the fact that, after all, Mr Wittgenstein manages to say a good deal about what cannot be said, thus suggesting to the sceptical reader that possibly there may be some loophole through a hierarchy of languages, or by some other exit. The whole subject of ethics, for example, is placed by Mr Wittgenstein in the mystical, inexpressible region.
-Nevertheless he is capable of conveying his ethical opinions. His defence would be that what he calls the mystical can be shown, although it cannot be said. It may be that this defence is adequate, but, for my part, I confess that it leaves me with a certain sense of intellectual discomfort.
+Nevertheless he is capable of conveying his ethical opinions. His defence would be that what he calls the mystical can be shown, although it cannot be said. It may be that this defence is adequate, but, for my part,
+I confess that it leaves me with a certain sense of intellectual discomfort.
 
-There is one purely logical problem in regard to which these difficulties are peculiarly acute. I mean the problem of generality. In the theory of generality it is necessary to consider all propositions of the form /y where jx is a given propositional function. This belongs to the part of logic which can be expressed, according to Mr Wittgenstein’s system. But the totality of possible values of x which might seem to be involved in the totality of propositions of the form /* is not admitted by Mr Wittgenstein among the things that can be spoken of, for this is no other than the totality of things in the world, and thus involves the attempt to conceive the world asa whole; ‘‘the feeling of the world as a bounded whole is the mystical”; hence the totality of the values of + is mystical (6.45). This is expressly argued when Mr Wittgenstein denies that we can make propositions as to how many things there are in the world, as for example, that there are more than three.
+There is one purely logical problem in regard to which these difficulties are peculiarly acute. I mean the problem of generality. In the theory of generality it is necessary to consider all propositions of the form /y where jx is a given propositional function. This belongs to the part of logic which can be expressed, according to
+Mr Wittgenstein’s system. But the totality of possible values of x which might seem to be involved in the totality of propositions of the form /* is not admitted by Mr
+Wittgenstein among the things that can be spoken of, for this is no other than the totality of things in the world, and thus involves the attempt to conceive the world asa whole; ‘‘the feeling of the world as a bounded whole is the mystical”; hence the totality of the values of + is mystical (6.45). This is expressly argued when Mr
+Wittgenstein denies that we can make propositions as to how many things there are in the world, as for example, that there are more than three.
 
 22
 
 INTRODUCTION
 
-These difficulties suggest to my mind some such possibility as this: that every language has, as Mr Wittgenstein says, a structure concerning which, zz the language, nothing can be said, but that there may be another language dealing with the structure of the first language, and having itself a new structure, and that to this hierarchy of languages there may be no limit. Mr Wittgenstein would of course reply that his whole theory is applicable unchanged to the totality of such languages.
-The only retort would be to deny that there is any such totality. The totalities concerning which Mr Wittgenstein holds that it is impossible to speak logically are nevertheless thought by him to exist, and are the subject-matter of his mysticism. The totality resulting from our hierarchy would be not merely logically inexpressible, but a fiction, a mere delusion, and in this way the supposed sphere of the mystical would be abolished. Such an hypothesis 1s very difficult, and I can see objections to it which at the moment I do not know how to answer. Yet I do not see how any easier hypothesis can escape from Mr Wittgenstein’s conclusions. Even if this very difficult hypothesis should prove tenable, it would leave untouched a very large part of Mr Wittgenstein’s theory, though possibly not the part upon which he himself would wish to lay most stress. As one with a long experience of the difficulties of logic and of the deceptiveness of theories which seem irrefutable, I find myself unable to be sure of the rightness of a theory, merely on the ground that I cannot see any point on which it is wrong. But to have constructed a theory of logic which is not at any point obviously wrong is to have achieved a work of extraordinary difficulty and importance. This merit, in my opinion, belongs to Mr Wittgenstein’s book, and makes it one which no serious philosopher can afford to neglect.
+These difficulties suggest to my mind some such possibility as this: that every language has, as Mr
+Wittgenstein says, a structure concerning which, zz the language, nothing can be said, but that there may be another language dealing with the structure of the first language, and having itself a new structure, and that to this hierarchy of languages there may be no limit. Mr
+Wittgenstein would of course reply that his whole theory is applicable unchanged to the totality of such languages.
+The only retort would be to deny that there is any such totality. The totalities concerning which Mr Wittgenstein holds that it is impossible to speak logically are nevertheless thought by him to exist, and are the subject-matter of his mysticism. The totality resulting from our hierarchy would be not merely logically inexpressible, but a fiction, a mere delusion, and in this way the supposed sphere of the mystical would be abolished. Such an hypothesis 1s very difficult, and I can see objections to it which at the moment I do not know how to answer. Yet I do not see how any easier hypothesis can escape from Mr
+Wittgenstein’s conclusions. Even if this very difficult hypothesis should prove tenable, it would leave untouched a very large part of Mr Wittgenstein’s theory, though possibly not the part upon which he himself would wish to lay most stress. As one with a long experience of the difficulties of logic and of the deceptiveness of theories which seem irrefutable, I find myself unable to be sure of the rightness of a theory, merely on the ground that I cannot see any point on which it is wrong. But to have constructed a theory of logic which is not at any point obviously wrong is to have achieved a work of extraordinary difficulty and importance. This merit, in my opinion, belongs to Mr Wittgenstein’s book, and makes it one which no serious philosopher can afford to neglect.
 
 BERTRAND RUSSELL.
 
@@ -348,13 +383,16 @@ Logisch-Philosophische Abhandlung
 
 VORWORT
 
-Dieses Buch wird vielleicht nur der verstehen, der die Gedanken, die darin ausgedriickt sind—oder doch ahnliche Gedanken—schon selbst einmal gedacht hat.— Es ist also kein Lehrbuch.—Sein Zweck ware erreicht, wenn es Einem, der es mit Verstandnis liest Vergniigen bereitete.
+Dieses Buch wird vielleicht nur der verstehen, der die Gedanken, die darin ausgedriickt sind—oder doch ahnliche Gedanken—schon selbst einmal gedacht hat.—
+Es ist also kein Lehrbuch.—Sein Zweck ware erreicht, wenn es Einem, der es mit Verstandnis liest Vergniigen bereitete.
 
 Das Buch behandelt die philosophischen Probleme und zeigt—wie ich glaube—dass die Fragestellung dieser Probleme auf dem Missverstandnis der Logik unserer Sprache beruht. Man koénnte den ganzen Sinn des Buches etwa in die Worte fassen: Was sich iiberhaupt sagen lasst, lasst sich klar sagen ; und wovon man nicht reden kann, dariiber muss man schweigen.
 
-Das Buch will alsodem Denken eine Grenze ziehen, oder vielmehr—nicht dem Denken, sondern dem Ausdruck der Gedanken: Denn um dem Denken eine Grenze zu ziehen, miissten wir beide Seiten dieser Grenze denken k6nnen (wir miissten also denken kdnnen, was sich nicht denken lasst).
+Das Buch will alsodem Denken eine Grenze ziehen, oder vielmehr—nicht dem Denken, sondern dem Ausdruck der
+Gedanken: Denn um dem Denken eine Grenze zu ziehen, miissten wir beide Seiten dieser Grenze denken k6nnen (wir miissten also denken kdnnen, was sich nicht denken lasst).
 
-Die Grenze wird also nur in der Sprache gezogen werden k6nnen und was jenseits der Grenze liegt, wird einfach Unsinn sein.
+Die Grenze wird also nur in der Sprache gezogen werden k6nnen und was jenseits der Grenze liegt, wird einfach
+Unsinn sein.
 
 Wieweit meine Bestrebungen mit denen anderer Philosophen zusammenfallen, will ich nicht beurteilen. Ja, was ich hier geschrieben habe macht im Einzelnen tiberhaupt nicht den Anspruch auf Neuheit ; und darum gebe ich auch keine Quellen an, weil es mir gleichgiiltig ist, ob das was ich gedacht habe, vor mir schon ein anderer gedacht hat.
 
@@ -368,7 +406,8 @@ This book will perhaps only be understood by those who have themselves already t
 
 The book deals with the problems of philosophy and shows, as I believe, that the method of formulating these problems rests on the misunderstanding of the logic of our language. Its whole meaning could be summed up somewhat as follows: What can be said at all can be said clearly ; and whereof one cannot speak thereof one must be silent.
 
-The book will, therefore, draw a limit to thinking, or rather—not to thinking, but to the expression of thoughts; for, in order to draw a limit to thinking we should have to be able to think both sides of this limit (we should therefore have to be able to think what cannot be thought).
+The book will, therefore, draw a limit to thinking, or rather—not to thinking, but to the expression of thoughts; for, in order to draw a limit to thinking we should have to be able to think both sides of this limit
+(we should therefore have to be able to think what cannot be thought).
 
 The limit can, therefore, only be drawn in language and what lies on the other side of the limit will be simply nonsense.
 
@@ -378,9 +417,14 @@ How far my efforts agree with those of other philosophers I will not decide. Ind
 
 LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
-Nur das will ich erwahnen, dass ich den grossartigen Werken Freges und den Arbeiten meines Freundes Herrn Bertrand Russell einen grossen Teil der Anregung zu meinen Gedanken schulde.
+Nur das will ich erwahnen, dass ich den grossartigen
+Werken Freges und den Arbeiten meines Freundes Herrn
+Bertrand Russell einen grossen Teil der Anregung zu
+meinen Gedanken schulde.
 
-Wenn diese Arbeit einen Wert hat, so besteht er in Zweierlei. Erstens darin, dass in ihr Gedanken ausgedriickt sind, und dieser Wert wird umso grosser sein, je besser die Gedanken ausgedriickt sind. Je mehr der Nagel auf den Kopf getroffen ist.—Hier bin ich mir bewusst, weit hinter dem Moglichen zuriickgeblieben zu sein. Einfach darum, weil meine Kraft zur Bewdltigung der Aufgabe zu gering ist.—Mégen andere kommen und es besser machen.
+Wenn diese Arbeit einen Wert hat, so besteht er in
+Zweierlei. Erstens darin, dass in ihr Gedanken ausgedriickt sind, und dieser Wert wird umso grosser sein, je besser die Gedanken ausgedriickt sind. Je mehr der
+Nagel auf den Kopf getroffen ist.—Hier bin ich mir bewusst, weit hinter dem Moglichen zuriickgeblieben zu sein. Einfach darum, weil meine Kraft zur Bewdltigung der Aufgabe zu gering ist.—Mégen andere kommen und es besser machen.
 
 Dagegen scheint mir die Wahrheit der hier mitgeteilten Gedanken unantastbar und definitiv. Ich bin also der Meinung, die Probleme im Wesentlichen endgiltig gelést zu haben. Und wenn ich mich hierin nicht irre, so besteht nun der Wert dieser Arbeit zweitens darin, dass sie zeigt, wie wenig damit getan ist, dass
 
@@ -418,19 +462,23 @@ IZ Die Welt zerfallt in Tatsachen.
 
 2 Was der Fall ist, die Tatsache, ist das Bestehen von Sachverhalten.
 
-2.01 Der Sachverhalt ist eine Verbindung von Gegenstanden. (Sachen, Dingen.)
+2.01 Der Sachverhalt ist eine Verbindung von
+Gegenstanden. (Sachen, Dingen.)
 
 2.011 Es ist dem Ding wesentlich, der Bestandteil
 
 eines Sachverhaltes sein zu kénnen.
 
-2.012 In der Logik ist nichts zufallig : Wenn das Ding im Sachverhalt vorkommen kann, so muss die Moglichkeit des Sachverhaltes im Ding bereits prajudiziert sein.
+2.012 In der Logik ist nichts zufallig : Wenn das Ding im Sachverhalt vorkommen kann, so muss die
+Moglichkeit des Sachverhaltes im Ding bereits prajudiziert sein.
 
-ZNOn2T Es erschiene gleichsam als Zufall, wenn dem Ding, das allein fiir sich bestehen k6nnte, nachtraglich eine Sachlage passen wiirde.
+ZNOn2T Es erschiene gleichsam als Zufall, wenn dem
+Ding, das allein fiir sich bestehen k6nnte, nachtraglich eine Sachlage passen wiirde.
 
 Wenn die Dinge in Sachverhalten vorkommen kénnen, so muss dies schon in ihnen liegen.
 (Etwas Logisches kann nicht nur-méglich sein.
-Die Logik handelt von jeder Moglichkeit und alle Moglichkeiten sind ihre Tatsachen.)
+Die Logik handelt von jeder Moglichkeit und alle
+Moglichkeiten sind ihre Tatsachen.)
 * Die Decimalzahlen als Nummern der einzelnen Satze deuten das logische
 Gewicht der Satze an, den Nachdruck, der auf ihnen in meiner Darstellung liegt,
 
@@ -456,7 +504,8 @@ Any one can either be the case or not be the case, and everything else remain th
 
 What is the case, the fact, is the existence of atomic facts.
 
-An atomic fact is a combination of objects (entities, things).
+An atomic fact is a combination of objects
+(entities, things).
 
 It is essential to a thing that it can be aconstituent part of an atomic fact.
 
@@ -493,11 +542,14 @@ Wie wir uns raumliche Gegenstande iiberhaupt nicht ausserhalb des Raumes, zeitli
 
 Wenn ich mir den Gegenstand im Verbande des Sachverhalts denken kann, so kann ich thn nicht ausserhalb der Mo glichkeit dieses Verbandes denken.
 
-Das Ding ist selbstandig, insofern es in allen moédglichen Sachlagen vorkommen kann, aber diese Form der Selbstandigkeit ist eine Form des Zusammenhangs mit dem Sachverhalt, eine Form der Unselbstaindigkeit. (Es ist unmodglich, dass Worte in zwei verschiedenen Weisen auftreten, allein und im Satz.)
+Das Ding ist selbstandig, insofern es in allen moédglichen Sachlagen vorkommen kann, aber diese Form der Selbstandigkeit ist eine Form des
+Zusammenhangs mit dem Sachverhalt, eine Form der Unselbstaindigkeit. (Es ist unmodglich, dass
+Worte in zwei verschiedenen Weisen auftreten, allein und im Satz.)
 
 Wenn ich den Gegenstand kenne, so kenne ich auch sdmtliche Moglichkeiten seines Vorkommens in Sachverhalten.
 
-(Jede solche Moglichkeit muss in der Natur des Gegenstandes liegen.)
+(Jede solche Moglichkeit muss in der Natur des
+Gegenstandes liegen.)
 
 Es kann nicht nachtraglich eine neue Moglichkeit gefunden werden.
 
@@ -505,9 +557,11 @@ Um einen Gegenstand zu kennen, muss ich zwar nicht seine externen—aber ich mus
 
 Sind alle Gegenstande gegeben, so sind damit auch alle moglichen Sachverhalte gegeben.
 
-Jedes Ding ist, gleichsam, in einem Raume modglicher Sachverhalte. Diesen Raum kann ich mir leer denken, nicht aber das Ding ohne den Raum.
+Jedes Ding ist, gleichsam, in einem Raume modglicher Sachverhalte. Diesen Raum kann ich mir leer denken, nicht aber das Ding ohne den
+Raum.
 
-Der raumliche Gegenstand muss im unendlichen Raume liegen. (Der Raumpunkt ist eine Argumentstelle. )
+Der raumliche Gegenstand muss im unendlichen
+Raume liegen. (Der Raumpunkt ist eine Argumentstelle. )
 
 Der Fleck im Gesichtsfeld muss zwar nicht rot sein, aber eine Farbe muss er haben: er hat sozusagen den Farbenraum um sich. Der Ton muss
 
@@ -581,20 +635,26 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 eine Hohe haben, der Gegenstand des Tastsinnes eine Harte usw.
 
-Die Gegenstande enthalten die Moglichkeit aller Sachlagen.
+Die Gegenstande enthalten die Moglichkeit aller
+Sachlagen.
 
 Die Moglichkeit seines Vorkommens in Sachverhalten, ist die Form des Gegenstandes.
 
 Der Gegenstand ist einfach.
 
-Jede Aussage iiber Komplexe ldsst sich in eine Aussage tiber deren Bestandteile und in diejenigen Satze zerlegen, welche die Komplexe vollstandig beschreiben.
+Jede Aussage iiber Komplexe ldsst sich in eine
+Aussage tiber deren Bestandteile und in diejenigen
+Satze zerlegen, welche die Komplexe vollstandig
+beschreiben.
 
 Die Gegenstande bilden die Substanz der Welt.
 Darum konnen sie nicht zusammengesetzt sein.
 
-Hatte die Welt keine Substanz, so wiirde, ob ein Satz Sinn hat, davon abhangen, ob ein anderer Satz wahr ist.
+Hatte die Welt keine Substanz, so wiirde, ob ein
+Satz Sinn hat, davon abhangen, ob ein anderer Satz wahr ist.
 
-Es ware dann unmoglich, ein Bild der Welt (wahr oder falsch) zu entwerfen.
+Es ware dann unmoglich, ein Bild der Welt
+(wahr oder falsch) zu entwerfen.
 
 Es ist offenbar, dass auch eine von der wirklichen noch so verschieden gedachte Welt Etwas— eine Form—mit der wirklichen gemein haben muss.
 
@@ -604,9 +664,11 @@ Die Substanz der Weltkann nureine Form und keine materiellen Eigenschaften besti
 
 Beilaufig gesprochen: Die Gegenstande sind farblos.
 
-Zwei Gegenstinde von der gleichen logischen Form sind—abgesehen von ihren externen Eigenschaften—von einander nur dadurch unterschieden, dass sie verschieden sind.
+Zwei Gegenstinde von der gleichen logischen
+Form sind—abgesehen von ihren externen Eigenschaften—von einander nur dadurch unterschieden, dass sie verschieden sind.
 
-Entweder ein Ding hat Eigenschaften, die kein anderes hat, dann kann man es ohneweiteres durch eine Beschreibung aus den anderen herausheben, und darauf hinweisen ; oder aber, es gibt mehrere Dinge, die ihre simtlichen Eigenschaften gemein-
+Entweder ein Ding hat Eigenschaften, die kein anderes hat, dann kann man es ohneweiteres durch eine Beschreibung aus den anderen herausheben, und darauf hinweisen ; oder aber, es gibt mehrere
+Dinge, die ihre simtlichen Eigenschaften gemein-
 
 34
 
@@ -653,7 +715,8 @@ If the world had no substance, then whether a proposition had sense would depend
 
 It would then be impossible to form a picture of the world (true or false).
 
-It is clear that however different from the real One an imagined world may be, it must have something—a form—in common with the real world.
+It is clear that however different from the real
+One an imagined world may be, it must have something—a form—in common with the real world.
 
 This fixed form consists of the objects.
 
@@ -712,19 +775,23 @@ Nur wenn es Gegenstande gibt, kann es eine feste Form der Welt geben.
 
 Das Feste, das Bestehende und der Gegenstand sind Eins.
 
-Der Gegenstand ist das Feste, Bestehende; die Konfiguration ist das Wechselnde, Unbestandige.
+Der Gegenstand ist das Feste, Bestehende; die
+Konfiguration ist das Wechselnde, Unbestandige.
 
-Die Konfiguration der Gegenstande bildet den Sachverhalt.
+Die Konfiguration der Gegenstande bildet den
+Sachverhalt.
 
 Im Sachverhalt hangen die Gegenstande ineinander, wie die Glieder einer Kette.
 
 Im Sachverhalt verhalten sich die Gegenstande in bestimmter Art und Weise zueinander.
 
-Die Art und Weise, wie die Gegenstande im Sachverhalt zusammenhangen, ist die Struktur des Sachverhaltes.
+Die Art und Weise, wie die Gegenstande im
+Sachverhalt zusammenhangen, ist die Struktur des Sachverhaltes.
 
 Die Form ist die Moglichkeit der Struktur.
 
-Die Struktur der Tatsache besteht aus den Strukturen der Sachverhalte.
+Die Struktur der Tatsache besteht aus den
+Strukturen der Sachverhalte.
 
 Die Gesamtheit der bestehenden Sachverhalte ist die Welt.
 
@@ -732,7 +799,8 @@ Die Gesamtheit der bestehenden Sachverhalte bestimmt auch, welche Sachverhalte n
 
 Das Bestehen und Nichtbestehen von Sachverhalten ist die Wirklichkeit.
 
-(Das Bestehen von Sachverhalten nennen wir auch eine positive, das Nichtbestehen eine negative Tatsache.)
+(Das Bestehen von Sachverhalten nennen wir auch eine positive, das Nichtbestehen eine negative
+Tatsache.)
 
 Die Sachverhalte sind von einander unabhangig.
 36
@@ -770,7 +838,8 @@ TRACTATUS LOGICO-PHILOSOPHICUS
 
 common, and then it is quite impossible to point to any one of them.
 
-For if a thing is not distinguished by anything, I cannot distinguish it—for otherwise it would be distinguished.
+For if a thing is not distinguished by anything,
+I cannot distinguish it—for otherwise it would be distinguished.
 
 Substance is what exists independently of what is the case.
 
@@ -822,9 +891,11 @@ Za Das Bildstellt die Sachlage im logischen Raume, das Bestehen und Nichtbestehe
 
 22 Das Bild ist ein Modell der Wirklichkeit.
 
-2.13 Den Gegenstanden entsprechen im Bilde die Elemente des Bildes.
+2.13 Den Gegenstanden entsprechen im Bilde die
+Elemente des Bildes.
 
-2.131 Die Elemente des Bildes vertreten im Bild die Gegenstande.
+2.131 Die Elemente des Bildes vertreten im Bild die
+Gegenstande.
 
 ZuEd. Das Bild besteht darin, dass sich seine Elemente in bestimmter Art und Weise zu einander verhalten.
 
@@ -835,7 +906,8 @@ Zag gala Das Bild ist eine Tatsache.
 Art und Weise zu einander verhalten stellt ver, dass sich die Sachen so zu einander verhalten.
 Dieser Zusammenhang der Elemente des Bildes
 
-heisse seine Struktur und ihre Moglichkeit seine Form der Abbildung.
+heisse seine Struktur und ihre Moglichkeit seine
+Form der Abbildung.
 
 29n 51 Die Form der Abbildung ist die Moglichkeit, dass sich die Dinge so zu einander verhalten, wie die Elemente des Bildes.
 
@@ -845,7 +917,8 @@ heisse seine Struktur und ihre Moglichkeit seine Form der Abbildung.
 
 2.15121 Nur die dussersten Punkte der Teilstriche beriihren den zu messenden Gegenstand.
 
-2.1513 Nach dieser Auffassung gehort also zum Bilde auch noch die abbildende Beziehung, die es zum Bild macht.
+2.1513 Nach dieser Auffassung gehort also zum Bilde auch noch die abbildende Beziehung, die es zum
+Bild macht.
 
 2unyr4 Die abbildende Beziehung besteht aus den
 Zuordnungen der Elemente des Bildes und der
@@ -927,7 +1000,8 @@ Die Tatsache muss um Bild zu sein, etwas mit dem Abgebildeten gemeinsam haben.
 
 In Bild und Abgebildetem muss etwas identisch sein, damit das eine tiberhaupt ein Bild des anderen sein kann.
 
-Was das Bild mit der Wirklichkeit gemein haben muss, um sie auf seine Art und Weise— richtig oder falsch—abbilden zu kénnen, ist seine Form der Abbildung.
+Was das Bild mit der Wirklichkeit gemein haben muss, um sie auf seine Art und Weise— richtig oder falsch—abbilden zu kénnen, ist seine
+Form der Abbildung.
 
 Das Bild kann jede Wirklichkeit abbiiden, deren Form es hat.
 
@@ -935,11 +1009,15 @@ Das raumliche Bild alles Raumliche, das farbige alles Farbige, etc.
 
 Seine Form der Abbildung aber, kann das Bild nicht abbilden ; es weist sie auf.
 
-Das Bild stellt sein Objekt von ausserhalb dar (sein Standpunkt ist seine Form der Darstellung), darum stellt das Bild sein Objekt richtig oder falsch dar.
+Das Bild stellt sein Objekt von ausserhalb dar
+(sein Standpunkt ist seine Form der Darstellung), darum stellt das Bild sein Objekt richtig oder falsch dar.
 
-Das Bild kann sich aber nicht ausserhalb seiner Form der Darstellung stellen.
+Das Bild kann sich aber nicht ausserhalb seiner
+Form der Darstellung stellen.
 
-Was jedes Bild, welcher Form immer, mit der Wirklichkeit gemein haben muss, um sie iiberhaupt—richtig oder falsch—abbilden zu k6nnen, ist die logische Form, das ist, die Form der Wirklichkeit.
+Was jedes Bild, welcher Form immer, mit der
+Wirklichkeit gemein haben muss, um sie iiberhaupt—richtig oder falsch—abbilden zu k6nnen, ist die logische Form, das ist, die Form der
+Wirklichkeit.
 
 Ist die Form der Abbildung die logische Form, so heisst das Bild das logische Build.
 
@@ -947,7 +1025,8 @@ Jedes Bild ist auch ein logisches. (Dagegen ist z. B. nicht jedes Bild ein radum
 
 Das logische Bild kann die Welt abbilden.
 
-Das Bild hat mit dem Abgebildeten die logische Form der Abbildung gemein.
+Das Bild hat mit dem Abgebildeten die logische
+Form der Abbildung gemein.
 
 Das Bild bildet die Wirklichkeit ab, indem es eine Méglichkeit des Bestehens und Nichtbestehens von Sachverhalten darstellt.
 
@@ -987,7 +1066,8 @@ The spatial picture, everything spatial, the coloured, everything coloured, etc.
 
 The picture, however, cannot represent its form of representation ; it shows it forth.
 
-The picture represents its object from without (its standpoint is its form of representation), therefore the picture represents its object rightly or falsely.
+The picture represents its object from without
+(its standpoint is its form of representation), therefore the picture represents its object rightly or falsely.
 
 But the picture cannot place itself outside of its form of representation.
 
@@ -1035,19 +1115,22 @@ Aus dem Bild allein ist nicht zu erkennen, ob es wahr oder falsch ist.
 
 Ein a priori wahres Bild gibt es nicht.
 
-Das logische Bild der Tatsachen ist der Gedanke.
+Das logische Bild der Tatsachen ist der
+Gedanke.
 
 »Hin Sachverhalt ist denkbar“ heisst: Wir konnen uns ein Bild von ihm machen.
 
 Die Gesamtheit der wahren Gedanken sind ein Bild der Welt.
 
-Der Gedanke enthalt die Moglichkeit der Sachlage die er denkt. Was denkbar ist, ist auch moglich.
+Der Gedanke enthalt die Moglichkeit der
+Sachlage die er denkt. Was denkbar ist, ist auch moglich.
 
 Wir konnen nichts Unlogisches denken, weil wir sonst unlogisch denken miissten.
 
 Man sagte einmal, dass Gott alles schaffen konne, nur nichts, was den logischen Gesetzen zuwider ware.—Wir konnten namlich von einer ,unlogischen“ Welt nicht sagen, wie sie aussahe.
 
-Etwas ,der Logik widersprechendes“ in der Sprache darstellen, kann man ebensowenig, wie in der Geometrie eine den Gesetzen des Raumes widersprechende Figur durch ihre Koordinaten
+Etwas ,der Logik widersprechendes“ in der
+Sprache darstellen, kann man ebensowenig, wie in der Geometrie eine den Gesetzen des Raumes widersprechende Figur durch ihre Koordinaten
 
 42
 
@@ -1096,7 +1179,8 @@ We cannot think anything unlogical, for otherwise we Should have to think unlogi
 It used to be said that God could create everything, except what was contrary to the laws of logic.
 The truth is, we could not say of an ‘‘ unlogical ” world how it would look.
 
-To present in tanguage anything which ‘“‘contradicts logic” is as impossible as in geometry to present by its co-ordinates a figure which contradicts the laws of space; or to give
+To present in tanguage anything which
+‘“‘contradicts logic” is as impossible as in geometry to present by its co-ordinates a figure which contradicts the laws of space; or to give
 
 43
 
@@ -1124,15 +1208,21 @@ Wohl konnen wir einen Sachverhalt raumlich darstellen, welcher den Gesetzen der 
 
 Ein a priori richtiger Gedanke ware ein solcher, dessen Moglichkeit seine Wahrheit bedingte.
 
-Nur so kénnten wir a priori wissen, dass ein Gedanke wahr ist, wenn aus dem Gedanken selbst (ohne Vergleichsobjekt) seine Wahrheit zu erkennen ware.
+Nur so kénnten wir a priori wissen, dass ein
+Gedanke wahr ist, wenn aus dem Gedanken selbst (ohne Vergleichsobjekt) seine Wahrheit zu erkennen ware.
 
 Im Satz driickt sich der Gedanke sinnlich wahrnehmbar aus.
 
-Wir beniitzen das sinnlich wahrnehmbare Zeichen (Laut- oder Schriftzeichen etc.) des Satzes als Projektion der moglichen Sachlage.
+Wir beniitzen das sinnlich wahrnehmbare
+Zeichen (Laut- oder Schriftzeichen etc.) des Satzes als Projektion der moglichen Sachlage.
 
-Die Projektionsmethode ist das Denken des Satz-Sinnes.
+Die Projektionsmethode ist das Denken des
+Satz-Sinnes.
 
-Das Zeichen, durch welches wir den Gedanken ausdriicken, nenne ich das Satzzeichen. Und der Satz ist das Satzzeichen in seiner projektiven Beziehung zur Welt.
+Das Zeichen, durch welches wir den Gedanken
+ausdriicken, nenne ich das Satzzeichen. Und der
+Satz ist das Satzzeichen in seiner projektiven
+Beziehung zur Welt.
 
 Zum Satz gehort alles, was zur Projektion gehort ; aber nicht das Projizierte.
 
@@ -1144,7 +1234,8 @@ Im Satz ist also sein Sinn noch nicht enthalten, wohl aber die Moglichkeit ihn a
 
 Im Satz ist die Form seines Sinnes enthalten, aber nicht dessen Inhalt.
 
-Das Satzzeichen besteht darin, dass sich seine Elemente, die Worter, in ihm auf bestimmte Art und Weise zu einander verhalten.
+Das Satzzeichen besteht darin, dass sich seine
+Elemente, die Worter, in ihm auf bestimmte Art und Weise zu einander verhalten.
 
 Das Satzzeichen ist eine Tatsache.
 
@@ -1179,7 +1270,8 @@ We use the sensibly perceptible sign (sound or written sign, etc.) of the propos
 The method of projection is the thinking of |
 the sense of the proposition. :
 
-The sign through which we express the thought I call the propositional sign. And the proposition is the propositional sign in its projective relation to the world.
+The sign through which we express the thought
+I call the propositional sign. And the proposition is the propositional sign in its projective relation to the world.
 
 To the proposition belongs everything which belongs to the projection ; but not what is projected.
 
@@ -1221,7 +1313,8 @@ BO
 
 3.21
 
-das musikalische Thema kein Gemisch von Tonen.)
+das musikalische Thema kein Gemisch von
+Tonen.)
 
 Der Satz ist artikuliert.
 
@@ -1229,11 +1322,13 @@ Nur Tatsachen kénnen einen Sinn ausdriicken, eine Klasse von Namen kann es nich
 
 Dass das Satzzeichen eine Tatsache ist, wird durch die gewohnliche Ausdrucksform der Schrift oder des Druckes verschleiert.
 
-Denn im gedruckten Satz z. B. sieht das Satzzeichen nicht wesentlich verschieden aus vom Wort.
+Denn im gedruckten Satz z. B. sieht das Satzzeichen nicht wesentlich verschieden aus vom
+Wort.
 
 (So war es moglich, dass Frege den Satz einen zusammengesetzten Namen nannte.)
 
-Sehr klar wird das Wesen des Satzzeichens, wenn wir es uns, statt aus Schriftzeichen, aus rdumlichen Gegenstanden (etwa Tischen, Stihlen, Biichern) zusammengesetzt denken.
+Sehr klar wird das Wesen des Satzzeichens, wenn wir es uns, statt aus Schriftzeichen, aus rdumlichen Gegenstanden (etwa Tischen, Stihlen,
+Biichern) zusammengesetzt denken.
 
 Die gegenseitige rdumliche Lage dieser Dinge driickt dann den Sinn des Satzes aus.
 
@@ -1250,7 +1345,8 @@ Diese Elemente nenne ich ,,einfache Zeichen‘ und den Satz ,,vollstandig analys
 
 Die im Satze angewandten einfachen Zeichen heissen Namen.
 
-Der Name bedeutet den Gegenstand. Der Gegenstand ist seine Bedeutung. (,,A‘‘ ist dasselbe Zeichen wie ,,A‘“.)
+Der Name bedeutet den Gegenstand. Der
+Gegenstand ist seine Bedeutung. (,,A‘‘ ist dasselbe Zeichen wie ,,A‘“.)
 
 Der Konfiguration der einfachen Zeichen im
 
@@ -1286,7 +1382,8 @@ Only facts can express a sense, a class of names cannot.
 
 That the propositional sign is a fact is concealed by the ordinary form of expression, written or printed.
 
-(For in the printed proposition, for example, the sign of a proposition does not appear essentially different from a word. Thus it was possible for Frege to call the proposition a compounded name. )
+(For in the printed proposition, for example, the sign of a proposition does not appear essentially different from a word. Thus it was possible for
+Frege to call the proposition a compounded name. )
 
 The essential nature of the propositional sign becomes very clear when we imagine it made up of spatial objects (such as tables, chairs, books) instead of written signs.
 
@@ -1330,17 +1427,22 @@ Die Forderung der Moglichkeit der einfachen
 Zeichen ist die Forderung der Bestimmtheit des
 Sinnes.
 
-Der Satz, welcher vom Komplex handelt, steht in interner Beziehung zum Satze, der von dessen Bestandteil handelt.
+Der Satz, welcher vom Komplex handelt, steht in interner Beziehung zum Satze, der von dessen
+Bestandteil handelt.
 
-Der Komplex kann nur durch seine Beschreibung gegeben sein, und diese wird stimmen oder nicht stimmen. Der Satz, in welchem von einem Komplex die Rede ist, wird, wenn dieser nicht existiert, nicht unsinnig, sondern einfach falsch sein.
+Der Komplex kann nur durch seine Beschreibung gegeben sein, und diese wird stimmen oder nicht stimmen. Der Satz, in welchem von einem
+Komplex die Rede ist, wird, wenn dieser nicht existiert, nicht unsinnig, sondern einfach falsch sein.
 
-Dass ein Satzelement einen Komplex bezeichnet, kann man aus einer Unbestimmtheit in den Satzen sehen, worin es vorkommt. Wir wissen, durch diesen Satz ist noch nicht alles bestimmt. (Die Allgemeinheitsbezeichnung enth4lt ja ein Urbild.)
+Dass ein Satzelement einen Komplex bezeichnet, kann man aus einer Unbestimmtheit in den Satzen sehen, worin es vorkommt. Wir wissen, durch diesen Satz ist noch nicht alles bestimmt. (Die
+Allgemeinheitsbezeichnung enth4lt ja ein Urbild.)
 
-Die Zusammenfassung des Symbols eines Komplexes in ein einfaches Symbol kann durch eine Definition ausgedriickt werden.
+Die Zusammenfassung des Symbols eines Komplexes in ein einfaches Symbol kann durch eine
+Definition ausgedriickt werden.
 
 Es gibt eine und nur eine vollstandige Analyse des Satzes.
 
-Der Satz driickt auf bestimmte, klar angebbare Weise aus, was er ausdriickt: Der Satz ist artikuliert.
+Der Satz driickt auf bestimmte, klar angebbare
+Weise aus, was er ausdriickt: Der Satz ist artikuliert.
 
 Der Name ist durch keine Definition weiter zu zergliedern: er ist ein Urzeichen.
 
@@ -1348,7 +1450,8 @@ Jedes definierte Zeichen bezeichnet ii ber jene
 Zeichen, durch welche es definiert wurde; und die
 Definitionen weisen den Weg.
 
-Zwei Zeichen, ein Urzeichen, und ein durch Urzeichen definiertes, k6nnen nicht auf dieselbe
+Zwei Zeichen, ein Urzeichen, und ein durch
+Urzeichen definiertes, k6nnen nicht auf dieselbe
 
 48
 
@@ -1375,7 +1478,8 @@ In the proposition the name represents the object.
 
 Objects I can only xame. Signs represent them.
 I can only speak of them. I cannot assert them.
-A proposition can only say ow a thing is, not what it is.
+A proposition can only say ow a thing is, not
+what it is.
 
 The postulate of the possibility of the simple signs is the postulate of the determinateness of the sense.
 
@@ -1418,11 +1522,14 @@ ae
 
 3-314
 
-Art und Weise bezeichnen. Namen kann man nicht durch Definitionen auseinanderlegen. (Kein Zeichen, welches allein, selbstandig eine Bedeutung hat. )
+Art und Weise bezeichnen. Namen kann man nicht durch Definitionen auseinanderlegen. (Kein
+Zeichen, welches allein, selbstandig eine Bedeutung hat. )
 
 Was in den Zeichen nicht zum Ausdruck kommt, das zeigt ihre Anwendung. Was die Zeichen verschlucken, das spricht ihre Anwendung aus.
 
-Die Bedeutungen von Urzeichen kénnen durch Erlauterungen erklart werden. Erlauterungen sind Satze, welche die Urzeichen enthalten. Sie konnen also nur verstanden werden, wenn die Bedeutungen dieser Zeichen bereits bekannt sind.
+Die Bedeutungen von Urzeichen kénnen durch
+Erlauterungen erklart werden. Erlauterungen sind Satze, welche die Urzeichen enthalten. Sie konnen also nur verstanden werden, wenn die
+Bedeutungen dieser Zeichen bereits bekannt sind.
 
 Nur der Satz hat Sinn ; nurim Zusammenhange des Satzes hat ein Name Bedeutung.
 
@@ -1434,13 +1541,16 @@ Ausdruck ist alles, fiir den Sinn des Satzes wesentliche, was Sdtze miteinander 
 
 Der Ausdruck kennzeichnet eine Form und einen Inhalt.
 
-Der Ausdruck setzt die Formen aller Satze voraus, in welchen er vorkommen kann. Er ist das gemeinsame charakteristische Merkmal einer Klasse von Satzen.
+Der Ausdruck setzt die Formen aller Satze voraus, in welchen er vorkommen kann. Er ist das gemeinsame charakteristische Merkmal einer
+Klasse von Satzen.
 
-Er wird also dargestellt durch die allgemeine Form der Satze, die er charakterisiert.
+Er wird also dargestellt durch die allgemeine
+Form der Satze, die er charakterisiert.
 
 Und zwar wird in dieser Form der Ausdruck konstant und alles tibrige variabel sein.
 
-Der Ausdruck wird also durch eine Variable dargestellt, deren Werte die Satze sind, die den Ausdruck enthalten.
+Der Ausdruck wird also durch eine Variable dargestellt, deren Werte die Satze sind, die den
+Ausdruck enthalten.
 
 (Im Grenzfall wird die Variable zur Konstanten, der Ausdruck zum Satz.)
 
@@ -1516,29 +1626,37 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 (Auch der variable Name.)
 
-Verwandeln wir einen Bestandteil eines Satzes in eine Variable, so gibt es eine Klasse von Satzen, welche simtlich Werte des so entstandenen variablen Satzes sind. Diese Klasse hangt im allgemeinen noch davon ab, was wir, nach willkirlicher Ubereinkunft, mit Teilen jenes Satzes meinen.
-Verwandeln wir aber alle jene Zeichen, deren Bedeutung willkiirlich bestimmt wurde, in Variable, so gibt es nun noch immer eine solche Klasse.
-Diese aber ist nun von keiner Ubereinkunft abhangig, sondern nur noch von der Natur des Satzes. Sie entspricht einer logischen Form— einem logischen Urbild.
+Verwandeln wir einen Bestandteil eines Satzes in eine Variable, so gibt es eine Klasse von Satzen, welche simtlich Werte des so entstandenen variablen Satzes sind. Diese Klasse hangt im allgemeinen noch davon ab, was wir, nach willkirlicher
+Ubereinkunft, mit Teilen jenes Satzes meinen.
+Verwandeln wir aber alle jene Zeichen, deren
+Bedeutung willkiirlich bestimmt wurde, in Variable, so gibt es nun noch immer eine solche Klasse.
+Diese aber ist nun von keiner Ubereinkunft abhangig, sondern nur noch von der Natur des
+Satzes. Sie entspricht einer logischen Form— einem logischen Urbild.
 
 Welche Werte die Satzvariable annehmen darf, wird festgesetzt.
 
 Die Festsetzung der Werte ist die Variable.
 
-Die Festsetzung der Werte der Satzvariablen ist die Angabe der Satze, deren gemeinsames Merkmal die Variable ist.
+Die Festsetzung der Werte der Satzvariablen ist die Angabe der Satze, deren gemeinsames
+Merkmal die Variable ist.
 
-Die Festsetzung ist eine Beschreibung dieser Satze.
+Die Festsetzung ist eine Beschreibung dieser
+Satze.
 
 Die Festsetzung wird also nur von Symbolen, nicht von deren Bedeutung handeln.
 
-Und nur dies ist der Festsetzung wesentlich, dass sie nur eine Beschreibung von Symbolen ist und nichts tiber das Bezeichnete aussagt.
+Und nur dies ist der Festsetzung wesentlich, dass sie nur eine Beschreibung von
+Symbolen ist und nichts tiber das Bezeichnete aussagt.
 
 Wie die Beschreibung der Satze geschieht, ist unwesentlich.
 
 Den Satz fasse ich—wie Frege und Russell— als Funktion der in ihm enthaltenen Ausdriicke auf.
 
-Das Zeichen ist das sinnlich Wahrnehmbare am Symbol.
+Das Zeichen ist das sinnlich Wahrnehmbare am
+Symbol.
 
-Zwei verschiedene Symbole kénnen also das Zeichen (Schriftzeichen oder Lautzeichen etc.) miteinander gemein haben—sie bezeichnen dann auf verschiedene Art und Weise.
+Zwei verschiedene Symbole kénnen also das
+Zeichen (Schriftzeichen oder Lautzeichen etc.) miteinander gemein haben—sie bezeichnen dann auf verschiedene Art und Weise.
 
 52
 
@@ -1574,7 +1692,8 @@ And only this is essential to the determination, that tt ts only a description o
 
 The way in which we describe the propositions is not essential.
 
-I conceive the proposition—like Frege and Russell—as a function of the expressions contained in it.
+I conceive the proposition—like Frege and
+Russell—as a function of the expressions contained in it.
 
 The sign is the part of the symbol perceptible by the senses.
 
@@ -1592,19 +1711,29 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 3-325
 
-Es kann nie das gemeinsame Merkmal zweier Gegenstande anzeigen, dass wir sie mit demselben Zeichen, aber durch zwei verschiedene Bezeichnungsweisen bezeichnen. Denn das Zeichen ist ja willkiirlich. Man k6nnte also auch zwei verschiedene Zeichen wahlen, und wo bliebe dann das Gemeinsame in der Bezeichnung.
+Es kann nie das gemeinsame Merkmal zweier
+Gegenstande anzeigen, dass wir sie mit demselben
+Zeichen, aber durch zwei verschiedene Bezeichnungsweisen bezeichnen. Denn das Zeichen ist ja willkiirlich. Man k6nnte also auch zwei verschiedene Zeichen wahlen, und wo bliebe dann das
+Gemeinsame in der Bezeichnung.
 
-In der Umgangssprache kommt es ungemein haufig vor, dass dasselbe Wort auf verschiedene Art und Weise bezeichnet — also verschiedenen Symbolen angehort—, oder, dass zwei Worter, die auf verschiedene Art und Weise bezeichnen, ausserlich in der gleichen Weise im Satze angewandt werden.
+In der Umgangssprache kommt es ungemein haufig vor, dass dasselbe Wort auf verschiedene
+Art und Weise bezeichnet — also verschiedenen
+Symbolen angehort—, oder, dass zwei Worter, die auf verschiedene Art und Weise bezeichnen, ausserlich in der gleichen Weise im Satze angewandt werden.
 
-So erscheint das Wort ,,ist“ als Kopula, als Gleichheitszeichen und als Ausdruck der Existenz ; ,existieren“ als intransitives Zeitwort wie ,,gehen“ ; »identisch* als Eigenschaftswort ; wir reden von Etwas, aber auch davon, dass etwas geschicht.
+So erscheint das Wort ,,ist“ als Kopula, als
+Gleichheitszeichen und als Ausdruck der Existenz ; ,existieren“ als intransitives Zeitwort wie ,,gehen“ ; »identisch* als Eigenschaftswort ; wir reden von
+Etwas, aber auch davon, dass etwas geschicht.
 
-(Im Satze ,,Griin ist griin“—wo das erste Wort ein Personenname, das letzte ein Eigenschaftswort ist—haben diese Worte nicht einfach verschiedene Bedeutung, sondern es sind verschiedene Symbole.)
+(Im Satze ,,Griin ist griin“—wo das erste Wort ein Personenname, das letzte ein Eigenschaftswort ist—haben diese Worte nicht einfach verschiedene
+Bedeutung, sondern es sind verschiedene
+Symbole.)
 
 So entstehen leicht die fundamentalsten Verwechslungen (deren die ganze Philosophie voll ist).
 
 Um diesen Irrtiimern zu entgehen, miissen wir eine Zeichensprache verwenden, welche sie ausschliesst, indem sié nicht das gleiche Zeichen in verschiedenen Symbolen, und Zeichen, welche auf verschiedene Art bezeichnen, nicht dusserlich auf die gleiche Art verwendet. Eine Zeichensprache also, die der logischen Grammatik—der logischen Syntax—gehorcht.
 
-(Die Begriffsschrift Frege’s und Russell’s ist eine solche Sprache, die allerdings noch nicht alle Fehler ausschliesst.)
+(Die Begriffsschrift Frege’s und Russell’s ist eine solche Sprache, die allerdings noch nicht alle
+Fehler ausschliesst.)
 
 34
 
@@ -1623,7 +1752,8 @@ For the sign is arbitrary. We could therefore equally well choose two different 
 
 In the language of everyday life it very often happens that the same word signifies in two different ways—and therefore belongs to two different symbols —or that two words, which signify in different ways, are apparently applied in the same way in the proposition.
 
-Thus the word ‘‘is” appears as the copula, as the sign of equality, and as the expression of existence; ‘*to exist” as an intransitive verb like “to go”; ‘‘identical” as an adjective; we speak of something but also of the fact af something happening.
+Thus the word ‘‘is” appears as the copula, as the sign of equality, and as the expression of existence; ‘*to exist” as an intransitive verb like
+“to go”; ‘‘identical” as an adjective; we speak of something but also of the fact af something happening.
 
 (In the proposition ‘‘Green is green’’—where the first word is a proper name and the last an adjective—these words have not merely different meanings but they are ad:fferent symbols.)
 
@@ -1653,22 +1783,28 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 Um das Symbol am Zeichen zu erkennen, muss man auf den sinnvollen Gebrauch achten.
 
-Das Zeichen bestimmt erst mit seiner logischsyntaktischen Verwendung zusammen eine logische Form.
+Das Zeichen bestimmt erst mit seiner logischsyntaktischen Verwendung zusammen eine logische
+Form.
 
-Wird ein Zeichen nicht gebraucht, so 1st es bedeutungslos. Das ist der Sinn der Devise Occams.
+Wird ein Zeichen nicht gebraucht, so 1st es bedeutungslos. Das ist der Sinn der Devise
+Occams.
 
-(Wenn sich alles so verhalt als hatte ein Zeichen Bedeutung, dann hat es auch Bedeutung.)
+(Wenn sich alles so verhalt als hatte ein Zeichen
+Bedeutung, dann hat es auch Bedeutung.)
 
 In der logischen Syntax darf nie die Bedeutung eines Zeichens eine Rolle spielen; sie muss sich aufstellen lassen, ohne dass dabei von der Bedeutung eines Zeichens die Rede ware, sie darf nur die Beschreibung der Ausdriicke voraussetzen.
 
-Von dieser Bemerkung sehen wir in Russell’s »Lheory of types“ hiniiber: Der Irrtum Russell’s zeigt sich darin, dass er bei der Aufstellung der Zeichenregeln von der Bedeutung der Zeichen reden musste.
+Von dieser Bemerkung sehen wir in Russell’s »Lheory of types“ hiniiber: Der Irrtum Russell’s zeigt sich darin, dass er bei der Aufstellung der
+Zeichenregeln von der Bedeutung der Zeichen reden musste.
 
 Kein Satz kann etwas uber sich selbst aussagen, weil das Satzzeichen nicht in sich selbst enthalten sein kann, (das ist die ganze ,, Theory of types“).
 
-Eine Funktion kann darum nicht ihr eigenes Argument sein, weil das Funktionszeichen bereits das Urbild seines Arguments enthalt und es sich nicht selbst enthalten kann.
+Eine Funktion kann darum nicht ihr eigenes
+Argument sein, weil das Funktionszeichen bereits das Urbild seines Arguments enthalt und es sich nicht selbst enthalten kann.
 
 Nehmen wir namlich an, die Funktion F (fx) konnte ihr eigenes Argument sein; dann gabe es also einen Satz: ,,F(F(fx))* und in diesem miissen die aussere Funktion F und die innere Funktion F verschiedene Bedeutungen haben, denn die innere hat die Form ¢(fx), die dussere, die Form y(¢(fx)).
-Gemeinsam ist den beiden Funktionen nur der Buchstabe ,,F“, der aber allein nichts bezeichnet.
+Gemeinsam ist den beiden Funktionen nur der
+Buchstabe ,,F“, der aber allein nichts bezeichnet.
 
 Dies wird sofort klar, wenn wir statt ,,.F(F(u))“ schreiben ,(q): F(gu). gu = Fu“.
 
@@ -1709,7 +1845,8 @@ No proposition can say anything about itself, because the propositional sign can
 
 A function cannot be its own argument, because the functional sign already contains the prototype of its own argument and it cannot contain itself.
 
-If, for example, we suppose that the function F( fx) could be its own argument, then there would be a proposition ‘‘ #(F(/x))”, and in this the outer function / and the inner function / must have different meanings; for the inner has the form ¢(/x), the outer the form V¥(¢(/r)). Common to both functions is only the letter ‘‘*”, which by itself signifies nothing.
+If, for example, we suppose that the function
+F( fx) could be its own argument, then there would be a proposition ‘‘ #(F(/x))”, and in this the outer function / and the inner function / must have different meanings; for the inner has the form ¢(/x), the outer the form V¥(¢(/r)). Common to both functions is only the letter ‘‘*”, which by itself signifies nothing.
 
 This is at once clear, if instead of ‘‘ F(/(u))” we write ‘‘(qdp): F(du). du= Fu’.
 
@@ -1739,10 +1876,13 @@ Die Regeln der logischen Syntax miissen sich von selbst verstehen, wenn man nur 
 
 Der Satz besitzt wesentliche und zufallige Ziige.
 
-Zufallig sind die Ziige, die von der besonderen Art der Hervorbringung des Satzzeichens herriihren.
-Wesentlich diejenigen, welche allein den Satz befahigen, seinen Sinn auszudriicken.
+Zufallig sind die Ziige, die von der besonderen
+Art der Hervorbringung des Satzzeichens herriihren.
+Wesentlich diejenigen, welche allein den Satz be-
+fahigen, seinen Sinn auszudriicken.
 
-Das Wesentliche am Satz ist also das, was allen Satzen, welche den gleichen Sinn ausdriicken konnen, gemeinsam ist.
+Das Wesentliche am Satz ist also das, was allen
+Satzen, welche den gleichen Sinn ausdriicken konnen, gemeinsam ist.
 
 Und ebenso ist allgemein das Wesentliche am
 Symbol das, was alle Symbole, die denselben
@@ -1750,11 +1890,14 @@ Zweck erfiillen kénnen, gemeinsam haben.
 
 Man konnte also sagen: Der etgentliche Name ist das, was alle Symbole, die den Gegenstand bezeichnen, gemeinsam haben. Es wiirde sich so successive ergeben, dass keinerlei Zusammensetzung fiir den Namen wesentlich ist.
 
-An unseren Notationen ist zwar etwas willkiirlich, aber das ist nicht willkiirlich: Dass, wenn wir etwas willkiirlich bestimmt haben, dann etwas anderes der Fall sein muss. (Dies hangt von dem W esen der Notation ab.)
+An unseren Notationen ist zwar etwas willkiirlich, aber das ist nicht willkiirlich: Dass, wenn wir etwas willkiirlich bestimmt haben, dann etwas anderes der Fall sein muss. (Dies hangt von dem
+W esen der Notation ab.)
 
-Fine besondere Bezeichnungsweise mag _ unwichtig sein, aber wichtig ist es immer, dass diese eine moOgliche Bezeichnungsweise ist. Und so verhalt es sich in der Philosophie tiberhaupt: Das Einzelne erweist sich immer wieder als unwichtig, aber die Moglichkeit jedes Einzelnen gibt uns einen Aufschluss iiber das Wesen der Welt.
+Fine besondere Bezeichnungsweise mag _ unwichtig sein, aber wichtig ist es immer, dass diese eine moOgliche Bezeichnungsweise ist. Und so verhalt es sich in der Philosophie tiberhaupt: Das
+Einzelne erweist sich immer wieder als unwichtig, aber die Moglichkeit jedes Einzelnen gibt uns einen Aufschluss iiber das Wesen der Welt.
 
-Definitionen sind Regeln der Ubersetzung von einer Sprache ineine andere. Jede richtige Zeichensprache muss sich in jede andere nach solchen Regeln iibersetzen lassen: Dies ist, was sie alle gemeinsam haben.
+Definitionen sind Regeln der Ubersetzung von einer Sprache ineine andere. Jede richtige Zeichensprache muss sich in jede andere nach solchen
+Regeln iibersetzen lassen: Dies ist, was sie alle gemeinsam haben.
 
 Das, was am Symbol bezeichnet, ist das Gemeinsame aller jener Symbole, durch die das erste den
 
@@ -1815,11 +1958,14 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 Regeln der logischen Syntax zufolge ersetzt werden kann.
 
-Man kann z. B. das Gemeinsame aller Notationen fiir die Wahrheitsfunktionen so ausdriicken: Es ist ihnen gemeinsam, dass sich alle—z. B.—durch die Notation von ,, ~ p“ (,.nicht p“) und,,p v q“(,,p oder q“) ersetzen lassen.
+Man kann z. B. das Gemeinsame aller Notationen fiir die Wahrheitsfunktionen so ausdriicken: Es ist ihnen gemeinsam, dass sich alle—z. B.—durch die
+Notation von ,, ~ p“ (,.nicht p“) und,,p v q“(,,p oder q“) ersetzen lassen.
 
-(Hiermit ist die Art und Weise gekennzeichnet, wie eine spezielle mdgliche Notation uns allgemeine Aufschliisse geben kann.)
+(Hiermit ist die Art und Weise gekennzeichnet, wie eine spezielle mdgliche Notation uns allgemeine
+Aufschliisse geben kann.)
 
-Das Zeichen des Komplexes l6st sich auch bei der Analyse nicht willkiirlich auf, so dass etwa seine Auflésung in jedem Satzgefiige eine andere ware.
+Das Zeichen des Komplexes l6st sich auch bei der Analyse nicht willkiirlich auf, so dass etwa seine
+Auflésung in jedem Satzgefiige eine andere ware.
 
 Der Satz bestimmt einen Ort im logischen Raum.
 Die Existenz dieses logischen Ortes ist durch die
@@ -1829,9 +1975,11 @@ I’xistenz des sinnvollen Satzes.
 Das Satzzeichen und die logischen Koordinaten:
 Das ist der logische Ort.
 
-Der geometrische und der logische Ort stimmen darin iiberein, dass beide die Moglichkeit einer Existenz sind.
+Der geometrische und der logische Ort stimmen darin iiberein, dass beide die Moglichkeit einer
+Existenz sind.
 
-Obwohl der Satz nur einen Ort des logischen Raumes bestimmen darf, so muss doch durch ihn schon der ganze logische Raum gegeben sein.
+Obwohl der Satz nur einen Ort des logischen
+Raumes bestimmen darf, so muss doch durch ihn schon der ganze logische Raum gegeben sein.
 
 (Sonst wiirden durch die Verneinung, die logische
 Summe, das logische Produkt, etc. immer neue
@@ -1839,7 +1987,8 @@ Elemente—in Koordination—eingefiihrt.)
 
 (Das logische Geriist um das Bild herum bestimmt den logischen Raum. Der Satz durchgreift den ganzen logischen Raum.)
 
-Das angewandte, gedachte, Satzzeichen ist der Gedanke.
+Das angewandte, gedachte, Satzzeichen ist der
+Gedanke.
 
 Der Gedanke ist der sinnvolle Satz.
 
@@ -1869,7 +2018,8 @@ Wecan, for example, express what is common to all notations for the truth-functi
 
 (Herewith is indicated the way in which a special possible notation can give us general information.)
 
-The sign of the complex is not arbitrarily resolved in the analysis, in such a way that its resolution would be different in every propositional Structure.
+The sign of the complex is not arbitrarily resolved in the analysis, in such a way that its resolution would be different in every propositional
+Structure.
 
 The proposition determines a place in logical space: the existence of this logical place is guaranteed by the existence of the constituent parts alone, by the existence of the significant proposition.
 
@@ -1909,17 +2059,22 @@ Die Umgangssprache ist ein Teil des menschlichen Organismus und nicht weniger ko
 
 Es ist menschenunméglich, die Sprachlogik aus ihr unmittelbar zu entnehmen.
 
-Die Sprache verkleidet den Gedanken. Und zwar so, dass man nach der ausseren Form des Kleides, nicht auf die Form des bekleideten Gedankens schliessen kann; weil die dussere Form des Kleides nach ganz anderen Zwecken gebildet ist, als danach, die Form des Korpers erkennen zu lassen.
+Die Sprache verkleidet den Gedanken. Und zwar so, dass man nach der ausseren Form des
+Kleides, nicht auf die Form des bekleideten Gedankens schliessen kann; weil die dussere Form des
+Kleides nach ganz anderen Zwecken gebildet ist, als danach, die Form des Korpers erkennen zu lassen.
 
 Die stillschweigenden Abmachungen zum Verstandnis der Umgangssprache sind enorm kompliziert.
 
-Die meisten Sdtze und Fragen, welche tber philosophische Dinge geschrieben worden sind, sind nicht falsch, sondern unsinnig. Wir kénnen daher Fragen dieser Art iiberhaupt nicht beantworten, sondern nur ihre Unsinnigkeit feststellen. Die meisten Fragen und Satze der Philosophen beruhen darauf, das wir unsere Sprachlogik nicht verstehen.
+Die meisten Sdtze und Fragen, welche tber philosophische Dinge geschrieben worden sind, sind nicht falsch, sondern unsinnig. Wir kénnen daher
+Fragen dieser Art iiberhaupt nicht beantworten, sondern nur ihre Unsinnigkeit feststellen. Die meisten Fragen und Satze der Philosophen beruhen darauf, das wir unsere Sprachlogik nicht verstehen.
 
 (Sie sind von der Art der Frage, ob das Gute mehr oder weniger identisch sei als das Schone.)
 
-Und es ist nicht verwunderlich, dass die tiefsten Probleme eigentlich keine Probleme sind.
+Und es ist nicht verwunderlich, dass die tiefsten
+Probleme eigentlich keine Probleme sind.
 
-Alle Philosophie ist ,Sprachkritik“. (Allerdings nicht im Sinne Mauthners.) Russell’s Verdienst ist es, gezeigt zu haben, dass die scheinbare logische Form des Satzes nicht seine wirkliche sein muss.
+Alle Philosophie ist ,Sprachkritik“. (Allerdings nicht im Sinne Mauthners.) Russell’s Verdienst ist es, gezeigt zu haben, dass die scheinbare logische
+Form des Satzes nicht seine wirkliche sein muss.
 
 Der Satz ist ein Bild der Wirklichkeit.
 
@@ -1954,7 +2109,8 @@ The silent adjustments to understand colloquial language are enormously complica
 Most propositions and questions, that have been written about philosophical matters, are not false, but senseless. We cannot, therefore, answer questions of this kind at all, but only state their senselessness.
 Most questions and propositions of the philosophers result from the fact that we do not understand the logic of our language.
 
-(They are of the same kind as the question whether the Good is more or less identical than the Beautiful.)
+(They are of the same kind as the question whether the Good is more or less identical than the
+Beautiful.)
 
 And so it is not to be wondered at that the deepest problems are really zo problems.
 
@@ -1981,13 +2137,15 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 4.015
 
-Wirklichkeit zu sein, von der er handelt. Aber auch die Notenschrift scheint auf den ersten Blick kein Bild der Musik zu sein,und unsere Lautzeichen-(Buchstaben-)Schrift kein Bild unserer Lautsprache.
+Wirklichkeit zu sein, von der er handelt. Aber auch die Notenschrift scheint auf den ersten Blick kein Bild der Musik zu sein,und unsere Lautzeichen-
+(Buchstaben-)Schrift kein Bild unserer Lautsprache.
 
 Und doch erweisen sich diese Zeichensprachen auch im gewohnlichen Sinne als Bilder dessen, was sie darstellen.
 
 Offenbar ist, dass wir einen Satz von der Form »aRb*< als Bild empfinden. Hier ist das Zeichen offenbar ein Gleichnis des Bezeichneten.
 
-Und wenn wir in das Wesentliche dieser Bildhaftigkeit eindringen, so sehen wir, dass dieselbe durch scheinbare Unregelmadssigkeiten (wie die Verwendung der# und b in der Notenschrift) nicht gestort wird.
+Und wenn wir in das Wesentliche dieser Bildhaftigkeit eindringen, so sehen wir, dass dieselbe durch scheinbare Unregelmadssigkeiten
+(wie die Verwendung der# und b in der Notenschrift) nicht gestort wird.
 
 Denn auch diese Unregelmassigkeiten bilden das ab, was sie ausdriicken sollen; nur auf eine andere Art und Weise.
 
@@ -2000,7 +2158,8 @@ Pferde und ihre Lilien. Sie sind alle in gewissem
 Sinne Eins.)
 
 Dass es eine allgemeine Regel gibt, durch die der Musiker aus der Partitur die Symphonie entnchmen kann, durch welche man aus der Linie auf der Grammophonplatte die Symphonie und nach der ersten Regel wieder die Partitur ableiten kann, darin besteht eben die innere Ahnlichkeit dieser scheinbar so ganz verschiedenen Gebilde.
-Und jene Regel ist das Gesetz der Projektion, welches die Symphonie in die Notensprache projiziert. Sie ist die Regel der Ubersetzung der Notensprache indie Sprache der Grammophonplatte.
+Und jene Regel ist das Gesetz der Projektion, welches die Symphonie in die Notensprache projiziert. Sie ist die Regel der Ubersetzung der
+Notensprache indie Sprache der Grammophonplatte.
 
 Die Moglichkeit aller Gleichnisse, der ganzen
 
@@ -2055,13 +2214,15 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 4.025
 
-Bildhaftigkeit unserer Ausdrucksweise, ruht in der Logik der Abbildung.
+Bildhaftigkeit unserer Ausdrucksweise, ruht in der
+Logik der Abbildung.
 
 Um das Wesen des Satzes zu verstehen, denken wir an die Hieroglyphenschrift, welche die Tatsachen die sie beschreibt abbildet.
 
 Und aus ihr wurde die Buchstabenschrift, ohne das Wesentliche der Abbildung zu verlieren.
 
-Dies sehen wir daraus, dass wir den Sinn des Satzzeichens verstehen, ohne dass er uns erklart wurde.
+Dies sehen wir daraus, dass wir den Sinn des
+Satzzeichens verstehen, ohne dass er uns erklart wurde.
 
 Der Satz ist ein Bild der Wirklichkeit: Denn ich kenne die von ihm dargestellte Sachlage, wenn ich den Satz verstehe. Und den Satz verstehe ich, ohne dass mir sein Sinn erklart wurde.
 
@@ -2075,11 +2236,14 @@ Dazu muss sie durch ihn vollstandig beschrieben werden.
 
 DerSatzistdie Beschreibung einesSachverhaltes.
 
-Wie die Beschreibung einen Gegenstand nach seinen externen Eigenschaften, so beschreibt der Satz die Wirklichkeit nach ihren internen Eigenschaften.
+Wie die Beschreibung einen Gegenstand nach seinen externen Eigenschaften, so beschreibt der
+Satz die Wirklichkeit nach ihren internen Eigenschaften.
 
-Der Satz konstruiert eine Welt mit Hilfe eines logischen Geriistes und darum kann man am Satz auch sehen, wie sich alles Logische verhalt, wenn er wahr ist. Man kann aus einem falschen Satz Schliisse ziehen.
+Der Satz konstruiert eine Welt mit Hilfe eines logischen Geriistes und darum kann man am Satz auch sehen, wie sich alles Logische verhalt, wenn er wahr ist. Man kann aus einem falschen Satz
+Schliisse ziehen.
 
-Einen Satz verstehen, heisst, wissen was der Fall ist, wenn er wahr ist.
+Einen Satz verstehen, heisst, wissen was der
+Fall ist, wenn er wahr ist.
 
 (Man kann ihn also verstehen, ohne zu wissen, ob er wahr ist.)
 
@@ -2118,7 +2282,8 @@ The proposition shows its sense.
 
 The proposition shows how things stand, #/ it is true. And it says, that they do so stand.
 
-The proposition determines reality to this extent, that one only needs to say ‘‘ Yes” or ‘*No” to it to make it agree with reality.
+The proposition determines reality to this extent, that one only needs to say ‘‘ Yes” or
+‘*No” to it to make it agree with reality.
 
 Reality must therefore be completely described by the proposition.
 
@@ -2160,7 +2325,8 @@ geht nicht so vor sich, dass man jeden Satz der einen in einen S atz der anderen
 Substantiva, sondern auch Zeit-, Eigenschafts- und
 Bindeworter etc. ; und es behandelt sie alle gleich.)
 
-Die Bedeutungen der einfachen Zeichen (der Worter) miissen uns erklart werden, dass wir sie verstehen.
+Die Bedeutungen der einfachen Zeichen (der
+Worter) miissen uns erklart werden, dass wir sie verstehen.
 
 Mit den Satzen aber verstandigen wir uns.
 
@@ -2172,19 +2338,22 @@ Der Satz teilt uns eine Sachlage mit, also muss er wesentlich mit der Sachlage z
 
 Und der Zusammenhang ist eben, dass er ihr logisches Bild ist.
 
-Der Satz sagt nur insoweit etwas aus, als er ein Bild ist.
+Der Satz sagt nur insoweit etwas aus, als er ein
+Bild ist.
 
 Im Satz wird gleichsam eine Sachlage probeweise zusammengestellt.
 
 Man kann geradezu sagen: Statt, dieser Satz hat diesen und diesen Sinn ; dieser Satz stellt diese und diese Sachlage dar.
 
-Ein Name steht fiir ein Ding, ein anderer fiir ein anderes Ding und untereinander sind sie verbunden, so stellt das Ganze—wie ein lebendes Bild—den Sachverhalt vor.
+Ein Name steht fiir ein Ding, ein anderer fiir ein anderes Ding und untereinander sind sie verbunden, so stellt das Ganze—wie ein lebendes
+Bild—den Sachverhalt vor.
 
 Die Moglichkeit des Satzes beruht auf dem
 Prinzip der Vertretung von Gegensténden durch
 Zeichen.
 
-Mein Grundgedanke ist, dass die ,,logischen Konstanten“ nicht vertreten. Dass sich die Logik der Tatsachen nicht vertreten lasst.
+Mein Grundgedanke ist, dass die ,,logischen
+Konstanten“ nicht vertreten. Dass sich die Logik der Tatsachen nicht vertreten lasst.
 
 Nur insoweit-ist der Satz ein Bild einer Sachlage, als er logisch gegliedert ist.
 
@@ -2258,19 +2427,26 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 Am Satz muss gerade soviel zu unterscheiden sein, als an der Sachlage die er darstellt.
 
-Die beiden miissen die gleiche logische (mathematische) Mannigfaltigkeit besitzen. (Vergleiche Hertz’s Mechanik, iiber Dynamische Modelle. )
+Die beiden miissen die gleiche logische (mathematische) Mannigfaltigkeit besitzen. (Vergleiche
+Hertz’s Mechanik, iiber Dynamische Modelle. )
 
 Diese mathematische Mannigfaltigkeit kann man natiirlich nicht selbst wieder abbilden. Aus ihr kann man beim Abbilden nicht heraus.
 
-Wollten wir z. B. das, was wir durch ,,(x) fx“ ausdriicken, durch Vorsetzen eines Indexes vor »fx“ ausdriicken—etwa so: ,Alg. fx“, es wiirde nicht geniigen— wir wiissten nicht, was verallgemeinert wurde. Wollten wir es durch einen Index ,,a“ anzeigen—etwa so: ,,f(x,)‘— es wiirde auch nicht geniigen — wir wiissten nicht den Bereich der Allgemeinheitsbezeichnung.
+Wollten wir z. B. das, was wir durch ,,(x) fx“ ausdriicken, durch Vorsetzen eines Indexes vor »fx“ ausdriicken—etwa so: ,Alg. fx“, es wiirde nicht geniigen— wir wiissten nicht, was verallgemeinert wurde. Wollten wir es durch einen
+Index ,,a“ anzeigen—etwa so: ,,f(x,)‘— es wiirde auch nicht geniigen — wir wiissten nicht den
+Bereich der Allgemeinheitsbezeichnung.
 
 Wollten wir es durch Einfihrung einer Marke in die Argumentstellen versuchen —etwa so:
 A, A). F (A, A)“—es wiirde nicht geniigen—wir k6nnten die Identitat der Variablen nicht feststellen.
 U.s.w.
 
-Alle diese Bezeichnungsweisen geniigen nicht, weil sie nicht die notwendige mathematische Mannigfaltigkeit haben.
+Alle diese Bezeichnungsweisen geniigen nicht, weil sie nicht die notwendige mathematische
+Mannigfaltigkeit haben.
 
-Aus demselben Grunde geniigt die idealistische Erklarung des Sehens der rdumlichen Beziehungen durch die ,,Raumbrille“ nicht, weil sie nicht die Mannigfaltigkeit dieser Beziehungen erklaren kann.
+Aus demselben Grunde geniigt die idealistische
+Erklarung des Sehens der rdumlichen Beziehungen
+durch die ,,Raumbrille“ nicht, weil sie nicht die
+Mannigfaltigkeit dieser Beziehungen erklaren kann.
 
 Die Wirklichkeit wird mit dem Satz verglichen.
 
@@ -2299,7 +2475,8 @@ TRACTATUS LOGICO-PHILOSOPHICUS
 
 In the proposition there must be exactly as many things distinguishable as there are in the state of affairs, which it represents.
 
-They must both possess the same logical (mathematical) multiplicity (cf. Hertz’s Mechanics, on Dynamic Models).
+They must both possess the same logical
+(mathematical) multiplicity (cf. Hertz’s Mechanics, on Dynamic Models).
 
 This mathematical multiplicity naturally cannot in its turn be represented. One cannot get outside it in the representation.
 
@@ -2329,7 +2506,8 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 berechtigte Beziehungen von Zeichen und Bezeichnetem sind.
 
-Man konnte dann z. B. sagen, dass ,,p“ auf die wahre Art bezeichnet, was ,,~ p“ auf die falsche Art, etc.
+Man konnte dann z. B. sagen, dass ,,p“ auf die wahre Art bezeichnet, was ,,~ p“ auf die falsche
+Art, etc.
 
 Kann man sich nicht mit falschen Satzen, wie bisher mit wahren, verstandigen? Solange man nur weiss, dass sie falsch gemeint sind. Nein!
 Denn, wahr ist ein Satz, wenn es sich so verhalt, wie wir es durch ihn sagen; und wenn wir mit »p“ ~ p meinen, und es sich so verhalt wie wir es meinen, so ist ,,p“ in der neuen Auffassung wahr und nicht falsch.
@@ -2341,7 +2519,9 @@ Dass in einem Satz die Verneinung vorkommt, ist noch kein Merkmal seines Sinnes 
 Die Satze ,,p“ und ,,~p“ haben entgegengesetzten Sinn, aber es entspricht ihnen eine und dieselbe Wirklichkeit.
 
 Fin Bild zur Erklarung des Wahrheitsbegriffes:
-Schwarzer Fleck auf weissem Papier; die Form des Fleckes kann man beschreiben, indem man fiir jeden Punkt der Flache angibt, ob er weiss oder schwarz ist. Der Tatsache, dass ein Punkt schwarz ist, entspricht eine positive—der, dass ein Punkt weiss (nicht schwarz) ist, eine negative Tatsache. Bezeichne ich einen Punkt der Flache (einen Frege’schen Wahrheitswert), so entspricht dies der Annahme, die zur Beurteilung aufgestellt wird, etc. etc.
+Schwarzer Fleck auf weissem Papier; die Form des Fleckes kann man beschreiben, indem man fiir jeden Punkt der Flache angibt, ob er weiss oder schwarz ist. Der Tatsache, dass ein Punkt schwarz ist, entspricht eine positive—der, dass ein Punkt weiss (nicht schwarz) ist, eine negative
+Tatsache. Bezeichne ich einen Punkt der Flache
+(einen Frege’schen Wahrheitswert), so entspricht dies der Annahme, die zur Beurteilung aufgestellt wird, etc. etc.
 
 Um aber sagen zu ko6nnen, ein Punkt sei schwarz oder weiss, muss ich vorerst wissen, wann man einen Punkt schwarz und wann man ihn weiss nennt; um sagen zu k6nnen: »p“ ist wahr (oder falsch), muss ich bestimmt
 
@@ -2368,7 +2548,8 @@ That negation occurs in a proposition, is no characteristic of its sense (~ ~f/=
 The propositions ‘p” and ‘' ~p” have opposite senses, but to them corresponds one and the same reality.
 
 An illustration to explain the concept of truth.
-A black spot on white paper; the form of the spot can be described by saying of each point of the plane whether it is white or black. To the fact that a point is black corresponds a positive fact ; to the fact that a point is white (not black), a negative fact. If I indicate a point of the plane (a truth-value in Frege’s terminology), this corresponds to the assumption proposed for judgment, etc. etc.
+A black spot on white paper; the form of the spot can be described by saying of each point of the plane whether it is white or black. To the fact that a point is black corresponds a positive fact ; to the fact that a point is white (not black), a negative fact. If I indicate a point of the plane
+(a truth-value in Frege’s terminology), this corresponds to the assumption proposed for judgment, etc. etc.
 
 But to be able to say that a point is black or white, I must first know under what conditions a point is called white or black; in order to be able to say ‘‘p”’ is true (or false) 1 must have determined under what conditions I call ‘‘p” true,
 
@@ -2382,17 +2563,22 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 4.111
 
-haben, unter welchen Umstanden ich ,,p“ wahr nenne, und damit bestimme ich den Sinn des Satzes.
+haben, unter welchen Umstanden ich ,,p“ wahr nenne, und damit bestimme ich den Sinn des
+Satzes.
 
 Der Punkt an dem das Gleichnis hinkt ist nun der: Wir konnen auf einen Punkt des Papiers zeigen, auch ohne zu wissen, was weiss und schwarz ist; einem Satz ohne Sinn aber entspricht gar nichts, denn er bezeichnet kein Ding (Wahrheitswert) dessen Eigenschaften etwa ,,falsch“ oder »wahr“ hiessen ; das Verbum eines Satzes ist nicht »ist wahr“ oder ,,ist falsch“—wie Frege glaubte—, sondern das, was ,,wahr ist“ muss das Verbum. schon enthalten.
 
 Jeder Satz muss schon einen Sinn haben; die Bejahung kann ihn ihm nicht geben, denn sie bejaht ja gerade den Sinn. Und dasselbe gilt von der Verneinung, etc.
 
-Man koénnte sagen: Die Verneinung bezieht sich schon auf den logischen — den der verneinte Satz bestimmt.
+Man koénnte sagen: Die Verneinung bezieht sich schon auf den logischen — den der verneinte
+Satz bestimmt.
 
 Der verneinende Satz bestimmt einen anderen logischen Ort als der verneinte.
 
-Der verneinende Satz bestimmt einen logischen Ort mit Hilfe des logischen Ortes des verneinten Satzes, indem er jenen ausserhalb diesem liegend beschreibt.
+Der verneinende Satz bestimmt einen logischen
+Ort mit Hilfe des logischen Ortes des verneinten
+Satzes, indem er jenen ausserhalb diesem liegend
+beschreibt.
 
 Dass man den verneinten Satz wieder verneinen kann, zeigt schon, dass das, was verneint wird, schon ein Satz und nicht erst die Vorbereitung zu einem Satze ist.
 
@@ -2454,29 +2640,37 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 was tiber oder unter, aber nicht neben den Naturwissenschaften steht.)
 
-Der Zweck der Philosophie ist die logische Klarung der Gedanken.
+Der Zweck der Philosophie ist die logische
+Klarung der Gedanken.
 
-Die Philosophie ist keine Lehre, sondern eine Tatigkeit.
+Die Philosophie ist keine Lehre, sondern eine
+Tatigkeit.
 
 Ein philosophisches Werk besteht wesentlich aus Erlauterungen.
 
-Das Resultat der Philosophie sind nicht ,,philosophische Sdtze“, sondern das Klarwerden von Satzen.
+Das Resultat der Philosophie sind nicht ,,philosophische Sdtze“, sondern das Klarwerden von
+Satzen.
 
 Die Philosophie soll die Gedanken, die sonst, gleichsam, triibe und verschwommen sind, klar machen und scharf abgrenzen.
 
 Die Psychologie ist der Philosophie nicht verwandter als irgend eine andere Naturwissenschaft.
 
-Erkenntnistheorie ist die Philosophie der Psychologie.
+Erkenntnistheorie ist die Philosophie der
+Psychologie.
 
 Entspricht nicht mein Studium der Zeichensprache dem Studium der Denkprozesse, welches die Philosophen fiir die Philosophie der Logik fiir so wesentlich hielten? Nur verwickelten sie sich meistens in unwesentliche psychologische Untersuchungen und eine analoge Gefahr gibt es auch bei meiner Methode.
 
-Die Darwinsche Theorie hat mit der Philosophie nicht mehr zu schaffen, als irgend eine andere Hypothese der Naturwissenschaft.
+Die Darwinsche Theorie hat mit der Philosophie nicht mehr zu schaffen, als irgend eine andere
+Hypothese der Naturwissenschaft.
 
-Die Philosophie begrenzt das _ bestreitbare Gebiet der Naturwissenschaft.
+Die Philosophie begrenzt das _ bestreitbare
+Gebiet der Naturwissenschaft.
 
-Sie soll das Denkbare abgrenzen und damit das Undenkbare.
+Sie soll das Denkbare abgrenzen und damit das
+Undenkbare.
 
-Sie soll das Undenkbare von innen durch das Denkbare begrenzen.
+Sie soll das Undenkbare von innen durch das
+Denkbare begrenzen.
 
 Sie wird das Unsagbare bedeuten, indem sie das Sagbare klar darstellt.
 
@@ -2508,7 +2702,8 @@ Philosophy is not atheory but an activity.
 
 A philosophical work consists essentially of elucidations.
 
-The result of philosophy is not a number of ‘‘ philosophical propositions’, but to make propositions clear.
+The result of philosophy is not a number of
+‘‘ philosophical propositions’, but to make propositions clear.
 
 Philosophy should make clear and delimit sharply the thoughts which otherwise are, as it were, opaque and blurred.
 
@@ -2551,7 +2746,10 @@ kann klar gedacht werden. Alles was sich aussprechen lasst, lasst sich klar auss
 
 Der Satz kann die gesamte Wirklichkeit darstellen, aber er kann nicht das darstellen, was er mit der Wirklichkeit gemein haben muss, um sie darstellen zu k6nnen—die logische Form.
 
-Um die logische Form darstellen zu kénnen, miissten wir uns mit dem Satze ausserhalb der Logik aufstellen kénnen, das heisst ausserhalb der Welt.
+Um die logische Form darstellen zu kénnen,
+miissten wir uns mit dem Satze ausserhalb der
+Logik aufstellen kénnen, das heisst ausserhalb der
+Welt.
 
 Der Satz kann die logische Form nicht darstellen, sie spiegelt sich in ihm.
 
@@ -2563,7 +2761,8 @@ Der Satz zeigt die logische Form der Wirklichkeit.
 
 Er weist sie auf.
 
-So zeigt ein Satz ,,fa“, dass in seinem Sinn der Gegenstand a vorkommt, zwei Satze ,,fa“ und ,,ga“, dass in ihnen beiden von demselben Gegenstand die Rede ist.
+So zeigt ein Satz ,,fa“, dass in seinem Sinn der
+Gegenstand a vorkommt, zwei Satze ,,fa“ und ,,ga“, dass in ihnen beiden von demselben Gegenstand die Rede ist.
 
 Wenn zwei Satze einander widersprechen, so zeigt dies ihre Struktur; ebenso, wenn einer aus dem anderen folgt. U.s.w.
 
@@ -2571,7 +2770,9 @@ Was gezeigt werden kann, kann nicht gesagt werden.
 
 Jetzt verstehen wir auch unser Gefiihl: dass wir im Besitze einer richtigen logischen Auffassung seien, wenn nur einmal alles in unserer Zeichensprache stimmt.
 
-Wir konnen in gewissem Sinne von formalen Eigenschaften der Gegenstande und Sachverhalte bezw. von Eigenschaften der Struktur der Tatsachen reden und in demselben Sinne von formalen Relationen und Relationen von Strukturen.
+Wir konnen in gewissem Sinne von formalen
+Eigenschaften der Gegenstande und Sachverhalte bezw. von Eigenschaften der Struktur der Tatsachen reden und in demselben Sinne von formalen
+Relationen und Relationen von Strukturen.
 
 (Statt Eigenschaft der Struktur sage ich auch
 
@@ -2607,7 +2808,8 @@ The propositions sow the logical form of reality.
 
 They exhibit it.
 
-Thus a proposition ‘‘/a” shows that in its sense the object @ occurs, two propositions “fa” and ‘‘ga” that they are both about the same object.
+Thus a proposition ‘‘/a” shows that in its sense the object @ occurs, two propositions “fa” and
+‘‘ga” that they are both about the same object.
 
 If two propositions contradict one another, this is shown by their structure; similarly if one follows from another, etc.
 
@@ -2637,7 +2839,8 @@ Asmaoe
 
 Ich fiihre diese Ausdriicke ein, um den Grund der, bei den Philosophen sehr verbreiteten Verwechslung zwischen den internen Relationen und den eigentlichen (externen) Relationen zu zeigen.)
 
-Das Bestehen solcher interner Eigenschaften und Relationen kann aber nicht durch Satze behauptet werden, sondern es zeigt sich in den Satzen, welche jene Sachverhalte darstellen und von jenen Gegenstanden handeln.
+Das Bestehen solcher interner Eigenschaften und Relationen kann aber nicht durch Satze behauptet werden, sondern es zeigt sich in den
+Satzen, welche jene Sachverhalte darstellen und von jenen Gegenstanden handeln.
 
 Eine interne Eigenschaft einer Tatsache kénnen wir auch einen Zug dieser Tatsache nennen. (In dem Sinn, in welchem wir etwa von Gesichtsziigen sprechen.)
 
@@ -2690,7 +2893,8 @@ It would be as senseless to ascribe a formal property to a proposition as to den
 
 One cannot distinguish forms from one another by saying that one has this property, the other that: for this assumes that there is a sense in asserting either property of either form.
 
-The existence of an internal relation between 81 F
+The existence of an internal relation between
+81 F
 
 LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
@@ -2700,9 +2904,11 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 4.126
 
-moéglichen Sachlagen driickt sich sprachlich durch eine interne Relation zwischen den sie darstellenden Satzen aus.
+moéglichen Sachlagen driickt sich sprachlich durch eine interne Relation zwischen den sie darstellenden
+Satzen aus.
 
-Hier erledigt sich nun die Streitfrage ,,ob alle Relationen intern oder extern“ seien.
+Hier erledigt sich nun die Streitfrage ,,ob alle
+Relationen intern oder extern“ seien.
 
 Reihen, welche durch interne Relationen geordnet sind, nenne ich Formenreihen.
 
@@ -2714,17 +2920,21 @@ Ebenso die Reihe der Satze ,aRb*“,
 
 (Steht b in einer dieser Beziehungen zu a, so nenne ich b einen Nachfolger von a.)
 
-In dem Sinne, in welchem wir von formalen Eigenschaften sprechen, kénnen wir nun auch von formalen Begriffen reden.
+In dem Sinne, in welchem wir von formalen
+Eigenschaften sprechen, kénnen wir nun auch von formalen Begriffen reden.
 
 (Ich fiihre diesen Ausdruck ein, um den Grund der Verwechslung der formalen Begriffe mit den eigentlichen Begriffen, welche die ganze alte Logik durchzieht, klar zu machen.)
 
-Dass etwas unter einen formalen Begriff als dessen Gegenstand fallt, kann nicht durch einen Satz ausgedriickt werden. Sondern es zeigt sich an dem Zeichen dieses Gegenstandes selbst. (Der Name zeigt, dass er einen Gegenstand bezeichnet, das Zahlenzeichen, dass es eine Zahl bezeichnet etc. )
+Dass etwas unter einen formalen Begriff als dessen Gegenstand fallt, kann nicht durch einen
+Satz ausgedriickt werden. Sondern es zeigt sich an dem Zeichen dieses Gegenstandes selbst. (Der
+Name zeigt, dass er einen Gegenstand bezeichnet, das Zahlenzeichen, dass es eine Zahl bezeichnet etc. )
 
 Die formalen Begriffe koénnen ja nicht, wie die eigentlichen Begriffe, durch eine Funktion dargestellt werden.
 
 Denn ihre Merkmale, die formalen Eigenschaften, werden nicht durch Funktionen ausgedriickt.
 
-Der Ausdruck der formalen Eigenschaft ist ein Zug gewisser Symbole.
+Der Ausdruck der formalen Eigenschaft ist ein
+Zug gewisser Symbole.
 
 Das Zeichen der Merkmale eines formalen
 Begriffes ist also ein charakteristischer Zug aller
@@ -2751,7 +2961,8 @@ The series of numbers is ordered not by an external, but by an internal relation
 
 Similarly the series of propositions ‘‘aRd”,
 
-“SG@q7) kr ako”, (qx,y) :aRx.xRy.yRb’’, etc.
+“SG@q7) kr ako”,
+ (qx,y) :aRx.xRy.yRb’’, etc.
 
 (If 6 stands in one of these relations to a, I call 6 a successor of a.)
 
@@ -2783,13 +2994,16 @@ Der Ausdruck des formalen Begriffes also, eine
 Satzvariable, in welcher nur dieser charakteristische
 Zug konstant ist.
 
-Die Satzvariable bezeichnet den  formalen Begriff und ihre Werte die Gegenstande, welche unter diesen Begriff fallen.
+Die Satzvariable bezeichnet den  formalen
+Begriff und ihre Werte die Gegenstande, welche unter diesen Begriff fallen.
 
-Jede Variable ist das Zeichen eines formalen Begriffes.
+Jede Variable ist das Zeichen eines formalen
+Begriffes.
 
 Denn jede Variable stellt eine konstante Form dar, welche alle ihre Werte besitzen, und die als formale Eigenschaft dieser Werte aufgefasst werden kann.
 
-So ist der variable Name ,,x“ das eigentliche Zeichen des Scheinbegriffes Gegenstand.
+So ist der variable Name ,,x“ das eigentliche
+Zeichen des Scheinbegriffes Gegenstand.
 
 Wo immer das Wort ,,Gegenstand“ (,,Ding“, ,oache", etc.) richtig gebraucht wird, wird es in der Begriffsschrift durch den variablen Namen ausgedriickt.
 
@@ -2802,13 +3016,16 @@ Scheinsatze.
 So kann man z. B. nicht sagen ,,Es gibt Gegenstande“, wie man etwa sagt ,,Es gibt Biicher“.
 Und ebenso wenig ,Es gibt 100 Gegenstande“, oder ,,Es gibt &, Gegenstande“.
 
-Und es ist unsinnig, von der Anzahl aller Gegenstande zu sprechen.
+Und es ist unsinnig, von der Anzahl aller
+Gegenstande zu sprechen.
 
 Dasselbe gilt von den Worten ,,Komplex‘‘, yy Latsache“‘, ,, Funktion‘‘, ,,Zahl'‘‘, etc.
 
-Sie alle bezeichnen formale Begriffe und werden in der Begriffsschrift durch Variable, nicht durch Funktionen oder Klassen dargestellt. (Wie Frege und Russell glaubten.)
+Sie alle bezeichnen formale Begriffe und werden in der Begriffsschrift durch Variable, nicht durch
+Funktionen oder Klassen dargestellt. (Wie Frege und Russell glaubten.)
 
-Ausdriicke wie ,,I ist eine Zahl‘‘, ,,es gibt nur Eine Null‘ und alle ahnlichen sind unsinnig.
+Ausdriicke wie ,,I ist eine Zahl‘‘, ,,es gibt nur
+Eine Null‘ und alle ahnlichen sind unsinnig.
 
 (Es ist ebenso unsinnig zu sagen ,,es gibt nur
 
@@ -2845,7 +3062,8 @@ are 100 objects” or ‘‘ There are &, objects”.
 
 And it is senseless to speak of the number of all objects.
 
-The same holds of the words ‘‘Complex”, ‘‘ Fact”, ‘*Function’’, ‘‘ Number ”’, etc.
+The same holds of the words ‘‘Complex”,
+‘‘ Fact”, ‘*Function’’, ‘‘ Number ”’, etc.
 
 They all signify formal concepts and are presented in logical symbolism by variables, not by functions or classes (as Frege and Russell thought).
 
@@ -2868,14 +3086,22 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 eine I‘‘, als eS unsinnig ware, zu sagen: 2+2 ist um 3 Uhr gleich 4.)
 
-Der formale Begriff ist mit einem Gegenstand, der unter ihn fallt, bereits gegeben. Man kann also nicht Gegenstande eines formalen Begriffes und den formalen Begriff selbst als Grundbegriffe einfiihren. Man kann also z. B. nicht den Begriff der Funktion, und auch spezielle Funktionen (wie Russell) als Grundbegriffe einfiihren ; oder den Begriff der Zahl und bestimmte Zahlen.
+Der formale Begriff ist mit einem Gegenstand, der unter ihn fallt, bereits gegeben. Man kann also nicht Gegenstande eines formalen Begriffes und den formalen Begriff selbst als Grundbegriffe einfiihren. Man kann also z. B. nicht den Begriff der Funktion, und auch spezielle Funktionen (wie
+Russell) als Grundbegriffe einfiihren ; oder den
+Begriff der Zahl und bestimmte Zahlen.
 
-Wolien wir den allgemeinen Satz: ,,b ist ein Nachfolger von a‘ in der Begriffsschrift ausdriicken, so brauchen wir hierzu einen Ausdruck fiir das allgemeine Glied der Formenreihe: aRb, (qx):aRx.xRb, (qx,y):aRx.xRy.yRb,... Das allgemeine Glied einer Formenreihe kann man nur durch eine Variable ausdriicken, denn der Begriff:
-Glied dieser Formenreihe, ist ein formaler Begriff. (Dies haben Frege und Russell iibersehen; die Art und Weise wie sie allgemeine Satze, wie den obigen ausdriicken wollen ist daher falsch ; sie enthalt einen circulus vitiosus.)
+Wolien wir den allgemeinen Satz: ,,b ist ein
+Nachfolger von a‘ in der Begriffsschrift ausdriicken, so brauchen wir hierzu einen Ausdruck fiir das allgemeine Glied der Formenreihe: aRb,
+(qx):aRx.xRb, (qx,y):aRx.xRy.yRb,... Das allgemeine Glied einer Formenreihe kann man nur durch eine Variable ausdriicken, denn der Begriff:
+Glied dieser Formenreihe, ist ein formaler
+Begriff. (Dies haben Frege und Russell iibersehen; die Art und Weise wie sie allgemeine
+Satze, wie den obigen ausdriicken wollen ist daher falsch ; sie enthalt einen circulus vitiosus.)
 
-Wir k6nnen das allgemeine Glied der Formenreihe bestimmen, indem wir ihr erstes Glied angeben und die allgemeine Form der Operation, welche das folgende Glied aus dem vorhergehenden Satz erzeugt.
+Wir k6nnen das allgemeine Glied der Formenreihe bestimmen, indem wir ihr erstes Glied angeben und die allgemeine Form der Operation, welche das folgende Glied aus dem vorhergehenden
+Satz erzeugt.
 
-Die Frage nach der Existenz eines formalen Begriffes ist unsinnig. Denn kein Satz kann eine solche Frage beantworten.
+Die Frage nach der Existenz eines formalen
+Begriffes ist unsinnig. Denn kein Satz kann eine solche Frage beantworten.
 
 (Man kann also z. B. nicht fragen:,,Gibt es unanalysierbare Subjekt-Pradikatsatze ?“)
 
@@ -2893,7 +3119,9 @@ as it would be to say: 2+2 is at 3 o’clock equal to 4.)
 
 4.12721 The formal concept is already given with an object, which falls under it. One cannot, therefore, introduce both, the objects which fall under a formal concept and the formal concept itself, as primitive ideas. One cannot, therefore, e.g. introduce (as Russell does) the concept of function and also special functions as primitive ideas; or the concept of number and definite numbers.
 
-4.1273 If we want to express in logical symbolism the general proposition ‘‘4 is a successor of a” we need for this an expression for the general term of the formal series: akd, (q+):aRx.xkd, (q2,y):aRx.xRy.yRb, ... The general term of a formal series can only be expressed by a variable, for the concept symbolized by ‘‘term of this formal series” is a formal concept. (This Frege and Russell overlooked; the way in which they express general propositions like the above is, therefore, false; it contains a vicious circle.)
+4.1273 If we want to express in logical symbolism the general proposition ‘‘4 is a successor of a” we need for this an expression for the general term of the formal series: akd, (q+):aRx.xkd,
+(q2,y):aRx.xRy.yRb, ... The general term of a formal series can only be expressed by a variable, for the concept symbolized by ‘‘term of this formal series” is a formal concept. (This
+Frege and Russell overlooked; the way in which they express general propositions like the above is, therefore, false; it contains a vicious circle.)
 
 We can determine the general term of the formal series by giving its first term and the general form of the operation, which generates the following term out of the preceding proposition.
 
@@ -2927,7 +3155,8 @@ AR2TI
 
 4.241
 
-lichkeiten des Bestehens und Nichtbestehens der Sachverhalte.
+lichkeiten des Bestehens und Nichtbestehens der
+Sachverhalte.
 
 Der einfachste Satz, der Elementarsatz, behauptet das Bestehen eines Sachverhaltes.
 
@@ -2955,7 +3184,8 @@ Gebrauche ich zwei Zeichen in ein und derselben Bedeutung, so driicke ich dies a
 
 »a = b** hetsst also: das Zeichen ,,a‘‘ ist durch das Zeichen ,,b‘‘ ersetzbar.
 
-(Fihre ich durch eine Gleichung ein neues Zeichen ,,b‘* ein, indem ich bestimme, es solle ein bereits bekanntes Zeichen ,,a‘‘ ersetzen, so schreibe ich die Gleichung—Definition—(wie Russell) in
+(Fihre ich durch eine Gleichung ein neues
+Zeichen ,,b‘* ein, indem ich bestimme, es solle ein bereits bekanntes Zeichen ,,a‘‘ ersetzen, so schreibe ich die Gleichung—Definition—(wie Russell) in
 
 88
 
@@ -3024,7 +3254,8 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 4.3
 
-der Form ,,a=b Def.‘'. Die Definition ist eine Zeichenregel.)
+der Form ,,a=b Def.‘'. Die Definition ist eine
+Zeichenregel.)
 
 Ausdriicke von der Form ,,a=b‘‘ sind also nur
 Behelfe der Darstellung ; sie sagen nichts uber die
@@ -3036,9 +3267,11 @@ Kenne ich etwa die Bedeutung eines englischen und eines gleichbedeutenden deutsc
 
 Ausdriicke wie ,a=a“, oder von diesen abgeleitete, sind weder Elementarsatze, noch sonst sinnvolle Zeichen. (Dies wird sich spater zeigen.)
 
-Ist der Elementarsatz wahr, so besteht der Sachverhalt ; ist der Elementarsatz falsch, so besteht der Sachverhalt nicht.
+Ist der Elementarsatz wahr, so besteht der
+Sachverhalt ; ist der Elementarsatz falsch, so besteht der Sachverhalt nicht.
 
-Die Angabe aller wahren, Elementarsatze beschreibt die Welt vollstandig. Die Welt ist volistandig beschrieben durch die Angaben aller Elementarsatze plus der Angabe, welche von ihnen wahr und welche falsch sind.
+Die Angabe aller wahren, Elementarsatze beschreibt die Welt vollstandig. Die Welt ist volistandig beschrieben durch die Angaben aller
+Elementarsatze plus der Angabe, welche von ihnen wahr und welche falsch sind.
 
 Beziiglich des Bestehens und Nichtbestehens von
 
@@ -3046,9 +3279,11 @@ n Sachverhalten gibt es K, = 5 ("| Maglichkeiten.
 
 Es kénnen alle Kombinationen der Sachverhalte bestehen, die andern nicht bestehen.
 
-Diesen Kombinationen entsprechen ebenso viele Moglichkeiten der Wahrheit—und Falschheit—von n Elementarsatzen.
+Diesen Kombinationen entsprechen ebenso viele
+Moglichkeiten der Wahrheit—und Falschheit—von n Elementarsatzen.
 
-Die Wahrheitsmoglichkeiten der Elementarsatze bedeuten die Moglichkeiten des Bestehens und Nichtbestehens der Sachverhalte.
+Die Wahrheitsmoglichkeiten der Elementarsatze bedeuten die Moglichkeiten des Bestehens und
+Nichtbestehens der Sachverhalte.
 
 go
 
@@ -3108,7 +3343,8 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 4.43
 
-Die Wahrheitsmoglichkeiten kénnen wir durch Schemata folgender Art darstellen (,,W“ bedeutet »wahr", ,F“, ,falsch“. Die Reihen der ,,.W“ und »“ unter der Reihe der Elementarsatze bedeuten in leichtverstandlicher Symbolik deren Wahrheitsmoéglichkeiten) :
+Die Wahrheitsmoglichkeiten kénnen wir durch
+Schemata folgender Art darstellen (,,W“ bedeutet »wahr", ,F“, ,falsch“. Die Reihen der ,,.W“ und »“ unter der Reihe der Elementarsatze bedeuten in leichtverstandlicher Symbolik deren Wahrheitsmoéglichkeiten) :
 
 =|]
 
@@ -3116,7 +3352,9 @@ Der Satz ist der Ausdruck der Ubereinstimmung und Nichtiibereinstimmung mit den 
 
 Die Wahrheitsmoglichkeiten der Elementarsatze sind die Bedingungen der Wahrheit und Falschheit der Satze.
 
-Es ist von vornherein wahrscheinlich, dass die Einfihrung der Elementarsatze fiir das Verstandnis aller anderen Satzarten grundlegend ist. Ja, das Verstandnis der allgemeinen Satze hangt fihl bar von dem der Elementarsatze ab.
+Es ist von vornherein wahrscheinlich, dass die
+Einfihrung der Elementarsatze fiir das Verstandnis aller anderen Satzarten grundlegend ist. Ja, das
+Verstandnis der allgemeinen Satze hangt fihl bar von dem der Elementarsatze ab.
 
 Beziiglich der Ubereinstimmung und Nichtiibereinstimmung eines Satzes mit den Wahrheitsmoéglichkeiten von n Elementarsdtzen gibt es
 
@@ -3142,7 +3380,8 @@ Die Ubereinstimmung mit den Wahrheitsmé6-
 
 TRACTATUS LOGICO-PHILOSOPHICUS
 
-The truth-possibilities can be presented by schemata of the following kind (‘‘T” means “true”, ‘‘F” “false”. The rows of T’s and F’s under the row of the elementary propositions mean their truth-possibilities in an easily intelligible symbolism).
+The truth-possibilities can be presented by schemata of the following kind (‘‘T” means
+“true”, ‘‘F” “false”. The rows of T’s and F’s under the row of the elementary propositions mean their truth-possibilities in an easily intelligible symbolism).
 
 | a} Sy)
 =a]
@@ -3171,20 +3410,24 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 4.442
 
-glichkeiten ké6nnen wir dadurch ausdriicken, indem wir ihnen im Schema etwa das Abzeichen ,,W“ (wahr) zuordnen.
+glichkeiten ké6nnen wir dadurch ausdriicken, indem wir ihnen im Schema etwa das Abzeichen ,,W“
+(wahr) zuordnen.
 
-Das Fehlen dieses Abzeichens bedeutet die Nichtiibereinstimmung.
+Das Fehlen dieses Abzeichens bedeutet die
+Nichtiibereinstimmung.
 
 Der Ausdruck der Ubereinstimmung und Nichtiibereinstimmung mit den Wahrheitsméglichkeiten der Elementarsatze driickt die Wahrheitsbedingungen des Satzes aus.
 
 Der Satz ist der Ausdruck seiner Wahrheitsbedingungen.
 
 (Frege hat sie daher ganz richtig als Erklarung der Zeichen seiner Begriffsschrift vorausgeschickt.
-Nur ist die Erklarung des Wahrheitsbegriffes bet Frege falsch: Waren ,,das Wahre“ und ,,das Falsche“ wirklich Gegensténde und die Argumente in ~p etc. dann ware nach Frege’s Bestimmung der Sinn von ,, ~ p‘ keineswegs bestimmt.)
+Nur ist die Erklarung des Wahrheitsbegriffes bet
+Frege falsch: Waren ,,das Wahre“ und ,,das Falsche“ wirklich Gegensténde und die Argumente in ~p etc. dann ware nach Frege’s Bestimmung der Sinn von ,, ~ p‘ keineswegs bestimmt.)
 
 Das Zeichen, welches durch die Zuordnung jener Abzeichen ,,.W*“ und der Wahrheitsmoglichkeiten entsteht, ist ein Satzzeichen.
 
-Es ist klar, dass dem Komplex der Zeichen »/“ und , W“ kein Gegenstand (oder Komplex von Gegenstanden) entspricht ; so wenig, wie den horizontalen und vertikalen Strichen oder den Klammern.—,,Logische Gegenstande“ gibt es nicht.
+Es ist klar, dass dem Komplex der Zeichen »/“ und , W“ kein Gegenstand (oder Komplex von
+Gegenstanden) entspricht ; so wenig, wie den horizontalen und vertikalen Strichen oder den Klammern.—,,Logische Gegenstande“ gibt es nicht.
 
 Analoges gilt natiirlich fiir alle Zeichen, die dasselbe ausdriicken wie die Schemata der ,,W“ und,,F“.
 
@@ -3211,7 +3454,8 @@ The expression of the agreement and disagreement with the truth-possibilities of
 
 The proposition is the expression of its truthconditions.
 
-(Frege has therefore quite rightly put them at the beginning, as explaining the signs of his logical symbolism. Only Frege’s explanation of the truth-concept is false: if ‘‘the true” and ‘the false” were real objects and the arguments in ~/, etc., then the sense of ~f would by no means be determined by Frege’s determination. )
+(Frege has therefore quite rightly put them at the beginning, as explaining the signs of his logical symbolism. Only Frege’s explanation of the truth-concept is false: if ‘‘the true” and
+‘the false” were real objects and the arguments in ~/, etc., then the sense of ~f would by no means be determined by Frege’s determination. )
 
 The sign which arises from the co-ordination of that mark ‘‘T” with the truth-possibilities is a propositional sign.
 
@@ -3236,25 +3480,32 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 bedeutungslos; er zeigt bei Frege (und Russell) nur an, dass diese Autoren die so bezeichneten
 Satze fiir wahr halten. ,|-“ gehdrt daher ebenso
-wenig zum Satzgefiige, wie etwa die Nummer des Satzes. Ein Satz kann unmoglich von sich selbst aussagen, dass er wahr ist.)
+wenig zum Satzgefiige, wie etwa die Nummer des
+Satzes. Ein Satz kann unmoglich von sich selbst aussagen, dass er wahr ist.)
 
 Ist die Reihenfolge der Wahrheitsmoglichkeiten im Schema durch eine Kombinationsregel ein fiir allemal festgesetzt, dann ist die letzte Kolonne allein schon ein Ausdruck der Wahrheitsbedingungen. Schreiben wir diese Kolonne als Reihe hin, so wird das Satzzeichen zu:
 
-»(W W—W) (p,q)* oder deutlicher ,(WWFW) (p.q)“.
+»(W W—W) (p,q)* oder deutlicher ,(WWFW)
+(p.q)“.
 (Die Anzahl der Stellen in der linken Klammer ist durch die Anzahl der Glieder in der rechten bestimmt.)
 
 Fur n Elementarsatze gibt es L, mégliche Gruppen von Wahrheitsbedingungen.
 
-Die Gruppen von Wahrheitsbedingungen, welche zu den Wahrheitsméglichkeiten einer Anzahl von Elementarsatzen gehoren, lassen sich in eine Reihe ordnen.
+Die Gruppen von Wahrheitsbedingungen, welche zu den Wahrheitsméglichkeiten einer
+Anzahl von Elementarsatzen gehoren, lassen sich in eine Reihe ordnen.
 
 Unter den méglichen Gruppen von Wahrheitsbedingungen gibt es zwei extreme Falle.
 
-In dem einen Fall ist der Satz fiir simtliche Wahrheitsmoglichkeiten der Elementarsatze wahr.
-Wir sagen, die Wahrheitsbedingungen sind tautologisch.
+In dem einen Fall ist der Satz fiir simtliche
+Wahrheitsmoglichkeiten der Elementarsatze wahr.
+Wir sagen, die Wahrheitsbedingungen sind
+tautologisch.
 
-Im zweiten Fall ist der Satz fiir simtliche Wahrheitsméglichkeiten falsch: Die Wahrheitsbedingungen sind kontradiktorisch.
+Im zweiten Fall ist der Satz fiir simtliche
+Wahrheitsméglichkeiten falsch: Die Wahrheitsbedingungen sind kontradiktorisch.
 
-Im ersten Fall nennen wir den Satz eine Tautologie, im zweiten Fall eine Kontradiktion.
+Im ersten Fall nennen wir den Satz eine
+Tautologie, im zweiten Fall eine Kontradiktion.
 
 Der Satz zeigt was er sagt, die Tautologie und die Kontradiktion, dass sie nichts sagen.
 
@@ -3321,21 +3572,32 @@ Tautologie und Kontradiktion sind sinnlos.
 
 (Ich weiss z. B. nichts tiber das Wetter, wenn ich weiss, dass es regnet oder nicht regnet.)
 
-Tautologie und Kontradiktion sind aber nicht unsinnig; sie gehdren zum Symbolismus, und zwar ahnlich wie die ,o“ zum Symbolismus der Arithmetik.
+Tautologie und Kontradiktion sind aber nicht unsinnig; sie gehdren zum Symbolismus, und zwar ahnlich wie die ,o“ zum Symbolismus der
+Arithmetik.
 
-Tautologie und Kontradiktion sind nicht Bilder der Wirklichkeit. Sie stellen keine mégliche Sachlage dar. Denn jene lasst jede mégliche Sachlage zu, diese keine.
+Tautologie und Kontradiktion sind nicht Bilder
+der Wirklichkeit. Sie stellen keine mégliche
+Sachlage dar. Denn jene lasst jede mégliche
+Sachlage zu, diese keine.
 
-In der Tautologie heben die Bedingungen der Ubereinstimmung mit der Welt—die darstellenden Beziehungen—einander auf, so dass sie in keiner darstellenden Beziehung zur Wirklichkeit steht.
+In der Tautologie heben die Bedingungen der
+Ubereinstimmung mit der Welt—die darstellenden
+Beziehungen—einander auf, so dass sie in keiner
+darstellenden Beziehung zur Wirklichkeit steht.
 
-Die Wahrheitsbedingungen bestimmen den Spielraum, der den Tatsachen durch den Satz gelassen wird.
+Die Wahrheitsbedingungen bestimmen den
+Spielraum, der den Tatsachen durch den Satz gelassen wird.
 
-(Der Satz, das Bild, das Modell, sind im negativen Sinne wie ein fester Korper, der die Bewegungsfreiheit der anderen beschrankt; im positiven Sinne, wie der von fester Substanz begrenzte Raum, worin ein Korper Platz hat.)
+(Der Satz, das Bild, das Modell, sind im negativen Sinne wie ein fester Korper, der die
+Bewegungsfreiheit der anderen beschrankt; im positiven Sinne, wie der von fester Substanz begrenzte Raum, worin ein Korper Platz hat.)
 
 Die Tautologie lasst der Wirklichkeit den ganzen —unendlichen—logischen Raum ; die Kontradiktion erfillt den ganzen logischen Raum und lasst der Wirklichkeit keinen Punkt. Keine von beiden kann daher die Wirklichkeit irgendwie bestimmen.
 
-Die Wahrheit der Tautologie ist gewiss, des Satzes moglich, der Kontradiktion unmoglich.
+Die Wahrheit der Tautologie ist gewiss, des
+Satzes moglich, der Kontradiktion unmoglich.
 
-(Gewiss, mdglich, unmédglich: Hier haben wir das Anzeichen jener Gradation, die wir in der Wahrscheinlichkeitslehre brauchen.)
+(Gewiss, mdglich, unmédglich: Hier haben wir das Anzeichen jener Gradation, die wir in der
+Wahrscheinlichkeitslehre brauchen.)
 
 Das logische Produkt einer Tautologie und
 
@@ -3359,9 +3621,11 @@ Tautology and contradiction are without sense.
 
 (Like the point from which two arrows go out in opposite directions. )
 
-(I know, e.g. nething about the weather, when I know that it rains or does not rain.)
+(I know, e.g. nething about the weather, when
+I know that it rains or does not rain.)
 
-Tautology and contradiction are, however, not nonsensical ; they are part of the symbolism, in the same way that ‘‘o” is part of the symbolism of Arithmetic.
+Tautology and contradiction are, however, not nonsensical ; they are part of the symbolism, in the same way that ‘‘o” is part of the symbolism of
+Arithmetic.
 
 Tautology and contradiction are not pictures of the reality. They present no possible state of affairs. For the one allows every possible state of affairs, the other zone.
 
@@ -3391,17 +3655,25 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 eines Satzes sagt dasselbe, wie der Satz. Also ist jenes Produkt identisch mit dem Satz. Denn man kann das Wesentliche des Symbols nicht andern, ohne seinen Sinn zu 4ndern.
 
-Einer bestimmten logischen Verbindung von Zeichen entspricht eine bestimmte logische Verbindung ihrer Bedeutungen; jede beliebige Verbindung entspricht nur den unverbundenen Zeichen.
+Einer bestimmten logischen Verbindung von
+Zeichen entspricht eine bestimmte logische Ver-
+bindung ihrer Bedeutungen; jede beliebige
+Verbindung entspricht nur den unverbundenen
+Zeichen.
 
-Das heisst, Satze die fiir jede Sachlage wahr sind, konnen iiberhaupt keine Zeichenverbindungen sein, denn sonst kdénnten ihnen nur bestimmte Verbindungen von Gegenstanden entsprechen.
+Das heisst, Satze die fiir jede Sachlage wahr sind, konnen iiberhaupt keine Zeichenverbindungen sein, denn sonst kdénnten ihnen nur bestimmte
+Verbindungen von Gegenstanden entsprechen.
 
 (Und keiner logischen Verbindung entspricht keine Verbindung der Gegenstande.)
 
 Tautologie und Kontradiktion sind dieGrenzfalle der Zeichenverbindung, namlich thre Auflésung.
 
-Freilich sind auch in der Tautologie und Kontradiktion die Zeichen noch mit einander verbunden, d. h. sie stehen in Beziehungen zu einander, aber diese Beziehungen sind bedeutungslos, dem Sy m bol unwesentlich.
+Freilich sind auch in der Tautologie und Kontradiktion die Zeichen noch mit einander verbunden, d. h. sie stehen in Beziehungen zu einander, aber diese Beziehungen sind bedeutungslos, dem
+Sy m bol unwesentlich.
 
-Nun scheint es moglich zu sein, die allgemeinste Satzform anzugeben: das heisst, eine Beschreibung der Satze irgend einer Zeichensprache zu geben, so dass jeder modgliche Sinn durch ein Symbol, auf welches die Beschreibung passt, ausgedriickt werden kann, und dass jedes Symbol, worauf die Beschreibung passt, einen Sinn ausdriicken kann, wenn die Bedeutungen der Namen entsprechend gewahlt werden.
+Nun scheint es moglich zu sein, die allgemeinste
+Satzform anzugeben: das heisst, eine Beschreibung der Satze irgend einer Zeichensprache zu geben, so dass jeder modgliche Sinn durch ein Symbol, auf welches die Beschreibung passt, ausgedriickt werden kann, und dass jedes Symbol, worauf die
+Beschreibung passt, einen Sinn ausdriicken kann, wenn die Bedeutungen der Namen entsprechend gewahlt werden.
 
 Es ist klar, dass bei der Beschreibung der allgemeinsten Satzform nur ihr Wesentliches beschrieben werden darf,—sonst ware sie namlich nicht die allgemeinste.
 
@@ -3440,11 +3712,14 @@ Io
 
 LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
-konstruieren) kénnen. Die allgemeine Form des Satzes ist: Es verhalt sich so und so.
+konstruieren) kénnen. Die allgemeine Form des
+Satzes ist: Es verhalt sich so und so.
 
-4.51 Angenommen, mir waren alle Elementarsatze gegeben: Dann lasst sich einfach fragen: welche Satze kann ich aus ihnen bilden. Und das sind alle Satze und so sind sie begrenzt.
+4.51 Angenommen, mir waren alle Elementarsatze gegeben: Dann lasst sich einfach fragen: welche
+Satze kann ich aus ihnen bilden. Und das sind alle Satze und so sind sie begrenzt.
 
-4.52 Die Sadtze sind Alles, was aus der Gesamtheit aller Elementarsatze folgt (natiirlich auch daraus, dassesdie Gesamtheit aller ist). (Sokénnte man in gewissem Sinne sagen, dass alle Satze Verallgemeinerungen der Elementarsatze sind.)
+4.52 Die Sadtze sind Alles, was aus der Gesamtheit aller Elementarsatze folgt (natiirlich auch daraus, dassesdie Gesamtheit aller ist). (Sokénnte man in gewissem Sinne sagen, dass alle Satze
+Verallgemeinerungen der Elementarsatze sind.)
 
 4.53 Die allgemeine Satzform ist eine Variable. 5 Der Satz ist eine Wahrheitsfunktion der Elementarsatze.
 
@@ -3452,9 +3727,12 @@ konstruieren) kénnen. Die allgemeine Form des Satzes ist: Es verhalt sich so un
 
 5.01 Die Elementarsatze sind die Wahrheitsargumente des Satzes. 5.02 Es liegt nahe, die Argumente von Funktionen
 
-mit den Indices von Namen zu verwechseln. Ich erkenne ndamlich sowohl am Argument wie am Index die Bedeutung des sie enthaltenden Zeichens.
+mit den Indices von Namen zu verwechseln. Ich erkenne ndamlich sowohl am Argument wie am
+Index die Bedeutung des sie enthaltenden Zeichens.
 
-In Russell’s ,, + ‘ist z. B. ,,c“ ein Index, der darauf hinweist, dass das ganze Zeichen das Additionszeichen fiir Kardinalzahlen ist. Aber diese Bezeichnung beruht auf willkiirlicher Ubereinkunft und man konnte statt ,,+.‘ auch ein einfaches Zeichen wahlen ; in ,, ~ p“ abet ist ,,p“ kein Index, sondern ein Argument: der Sinn von,,~p“ kann nicht verstanden werden, ohne dass vorher der Sinn von »p“ verstanden worden ware. (Im Namen Julius Casar ist ,, Julius“ ein Index. Der Index ist immer ein Teil einer Beschreibung des Gegenstandes, dessen Namen wir ihn anhadngen. Z. B. Der Casar aus dem Geschlechte der Julier.)
+In Russell’s ,, + ‘ist z. B. ,,c“ ein Index, der darauf hinweist, dass das ganze Zeichen das Additionszeichen fiir Kardinalzahlen ist. Aber diese Bezeichnung beruht auf willkiirlicher Ubereinkunft und man konnte statt ,,+.‘ auch ein einfaches Zeichen wahlen ; in ,, ~ p“ abet ist ,,p“ kein Index, sondern ein Argument: der Sinn von,,~p“ kann nicht verstanden werden, ohne dass vorher der Sinn von »p“ verstanden worden ware. (Im Namen Julius
+Casar ist ,, Julius“ ein Index. Der Index ist immer ein Teil einer Beschreibung des Gegenstandes, dessen Namen wir ihn anhadngen. Z. B. Der
+Casar aus dem Geschlechte der Julier.)
 
 Die Verwechslung von Argument und Index liegt, wenn ich mich nicht irre, der Theorie Frege’s von der Bedeutung der Satze und Funktionen
 
@@ -3484,7 +3762,8 @@ The elementary propositions are the truth-arguments of propositions.
 
 It is natural to confuse the arguments of functions with the indices of names. For I recognize the meaning of the sign containing it from the argument just as much as from the index.
 
-In Russell’s “ +,”, for example, “c” ifs an index which indicates that the whole sign is the addition sign for cardinal numbers. But this way of symbolizing depends on arbitrary agreement, and one could choose a simple sign instead of “4,": but in  ~p” “py” is not an index but an argument ; the sense of ‘‘ ~p” cannot be understood, unless the sense of ‘‘f” has previously been understood. (In the name Julius Cesar, Julius is an index. The index is always part of a description of the object to whose name we attach it, e.g.
+In Russell’s “ +,”, for example, “c” ifs an index which indicates that the whole sign is the addition sign for cardinal numbers. But this way of symbolizing depends on arbitrary agreement, and one could choose a simple sign instead of
+“4,": but in  ~p” “py” is not an index but an argument ; the sense of ‘‘ ~p” cannot be understood, unless the sense of ‘‘f” has previously been understood. (In the name Julius Cesar, Julius is an index. The index is always part of a description of the object to whose name we attach it, e.g.
 The Czsar of the Julian gens.)
 
 The confusion of argument and index is, if I am not mistaken, at the root of Frege’s theory
@@ -3493,7 +3772,8 @@ The confusion of argument and index is, if I am not mistaken, at the root of Fre
 
 LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
-zugrunde. Fur Frege waren die Satze der Logik Namen, und deren Argumente die Indices dieser
+zugrunde. Fur Frege waren die Satze der Logik
+Namen, und deren Argumente die Indices dieser
 
 Namen.
 5.1 Die Wahrheitsfunktionen lassen sich in Reihen ordnen.
@@ -3513,7 +3793,8 @@ Elementarsatzen lassen sich in einem Schema folgender Art hinschreiben :
 
 (F WF W)(p,q)»  » Nicht p. (~ p)
 
-(F WW F) (p,q) 5, 5 p, oder q, abernicht beide. (p.~q:iviq.~p) ~ (WF FW)(pq)»  » Wenn p, so q; und wenn q, so p. (p==q) (WF WF)(p,q)5 5 p
+(F WW F) (p,q) 5, 5 p, oder q, abernicht beide. (p.~q:iviq.~p) ~ (WF FW)(pq)»  » Wenn p, so q; und wenn q, so p. (p==q)
+(WF WF)(p,q)5 5 p
 
 (W W F F) (p, q) ” ” q
 
@@ -3527,9 +3808,11 @@ Elementarsatzen lassen sich in einem Schema folgender Art hinschreiben :
 
 (F F F F)@p, q) Kontraditstion(piedduicht); om igemeiate )(p. ~ p.q. ~ q)
 
-Diejenigen Wahrheitsmoglichkeiten seiner Wahrheitsargumente, welche den Satz bewahrheiten, will ich seine Wahrheitsgriinde nennen.
+Diejenigen Wahrheitsmoglichkeiten seiner
+Wahrheitsargumente, welche den Satz bewahrheiten, will ich seine Wahrheitsgriinde nennen.
 
-5.11 Sind die Wahrheitsgriinde, die einer Anzahl von Satzen gemeinsam sind, sdmtlich auch Wahrheitsgriinde eines bestimmten Satzes, so sagen wir, die Wahrheit dieses Satzes folge aus der Wahrheit jener Satze.
+5.11 Sind die Wahrheitsgriinde, die einer Anzahl von Satzen gemeinsam sind, sdmtlich auch Wahrheitsgriinde eines bestimmten Satzes, so sagen wir, die Wahrheit dieses Satzes folge aus der
+Wahrheit jener Satze.
 
 5.12 Insbesondere folgt die Wahrheit eines Satzes ,p‘‘ aus der Wahrheit eines anderen ,,q‘‘, wenn alle Wahrheitsgrinde des zweiten Wahrheitsgriinde des ersten sind.
 
@@ -3537,7 +3820,8 @@ Diejenigen Wahrheitsmoglichkeiten seiner Wahrheitsargumente, welche den Satz bew
 
 TRACTATUS LOGICO-PHILOSOPHICUS
 
-of the meaning of propositions and functions. For Frege the propositions of logic were names and their arguments the indices of these names.
+of the meaning of propositions and functions. For
+Frege the propositions of logic were names and their arguments the indices of these names.
 
 5.1 The truth-functions can be _ ordered in series.
 
@@ -3553,16 +3837,30 @@ tary propositions can be written in a schema of the following kind:
 
 Not both gandg. [~(2. 9)]
 
-(TET), 9) ,, (TT FT) (4, 9), CED T FPF?) ;, (ET Ting). 5, CELE Tag) + (F TT F) (A, 9), Ci EW) (0);
-(T FT F) (A, ¢g) 5, (ETE RIK, 9),
+(TET), 9) ,,
+(TT FT) (4, 9),
+CED T FPF?) ;,
+(ET Ting). 5,
+CELE Tag) +
+(F TT F) (A, 9),
+Ci EW) (0);
+(T FT F) (A, ¢g) 5,
+(ETE RIK, 9),
 
 ”
 
-Ifgthen Zs. [¢ DZ] Ifptheng. [fog]
+Ifgthen Zs. [¢ DZ]
+Ifptheng. [fog]
 
-porg. [Avg] Notg. [~g] Not 2 [~ J] p org, but not both. [f.~¢7:v:¢g.~p] If Z, theng, andifg,then zg. [f=¢]
+porg. [Avg]
+Notg. [~g]
+Not 2 [~ J]
+p org, but not both. [f.~¢7:v:¢g.~p]
+If Z, theng, andifg,then zg. [f=¢]
 
-(FF FT) (4, g) ss 99 (FFTF)(A,9)»  » ar EGA, q) ” ” (TF FF) (4,9),
+(FF FT) (4, g) ss 99
+(FFTF)(A,9)»  » ar EGA, q) ” ”
+(TF FF) (4,9),
 
 g
 
@@ -3603,7 +3901,8 @@ Sena
 
 Die Wahrheitsgriinde des einen sind in denen des anderen enthalten ; p folgt aus q.
 
-Folgt p aus q, so ist der Sinn von ,,p‘* im Sinne von ,,q‘‘ enthalten.
+Folgt p aus q, so ist der Sinn von ,,p‘* im
+Sinne von ,,q‘‘ enthalten.
 
 Wenn ein Gott eine Welt erschafft, worin gewisse Satze wahr sind, so schafft er damit auch schon eine Welt, in welcher alle ihre Folgesatze stimmen. Und dhnlich k6nnte er keine Welt schaffen, worin der Satz ,,p‘‘ wahr ist, ohne seine simtlichen Gegenstande zu schaffen.
 
@@ -3615,7 +3914,8 @@ Zwei Satze sind einander entgegengesetzt, wenn es keinen sinnvollen Satz gibt, d
 
 Jeder Satz der einem anderen widerspricht, verneint ihn.
 
-Dass die Wahrheit eines Satzes aus der Wahrheit anderer Satze folgt, ersehen wir aus der Struktur der Satze.
+Dass die Wahrheit eines Satzes aus der Wahrheit anderer Satze folgt, ersehen wir aus der
+Struktur der Satze.
 
 Folgt die Wahrheit eines Satzes aus der Wahrheit anderer, so druckt sich dies durch Beziehungen aus, in welchen die Formen jener Satze zu einander stehen ; und zwar brauchen wir sie nicht erst in jene Beziehungen zu setzen, indem wir sie in einem Satze miteinander verbinden, sondern diese Beziehungen sind intern und bestehen, sobald, und dadurch dass, jene Satze bestehen.
 
@@ -3651,7 +3951,8 @@ If a god creates a world in which certain propositions are true, he creates ther
 
 A proposition asserts every proposition which follows fron it.
 
-‘‘b.q” is one of the propositions which assert ‘‘)” and at the same time one of the propositions which assert ‘‘qg”’.
+‘‘b.q” is one of the propositions which assert
+‘‘)” and at the same time one of the propositions which assert ‘‘qg”’.
 
 Two propositions are opposed to one another if there is no significant proposition which asserts them both.
 
@@ -3661,7 +3962,8 @@ That the truth of one proposition follows from the truth of other propositions, 
 
 If the truth of one proposition follows from the truth of others, this expresses itself in relations in which the forms of these propositions stand to one another, and we do not need to put them in these relations first by connecting them with one another in a proposition ; for these relations are internal, and exist as soon as, and by the very fact that, the propositions exist.
 
-When we conclude from pvg and ~?# to g the relation between the forms of the propositions ‘“‘bvqg” and ‘‘~” is here concealed by the method of symbolizing. But if we write, e.g. instead of
+When we conclude from pvg and ~?# to g the relation between the forms of the propositions
+‘“‘bvqg” and ‘‘~” is here concealed by the method of symbolizing. But if we write, e.g. instead of
 “pvqg” “dlq .|. p|q” and instead of ‘‘ ~p”
 “p|p” (p|q=neither # nor q), then the inner
 connexion becomes obvious.
@@ -3687,15 +3989,18 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 5.14
 
-(Dass man aus (x). fx auf fa schliessen kann, das zeigt, dass die Allgemeinheit auch im Symbol (Xx). £x“ vorhanden ist.)
+(Dass man aus (x). fx auf fa schliessen kann, das zeigt, dass die Allgemeinheit auch im Symbol
+(Xx). £x“ vorhanden ist.)
 
 Folgt paus q, so kann ich von q auf pschliessen ; p aus q folgern.
 
-Die Art des Schlusses ist allein aus den beiden Satzen zu entnehmen.
+Die Art des Schlusses ist allein aus den beiden
+Satzen zu entnehmen.
 
 Nur sie selbst konnen den Schluss rechtfertigen.
 
-»ochlussgesetze“, welche—wie bei Frege und Russell—die Schlisse rechtfertigen sollen, sind sinnlos, und waren iiberflissig.
+»ochlussgesetze“, welche—wie bei Frege und
+Russell—die Schlisse rechtfertigen sollen, sind sinnlos, und waren iiberflissig.
 
 Alles Folgern geschieht a priori.
 
@@ -3709,12 +4014,15 @@ Die Ereignisse der Zukunft ko6nnen wir nicht aus den gegenwartigen erschliessen.
 
 Der Glaube an den Kausalnexus ist der A berglaube.
 
-Die Willensfreiheit besteht darin,dass zuktinftige Handlungen jetzt nicht gewusst werden kénnen.
-Nur dann k6énnten wir sie wissen, wenn die Kausalitat eine innere Notwendigkeit ware, wie die des logischen Schlusses.—Der Zusammenhang von Wissen und Gewusstem, ist der der logischen Notwendigkeit.
+Die Willensfreiheit besteht darin,dass zuktinftige
+Handlungen jetzt nicht gewusst werden kénnen.
+Nur dann k6énnten wir sie wissen, wenn die Kausalitat eine innere Notwendigkeit ware, wie die des logischen Schlusses.—Der Zusammenhang von Wissen und Gewusstem, ist der der logischen
+Notwendigkeit.
 
 (,A weiss, dass p der Fall ist“ ist sinnlos, wenn p eine Tautologie ist.)
 
-Wenn daraus, dass ein Satz uns einleuchtet, nicht folgt, dass er wahr ist, so ist das Einleuchten auch keine Rechtfertigung fiir unseren Glauben an seine Wahrheit.
+Wenn daraus, dass ein Satz uns einleuchtet, nicht folgt, dass er wahr ist, so ist das Einleuchten auch keine Rechtfertigung fiir unseren
+Glauben an seine Wahrheit.
 
 Folgt ein Satz aus einem anderen, so sagt dieser mehr als jener, jener weniger als dieser.
 
@@ -3745,7 +4053,8 @@ The method of inference is to be understood from the two propositions alone.
 
 Only they themselves can justify the inference.
 
-Laws of inference, which —as in Frege and Russell—are to justify the conclusions, are senseless and would be superfluous.
+Laws of inference, which —as in Frege and
+Russell—are to justify the conclusions, are senseless and would be superfluous.
 
 All inference takes place a priori.
 
@@ -3788,27 +4097,39 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 Folgt p aus q und q aus p, so sind sie ein und derselbe Satz.
 
-Die Tautologie folgt aus allen Satzen : sie sagt Nichts.
+Die Tautologie folgt aus allen Satzen : sie sagt
+Nichts.
 
-Die Kontradiktion ist das Gemeinsame der Satze, was kein Satz mit einem anderen gemein hat. Die Tautologie ist das Gemeinsame aller Satze, welche nichts miteinander gemein haben.
+Die Kontradiktion ist das Gemeinsame der
+Satze, was kein Satz mit einem anderen gemein
+hat. Die Tautologie ist das Gemeinsame aller
+Satze, welche nichts miteinander gemein haben.
 
 Die Kontradiktion verschwindet sozusagen ausserhalb, die Tautologie innerhalb aller Satze.
 
-Die Kontradiktion ist die dussere Grenze der Satze, die Tautologie ihr substanzloser Mittelpunkt.
+Die Kontradiktion ist die dussere Grenze der
+Satze, die Tautologie ihr substanzloser Mittelpunkt.
 
-Ist W, die Anzahl der Wahrheitsgriinde des Satzes ,,r“, W,, die Anzahl derjenigen Warheitsgriinde des Satzes,,s“,die zugleich Wahrheitsgriinde von ,,r“ sind, dann nennen wir das Verhaltnis: W,,:
+Ist W, die Anzahl der Wahrheitsgriinde des
+Satzes ,,r“, W,, die Anzahl derjenigen Warheitsgriinde des Satzes,,s“,die zugleich Wahrheitsgriinde von ,,r“ sind, dann nennen wir das Verhaltnis: W,,:
 W, das Mass der Wahrscheinlichkeit, welche der Satz ,,r‘ dem Satz ,,s“ gibt.
 
-Sei in einem Schema wie dem obigen in No. 5.101 W, die Anzahl der ,,.W“ im Satze r; W,, die Anzahl derjenigen ,,W“ im Satze s, die in gleichen Kolonnen mit ,,W“ des Satzes r stehen. Der Satz r gibt dann dem Satze s die Wahrscheinlichkeit :
+Sei in einem Schema wie dem obigen in No.
+5.101 W, die Anzahl der ,,.W“ im Satze r; W,, die
+Anzahl derjenigen ,,W“ im Satze s, die in gleichen
+Kolonnen mit ,,W“ des Satzes r stehen. Der Satz
+r gibt dann dem Satze s die Wahrscheinlichkeit :
 W,; : W.,.
 
-Es gibt keinen besonderen Gegenstand, der den Wahrscheinlichkeitssatzen eigen ware.
+Es gibt keinen besonderen Gegenstand, der den
+Wahrscheinlichkeitssatzen eigen ware.
 
 Satze, welche keine Wahrheitsargumente mit einander gemein haben, nennen wir von einander unabhangig.
 
 Zwei Elementarsatze geben einander die Wahrscheinlichkeit 3.
 
-Folgt p aus q, so gibt der Satz ,,q‘‘ dem Satz »p“ die Wahrscheinlichkeit 1. Die Gewissheit des logischen Schlusses ist ein Grenzfall der Wahrscheinlichkeit.
+Folgt p aus q, so gibt der Satz ,,q‘‘ dem Satz »p“ die Wahrscheinlichkeit 1. Die Gewissheit des logischen Schlusses ist ein Grenzfall der
+Wahrscheinlichkeit.
 
 (Anwendung auf Tautologie und Kontradiktion.)
 
@@ -3871,12 +4192,16 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 unwahrscheinlich. Ein Ereignis trifft ein, oder es trifft nicht ein, ein Mittelding gibt es nicht.
 
-In einer Urne seien gleichviel weisse und schwarze Kugeln (und keine anderen). Ich ziehe eine Kugel nach der anderen und lege sie wieder in die Urne zurtick. Dann kann ich durch den Versuch feststellen, dass sich die Zahlen der gezogenen schwarzen und weissen Kugeln bei fortgesetztem Ziehen einander nahern.
+In einer Urne seien gleichviel weisse und schwarze Kugeln (und keine anderen). Ich ziehe eine Kugel nach der anderen und lege sie wieder in die Urne zurtick. Dann kann ich durch den
+Versuch feststellen, dass sich die Zahlen der gezogenen schwarzen und weissen Kugeln bei fortgesetztem Ziehen einander nahern.
 
 D as ist also kein mathematisches Faktum.
 
-Wenn ich nun sage: Es ist gleich wahrscheinlich, dass ich eine weisse Kugel wie eine schwarze ziehen werde, so heisst das: Alle mir bekannten Umstande (die hypothetisch angenommenen Naturgesetze mitinbegriffen) geben dem Eintreffen des einen Ereignisses nicht mehr Wahrscheinlichkeit als dem Eintreffen des anderen.
-Das heisst, sie geben—wie aus den obigen Erklarungen leicht zu entnehmen ist—jedem die Wahrscheinlichkeit 2.
+Wenn ich nun sage: Es ist gleich wahrscheinlich, dass ich eine weisse Kugel wie eine schwarze ziehen werde, so heisst das: Alle mir bekannten Umstande (die hypothetisch angenommenen Naturgesetze mitinbegriffen) geben dem
+Eintreffen des einen Ereignisses nicht mehr
+Wahrscheinlichkeit als dem Eintreffen des anderen.
+Das heisst, sie geben—wie aus den obigen Erklarungen leicht zu entnehmen ist—jedem die
+Wahrscheinlichkeit 2.
 
 Was ich durch den Versuch bestatige ist, dass das Eintreffen der beiden Ereignisse von den Umstanden, die ich nicht naher kenne, unabhangig ist.
 
@@ -3887,7 +4212,8 @@ So ist die Wahrscheinlichkeit eine Verallgemeinerung.
 
 Sie involviert eine allgemeine Beschreibung einer Satzform.
 
-Nur in Ermanglung der Gewissheit gebrauchen wir die Wahrscheinlichkeit.— Wenn wir zwar eine Tatsache nicht vollkommen kennen, wohl aber etwas uber ihre Form wissen.
+Nur in Ermanglung der Gewissheit gebrauchen wir die Wahrscheinlichkeit.— Wenn wir zwar eine
+Tatsache nicht vollkommen kennen, wohl aber etwas uber ihre Form wissen.
 
 (Ein Satz kann zwar ein unvollstandiges Bild einer gewissen Sachlage sein, aber er ist immer ein vollstandiges Bild.)
 
@@ -3907,7 +4233,8 @@ In an urn there are equal numbers of white and black balls (and no others). I dr
 
 So ¢his is not a mathematical fact.
 
-If then, I say, It is equally probable that I should draw a white and a black ball, this means, All the circumstances known to me (including the natural laws hypothetically assumed) give to the occurrence of the one event no more probability than to the occurrence of the other.
+If then, I say, It is equally probable that
+I should draw a white and a black ball, this means, All the circumstances known to me (including the natural laws hypothetically assumed) give to the occurrence of the one event no more probability than to the occurrence of the other.
 That is they give—as can easily be understood from the above explanations—to each the probability 3.
 
 What I can verify by the experiment is that the occurrence of the two events is independent of the circumstances with which I have no closer acquaintance.
@@ -3946,13 +4273,16 @@ sees
 
 5.24
 
-Der Wahrscheinlichkeitssatz ist gleichsam ein Auszug aus anderen Satzen.
+Der Wahrscheinlichkeitssatz ist gleichsam ein
+Auszug aus anderen Satzen.
 
-Die Strukturen der Satze stehen in internen Beziehungen zu einander.
+Die Strukturen der Satze stehen in internen
+Beziehungen zu einander.
 
 Wir k6nnen diese internen Beziehungen dadurch in unserer Ausdrucksweise hervorheben, dass wir einen Satz als Resultat einer Operation darstellen, die ihn aus anderen Satzen (den Basen der Operation) hervorbringt.
 
-Die Operation ist der Ausdruck einer Beziehung zwischen den Strukturen ihres Resultats und ihrer Basen.
+Die Operation ist der Ausdruck einer Beziehung zwischen den Strukturen ihres Resultats und ihrer
+Basen.
 
 Die Operation ist das, was mit dem einen Satz geschehen muss,um aus ihmden anderen zu machen.
 
@@ -3960,9 +4290,13 @@ Und das wird natirlich von ihren formalen
 Eigenschaften, von der internen Ahnlichkeit ihrer
 Formen abhangen.
 
-Die interne Relation, die eine Reihe ordnet, ist aquivalent mit der Operation, durch welche ein Glied aus dem anderen entsteht.
+Die interne Relation, die eine Reihe ordnet, ist aquivalent mit der Operation, durch welche ein
+Glied aus dem anderen entsteht.
 
-Die Operation kann erst dort auftreten, wo ein Satz auf logisch bedeutungsvolle Weise aus einem anderen entsteht. Also dort, wo die logische Konstruktion des Satzes anfangt.
+Die Operation kann erst dort auftreten, wo ein
+Satz auf logisch bedeutungsvolle Weise aus einem
+anderen entsteht. Also dort, wo die logische
+Konstruktion des Satzes anfangt.
 
 Die Wahrheitsfunktionen der Elementarsatze sind Resultate von Operationen, die die Elementarsatze als Basen haben. (Ich nenne diese Operationen Wahrheitsoperationen. )
 
@@ -3974,7 +4308,8 @@ Verneinung, logische Addition, logische Multiplikation, etc., etc. sind Operatio
 
 Die Operation zeigt sich in einer Variablen , sie zeigt, wie man von einer Form von Satzen zu einer anderen gelangen kann.
 
-Sie bringt den Unterschied der Formen zum Ausdruck.
+Sie bringt den Unterschied der Formen zum
+Ausdruck.
 
 114
 
@@ -4044,7 +4379,8 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 5.2522
 
-(Und das Gemeinsame zwischen den Basen und dem Resultat der Operation sind eben die Basen.)
+(Und das Gemeinsame zwischen den Basen und dem Resultat der Operation sind eben die
+Basen.)
 
 Die Operation kennzeichnet keine Form, sondern nur den Unterschied der Formen.
 
@@ -4058,15 +4394,19 @@ Die Operation sagt ja nichts aus, nur ihr Resultat, und dies hangt von den Basen
 
 Eine Funktion kann nicht thr eigenes Argument sein, wohl aber kann das Resultat einer Operation ihre eigene Basis werden.
 
-Nur so ist das Fortschreiten von Glied zu Glied in einer Formenreihe (von Type zu Type in den Hierarchien Russells und Whiteheads) moglich.
+Nur so ist das Fortschreiten von Glied zu Glied in einer Formenreihe (von Type zu Type in den
+Hierarchien Russells und Whiteheads) moglich.
 (Russell und Whitehead haben die Moglichkeit dieses Fortschreitens nicht zugegeben, aber immer wieder von ihr Gebrauch gemacht.)
 
-Die fortgesetzte Anwendung einer Operation auf ihr eigenes Resultat nenne ich ihre successive Anwendung (,,0’ O’ O’ a“ ist das Resultat der dreimaligen successiven Anwendung von ,,O’ é“ auf ,,a“).
+Die fortgesetzte Anwendung einer Operation auf ihr eigenes Resultat nenne ich ihre successive
+Anwendung (,,0’ O’ O’ a“ ist das Resultat der dreimaligen successiven Anwendung von ,,O’ é“ auf ,,a“).
 
 In einem ahnlichen Sinne rede ich von der successiven Anwendung mehrerer Operationen auf eine Anzahl von Satzen.
 
-Das allgemeine Glied einer Formenreihe a, O’ a, O’ O’a, .... schreibe ich daher so:,fa, x, O’ x]*.
-Dieser Klammerausdruck ist eine Variable. Das erste Glied des Klammerausdruckes ist der An-
+Das allgemeine Glied einer Formenreihe a, O’ a,
+O’ O’a, .... schreibe ich daher so:,fa, x, O’ x]*.
+Dieser Klammerausdruck ist eine Variable. Das
+erste Glied des Klammerausdruckes ist der An-
 
 116
 
@@ -4090,7 +4430,9 @@ TRACTATUS LOGICO-PHILOSOPHICUS
 
 The operation does not characterize a form but only the difference between forms.
 
-The same operation which makes ‘‘g” from “4”, makes ‘‘r” from “fg”, and so on. This can only be expressed by the fact that ‘“p”, ‘‘¢”, ‘‘y”, etc., are variables which give general expression to certain formal relations.
+The same operation which makes ‘‘g” from
+“4”, makes ‘‘r” from “fg”, and so on. This can only be expressed by the fact that ‘“p”, ‘‘¢”,
+‘‘y”, etc., are variables which give general expression to certain formal relations.
 
 The occurrence of an operation does not characterize the sense of a proposition.
 
@@ -4102,7 +4444,8 @@ A function cannot be its own argument, but the result of an operation can be its
 
 Only in this way is the progress from term to term in a formal series possible (from type to type in the hierarchy of Russell and Whitehead). (Russell and Whitehead have not admitted the possibility of this progress but have made use of it all the same.)
 
-The repeated application of an operation to its own result I call its successive application (‘‘O? O’ O’ a” is the result of the threefold successive application of ‘‘ O’ €” to “‘a”’).
+The repeated application of an operation to its own result I call its successive application
+(‘‘O? O’ O’ a” is the result of the threefold successive application of ‘‘ O’ €” to “‘a”’).
 
 In a similar sense I speak of the successive application of several operations to a number of propositions.
 
@@ -4131,23 +4474,32 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 fang der Formenreihe, das zweite die Form eines beliebigen Gliedes x der Reihe und das dritte die Form desjenigen Gliedes der Reihe, welches auf x unmittelbar folgt.
 
-Der Begriff der successiven Anwendung der Operation ist aquivalent mit dem Begriff ,und so weiter“.
+Der Begriff der successiven Anwendung der
+Operation ist aquivalent mit dem Begriff ,und so weiter“.
 
 Eine Operation kann die Wirkung einer anderen riickgangig machen. Operationen k6nnen einander aufheben.
 
-Die Operation kann verschwinden (z. B. die Verneinung in,,~ ~p“ ~ ~ p=p).
+Die Operation kann verschwinden (z. B. die
+Verneinung in,,~ ~p“ ~ ~ p=p).
 
 Alle Satze sind Resultate von Wahrheitsoperationen mit den Elementarsatzen.
 
 Die Wahrheitsoperation ist die Art und Weise, wie aus den Elementarsatzén die Wahrheitsfunktion entsteht.
 
-Nach dem Wesen der Wahrheitsoperation wird auf die gleiche Weise, wie aus den Elementarsatzen ihre Wahrheitsfunktion, aus Wahrheitsfunktionen eine Neue. Jede Wahrheitsoperation erzeugt aus Wahrheitsfunktionen von Elementarsatzen wieder eine Wahrheitsfunktion von Elementarsatzen, einen Satz. Das Resultat jeder Wahrheitsoperation mit den Resultaten von Wahrheitsoperationen mit Elementarsatzen ist wieder das Resultat Einer Wahrheitsoperation mit Elementarsatzen.
+Nach dem Wesen der Wahrheitsoperation wird auf die gleiche Weise, wie aus den Elementarsatzen ihre Wahrheitsfunktion, aus Wahrheitsfunktionen eine Neue. Jede Wahrheitsoperation erzeugt aus
+Wahrheitsfunktionen von Elementarsatzen wieder eine Wahrheitsfunktion von Elementarsatzen, einen
+Satz. Das Resultat jeder Wahrheitsoperation mit den Resultaten von Wahrheitsoperationen mit
+Elementarsatzen ist wieder das Resultat Einer
+Wahrheitsoperation mit Elementarsatzen.
 
-Jeder Satz ist das Resultat von Wahrheits-Operationen mit Elementarsatzen.
+Jeder Satz ist das Resultat von Wahrheits-
+Operationen mit Elementarsatzen.
 
-Die Schemata No. 4.31 haben auch dann eine Bedeutung, wenn ,,p“, ,,q“, ,,r“, etc. nicht Elementarsatze sind.
+Die Schemata No. 4.31 haben auch dann eine
+Bedeutung, wenn ,,p“, ,,q“, ,,r“, etc. nicht Elementarsatze sind.
 
-Und es ist leicht zu sehen, dass das Satzzeichen in No. 4.42, auch wenn ,p“ und ,q“ Wahrheitsfunktionen von Elementarsadtzen sind, Eine Wahrheitsfunktion von Elementarsétzen ausdrickt.
+Und es ist leicht zu sehen, dass das Satzzeichen in No. 4.42, auch wenn ,p“ und ,q“ Wahrheitsfunktionen von Elementarsadtzen sind, Eine
+Wahrheitsfunktion von Elementarsétzen ausdrickt.
 
 Alle Wahrheitsfunktionen sind Resultate der
 
@@ -4179,13 +4531,16 @@ All propositions are results of truth-operations on the elementary propositions.
 
 The truth-operation is the way in which a truth - function arises from elementary propositions.
 
-According to the nature of truth-operations, in the same way as out of elementary propositions arise their truth-functions, from truthfunctions arises a new one. Every truth-operation creates from truth-functions of elementary propositions another truth-function of elementary propositions, z.e. a proposition. The result of every truth-operation on the results of truth-Operations on elementary propositions 1s also the result of ome truth-operation on elementary propositions.
+According to the nature of truth-operations, in the same way as out of elementary propositions arise their truth-functions, from truthfunctions arises a new one. Every truth-operation creates from truth-functions of elementary propositions another truth-function of elementary propositions, z.e. a proposition. The result of every truth-operation on the results of truth-
+Operations on elementary propositions 1s also the result of ome truth-operation on elementary propositions.
 
 Every proposition is the result of truth-operations on elementary propositions.
 
-The Schemata No. 4.31 are also significant, if “<p”, “9g”, “xr”, etc. are not elementary propositions.
+The Schemata No. 4.31 are also significant, if
+“<p”, “9g”, “xr”, etc. are not elementary propositions.
 
-And it is easy to see that the propositional sign in No. 4.42 expresses one truth-function of elementary propositions even when ‘‘f” and ‘‘g” are truth-functions of elementary propositions.
+And it is easy to see that the propositional sign in No. 4.42 expresses one truth-function of elementary propositions even when ‘‘f” and
+‘‘g” are truth-functions of elementary propositions.
 
 All truth-functions are results of the successive
 
@@ -4207,7 +4562,8 @@ successiven Anwendung einer endlichen Anzahl von Wahrheitsoperationen auf die El
 
 Hier zeigt es sich, dass es ,,logische Gegenstande“, ,logische Konstante“ (im Sinne Freges und Russells) nicht gibt.
 
-Denn: Alle Resultate von Wahrheitsoperationen mit Wahrheitsfunktionen sind identisch, welche eine und dieselbe Wahrheitsfunktion von Elementarsatzen sind.
+Denn: Alle Resultate von Wahrheitsoperationen mit Wahrheitsfunktionen sind identisch, welche eine und dieselbe Wahrheitsfunktion von
+Elementarsatzen sind.
 
 Dass v, D, etc. nicht Beziehungen im Sinne von rechts und links etc. sind, leuchtet ein.
 
@@ -4220,9 +4576,12 @@ Und nicht weniger merkwiirdig ist, dass die unendliche Anzahl der Satze der Logi
 
 Alle Satze der Logik sagen aber dasselbe. Namlich Nichts.
 
-Die Wahrheitsfunktionen sind keine materiellen Funktionen.
+Die Wahrheitsfunktionen sind keine materiellen
+Funktionen.
 
-Wenn man z. B. eine Bejahung durch doppelte Verneinung erzeugen kann, ist dann die Verneinung —in irgend einem Sinn—in der Bejahung enthalten?
+Wenn man z. B. eine Bejahung durch doppelte
+Verneinung erzeugen kann, ist dann die Verneinung
+—in irgend einem Sinn—in der Bejahung enthalten?
 Verneint,, ~ ~ p“ ~ p, oder bejahtes p; oder beides?
 
 Der Satz ,,~ ~ p“ handelt nicht von der Verneinung wie von einem Gegenstand ; wohl aber ist die Moéglichkeit der Verneinung in der Bejahung bereits prajudiziert.
@@ -4245,7 +4604,8 @@ TRACTATUS LOGICO-PHILOSOPHICUS
 
 application of a finite number of truth-operations to elementary propositions.
 
-Here it becomes clear that there are no such things as ‘‘ logical objects” or ‘‘ logical constants ” (in the sense of Frege and Russell).
+Here it becomes clear that there are no such things as ‘‘ logical objects” or ‘‘ logical constants ”
+(in the sense of Frege and Russell).
 
 For all those results of truth-operations on truthfunctions are identical, which are one and the same truth-function of elementary propositions.
 
@@ -4253,7 +4613,8 @@ That v, D, etc., are not relations in the sense of right and left, etc., is obvi
 
 The possibility of crosswise definition of the logical ‘‘ primitive signs”? of Frege and Russell shows by itself that these are not primitive signs and that they signify no relations.
 
-And it is obvious that the ‘‘>” which we define by means of ‘‘ ~ ” and ‘‘v”’ is identical with that by which we define ‘‘v” with the help of ‘‘~ ”, and that this ‘‘v” is the same as the first, and SO on.
+And it is obvious that the ‘‘>” which we define by means of ‘‘ ~ ” and ‘‘v”’ is identical with that by which we define ‘‘v” with the help of ‘‘~ ”, and that this ‘‘v” is the same as the first, and
+SO on.
 
 That from a fact # an infinite number of others should follow, namely ~ ~ ~,~ ~ ~ ~ P, etc., is indeed hardly to be believed, and it is no less wonderful that the infinite number of propositions of logic (of mathematics) should follow from half a dozen ‘‘ primitive propositions ”.
 
@@ -4287,18 +4648,24 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 so musste ,,~ ~ p“ etwas anderes sagen als ,,p“.
 Denn der eine Satz wtrde dann eben von ~ handeln, der andere nicht.
 
-Dieses Verschwinden der scheinbaren logischen Konstanten tritt auch ein, wenn ,,~ (qx). ~ fx“ dasselbe sagt wie ,,(x). fx“, oder ,,(qx) . fx. x=a“ dasselbe wie ,,fa“.
+Dieses Verschwinden der scheinbaren logischen
+Konstanten tritt auch ein, wenn ,,~ (qx). ~ fx“ dasselbe sagt wie ,,(x). fx“, oder ,,(qx) . fx. x=a“ dasselbe wie ,,fa“.
 
 Wenn uns ein Satz gegeben ist, so sind mit ihm auch schon die Resultate aller Wahrheitsoperationen, die ihn zur Basis haben, gegeben.
 
-Gibt es logische Urzeichen, so muss eine richtige Logik ihre Stellung zueinander klar machen und ihr Dasein rechtfertigen. Der Bau der Logik aus ihren Urzeichen muss klar werden.
+Gibt es logische Urzeichen, so muss eine richtige
+Logik ihre Stellung zueinander klar machen und ihr Dasein rechtfertigen. Der Bau der Logik aus ihren Urzeichen muss klar werden.
 
 Hat die Logik Grundbegriffe, so miissen sie von einander unabhangig sein. Ist ein Grundbegriff eingefiihrt, so muss er in allen Verbindungen eingefiihrt sein, worin er iberhaupt vorkommt. Man kann ihn also nicht zuerst fir eine Verbindung, dann noch einmal fiir eine andere einfihren.
-Z. B.: Ist die Verneinung eingefiihrt, so miissen wir sie jetzt in Satzen von der Form ,, ~ p“ ebenso verstehen, wie in Satzen wie,, ~ (pvq), (qx). ~ fx" u.a. Wir diirfen sie nicht erst fir die eine Klasse von Fallen, dann fiir die andere einfiihren, denn es bliebe dann zweifelhaft, ob inre Bedeutung in beiden Fallen die gleiche ware und es ware kein Grund vorhanden, in beiden Fallen dieselbe Art der Zeichenverbindung zu benttzen.
+Z. B.: Ist die Verneinung eingefiihrt, so miissen wir sie jetzt in Satzen von der Form ,, ~ p“ ebenso verstehen, wie in Satzen wie,, ~ (pvq), (qx). ~ fx" u.a. Wir diirfen sie nicht erst fir die eine Klasse von Fallen, dann fiir die andere einfiihren, denn es bliebe dann zweifelhaft, ob inre Bedeutung in beiden
+Fallen die gleiche ware und es ware kein Grund vorhanden, in beiden Fallen dieselbe Art der
+Zeichenverbindung zu benttzen.
 
-(Kurz, fiir die Einfiihrung der Urzeichen gilt, mutatis mutandis, dasselbe, was Frege (,,Grundgesetze der Arithmetik“) fir die Einfiihrung von Zeichen durch Definitionen gesagt hat.)
+(Kurz, fiir die Einfiihrung der Urzeichen gilt, mutatis mutandis, dasselbe, was Frege (,,Grundgesetze der Arithmetik“) fir die Einfiihrung von
+Zeichen durch Definitionen gesagt hat.)
 
-Die Einfiihrung eines neuen Behelfes in den Symbolismus der Logik muss immer ein folgenschweres Ereignis sein. Kein neuer Behelfdarf in die Logik— sozusagen, mit ganz unschuldiger Miene—in Klammern oder unter dem Siriche eingefihrt werden.
+Die Einfiihrung eines neuen Behelfes in den Symbolismus der Logik muss immer ein folgenschweres
+Ereignis sein. Kein neuer Behelfdarf in die Logik— sozusagen, mit ganz unschuldiger Miene—in Klammern oder unter dem Siriche eingefihrt werden.
 
 IZ2
 
@@ -4314,7 +4681,8 @@ IZ2
 
 TRACTATUS LOGICO-PHILOSOPHICUS
 
-‘( ~ ~~” would have to say something other than ‘‘p”. For the one proposition would then treat of ~ , the other would not.
+‘( ~ ~~” would have to say something other than
+‘‘p”. For the one proposition would then treat of ~ , the other would not.
 
 This disappearance of the apparent logical constants also occurs if ‘‘ ~ (qx). ~/%” says the same as ‘‘(x). f/x”, or “(q4)./%.2+=a” the same as “fa”.
 
@@ -4322,9 +4690,12 @@ If a proposition is given to us then the results of all truth-operations which h
 
 If there are logical primitive signs a correct logic must make clear their position relative to one another and justify their existence. The construction of logic ou¢ of its primitive signs must become clear.
 
-If logic has primitive ideas these must be independent of one another. If a primitive idea is introduced it must be introduced in all contexts in which it occurs at all. One cannot therefore introduce it for ome context and then again for another. For example, if denial is introduced, we must understand it in propositions of the form ‘(w”, just as in propositions like ‘ ~ (pvq)”, “(q2). ~ fe” and others. We may not first introduce it for one class of cases and then for another, for it would then remain doubtful whether its meaning in the two cases was the same, and there would be no reason to use the same way of symbolizing in the two cases.
+If logic has primitive ideas these must be independent of one another. If a primitive idea is introduced it must be introduced in all contexts in which it occurs at all. One cannot therefore introduce it for ome context and then again for another. For example, if denial is introduced, we must understand it in propositions of the form
+‘(w”, just as in propositions like ‘ ~ (pvq)”,
+“(q2). ~ fe” and others. We may not first introduce it for one class of cases and then for another, for it would then remain doubtful whether its meaning in the two cases was the same, and there would be no reason to use the same way of symbolizing in the two cases.
 
-(In short, what Frege (‘‘Grundgesetze der Arithmetik”’) has said about the introduction of signs by definitions holds, mutatis mutandis, for the introduction of primitive signs also.)
+(In short, what Frege (‘‘Grundgesetze der
+Arithmetik”’) has said about the introduction of signs by definitions holds, mutatis mutandis, for the introduction of primitive signs also.)
 
 The introduction of a new expedient in the symbolism of logic must always be an event full of consequences. No new symbol may be introduced in logic in brackets or in the margin—with, so to speak, an entirely innocent face.
 
@@ -4340,10 +4711,15 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 5-46
 
-(So kommen in den ,,Principia Mathematica“ von Russell und Whitehead Definitionen und Grundgesetze in Worten vor. Warum hier plotzlich Worte? Dies bediirfte einer Rechtfertigung.
+(So kommen in den ,,Principia Mathematica“ von Russell und Whitehead Definitionen und
+Grundgesetze in Worten vor. Warum hier plotzlich Worte? Dies bediirfte einer Rechtfertigung.
 Sie fehlt und muss fehlen, da das Vorgehen tatsachlich unerlaubt ist.)
 
-Hat sich aber die Einfihrung eines neuen Behelfes an einer Stelle als noétig erwiesen, so muss man sich nun sofort fragen: Wo muss dieser Behelf nun immer angewandt werden? Seine Stellung in der Logik muss nun erklart werden.
+Hat sich aber die Einfihrung eines neuen
+Behelfes an einer Stelle als noétig erwiesen, so muss
+man sich nun sofort fragen: Wo muss dieser
+Behelf nun immer angewandt werden? Seine
+Stellung in der Logik muss nun erklart werden.
 
 Alle Zahlen der Logik miissen sich rechtfertigen lassen.
 
@@ -4353,11 +4729,14 @@ Es gibt keine ausgezeichneten Zahlen.
 
 In der Logik gibt es kein Nebeneinander, kann es keine Klassifikation geben.
 
-In der Logik kann es nicht Allgemeineres und Spezielleres geben.
+In der Logik kann es nicht Allgemeineres und
+Spezielleres geben.
 
-Die Lésungen der logischen Probleme missen einfach sein, denn sie setzen den Standard der Einfachheit.
+Die Lésungen der logischen Probleme missen einfach sein, denn sie setzen den Standard der
+Einfachheit.
 
-Die Menschen haben immer geahnt, dass es ein Gebiet von Fragen geben miisse, deren Antworten —a priori—symmetrisch, und zu einem abgeschlossenen, regelmassigen Gebilde  vereintliegen.
+Die Menschen haben immer geahnt, dass es ein
+Gebiet von Fragen geben miisse, deren Antworten —a priori—symmetrisch, und zu einem abgeschlossenen, regelmassigen Gebilde  vereintliegen.
 
 Ein Gebiet, in dem der Satz gilt: simplex sigillum veri.
 
@@ -4375,7 +4754,8 @@ Wenn man die logischen Zeichen richtig einfiihrte, so hatte man damit auch schon
 
 TRACTATUS LOGICO-PHILOSOPHICUS
 
-(Thus in the ‘‘Principia Mathematica” of Russell and Whitehead there occur definitions and primitive propositions in words. Why suddenly words here? This would need a justification. There was none, and can be none for the process is actually not allowed.)
+(Thus in the ‘‘Principia Mathematica” of
+Russell and Whitehead there occur definitions and primitive propositions in words. Why suddenly words here? This would need a justification. There was none, and can be none for the process is actually not allowed.)
 
 But if the introduction of a new expedient has proved necessary in one place, we must immediately ask: Where is this expedient a/ways to be used? Its position in logic must be made clear.
 
@@ -4395,7 +4775,8 @@ Men have always thought that there must be a sphere of questions whose answers �
 
 A sphere in which the proposition, simplex sigillum veri, is valid.
 
-When we have rightly introduced the logical signs, the sense of all their combinations has been already introduced with them: therefore not only ‘‘ovq”’ but also ‘‘~(pv~q)”, etc. etc. Weshould then already have introduced the effect of all possible combinations of brackets; and it would then have become clear that the proper general primitive signs are not ‘‘pvqg”, ‘(qx)./%”, etc.,
+When we have rightly introduced the logical signs, the sense of all their combinations has been already introduced with them: therefore not only
+‘‘ovq”’ but also ‘‘~(pv~q)”, etc. etc. Weshould then already have introduced the effect of all possible combinations of brackets; and it would then have become clear that the proper general primitive signs are not ‘‘pvqg”, ‘(qx)./%”, etc.,
 
 125
 
@@ -4417,15 +4798,18 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 die ,pvq“, ,,(ax). fx“, etc. sind, sondern die allgemeinste Form ihrer Kombinationen.
 
-Bedeutungsvoll ist die scheinbar unwichtige Tatsache, dass die logischen Scheinbeziehungen, wie v und 3, der Klammern bedirfen—im Gegensatz zu den wirklichen Beziehungen.
+Bedeutungsvoll ist die scheinbar unwichtige
+Tatsache, dass die logischen Scheinbeziehungen, wie v und 3, der Klammern bedirfen—im Gegensatz zu den wirklichen Beziehungen.
 
-Die Beniitzung der Klammern mit jenen scheinbaren Urzeichen deutet ja schon darauf hin, dass diese nicht die wirklichen Urzeichen sind. Und es wird doch wohl niemand glauben, dass die Klammern eine selbstandige Bedeutung haben.
+Die Beniitzung der Klammern mit jenen scheinbaren Urzeichen deutet ja schon darauf hin, dass diese nicht die wirklichen Urzeichen sind. Und es wird doch wohl niemand glauben, dass die
+Klammern eine selbstandige Bedeutung haben.
 
 Die logischen Operationszeichen sind Interpunktionen.
 
 Es ist klar, dass alles was sich tiberhaupt von vornherein tiber die Form aller Satze sagen lasst, sich aufeinmal sagen lassen muss.
 
-Sind ja schon im Elementarsatze alle logischen Operationen enthalten. Denn ,,fa“ sagt dasselbe wie ,(qx). fx . x=a*“.
+Sind ja schon im Elementarsatze alle logischen
+Operationen enthalten. Denn ,,fa“ sagt dasselbe wie ,(qx). fx . x=a*“.
 
 Wo Zusammengesetztheit ist, da ist Argument und Funktion, und wo diese sind, sind bereits alle logischen Konstanten.
 
@@ -4433,7 +4817,8 @@ Man konnte sagen : Die Eine logische Konstante ist das, was alle Satze, ihrer Na
 
 Das aber ist die allgemeine Satzform.
 
-Die allgemeine Satzform ist das Wesen des Satzes.
+Die allgemeine Satzform ist das Wesen des
+Satzes.
 
 Das Wesen des Satzes angeben, heisst, das
 Wesen aller Beschreibung angeben, also das
@@ -4507,11 +4892,14 @@ nichts, weil es keine Eigenschaft gibt, die »identisch* heisst. Der Satz ist un
 
 Wir konnen uns, in gewissem Sinne, nicht in der Logik irren.
 
-Das Einleuchten, von dem Russell so viel sprach, kann nur dadurch in der Logik entbehrlich werden, dass die Sprache selbst jeden logischen Fehler verhindert.—Dass die Logik a priori ist, besteht darin, dass nicht unlogisch gedacht werden kann.
+Das Einleuchten, von dem Russell so viel sprach, kann nur dadurch in der Logik entbehrlich werden, dass die Sprache selbst jeden logischen
+Fehler verhindert.—Dass die Logik a priori ist, besteht darin, dass nicht unlogisch gedacht werden kann.
 
-Wir konnen einem Zeichen nicht den unrechten Sinn geben.
+Wir konnen einem Zeichen nicht den unrechten
+Sinn geben.
 
-Occams Devise ist natirlich keine willkirliche, oder durch ihren praktischen Erfolg gerechtfertigte, Regel: Sie besagt, dass unn6étige Zeicheneinheiten nichts bedeuten.
+Occams Devise ist natirlich keine willkirliche, oder durch ihren praktischen Erfolg gerechtfertigte,
+Regel: Sie besagt, dass unn6étige Zeicheneinheiten nichts bedeuten.
 
 Zeichen, die Einen Zweck erfillen, sind logisch aquivalent, Zeichen, die keinen Zweck erfillen, logisch bedeutungslos.
 
@@ -4533,7 +4921,8 @@ So sagt ,,Sokrates ist identisch“ darum nichts, weil wir dem Wort ,identisch�
 
 TRACTATUS LOGICO-PHILOSOPHICUS
 
-because there is no property which is called ‘‘identical”. The proposition is senseless because we have not made some arbitrary determination, not because the symbol ts in itself unpermissible. )
+because there is no property which is called
+‘‘identical”. The proposition is senseless because we have not made some arbitrary determination, not because the symbol ts in itself unpermissible. )
 
 In a certain sense we cannot make mistakes in logic.
 
@@ -4547,9 +4936,11 @@ Signs which serve one purpose are logically equivalent, signs which serve xo pur
 
 Frege says: Every legitimately constructed proposition must have a sense; and I say: Every possible proposition is legitimately constructed, and if it has no sense this can only be because we have given no meaning to some of its constituent parts.
 
-(Even if we believe that we have done SO.)
+(Even if we believe that we have done
+SO.)
 
-Thus ‘‘Socrates is identical” says nothing, because we have given zo meaning to the word ‘‘identical” as adjective. For when it occurs as the sign of equality it symbolizes in an entirely different way—the symbolizing relation is another —therefore the symbol is in the two cases entirely different; the two symbols have the sign in common with one another only by accident.
+Thus ‘‘Socrates is identical” says nothing, because we have given zo meaning to the word
+‘‘identical” as adjective. For when it occurs as the sign of equality it symbolizes in an entirely different way—the symbolizing relation is another —therefore the symbol is in the two cases entirely different; the two symbols have the sign in common with one another only by accident.
 
 129 I
 
@@ -4569,15 +4960,21 @@ Die Anzahl der nétigen Grundoperationen hangt nur von unserer Notation ab.
 
 Es kommt nur darauf an, ein Zeichensystem von einer bestimmten Anzahl von Dimensionen — von einer bestimmten mathematischen Mannigfaltigkeit —zu bilden.
 
-Es ist klar, dass es sich hier nicht um eine Anzahl von Grundbegriffen handelt, die bezeichnet werden miissen, sondern um den Ausdruck einer Regel.
+Es ist klar, dass es sich hier nicht um eine
+Anzahl von Grundbegriffen handelt, die
+bezeichnet werden miissen, sondern um den
+Ausdruck einer Regel.
 
-Jede Wahrheitsfunktion ist ein Resultat der successiven Anwendung der Operation (----- W) (g¢, ... .) auf Elementarsatze.
+Jede Wahrheitsfunktion ist ein Resultat der successiven Anwendung der Operation (----- W)
+(g¢, ... .) auf Elementarsatze.
 
 Diese Operation verneint samtliche Satze in der rechten Klammer und ich nenne sie die Negation dieser Satze.
 
-Einen Kliammerausdruck, dessen Glieder Satze sind, deute ich—wenn die Reihenfolgeder Glieder in der Klammer gleichgiiltig ist—durch ein Zeichen von der Form ,(£)“ an. ,,¢é“ ist eine Variable, deren Werte die Glieder des Klammerausdruckes sind ; und der Strich uber der Variablen deutet an, dass sie ihre samtlichen Werte in der Klammer vertritt.
+Einen Kliammerausdruck, dessen Glieder Satze sind, deute ich—wenn die Reihenfolgeder Glieder in der Klammer gleichgiiltig ist—durch ein Zeichen von der Form ,(£)“ an. ,,¢é“ ist eine Variable, deren Werte die Glieder des Klammerausdruckes sind ; und der
+Strich uber der Variablen deutet an, dass sie ihre samtlichen Werte in der Klammer vertritt.
 
-(Hat also € etwa die 3 Werte P, Q, R, so ist (é)= (P, Q, R).)
+(Hat also € etwa die 3 Werte P, Q, R, so ist
+(é)= (P, Q, R).)
 
 Die Werte der Variablen werden festgesetzt.
 
@@ -4613,9 +5010,11 @@ Every truth-function is a result of the successive application of the operation 
 
 This operation denies all the propositions in the right-hand bracket and I call it the negation of these propositions.
 
-An expression in brackets whose terms are propositions I indicate—if the order of the terms in the bracket is indifferent—by a sign of the form “(g)", “£€ is a variable whose values are the terms of the expression in brackets, and the line over the variable indicates that it stands for all its values in the bracket.
+An expression in brackets whose terms are propositions I indicate—if the order of the terms in the bracket is indifferent—by a sign of the form
+“(g)", “£€ is a variable whose values are the terms of the expression in brackets, and the line over the variable indicates that it stands for all its values in the bracket.
 
-(Thus if € has the 3 values P, Q, R, then (2)=(P, Q, R)-)
+(Thus if € has the 3 values P, Q, R, then
+(2)=(P, Q, R)-)
 
 The values of the variables must be determined.
 
@@ -4649,25 +5048,29 @@ Klammerausdrucks samtliche Glieder einer Formenreihe.
 
 Ich schreibe also statt ,(----- W)(é,... .) »N(g).
 
-N(é) ist die Negation samtlicher Werte der Satzvariablen &.
+N(é) ist die Negation samtlicher Werte der
+Satzvariablen &.
 
 Da sich offenbar leicht ausdriicken lasst, wie mit dieser Operation Satze gebildet werden kénnen und wie Sdtze mit ihr nicht zu bilden sind, so muss dies auch einen exakten Ausdruck finden konnen.
 
 Hat énur einen Wert, so ist N(¢)= ~ p (nicht p), hat es zwei Werte, so ist N(€)= ~p. ~q (weder p noch q).
 
-Wie kann die allumfassende, weltspiegelnde Logik so spezielle Haken und Manipulationen gebrauchen? Nur, indem sich alle diese zu einem unendlich feinen Netzwerk, zu dem grossen Spiegel, verknipfen.
+Wie kann die allumfassende, weltspiegelnde
+Logik so spezielle Haken und Manipulationen gebrauchen? Nur, indem sich alle diese zu einem unendlich feinen Netzwerk, zu dem grossen Spiegel, verknipfen.
 
 »~ p“ ist wahr, wenn ,,p“ falsch ist. Also in dem wahren Satz ,,~ p“ ist ,,p“ ein falscher Satz.
 Wie kann ihn nun der Strich ,, ~ “ mit der Wirklichkeit zum Stimmen bringen?
 
-Das, was in ,,~ p“ verneint, ist aber nicht das » ~“, sondern dasjenige, was allen Zeichen dieser Notation, welche p verneinen, gemeinsam ist.
+Das, was in ,,~ p“ verneint, ist aber nicht das » ~“, sondern dasjenige, was allen Zeichen dieser
+Notation, welche p verneinen, gemeinsam ist.
 
 Also die gemeinsame Regel, nach welcher »~p' ,~ ~ —p,,,- pv py, Pp. Sp vetenete:
 (ad inf.) gebildet werden. Und dies Gemeinsame spiegelt die Verneinung wieder.
 
 Man konnte sagen : Das Gemeinsame aller Symbole, die sowohl p als q bejahen, ist der Satz »p- q*. Das Gemeinsame aller Symbole, die entweder p oder q bejahen, ist der Satz ,,pvq“.
 
-Und so kann man sagen: Zwei Satze sind einander entgegengesetzt, wenn sie nichts miteinander gemein haben, und: Jeder Satz hat nur ein Negativ, weil es nur einen Satz gibt, der ganz ausserhalb seiner liegt.
+Und so kann man sagen: Zwei Satze sind einander entgegengesetzt, wenn sie nichts miteinander gemein haben, und: Jeder Satz hat nur ein
+Negativ, weil es nur einen Satz gibt, der ganz ausserhalb seiner liegt.
 
 132
 
@@ -4687,7 +5090,8 @@ TRACTATUS LOGICO-PHILOSOPHICUS
 
 terms of the expression in brackets are all the terms of a formal series.
 
-Therefore I write instead of ‘‘(----- T) (Ex... ae”.
+Therefore I write instead of ‘‘(----- T)
+(Ex... ae”.
 
 N (€) is the negation of all the values of the propositional variable €.
 
@@ -4700,11 +5104,13 @@ How can the all-embracing logic which mirrors the world use such special catches
 ‘‘ wp” is true if ‘*p” is false. Therefore in the true proposition ‘‘ ~~” ‘*p”’ is a false proposition.
 How then can the stroke ‘‘ ~ ” bring it into agreement with reality ?
 
-That which denies in ‘‘ ~f” ts however not ‘‘~”, but that which all signs of this notation, which deny /, have in common.
+That which denies in ‘‘ ~f” ts however not
+‘‘~”, but that which all signs of this notation, which deny /, have in common.
 
 Hence the common rule according to which 66 ~p”, OW os ~p”, Cmpveap”, 66 ~p. ~p”, etc. etc. (to infinity) are constructed. And this which is common to them all mirrors denial.
 
-We could say: What is common to all symbols, which assert both p and g, is the proposition ‘‘~.q’". What is common to all symbols, which assert either / or g, is the proposition ‘‘pvq”’.
+We could say: What is common to all symbols, which assert both p and g, is the proposition
+‘‘~.q’". What is common to all symbols, which assert either / or g, is the proposition ‘‘pvq”’.
 
 And similarly we can say: Two propositions are opposed to one another when they have nothing in common with one another; and every proposition has only one negative, because there is only one proposition which lies altogether
 
@@ -4725,15 +5131,20 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 Es zeigt sich so auch in Russells Notation, dass »q : p v~ p dasselbe sagt wie ,,q“; dass ,,p v ~ p“ nichtssagt.
 
-Ist eine Notation festgelegt, so gibt es in ihr eine Regel, nach der alle p verneinenden Satz gebildet werden, eine Regel, nach der alle p bejahenden Satze gebildet werden, eine Regel, nach der alle p oder q bejahenden Satze gebildet werden, u. s. f.
+Ist eine Notation festgelegt, so gibt es in ihr eine
+Regel, nach der alle p verneinenden Satz gebildet werden, eine Regel, nach der alle p bejahenden
+Satze gebildet werden, eine Regel, nach der alle p oder q bejahenden Satze gebildet werden, u. s. f.
 Diese Regeln sind den Symbolen 4quivalent und in ihnen spiegelt sich ihr Sinn wieder.
 
 Es muss sich an unseren Symbolen zeigen, dass das, was durch ,,v“, ,,. “, etc. miteinander verbunden ist, Satze sein miissen.
 
 Und dies ist auch der Fall, denn das Symbol ,,p“ und ,q‘“ setzt ja selbst das ,,v“, ,,~ “, etc. voraus.
-Wenn das Zeichen ,,p“ in ,,pvq“ nicht fir ein komplexes Zeichen steht, dann kann es allein nicht Sinn haben; dann kénnen aber auch die mit ,,p“ gleichsinnigen Zeichen ,,pvp“, ,,p.p“, etc. keinen Sinn haben. Wenn aber ,,pvp“ keinen Sinn hat, dann kann auch ,,pvq“ keinen Sinn haben.
+Wenn das Zeichen ,,p“ in ,,pvq“ nicht fir ein komplexes Zeichen steht, dann kann es allein nicht
+Sinn haben; dann kénnen aber auch die mit ,,p“ gleichsinnigen Zeichen ,,pvp“, ,,p.p“, etc. keinen
+Sinn haben. Wenn aber ,,pvp“ keinen Sinn hat, dann kann auch ,,pvq“ keinen Sinn haben.
 
-Muss das Zeichen des negativen Satzes mit dem Zeichen des positiven gebildet werden? Warum sollte man den negativen Satz nicht durch eine negative Tatsache ausdriickenkénnen. (Etwa: Wenn a“ nicht in einer bestimmten Beziehung zu ,,b“ steht, kénnte das ausdricken, dass aRb nicht der Fall ist.)
+Muss das Zeichen des negativen Satzes mit dem
+Zeichen des positiven gebildet werden? Warum sollte man den negativen Satz nicht durch eine negative Tatsache ausdriickenkénnen. (Etwa: Wenn a“ nicht in einer bestimmten Beziehung zu ,,b“ steht, kénnte das ausdricken, dass aRb nicht der Fall ist.)
 
 Aber auch hier ist ja der negative Satz indirekt durch den positiven gebildet.
 
@@ -4745,7 +5156,8 @@ N(é) = ~ (qx). fx.
 
 Ich trenne den Begriff Alle von der Wahrheitsfunktion.
 
-Frege und Russell haben die Allgemeinheit in Verbindung mit dem logischen Produkt oder der
+Frege und Russell haben die Allgemeinheit in
+Verbindung mit dem logischen Produkt oder der
 
 134
 
@@ -4761,13 +5173,17 @@ Frege und Russell haben die Allgemeinheit in Verbindung mit dem logischen Produk
 
 TRACTATUS LOGICO-PHILOSOPHICUS
 
-Thus in Russell’s notation also it appears evident that ‘“‘g:pv ~ p” says the same as ‘‘¢g”; that “pv ~ p” says nothing.
+Thus in Russell’s notation also it appears evident that ‘“‘g:pv ~ p” says the same as ‘‘¢g”; that
+“pv ~ p” says nothing.
 
 If a notation is fixed, there is in it a rule according to which all the propositions denying / are constructed, a rule according to which all the propositions asserting are constructed, a rule according to which all the propositions asserting p or g are constructed, and so on. These rules are equivalent to the symbols and in them their sense is mirrored.
 
 It must be recognized in our symbols that what is connected by ‘‘v”’, ‘‘.”’, etc., must be propositions.
 
-And this is the case, for the symbols ‘‘~” and ‘‘g” presuppose ‘‘v’’, ‘* ~ ”, etc. If the sign “‘p” in ‘‘pvq” does not stand for a complex sign, then by itself it cannot have sense; but then also the signs ‘‘pvp”, ‘“p.p”, etc. which have the same sense as ‘‘f”’ have no sense. If, however, ‘‘ovp” has no sense, then also ‘‘pvg” can have no sense.
+And this is the case, for the symbols ‘‘~” and
+‘‘g” presuppose ‘‘v’’, ‘* ~ ”, etc. If the sign
+“‘p” in ‘‘pvq” does not stand for a complex sign, then by itself it cannot have sense; but then also the signs ‘‘pvp”, ‘“p.p”, etc. which have the same sense as ‘‘f”’ have no sense. If, however,
+‘‘ovp” has no sense, then also ‘‘pvg” can have no sense.
 
 Must the sign of the negative proposition be constructed by means of the sign of the positive ?
 Why should one not be able to express the negative proposition by means of a negative fact?
@@ -4799,7 +5215,8 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 5.5261
 
-logischen Summe eingefihrt. So wurde es schwer, die Satze ,,(qx) . fx“ und ,,(x) . fx“, in welchen beide Ideen beschlossen liegen, zu verstehen.
+logischen Summe eingefihrt. So wurde es schwer, die Satze ,,(qx) . fx“ und ,,(x) . fx“, in welchen beide
+Ideen beschlossen liegen, zu verstehen.
 
 Das Eigentiimliche der Allgemeinheitsbezeichnung ist erstens, dass sie auf ein logisches Urbild hinweist, und zweitens, dass sie Konstante hervorhebt.
 
@@ -4809,9 +5226,11 @@ Wenn die Gegenstande gegeben sind, so sind uns damit auch schon alle Gegenstande
 
 Wenn die Elementarsatze gegeben sind, so sind damit auch alle Elementarsatze gegeben.
 
-Es ist unrichtig, den Satz ,,(qx). fx“— wie Russell dies tut—in Worten durch ,,fx ist moglich* wiederzugeben.
+Es ist unrichtig, den Satz ,,(qx). fx“— wie
+Russell dies tut—in Worten durch ,,fx ist moglich* wiederzugeben.
 
-Gewissheit, Moglichkeit oder Unmoglichkeit einer Sachlage wird nicht durch einen Satz ausgedrickt, sondern dadurch, dass ein Ausdruck eine Tautologie, ein sinnvoller Satz, oder eine Kontradiktion ist.
+Gewissheit, Moglichkeit oder Unmoglichkeit einer Sachlage wird nicht durch einen Satz ausgedrickt, sondern dadurch, dass ein Ausdruck eine
+Tautologie, ein sinnvoller Satz, oder eine Kontradiktion ist.
 
 Jener Prazedenzfall, auf den man sich immer berufen mochte, muss schon im Symbol selber liegen.
 
@@ -4848,7 +5267,8 @@ If the objects are given, therewith are a// objects also given.
 
 If the elementary propositions are given, then therewith a@// elementary propositions are also given.
 
-It is not correct to render the proposition “‘(qx).fe”—as Russell does—in words ‘‘f% is possible’.
+It is not correct to render the proposition
+“‘(qx).fe”—as Russell does—in words ‘‘f% is possible’.
 
 Certainty, possibility or impossibility of a state of affairs are not expressed by a proposition but by the fact that an expression is a tautology, a significant proposition or a contradiction.
 
@@ -4858,7 +5278,8 @@ One can describe the world completely by completely generalized propositions, z.
 
 In order then to arrive at the customary way of expression we need simply say after an expression ‘‘there is one and only one x, which... .”: and this ~ Is a.
 
-A completely generalized proposition is like every other proposition composite. (This is shown by the fact that in ‘‘(qx, $). $x” we must mention “$” and ‘‘x” separately. Both stand independently in signifying relations to the world as in the ungeneralized proposition. )
+A completely generalized proposition is like every other proposition composite. (This is shown by the fact that in ‘‘(qx, $). $x” we must mention
+“$” and ‘‘x” separately. Both stand independently in signifying relations to the world as in the ungeneralized proposition. )
 
 137
 
@@ -4881,11 +5302,19 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 Kennzeichen des zusammengesetzten Symbols:
 Es hat etwas mit anderen Symbolen gemeinsam.
 
-Es verandert ja die Wahr- oder Falschheit jedes Satzes etwas am allgemeinen Bau der Welt. Und der Spielraum, welcher ihrem Bau durch die Gesamtheit der Elementarsatze gelassen wird, ist eben derjenige, welchen die ganz allgemeinen Satze begrenzen.
+Es verandert ja die Wahr- oder Falschheit jedes
+Satzes etwas am allgemeinen Bau der Welt. Und
+der Spielraum, welcher ihrem Bau durch die
+Gesamtheit der Elementarsatze gelassen wird, ist
+eben derjenige, welchen die ganz allgemeinen
+Satze begrenzen.
 
 (Wenn ein Elementarsatz wahr ist, so ist damit doch jedenfalls Ein Elementarsatz mehr wahr.)
 
-Gleichheit des Gegenstandes driicke ich durch Gleichheit des Zeichens aus, und nicht mit Hilfe eines Gleichheitszeichens. Verschiedenheit der Gegenstande durch Verschiedenheit der Zeichen.
+Gleichheit des Gegenstandes driicke ich durch
+Gleichheit des Zeichens aus, und nicht mit Hilfe
+eines Gleichheitszeichens. Verschiedenheit der
+Gegenstande durch Verschiedenheit der Zeichen.
 
 Dass die Identitat keine Relation zwischen Gegenstanden ist, leuchtet ein. Dies wird sehr klar, wenn man z. B. den Satz ,(x):fx.D.x=a" betrachtet. Was dieser Satz sagt, ist einfach, dass nur a der Funktion f geniigt, und nicht, dass nur solche Dinge der Funktion f geniigen, welche eine gewisse Beziehung zu a haben.
 
@@ -4894,7 +5323,8 @@ Man konnte nun freilich sagen, dass eben nur a diese Beziehung zu a habe, aber u
 Russells Definition von ,,=“ geniigt nicht; weil man nach ihr nicht sagen kann, dass zwei Gegenstinde alle Eigenschaften gemeinsam haben.
 (Selbst wenn dieser Satz nie richtig ist, hat er doch Sinn.)
 
-Beiliufig gesprochen: Von zwei Dingen zu sagen, sie seien identisch, ist ein Unsinn, und von Einem zu sagen, es sei identisch mit sich selbst, sagt gar nichts.
+Beiliufig gesprochen: Von zwei Dingen zu sagen, sie seien identisch, ist ein Unsinn, und von
+Einem zu sagen, es sei identisch mit sich selbst, sagt gar nichts.
 
 Ich schreibe also nicht ,,f(a,b).a=b“, sondern wf(a,a)* (oder ,,f(b,b)“). Und nicht,,f(a,b). ~ a= b*, sondern ,,f(a,b)“.
 
@@ -4937,7 +5367,9 @@ Russell’s definition of ‘‘=” won’t do; because according to it one can
 
 Roughly speaking: to say of ¢wo things that they are identical is nonsense, and to say of one thing that it is identical with itself is to say nothing.
 
-I write therefore not ‘‘/(a,0).a=6”, but ‘‘f{a,a)” (or ‘‘/(4,6)”). And not ‘/(a,b).~ a=5”, but “OT ape)
+I write therefore not ‘‘/(a,0).a=6”, but ‘‘f{a,a)”
+(or ‘‘/(4,6)”). And not ‘/(a,b).~ a=5”, but
+“OT ape)
 
 And analogously: not ‘(qzy)./(4y).r=y”,
 
@@ -4964,7 +5396,8 @@ Statt ,,(x): fx>x=a“ schreiben wir also z. B. aes fx. Dufarr<(gm,gamirmiye
 
 Und der Satz ,,nur Ein x befriedigt f( )“ lautet: jie) . fe: ~(gamy). fe. fy".
 
-Das Gleichheitszeichen ist also kein wesentlicher Bestandteil der Begriffsschrift.
+Das Gleichheitszeichen ist also kein wesentlicher
+Bestandteil der Begriffsschrift.
 
 Und nun sehen wir, dass Scheinsdtze wie: ya=a“, ,a=b.b=c.Da=c", ,(x).x=x", ,(qx). x =a“, etc. sich in einer richtigen Begriffsschrift gar nicht hinschreiben lassen.
 
@@ -4974,7 +5407,9 @@ Alle Probleme, die Russells ,,Axiom of Infinity“ mit sich bringt, sind schon h
 
 Das, was das Axiom of infinity sagen soll, wiirde sich in der Sprache dadurch ausdriicken, dass es unendlich viele Namen mit verschiedener Bedeutung gabe.
 
-Es gibt gewisse Falle, wo man in Versuchung gerat, Ausdriicke von der Form ,,a =a“ oder ,p op“ u. dgl. zu bentitzen. Und zwar geschieht dies, wenn man von dem Urbild : Satz, Ding, etc. reden méchte. So hat Russell in den ,,Principles of Mathematics“ den Unsinn ,,p ist ein Satz“ in Symbolen durch ,p3p“ wiedergegeben und als Hypothese vor gewisse Satze gestellt, damit deren Argumentstellen nur von Satzen besetzt werden konnten.
+Es gibt gewisse Falle, wo man in Versuchung gerat, Ausdriicke von der Form ,,a =a“ oder ,p op“ u. dgl. zu bentitzen. Und zwar geschieht dies, wenn man von dem Urbild : Satz, Ding, etc. reden méchte. So hat Russell in den ,,Principles of
+Mathematics“ den Unsinn ,,p ist ein Satz“ in Symbolen durch ,p3p“ wiedergegeben und als Hypothese vor gewisse Satze gestellt, damit deren
+Argumentstellen nur von Satzen besetzt werden konnten.
 
 (Es ist schon darum Unsinn, die Hypothese pp vor einen Satz zu stellen, um ihm Argumente der richtigen Form zu sichern, weil die Hypothese fir einen Nicht-Satz als Argument nicht falsch, sondern unsinnig wird, und weil der Satz selbst durch die unrichtige Gattung von Argumenten
 
@@ -4997,7 +5432,8 @@ ut ‘° (ae) fle)” and mot ‘(qey)./(x7). ~x=y”, but *(qxy) . Ay)”.
 (Therefore instead of Russell’s (q2,y) ./(~y)” :
 “(qa,y) Sey). Vv. (a4) -F(%2)”-)
 
-Instead of ‘‘(x): /“e2x=a” we therefore write Ce ge) . fea, & (gay) .fousyy”.
+Instead of ‘‘(x): /“e2x=a” we therefore write
+Ce ge) . fea, & (gay) .fousyy”.
 
 And the proposition ‘‘ only one x satisfies f( )” reads: ‘‘(q2z). fe: ~(qxy).fx.fy”.
 
@@ -5011,7 +5447,9 @@ This is the place to solve all the problems which arise through Russell’s ‘�
 
 What the axiom of infinity is meant to say would be expressed in language by the fact that there is an infinite number of names with different meanings.
 
-There are certain cases in which one is tempted to use expressions of the form ‘‘a=a” or ‘“poap” As, for instance, when one would speak of the archetype Proposition, Thing, etc. So Russell in the Principles of Mathematics has rendered the nonsense “‘p is a proposition” in symbols by ‘‘f/” and has put itas hypothesis before certain propositions to show that their places for arguments could only be occupied by propositions.
+There are certain cases in which one is tempted to use expressions of the form ‘‘a=a” or ‘“poap”
+As, for instance, when one would speak of the archetype Proposition, Thing, etc. So Russell in the
+Principles of Mathematics has rendered the nonsense “‘p is a proposition” in symbols by ‘‘f/” and has put itas hypothesis before certain propositions to show that their places for arguments could only be occupied by propositions.
 
 (It is nonsense to place the hypothesis pap before a proposition in order to ensure that its arguments have the right form, because the hypothesis for a non-proposition as argument becomes not false but meaningless, and because the proposition itself becomes senseless for argu-
 
@@ -5033,11 +5471,13 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 5:5423
 
-unsinnig wird, also sich selbst ebenso gut, oder so schlecht, vor den unrechten Argumenten bewahrt, wie die zu diesem Zweck angehdngte sinnlose Hy pothese. )
+unsinnig wird, also sich selbst ebenso gut, oder so schlecht, vor den unrechten Argumenten bewahrt, wie die zu diesem Zweck angehdngte sinnlose
+Hy pothese. )
 
 Ebenso wollte man ,,Es gibt keine Din ge“ ausdriicken durch ,, ~ (qx).x=x“. Aber selbst wenn dies ein Satz ware,—ware er nicht auch wahr, wenn es zwar ,,Dinge gabe“, aber diese nicht mit sich selbst identisch waren ?
 
-In der allgemeinen Satzform kommt der Satz im Satze nur als Basis der Wahrheitsoperationen vor.
+In der allgemeinen Satzform kommt der Satz im
+Satze nur als Basis der Wahrheitsoperationen vor.
 
 Auf den ersten Blick scheint es, als konne ein Satz ineinem anderen auch aufandere Weisevorkommen.
 
@@ -5054,7 +5494,8 @@ Dies zeigt auch, dass die Seele—das Subyekt, etc.—wie sie in der heutigen ob
 
 Eine zusammengesetzte Seele ware namlich keine Seele mehr.
 
-Die richtige Erklarung der Form des Satzes ,,A urteilt p“ muss zeigen, dass es unméglich ist, einen Unsinn zu urteilen. (Russells Theorie geniigt dieser Bedingung nicht.)
+Die richtige Erklarung der Form des Satzes ,,A urteilt p“ muss zeigen, dass es unméglich ist, einen
+Unsinn zu urteilen. (Russells Theorie geniigt dieser Bedingung nicht.)
 Einen Komplex wahrnehmen, heisst, wahrnehmen,
 
 142
@@ -5077,7 +5518,8 @@ TRACTATUS LOGICO-PHILOSOPHICUS
 
 ments of the wrong kind, and therefore it survives the wrong arguments no better and no worse than the senseless hypothesis attached for this purpose. )
 
-Similarly it was proposed to express ‘‘ There are no things” by ‘‘~ (qx).x=x”. But even if this were a proposition—would it not be true if indeed ‘‘There were things”, but these were not identical with themselves?
+Similarly it was proposed to express ‘‘ There are no things” by ‘‘~ (qx).x=x”. But even if this were a proposition—would it not be true if indeed
+‘‘There were things”, but these were not identical with themselves?
 
 In the general propositional form, propositions occur in a proposition only as bases of the truthoperations.
 
@@ -5116,17 +5558,24 @@ auf zweierlei Art als Wirfel sehen kann ; und alle ahnlichen Erscheinungen. Denn
 
 (Sehe ich erst auf die Ecken a und nur flichtig auf b, so erscheint a vorne; und umgekehrt.)
 
-Wir miissen nun die Frage nach allen méglichen Formen der Elementarsatze a priori beantworten.
+Wir miissen nun die Frage nach allen méglichen
+Formen der Elementarsatze a priori beantworten.
 
-Der Elementarsatz besteht aus Namen. Da wir aber die Anzahl der Namen von verschiedener Bedeutung nicht angeben kénnen, so kénnen wir auch nicht die Zusammensetzung des Elementarsatzes angeben.
+Der Elementarsatz besteht aus Namen. Da wir aber die Anzahl der Namen von verschiedener
+Bedeutung nicht angeben kénnen, so kénnen wir auch nicht die Zusammensetzung des Elementarsatzes angeben.
 
 Unser Grundsatz ist, dass jede Frage, die sich iiberhaupt durch die Logik entscheiden lasst, sich ohne weiteres entscheiden lassen muss.
 
-(Und wenn wir in die Lage kommen, ein solches Problem durch Ansehen der Welt beantworten zu miissen, so zeigt dies, dass wir auf grundfalscher Fahrte sind.)
+(Und wenn wir in die Lage kommen, ein solches
+Problem durch Ansehen der Welt beantworten zu
+miissen, so zeigt dies, dass wir auf grundfalscher
+Fahrte sind.)
 
-Die ,,Erfahrung“, die wir zum Verstehen der Logik brauchen, ist nicht die, dass sich etwas so und so verhalt, sondern, dass etwas ist: aber das ist eben keine Erfahrung.
+Die ,,Erfahrung“, die wir zum Verstehen der
+Logik brauchen, ist nicht die, dass sich etwas so und so verhalt, sondern, dass etwas ist: aber das ist eben keine Erfahrung.
 
-Die Logik ist vor jeder Erfahrung—dass etwas SO Ist.
+Die Logik ist vor jeder Erfahrung—dass etwas
+SO Ist.
 
 Sie ist vor dem Wie, nicht vor dem Was.
 
@@ -5180,16 +5629,20 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 5-5501
 
-Und wenn dies nicht so ware, wie kénnten wir die Logik anwenden? Man kénnte sagen: Wenn es eine Logik gabe, auch wenn es keine Welt gabe, wie kénnte es dann eine Logik geben, da es eine Welt gibt.
+Und wenn dies nicht so ware, wie kénnten wir die Logik anwenden? Man kénnte sagen: Wenn es eine Logik gabe, auch wenn es keine Welt gabe, wie kénnte es dann eine Logik geben, da es eine
+Welt gibt.
 
-Russell sagte, es gabe einfache Relationen zwischen verschiedenen Anzahlen von Dingen (Individuals). Aber zwischen welchen Anzahlen ?
-Und wie soll sich das entscheiden?—Durch die Erfahrung ?
+Russell sagte, es gabe einfache Relationen zwischen verschiedenen Anzahlen von Dingen
+(Individuals). Aber zwischen welchen Anzahlen ?
+Und wie soll sich das entscheiden?—Durch die
+Erfahrung ?
 
 (Eine ausgezeichnete Zahl gibt es nicht.)
 
 Die Angabe jeder speziellen Form ware vollkommen willkiirlich.
 
-Es soll sich a priori angeben lassen, ob teh z. B. in die Lage kommen kann, etwas mit dem Zeichen einer 27-Stelligen Relation bezeichnen zu mussen.
+Es soll sich a priori angeben lassen, ob teh z. B. in die Lage kommen kann, etwas mit dem
+Zeichen einer 27-Stelligen Relation bezeichnen zu mussen.
 
 Diirfen wir denn aber tiberhaupt so fragen?
 K6nnen wir eine Zeichenform aufstellen und nicht wissen, ob ihr etwas entsprechen kénne?
@@ -5206,7 +5659,8 @@ Und wie ware es auch méglich, dass ich es in der Logik mit Formen zu tun hatte,
 
 Eine Hierarchie der Formen der Elementarsatze kann es nicht geben. Nur was wir selbst konstruieren, k6nnen wir voraussehen.
 
-Die empirische Realitat ist begrenzt durch die Gesamtheit der Gegenstande. Die Grenze zeigt sich wieder in der Gesamtheit der Elementarsatze.
+Die empirische Realitat ist begrenzt durch die
+Gesamtheit der Gegenstande. Die Grenze zeigt sich wieder in der Gesamtheit der Elementarsatze.
 
 146
 
@@ -5291,11 +5745,13 @@ Wenn ich die Elementarsatze nicht a priori angeben kann, dann muss es zu offenba
 
 Die Grenzen meiner Sprache bedeuten die Grenzen meiner Welt.
 
-Die Logik erfillt die Welt; die Grenzen der Welt sind auch ihre Grenzen.
+Die Logik erfillt die Welt; die Grenzen der
+Welt sind auch ihre Grenzen.
 
 Wir kénnen also in der Logik nicht sagen: Das und das gibt es in der Welt, jenes nicht.
 
-Das wiirde namlich scheinbar voraussetzen, dass wir gewisse Méglichkeiten ausschliessen und dies kann nicht der Fall sein, da sonst die Logik iiber die Grenzen der Welt hinaus miisste; wenn sie ndmlich diese Grenzen auch von der anderen Seite betrachten kénnte.
+Das wiirde namlich scheinbar voraussetzen, dass wir gewisse Méglichkeiten ausschliessen und dies kann nicht der Fall sein, da sonst die Logik iiber die Grenzen der Welt hinaus miisste; wenn sie ndmlich diese Grenzen auch von der anderen
+Seite betrachten kénnte.
 
 148
 
@@ -5359,7 +5815,8 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 Was wir nicht denken k6nnen, das kénnen wir nicht denken; wir kénnen also auch nicht sagen, was wir nicht denken k6nnen.
 
-Diese Bemerkung gibt den Schlissel zur Entscheidung der Frage, inwieweit der Solipsismus eine Wahrheit ist.
+Diese Bemerkung gibt den Schlissel zur
+Entscheidung der Frage, inwieweit der Solipsismus eine Wahrheit ist.
 
 Was der Solipsismus namlich meint, ist ganz richtig, nur lasst es sich nicht sagen, sondern es zeigt sich.
 
@@ -5371,7 +5828,9 @@ Ich bin meine Welt. (Der Mikrokosmos.)
 
 Das denkende, vorstellende, Subjekt gibt esnicht.
 
-Wenn ich ein Buch schriebe ,,Die Welt, wie ich sie vorfand“, so ware darin auch iiber meinen Leib zu berichten und zu sagen, welche Glieder meinem Willen unterstehen und welche nicht etc., dies ist nadmlich eine Methode, das Subjekt zu isolieren, oder vielmehr zu zeigen, dass es in einem wichtigen Sinne kein Subjekt gibt: Von ihm allein namlich k6nnte in diesem Buche nicht die Rede sein.—
+Wenn ich ein Buch schriebe ,,Die Welt, wie ich sie vorfand“, so ware darin auch iiber meinen Leib zu berichten und zu sagen, welche Glieder meinem
+Willen unterstehen und welche nicht etc., dies ist nadmlich eine Methode, das Subjekt zu isolieren, oder vielmehr zu zeigen, dass es in einem wichtigen
+Sinne kein Subjekt gibt: Von ihm allein namlich k6nnte in diesem Buche nicht die Rede sein.—
 
 Das Subjekt gehért nicht zur Welt, sondern es ist eine Grenze der Welt.
 
@@ -5415,7 +5874,8 @@ Iam my world. (The microcosm.)
 
 The thinking, presenting subject; there is no such thing.
 
-If I wrote a book ‘‘ The world as I found it”, I should also have therein to report on my body and say which members obey my will and whicn do not, etc. This then would be a method of isolating the subject or rather of showing that in an important sense there is no subject: that 1s to say, of it alone in this book mention could ot be made.
+If I wrote a book ‘‘ The world as I found it”,
+I should also have therein to report on my body and say which members obey my will and whicn do not, etc. This then would be a method of isolating the subject or rather of showing that in an important sense there is no subject: that 1s to say, of it alone in this book mention could ot be made.
 
 The subject does not belong to the world but it is a limit of the world.
 
@@ -5451,11 +5911,13 @@ Es gibt keine Ordnung der Dinge a priori.
 
 Hier sieht man, dass der Solipsismus, streng durchgefiihrt, mit dem reinen Realismus zusammenfallt. Das Ich des Solipsismus schrumpft zum ausdehnungslosen Punkt zusammen, und es bleibt die ihm koordinierte Realitat.
 
-Es gibt also wirklich einen Sinn, in welchem in der Philosophie nicht-psychologisch vom Ich die Rede sein kann.
+Es gibt also wirklich einen Sinn, in welchem in der Philosophie nicht-psychologisch vom Ich die
+Rede sein kann.
 
 Das Ich tritt in die Philosophie dadurch ein, dass die ,, Welt meine Welt ist“.
 
-Das philosophische Ich ist nicht der Mensch, nicht der menschliche K6rper, oder die menschliche Seele, von der die Psychologie handelt, sondern das metaphysische Subjekt, die Grenze—nicht ein Teil der Welt.
+Das philosophische Ich ist nicht der Mensch, nicht der menschliche K6rper, oder die menschliche
+Seele, von der die Psychologie handelt, sondern das metaphysische Subjekt, die Grenze—nicht ein Teil der Welt.
 
 Die allgemeine Form der Wahrheitsfunktion ist:
 [p, & N @)}.-
@@ -5466,7 +5928,8 @@ Dies sagt nichts anderes, als dass jeder Satz ein
 Resultat der successiven Anwendung der Operation
 N’ () auf die Elementarsiatze ist.
 
-Ist die allgemeine Form gegeben, wie ein Satz gebaut ist, so ist damit auch schon die allgemeine Form davon gegeben, wie aus einem Satz durch eine Operation ein anderer erzeugt werden kann.
+Ist die allgemeine Form gegeben, wie ein Satz gebaut ist, so ist damit auch schon die allgemeine
+Form davon gegeben, wie aus einem Satz durch eine Operation ein anderer erzeugt werden kann.
 
 Die allgemeine Form der Operation Q’ (y) ist also: [& N(@)J'G@) (=[n & N (8).
 
@@ -5535,17 +5998,24 @@ op
 
 Und so kommen wir zu den Zahlen: Ich definiere
 C6)
-x=’ x Def. und " y+ I, QQ > x=2 x Def.
-Nach diesen Zeichenregeln schreiben wir also die Reihe x, ’ x,’ 0’ x, OO’ O’x, ..... o, ott, o+I+t, OFI+I+I, so: Q x, Q x, Q x, @ x 6 eee Also schreibe ich statt ,[x, €, Q’ €]“:
+x=’ x Def. und
+" y+ I,
+QQ > x=2 x Def.
+Nach diesen Zeichenregeln schreiben wir also die Reihe x, ’ x,’ 0’ x, OO’ O’x, ..... o, ott, o+I+t, OFI+I+I, so: Q x, Q x, Q x, @ x 6 eee
+Also schreibe ich statt ,[x, €, Q’ €]“:
 
-re) v y+I JQ” x4Q xe onl Und definiere : o+1=1 Def.
+re) v y+I
+JQ” x4Q xe onl
+Und definiere :
+o+1=1 Def.
 O+1I1+1=2 Def.
 O+1+1+1=3 Def.
 (u. s. f.)
 
 Die Zahl ist der Exponent einer Operation.
 
-Der Zahlbegriff ist nichts anderes, als das Gemeinsame aller Zahlen, die allgemeine Form der Zahl.
+Der Zahlbegriff ist nichts anderes, als das
+Gemeinsame aller Zahlen, die allgemeine Form der Zahl.
 
 Der Zahlbegriff ist die variable Zahl.
 
@@ -5580,13 +6050,17 @@ Theorien, die einen Satz der Logik gehaltvoll erscheinen lassen, sind immer fals
 
 6.1II
 
-TRACTATUS LOGICO-PHILOSOPHICUS And thus we come to numbers: I define x=Q"r Def. and 0x =0" x Def.
+TRACTATUS LOGICO-PHILOSOPHICUS
+And thus we come to numbers: I define x=Q"r Def. and 0x =0" x Def.
 
 According, then, to these symbolic rules we write the series x, O’x, OD? Ox, VOOx.....
 
-aS: 20 ee BO ek Therefore I write in place of ‘‘[z, &, )’ €]”,
+aS: 20 ee BO ek
+Therefore I write in place of ‘‘[z, &, )’ €]”,
 
-66 ‘ages OQ” x, Qt” x] 3, And I define : o+1=1 Def.
+66 ‘ages OQ” x, Qt” x] 3,
+And I define :
+o+1=1 Def.
 O+1+1=2 Def.
 o+1+1+1=3 Def.
 and so on.
@@ -5625,20 +6099,26 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 6.1201
 
-wiirdige Tatsache, dass jeder Satz eine dieser Eigenschaften besitzt. Das scheint nun nichts weniger als selbstverstandlich zu sein, ebensowenig selbstverstandlich, wie etwa der Satz, ,,alle Rosen sind entweder gelb oder rot“ klange, auch wenn er wahr ware. Ja, jener Satz bekommt nun ganz den Charakter eines naturwissenschaftlichen Satzes und dies ist das sichere Anzeichen dafiir, dass er falsch aufgefasst wurde.
+wiirdige Tatsache, dass jeder Satz eine dieser
+Eigenschaften besitzt. Das scheint nun nichts weniger als selbstverstandlich zu sein, ebensowenig selbstverstandlich, wie etwa der Satz, ,,alle Rosen sind entweder gelb oder rot“ klange, auch wenn er wahr ware. Ja, jener Satz bekommt nun ganz den Charakter eines naturwissenschaftlichen Satzes und dies ist das sichere Anzeichen dafiir, dass er falsch aufgefasst wurde.
 
-Die richtige Erklarung der logischen Satze muss ihnen eine einzigartige Stellung unter allen Satzen geben.
+Die richtige Erklarung der logischen Satze muss ihnen eine einzigartige Stellung unter allen
+Satzen geben.
 
-Es ist das besondere Merkmal der logischen Satze, dass man am Symbol allein erkennen kann, dass sie wahr sind, und diese Tatsache schliesst die ganze Philosophie der Logik in sich. Und so ist es auch eine der wichtigsten Tatsachen, dass sich die Wahrheit oder Falschheit der nichtlogischen Satze nicht am Satz allein erkennen lasst.
+Es ist das besondere Merkmal der logischen
+Satze, dass man am Symbol allein erkennen kann, dass sie wahr sind, und diese Tatsache schliesst die ganze Philosophie der Logik in sich. Und so ist es auch eine der wichtigsten Tatsachen, dass sich die Wahrheit oder Falschheit der nichtlogischen Satze nicht am Satz allein erkennen lasst.
 
 Dass die Satze der Logik Tautologien sind, das zeigt die formalen—logischen — Eigenschaften der Sprache, der Welt.
 
-Dass ihre Bestandteile so verkniipft eine Tautologie ergeben, das charakterisiert die Logik ihrer Bestandteile.
+Dass ihre Bestandteile so verkniipft eine Tautologie ergeben, das charakterisiert die Logik ihrer
+Bestandteile.
 
 Damit Satze, auf bestimmte Art und Weise verkniipft, eine Tautologie ergeben, dazu mussen sie bestimmte Eigenschaften der Struktur haben.
 Dass sie so verbunden eine Tautologie ergeben, zeigt also, dass sie diese Eigenschaften der Struktur besitzen.
 
-Dass z. B. die Satze ,p“ und ,,~p“ in der Verbindung ,,~(p. ~ p)“ eine Tautologie ergeben, zeigt, dass sie einander widersprechen. Dass die Satze ,prq“, ,p‘ und ,q“ in der Form »(p2q)-. (p):2:(q)* miteinander verbunden eine Tautologie ergeben, zeigt, dass q aus p und pDdq
+Dass z. B. die Satze ,p“ und ,,~p“ in der
+Verbindung ,,~(p. ~ p)“ eine Tautologie ergeben, zeigt, dass sie einander widersprechen. Dass die Satze ,prq“, ,p‘ und ,q“ in der Form »(p2q)-. (p):2:(q)* miteinander verbunden eine
+Tautologie ergeben, zeigt, dass q aus p und pDdq
 
 156
 
@@ -5678,14 +6158,16 @@ folgt. Dass. ,(x).fx:3: fa“ eine Tautologie ist, dass fa aus (x) . fx folgt. e
 
 Es ist klar, dass man zu demselben Zweck statt der Tautologien auch die Kontradiktionen verwenden kénnte.
 
-Um eine Tautologie als solche zu erkennen, kann man sich, in den FaAllen, in welchen in der Tautologie keine Allgemeinheitsbezeichnung vorkommt, folgender anschaulichen Methode bedienen: Ich schreibe statt ,p“, ,.q“, ,r‘ etc. »WpF*, ,WqF“, ,WrF* etc. Die Wahrheitskombinationen driicke ich durch Klammern aus.
+Um eine Tautologie als solche zu erkennen, kann man sich, in den FaAllen, in welchen in der
+Tautologie keine Allgemeinheitsbezeichnung vorkommt, folgender anschaulichen Methode bedienen: Ich schreibe statt ,p“, ,.q“, ,r‘ etc. »WpF*, ,WqF“, ,WrF* etc. Die Wahrheitskombinationen driicke ich durch Klammern aus.
 Fags) Begs
 
 und die Zuordnung der Wahr- oder. Falschheit des ganzen Satzes und der Wahrheitskombinationen der Wahrheitsargumente durch Striche auf folgende Weise:
 
 ae
 
-Dies Zeichen wirde also z. B. den Satz poq darstellen. Nun will ich z. B. den Satz ~(p. ~ p) (Gesetz des Widerspruchs) daraufhin untersuchen, ob er eine Tautologie ist. Die Form ,, ~ €“ wird
+Dies Zeichen wirde also z. B. den Satz poq darstellen. Nun will ich z. B. den Satz ~(p. ~ p)
+(Gesetz des Widerspruchs) daraufhin untersuchen, ob er eine Tautologie ist. Die Form ,, ~ €“ wird
 
 in unserer Notation
 W
@@ -5705,7 +6187,8 @@ That ‘‘(x)./¥:2:/fa” is a tautology shows that fa follows from (x) ./%, e
 
 It is clear that we could have used for this purpose contradictions instead of tautologies.
 
-In order to recognize a tautology as such, we can, in cases in which no sign of generality occurs in the tautoldgy, make use of the following intuitive method: I write instead of ‘‘p”, “‘g”, ‘‘r”, etc., “TpF”, ‘*TqF”, “TrF”, etc. The truth-combinations I express by brackets, e.g. :
+In order to recognize a tautology as such, we can, in cases in which no sign of generality occurs in the tautoldgy, make use of the following intuitive method: I write instead of ‘‘p”, “‘g”, ‘‘r”, etc.,
+“TpF”, ‘*TqF”, “TrF”, etc. The truth-combinations I express by brackets, e.g. :
 
 and the co-ordination of the truth or falsity of the whole proposition with the truth-combinations of the truth-arguments by lines in the following way :
 
@@ -5713,7 +6196,8 @@ a
 
 fp & BO a
 
-This sign, for example, would therefore present the proposition 3g. Now I will proceed to inquire whether such a proposition as ~(p. ~ fp) (The Law of Contradiction) is a tautology. The form ‘‘ ~ €” is written in our notation
+This sign, for example, would therefore present the proposition 3g. Now I will proceed to inquire whether such a proposition as ~(p. ~ fp)
+(The Law of Contradiction) is a tautology. The form ‘‘ ~ €” is written in our notation
 
 T
 
@@ -5747,13 +6231,17 @@ wa He
 is fe
 W
 
-Setzen wir hier statt ,,q“ ,p% ein und untersuchen die Verbindung der dussersten W und F mit den innersten, so ergibt sich, dass die Wahrheit des ganzen Satzes allen Wahrheitskombinationen seines Argumentes, seine Falschheit keiner der Wahrheitskombinationen zugeordnet ist.
+Setzen wir hier statt ,,q“ ,p% ein und untersuchen die Verbindung der dussersten W und F mit den innersten, so ergibt sich, dass die Wahrheit des ganzen Satzes allen Wahrheitskombinationen seines Argumentes, seine Falschheit keiner der
+Wahrheitskombinationen zugeordnet ist.
 
-Die Satze der Logik demonstrieren die logischen Eigenschaften der Satze, indem sie sie zu nichtssagenden Satzen verbinden.
+Die Satze der Logik demonstrieren die logischen
+Eigenschaften der Satze, indem sie sie zu nichtssagenden Satzen verbinden.
 
-Diese Methode kénnte man auch eine Nullmethode nennen. Im logischen Satz werden Satze miteinander ins Gleichgewicht gebracht und der Zustand des Gleichgewichts zeigt dann an, wie diese Satze logisch beschaffen sein miissen.
+Diese Methode kénnte man auch eine Nullmethode nennen. Im logischen Satz werden Satze miteinander ins Gleichgewicht gebracht und der
+Zustand des Gleichgewichts zeigt dann an, wie diese Satze logisch beschaffen sein miissen.
 
-Daraus ergibt sich, dass wir auch ohne die logischen Satze auskommen kénnen, da wir ja in einer entsprechenden Notation die formalen Eigenschaften der Satze durch das blosse Ansehen dieser Satze erkennen kénnen.
+Daraus ergibt sich, dass wir auch ohne die logischen Satze auskommen kénnen, da wir ja in einer entsprechenden Notation die formalen Eigenschaften der Satze durch das blosse Ansehen dieser
+Satze erkennen kénnen.
 
 160
 
@@ -5808,16 +6296,19 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 6.1232
 
-Ergeben z. B. zwei Satze ,,p“ und ,q“ in der Verbindung ,pDq“ eine Tautologie, so ist kar, dass q aus p folgt.
+Ergeben z. B. zwei Satze ,,p“ und ,q“ in der
+Verbindung ,pDq“ eine Tautologie, so ist kar, dass q aus p folgt.
 
 Dass z. B. ,,q“ aus ,,p2q. p“ folgt, ersehen wir aus diesen beiden Satzen selbst, aber wir kénnen es auch so zeigen, indem wir sie zu ,pDq.p:D:q“ verbinden und nun zeigen, dass dies eine Tautologie ist.
 
-Dies wirft ein Licht auf die Frage, warum die logischen Satze nicht durch die Erfahrung bestatigt werden k6nnen, ebenso wenig, wie sie durch die Erfahrung widerlegt werden kénnen. Nicht nur muss ein Satz der Logik durch keine mégliche Erfahrung widerlegt werden kénnen, sondern er darf auch nicht durch eine solche bestatigt werden kénnen.
+Dies wirft ein Licht auf die Frage, warum die logischen Satze nicht durch die Erfahrung bestatigt werden k6nnen, ebenso wenig, wie sie durch die
+Erfahrung widerlegt werden kénnen. Nicht nur muss ein Satz der Logik durch keine mégliche Erfahrung widerlegt werden kénnen, sondern er darf auch nicht durch eine solche bestatigt werden kénnen.
 
 Nun wird klar, warum man oft fiihlte, als waren die , logischen Wahrheiten“ von uns zu ,,fordern*:
 Wir kénnen sie namlich insofern fordern, als wir eine geniigende Notation fordern k6nnen.
 
-Es wird jetzt auch klar, warum die Logik die Lehre von den Formen und vom Schliessen genannt wurde.
+Es wird jetzt auch klar, warum die Logik die
+Lehre von den Formen und vom Schliessen genannt wurde.
 
 Es ist klar: Die logischen Gesetze diirfen nicht selbst wieder logischen Gesetzen unterstehen.
 
@@ -5825,7 +6316,8 @@ Es ist klar: Die logischen Gesetze diirfen nicht selbst wieder logischen Gesetze
 
 Das Anzeichen des logischen Satzes ist nicht die Allgemeingiiltigkeit.
 
-Allgemein sein, heisst ja nur: Zufalligerweise fiir alle Dinge gelten. Ein unverallgemeinerter Satz kann ja ebensowohl tautologisch sein, als ein verallgemeinerter.
+Allgemein sein, heisst ja nur: Zufalligerweise fiir alle Dinge gelten. Ein unverallgemeinerter
+Satz kann ja ebensowohl tautologisch sein, als ein verallgemeinerter.
 
 Die logische Allgemeingiltigkeit kénnte man wesentlich nennen, im Gegensatz zu jener zufalligen, etwa des Satzes ,, alle Menschen sind sterblich“.
 Satze, wie Russells ,,Axiom of reducibility“ sind
@@ -5854,13 +6346,15 @@ E.g. that “q” follows from ‘‘pDq.p” we see from these two propositions
 
 This throws light on the question why logical propositions can no more be empirically confirmed than they can be empirically refuted. Not only must a proposition of logic be incapable of being contradicted by any possible experience, but it must also be incapable of being confirmed by any such.
 
-It now becomes clear why we often feel as though ‘¢ logical truths ” must be ‘‘ postulated” by us. We can in fact postulate them in so far as we can postulate an adequate notation.
+It now becomes clear why we often feel as though
+‘¢ logical truths ” must be ‘‘ postulated” by us. We can in fact postulate them in so far as we can postulate an adequate notation.
 
 It also becomes clear why logic has been called the theory of forms and of inference.
 
 It is clear that the laws of logic cannot themselves obey further logical laws.
 
-(There is not, as Russell supposed, for every ‘‘type”’ a special law of contradiction ; but one is sufficient, since it is not applied to itself.)
+(There is not, as Russell supposed, for every
+‘‘type”’ a special law of contradiction ; but one is sufficient, since it is not applied to itself.)
 
 The mark of logical propositions is not their general validity.
 
@@ -5885,17 +6379,25 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 nicht logische Satze, und dies erklart unser Gefiihl :
 Dass sie, wenn wahr, so doch nur durch einen giinstigen Zufall wahr sein kénnten.
 
-Es lasst sich eine Welt denken, in der das Axiom of reducibility nicht gilt. Es ist aber klar, dass die Logik nichts mit der Frage zu schaffen hat, ob unsere Welt wirklich so ist oder nicht.
+Es lasst sich eine Welt denken, in der das
+Axiom of reducibility nicht gilt. Es ist aber klar, dass die Logik nichts mit der Frage zu schaffen hat, ob unsere Welt wirklich so ist oder nicht.
 
-Die logischen Satze beschreiben das Geriist der Welt, oder vielmehr, sie stellen es dar. Sie ,handeln“ von nichts. Sie setzen voraus, dass Namen Bedeutung, und Elementarsaétze Sinn haben: Und dies ist ihre Verbindung mit der Welt. Es ist klar, dass es etwas tiber die Welt anzeigen muss, dass gewisse Verbindungen von Symbolen—welche wesentlich einen bestimmten Charakter haben—Tautologien sind. Hierin liegt das Entscheidende. Wir sagten, manches an den Symbolen, die wir gebrauchen, ware willkiirlich, manches nicht. In der Logik driickt nur dieses aus: Dass heisst aber, in der Logik driicken nicht wir mit Hilfe der Zeichen aus, was wir wollen, sondern in der Logik sagt die Natur der naturnotwendigen Zeichen selbst aus: Wenn wirdie logische Syntaxirgendeiner Zeichensprachekennen, dann sind bereits alle Satze der Logik gegeben.
+Die logischen Satze beschreiben das Geriist der
+Welt, oder vielmehr, sie stellen es dar. Sie ,handeln“ von nichts. Sie setzen voraus, dass
+Namen Bedeutung, und Elementarsaétze Sinn haben: Und dies ist ihre Verbindung mit der
+Welt. Es ist klar, dass es etwas tiber die Welt anzeigen muss, dass gewisse Verbindungen von
+Symbolen—welche wesentlich einen bestimmten
+Charakter haben—Tautologien sind. Hierin liegt das Entscheidende. Wir sagten, manches an den Symbolen, die wir gebrauchen, ware willkiirlich, manches nicht. In der Logik driickt nur dieses aus: Dass heisst aber, in der Logik driicken nicht wir mit Hilfe der Zeichen aus, was wir wollen, sondern in der Logik sagt die Natur der naturnotwendigen Zeichen selbst aus: Wenn wirdie logische Syntaxirgendeiner Zeichensprachekennen, dann sind bereits alle Satze der Logik gegeben.
 
-Es ist méglich, und zwar auch nach der alten Auffassung der Logik, von vornherein eine Beschreibung aller ,,wahren“ logischen Satze zu geben.
+Es ist méglich, und zwar auch nach der alten
+Auffassung der Logik, von vornherein eine Beschreibung aller ,,wahren“ logischen Satze zu geben.
 
 Darum kann es in der Logik auch nie Uberraschungen geben.
 
 Ob ein Satz der Logik angehé6rt, kann man berechnen, indem man die logischen Eigenschaften des Sy m bols berechnet.
 
-Und dies tun wir, wenn wir einen logischen Satz , beweisen“. Denn, ohne uns um einen Sinn und eine Bedeutung zu kimmern, bilden wir den logischen Satz aus anderen nach blossen Zeichenregeln.
+Und dies tun wir, wenn wir einen logischen
+Satz , beweisen“. Denn, ohne uns um einen Sinn und eine Bedeutung zu kimmern, bilden wir den logischen Satz aus anderen nach blossen Zeichenregeln.
 
 104
 
@@ -5915,7 +6417,8 @@ logical propositions, and this explains our feeling that, if true, they can only
 
 We can imagine a world in which the axiom of reducibility is not valid. But it is clear that logic has nothing to do with the question whether our world is really of this kind or not.
 
-The logical propositions describe the scaffolding of the world, or rather they present it. They “treat” of nothing. They presuppose that names have meaning, and that elementary propositions have sense. And this is their connexion with the world. It is clear that it must show something about the world that certain combinations of symbols —which essentially have a definite character—are tautologies. Herein lies the decisive point. We said that in the symbols which we use something is arbitrary, something not. In logic only this expresses : but this means that in logic it is not we who express, by means of signs, what we want, but in logic the nature of the essentially necessary signs itself asserts. That is to say, if we know the logical syntax of any sign language, then all the propositions of logic are already given.
+The logical propositions describe the scaffolding of the world, or rather they present it. They
+“treat” of nothing. They presuppose that names have meaning, and that elementary propositions have sense. And this is their connexion with the world. It is clear that it must show something about the world that certain combinations of symbols —which essentially have a definite character—are tautologies. Herein lies the decisive point. We said that in the symbols which we use something is arbitrary, something not. In logic only this expresses : but this means that in logic it is not we who express, by means of signs, what we want, but in logic the nature of the essentially necessary signs itself asserts. That is to say, if we know the logical syntax of any sign language, then all the propositions of logic are already given.
 
 It is possible, also with the old conception of logic, to give at the outset a description of all “ true ”’ logical propositions.
 
@@ -5943,16 +6446,20 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 6.1271
 
-Der Beweis der logischen Satze besteht darin, dass wir sie aus anderen logischen Satzen durch successive Anwendung gewisser Operationen entstehen lassen, die aus den ersten immer wieder Tautologien erzeugen. (Und zwar folgen aus einer Tautologie nur Tautologien.)
+Der Beweis der logischen Satze besteht darin, dass wir sie aus anderen logischen Satzen durch successive Anwendung gewisser Operationen entstehen lassen, die aus den ersten immer wieder
+Tautologien erzeugen. (Und zwar folgen aus einer Tautologie nur Tautologien.)
 
-Nattirlich ist diese Art zu zeigen, dass ihre Satze Tautologien sind, der Logik durchaus unwesentlich. Schon darum, weil die Satze, von welchen der Beweis ausgeht, ja ohne Beweis zeigen miissen, dass sie Tautologien sind.
+Nattirlich ist diese Art zu zeigen, dass ihre
+Satze Tautologien sind, der Logik durchaus unwesentlich. Schon darum, weil die Satze, von welchen der Beweis ausgeht, ja ohne Beweis zeigen miissen, dass sie Tautologien sind.
 
 In der Logik sind Prozess und Resultat aquivalent. (Darum keine Uberraschung.)
 
-Der Beweis in der Logik ist nur ein mechanisches Hilfsmittel zum leichteren Erkennen der Tautologie, wo sie kompliziert ist.
+Der Beweis in der Logik ist nur ein mechanisches Hilfsmittel zum leichteren Erkennen der
+Tautologie, wo sie kompliziert ist.
 
 Es ware ja auch zu merkwiirdig, wenn man einen sinnvollen Satz logisch aus anderen beweisen k6nnte, und einen logischen Satz auch.
-Es ist von vornherein klar, dass der logische Beweis eines sinnvollen Satzes und der Beweis in der Logik zwei ganz verschiedene Dinge sein mussen.
+Es ist von vornherein klar, dass der logische
+Beweis eines sinnvollen Satzes und der Beweis in der Logik zwei ganz verschiedene Dinge sein mussen.
 
 Der sinnvolle Satz sagt etwas aus, und sein
 Beweis zeigt, dass es so ist; in der Logik ist jeder
@@ -5964,9 +6471,11 @@ Immer kann man die Logik so auffassen, dass jeder Satz sein eigener Beweis ist.
 
 Alle Satze der Logik sind gleichberechtigt, es gibt unter ihnen nicht wesentlich Grundgesetze und abgeleitete Satze.
 
-Jede Tautologie zeigt selbst, dass sie eine Tautologie ist.
+Jede Tautologie zeigt selbst, dass sie eine
+Tautologie ist.
 
-Es ist klar, dass die Anzahl der ,,logischen Grundgesetze“ willkiirlich ist, denn man kénnte
+Es ist klar, dass die Anzahl der ,,logischen
+Grundgesetze“ willkiirlich ist, denn man kénnte
 
 166
 
@@ -6023,7 +6532,9 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 6.231
 
-die Logik ja aus Einem Grundgesetz ableiten, indem man einfach z. B. aus Freges Grundgesetzen das logische Produkt bildet. (Frege wiirde vielleicht sagen, dass dieses Grundgesetz nun nicht mehr unmittelbar einleuchte. Aber es ist merkwiirdig, dass ein so exakter Denker wie Frege sich. auf den Grad des Einleuchtens als Kriterium des logischen Satzes berufen hat.)
+die Logik ja aus Einem Grundgesetz ableiten, indem man einfach z. B. aus Freges Grundgesetzen das logische Produkt bildet. (Frege wiirde vielleicht sagen, dass dieses Grundgesetz nun nicht mehr unmittelbar einleuchte. Aber es ist merkwiirdig, dass ein so exakter Denker wie
+Frege sich. auf den Grad des Einleuchtens als
+Kriterium des logischen Satzes berufen hat.)
 
 Die Logik ist keine Lehre, sondern ein Spiegelbild der Welt.
 
@@ -6114,11 +6625,14 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 6.24
 
-Frege sagt, die beiden Ausdriicke haben dieselbe Bedeutung, aber verschiedenen Sinn.
+Frege sagt, die beiden Ausdriicke haben dieselbe
+Bedeutung, aber verschiedenen Sinn.
 
-Das Wesentliche an der Gleichung ist aber, dass sie nicht notwendig ist, um zu zeigen, dass die beiden Ausdriicke, die das Gleichheitszeichen verbindet, dieselbe Bedeutung haben, da sich dies aus den beiden Ausdriticken selbst ersehen lasst.
+Das Wesentliche an der Gleichung ist aber, dass sie nicht notwendig ist, um zu zeigen, dass die beiden
+Ausdriicke, die das Gleichheitszeichen verbindet, dieselbe Bedeutung haben, da sich dies aus den beiden Ausdriticken selbst ersehen lasst.
 
-Und, dass die Satze der Mathematik bewiesen werden k6nnen, heisst ja nichts anderes, als dass ihre Richtigkeit einzusehen ist, ohne dass das, was sie ausdrticken, selbst mit den Tatsachen auf seine Richtigkeit hin verglichen werden muss.
+Und, dass die Satze der Mathematik bewiesen werden k6nnen, heisst ja nichts anderes, als dass ihre Richtigkeit einzusehen ist, ohne dass das, was sie ausdrticken, selbst mit den Tatsachen auf seine
+Richtigkeit hin verglichen werden muss.
 
 Die Identitat der Bedeutung zweier Ausdriicke lasst sich nicht behaupten. Denn um etwas von ihrer Bedeutung behaupten zu kénnen, muss ich ihre Bedeutung kennen: und indem ich ihre Bedeutung kenne, weiss ich, ob sie dasselbe oder verschiedenes bedeuten.
 
@@ -6132,7 +6646,10 @@ Die Rechnung ist kein Experiment.
 
 Die Mathematik ist eine Methode der Logik.
 
-Das Wesentliche der mathematischen Methode ist es, mit Gleichungen zu arbeiten. Auf dieser Methode beruht es némlich, dass jeder Satz der Mathematik sich von selbst verstehen muss.
+Das Wesentliche der mathematischen Methode
+ist es, mit Gleichungen zu arbeiten. Auf dieser
+Methode beruht es némlich, dass jeder Satz der
+Mathematik sich von selbst verstehen muss.
 
 Die Methode der Mathematik, zu ihren Gleichungen zu kommen, ist die Substitutionsmethode.
 
@@ -6206,7 +6723,8 @@ Gat
 
 6.341
 
-Anzahl von Gleichungen zu neuen Gleichungen vor, indem wir, den Gleichungen entsprechend, Ausdriicke durch andere ersetzen.
+Anzahl von Gleichungen zu neuen Gleichungen vor, indem wir, den Gleichungen entsprechend,
+Ausdriicke durch andere ersetzen.
 
 So lautet der Beweis des Satzes 2x 2=4:
 
@@ -6222,13 +6740,16 @@ Das sogenannte Gesetz der Induktion kann jedenfalls kein logisches Gesetz sein, 
 Das Kausalitatsgesetz ist kein Gesetz, sondern die Form eines Gesetzes.
 
 ,Kausalitatsgesetz“, das ist ein Gattungsname.
-Und wie es in der Mechanik, sagen wir, Minimum-Gesetze gibt,—etwa der kleinsten Wirkung—so gibt es in der Physik Kausalitatsgesetze, Gesetze von der Kausalitatsform.
+Und wie es in der Mechanik, sagen wir, Minimum-
+Gesetze gibt,—etwa der kleinsten Wirkung—so gibt es in der Physik Kausalitatsgesetze, Gesetze von der Kausalitatsform.
 
 Man hat ja auch davon eine Ahnung gehabt, dass es ein ,,Gesetz der kleinsten Wirkung“ geben misse, ehe man genau wusste, wie es lautete. (Hier, wie immer, stellt sich das a priori Gewisse als etwas rein Logisches heraus. )
 
-Wir glauben nicht a priori an ein Erhaltungsgesetz, sondern wir wissen a priori die Moglichkeit einer logischen Form.
+Wir glauben nicht a priori an ein Erhaltungsgesetz, sondern wir wissen a priori die
+Moglichkeit einer logischen Form.
 
-Alle jene Satze, wie der Satz vom Grunde, von der Kontinuitat in der Natur, vom kleinsten Aufwande in der Natur etc. etc., alle diese sind Einsichten a priori iber die mégliche Formgebung der Satze der Wissenschaft.
+Alle jene Satze, wie der Satz vom Grunde, von der Kontinuitat in der Natur, vom kleinsten Aufwande in der Natur etc. etc., alle diese sind Einsichten a priori iber die mégliche Formgebung der
+Satze der Wissenschaft.
 
 Die Newtonsche Mechanik z. B. bringt die Weltbeschreibung auf eine einheitliche Form. Denken
 
@@ -6288,13 +6809,28 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 6.342
 
-wir uns eine weisse Flache, auf der unregelmassige schwarze Flecken waren. Wirsagennun: Was fiir ein Bild immer hierdurch entsteht, immer kann ich seiner Beschreibung beliebig nahe kommen, indem ich die Flache mit einem entsprechend feinen quadratischen Netzwerk bedecke und nun von jedem Quadrat sage, dass es weiss oder schwarz ist. Ich werde auf diese Weise die Beschreibung der Flache auf eine einheitliche Form gebracht haben. Diese Form ist beliebig, denn ich hatte mit dem gleichen Erfolge ein Netz aus dreieckigen oder sechseckigen Maschen verwenden kénnen. Es kann sein, dass die Beschreibung mit Hilfe eines Dreiecks-Netzes einfacher geworden ware ; das heisst, dass wir die Flache mit einem gréberen Dreiecks-Netz genauer beschreiben kénnten, als mit einem feineren quadratischen (oder umgekehrt) usw. Den verschiedenen Netzen entsprechen verschiedene Systeme der Weltbeschreibung. Die Mechanik bestimmt eine Form der Weltbeschreibung, indem sie sagt:
-Alle Satze der Weltbeschreibung miissen aus einer Anzahl gegebener Satze—den mechanischen Axiomen—auf eine gegebene Art und Weise erhalten werden. Hierdurch liefert sie die Bausteine zum Bau des wissenschaftlichen Gebaudes und sagt:
-Welches Gebaude immer du auffiihren willst, jedes musst du irgendwie mit diesen und nur diesen Bausteinen zusammenbringen.
+wir uns eine weisse Flache, auf der unregelmassige schwarze Flecken waren. Wirsagennun: Was fiir ein Bild immer hierdurch entsteht, immer kann ich seiner Beschreibung beliebig nahe kommen, indem ich die Flache mit einem entsprechend feinen quadratischen Netzwerk bedecke und nun von jedem
+Quadrat sage, dass es weiss oder schwarz ist. Ich werde auf diese Weise die Beschreibung der Flache auf eine einheitliche Form gebracht haben. Diese
+Form ist beliebig, denn ich hatte mit dem gleichen
+Erfolge ein Netz aus dreieckigen oder sechseckigen
+Maschen verwenden kénnen. Es kann sein, dass die Beschreibung mit Hilfe eines Dreiecks-Netzes einfacher geworden ware ; das heisst, dass wir die
+Flache mit einem gréberen Dreiecks-Netz genauer beschreiben kénnten, als mit einem feineren quadratischen (oder umgekehrt) usw. Den verschiedenen Netzen entsprechen verschiedene Systeme der
+Weltbeschreibung. Die Mechanik bestimmt eine
+Form der Weltbeschreibung, indem sie sagt:
+Alle Satze der Weltbeschreibung miissen aus einer
+Anzahl gegebener Satze—den mechanischen Axiomen—auf eine gegebene Art und Weise erhalten werden. Hierdurch liefert sie die Bausteine zum
+Bau des wissenschaftlichen Gebaudes und sagt:
+Welches Gebaude immer du auffiihren willst, jedes musst du irgendwie mit diesen und nur diesen
+Bausteinen zusammenbringen.
 
-(Wie man mit dem Zahlensystem jede beliebige Anzahl, so muss man mit dem System der Mechanik jeden beliebigen Satz der Physik hinschreiben kénnen.)
+(Wie man mit dem Zahlensystem jede beliebige
+Anzahl, so muss man mit dem System der
+Mechanik jeden beliebigen Satz der Physik
+hinschreiben kénnen.)
 
-Und nun sehen wir die gegenseitige Stellung von Logik und Mechanik. (Man koénnte das Netz auch aus verschiedenartigen Figuren etwa aus Dreiecken und Sechsecken bestehen lassen.) Dass sich ein Bild, wie das vorhin erwahnte, durch ein Netz von gegebener Form beschreiben lasst, sagt
+Und nun sehen wir die gegenseitige Stellung von Logik und Mechanik. (Man koénnte das Netz auch aus verschiedenartigen Figuren etwa aus
+Dreiecken und Sechsecken bestehen lassen.) Dass sich ein Bild, wie das vorhin erwahnte, durch ein
+Netz von gegebener Form beschreiben lasst, sagt
 
 174
 
@@ -6302,7 +6838,8 @@ Und nun sehen wir die gegenseitige Stellung von Logik und Mechanik. (Man koénnt
 
 TRACTATUS LOGICO-PHILOSOPHICUS
 
-Let us imagine a white surface with irregular black spots. We now say: Whatever kind of picture these make I can always get as near as I like to its description, if I cover the surface with a sufficiently fine square network and now say of every square that it is white or black.
+Let us imagine a white surface with irregular black spots. We now say: Whatever kind of picture these make I can always get as near as
+I like to its description, if I cover the surface with a sufficiently fine square network and now say of every square that it is white or black.
 In this way I shall have brought the description of the surface to a unified form. This form is arbitrary, because I could have applied with equal success a net with a-triangular or hexagonal mesh. It can happen that the description would have been simpler with the aid of a triangular mesh; that is to say we might have described the surface more accurately with a triangular, and coarser, than with the finer square mesh, or vice versa, and so on. To the different networks correspond different systems of describing the world. Mechanics determine a form of description by saying: All propositions in the description of the world must be obtained in a given way from a number of given propositions—the mechanical axioms. It thus provides the bricks for building the edifice of science, and says:
 Whatever building thou. wouldst erect, thou shalt construct it in some manner with these bricks and these alone.
 
@@ -6331,9 +6868,11 @@ iiber das Bild nichts aus. (Denn dies gilt fiir jedes Bild dieser Art.) Das aber
 So auch sagt es nichts tiber die Welt aus, dass sie sich durch die Newtonsche Mechanik beschreiben lasst ; wohl aber, dass sie sich so durch jene beschreiben lasst, wie dies eben der Fall ist.
 Auch das sagt etwas tiber die Welt, dass sie sich durch die eine Mechanik einfacher beschreiben lasst, als durch die andere.
 
-Die Mechanik ist ein Versuch, alle wahren Satze, die wir zur Weltbeschreibung brauchen, nach Einem Plane zu konstruieren.
+Die Mechanik ist ein Versuch, alle wahren
+Satze, die wir zur Weltbeschreibung brauchen, nach Einem Plane zu konstruieren.
 
-Durch den ganzen logischen Apparat hindurch sprechen die physikalischen Gesetze doch von den Gegenstanden der Welt.
+Durch den ganzen logischen Apparat hindurch sprechen die physikalischen Gesetze doch von den
+Gegenstanden der Welt.
 
 Wir diirfen nicht vergessen, dass die Weltbeschreibung durch die Mechanik immer die ganz allgemeine ist. Es ist in ihr z. B. nie von bestimmten materiellen Punkten die Rede, sondern immer nur von irgend welchen.
 
@@ -6365,7 +6904,8 @@ TRACTATUS LOGICO-PHILOSOPHICUS
 
 the picture. (For this holds of every picture of this kind.) But zs does characterize the picture, the fact, namely, that it can be completely described by a definite net of defiuzte fineness.
 
-So too the fact that it can be described by Newtonian mechanics asserts nothing about the world; but zkzs asserts something, namely, that it can be described in that particular way in which as a matter of fact it is described. The fact, too, that it can be described more simply by one system of mechanics than by another says something about the world.
+So too the fact that it can be described by
+Newtonian mechanics asserts nothing about the world; but zkzs asserts something, namely, that it can be described in that particular way in which as a matter of fact it is described. The fact, too, that it can be described more simply by one system of mechanics than by another says something about the world.
 
 Mechanics is an attempt to construct according to a single plan all ¢vve propositions which we need for the description of the world.
 
@@ -6399,12 +6939,15 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 Wir kénnen keinen Vorgang mit dem ,,Ablauf der Zeit‘ vergleichen—diesen gibt es nicht—, sondern nur mit einem anderen Vorgang (etwa mit dem Gang des Chronometers).
 
-Daher ist die Beschreibung des zeitlichen Verlaufs nur so méglich, dass wir uns auf einen anderen Vorgang stiitzen.
+Daher ist die Beschreibung des zeitlichen
+Verlaufs nur so méglich, dass wir uns auf einen anderen Vorgang stiitzen.
 
-Ganz Analoges gilt fiir den Raum. Wo man z. B. sagt, es kénne keines von zwei Ereignissen (die sich gegenseitig ausschliessen) eintreten, weil keine Ursache vorhanden sei, warum das eine eher als das andere eintreten solle, da handelt es sich in Wirklichkeit darum, dass man gar nicht eines der beiden Ereignisse beschreiben kann, wenn nicht irgend eine Asymmetrie vorhanden ist.
+Ganz Analoges gilt fiir den Raum. Wo man z. B. sagt, es kénne keines von zwei Ereignissen
+(die sich gegenseitig ausschliessen) eintreten, weil keine Ursache vorhanden sei, warum das eine eher als das andere eintreten solle, da handelt es sich in Wirklichkeit darum, dass man gar nicht eines der beiden Ereignisse beschreiben kann, wenn nicht irgend eine Asymmetrie vorhanden ist.
 Und wenn eine solche Asymmetrie vorhanden ist, so kénnen wir diese als Ursache des Eintreffens des einen und Nicht-Eintreffens des anderen auffassen.
 
-Das Kant’sche Problem von der rechten und linken Hand, die man nicht zur Deckung bringen kann, besteht schon in der Ebene, ja im eindimensionalen Raum, wo die beiden kongruenten Figuren a und b auch nicht zur Deckung gebracht werden kénnen, ohne aus diesem Raum
+Das Kant’sche Problem von der rechten und linken Hand, die man nicht zur Deckung bringen kann, besteht schon in der Ebene, ja im eindimensionalen Raum, wo die beiden kongruenten
+Figuren a und b auch nicht zur Deckung gebracht werden kénnen, ohne aus diesem Raum
 
 1c
 
@@ -6429,7 +6972,8 @@ Or 2-82
 
 TRACTATUS LOGICO-PHILOSOPHICUS
 
-6.3611 We cannot compare any process with the ‘‘ passage of time’’—there is no such thing—but only with another process (say, with the movement of the chronometer).
+6.3611 We cannot compare any process with the
+‘‘ passage of time’’—there is no such thing—but only with another process (say, with the movement of the chronometer).
 
 Hence the description of the temporal sequence of events is only possible if we support ourselves on another process.
 
@@ -6476,25 +7020,33 @@ wir das einfachste Gesetz annehmen, das mit unseren Erfahrungen in Einklang zu b
 
 Dieser Vorgang hat aber keine logische, sondern nur eine psychologische Begriindung.
 
-Es ist klar, dass kein Grund vorhanden ist, zu glauben, es werde nun auch wirklich der einfachste Fall eintreten.
+Es ist klar, dass kein Grund vorhanden ist, zu glauben, es werde nun auch wirklich der einfachste
+Fall eintreten.
 
-Dass die Sonne morgen aufgehen wird, ist eine Hypothese ; und das heisst: wir wissen nicht, ob sie aufgehen wird.
+Dass die Sonne morgen aufgehen wird, ist eine
+Hypothese ; und das heisst: wir wissen nicht, ob sie aufgehen wird.
 
 Einen Zwang, nach dem Eines geschehen musste, weil etwas anderes geschehen ist, gibtes nicht. Es gibt nur eine logische Notwendigkeit.
 
-Der ganzen modernen Weltanschauung liegt die Tauschung zugrunde, dass die sogenannten Naturgesetze die Erklarungen der Naturerscheinungen seien.
+Der ganzen modernen Weltanschauung liegt die
+Tauschung zugrunde, dass die sogenannten Naturgesetze die Erklarungen der Naturerscheinungen seien.
 
-So bleiben sie bei den Naturgesetzen als bei etwas Unantastbarem stehen, wie die alteren bet Gott und dem Schicksal.
+So bleiben sie bei den Naturgesetzen als bei etwas Unantastbarem stehen, wie die alteren bet
+Gott und dem Schicksal.
 
-Und sie haben ja beide Recht, und Unrecht. Die Alten sind allerdings insofern klarer, als sie einen klaren Abschluss anerkennen, wahrend es bei dem neuen System scheinen soll, als sei alles erklart.
+Und sie haben ja beide Recht, und Unrecht. Die
+Alten sind allerdings insofern klarer, als sie einen klaren Abschluss anerkennen, wahrend es bei dem neuen System scheinen soll, als sei alles erklart.
 
 Die Welt ist unabhangig von meinem Willen.
 
-Auch wenn alles, was wir wiinschen, geschahe, so ware dies doch nur, sozusagen, eine Gnade des Schicksals, denn es ist kein logischer Zusammenhang zwischen Willen und Welt, der dies verbirgte, und den angenommenen physikalischen Zusammenhang k6nnten wir doch nicht selbst wieder wollen.
+Auch wenn alles, was wir wiinschen, geschahe, so ware dies doch nur, sozusagen, eine Gnade des
+Schicksals, denn es ist kein logischer Zusammenhang zwischen Willen und Welt, der dies verbirgte, und den angenommenen physikalischen
+Zusammenhang k6nnten wir doch nicht selbst wieder wollen.
 
 Wie es nur eine logische Notwendigkeit gibt, so gibt esauch nur eine logische Unméoglichkeit.
 
-Dass z. B. zwei Farben zugleich an einem Ort des Gesichtsfeldes sind, ist unmdéglich und zwar logisch unméglich, denn es ist durch die logische Struktur der Farbe ausgeschlossen.
+Dass z. B. zwei Farben zugleich an einem Ort des Gesichtsfeldes sind, ist unmdéglich und zwar logisch unméglich, denn es ist durch die logische
+Struktur der Farbe ausgeschlossen.
 
 180
 
@@ -6554,9 +7106,14 @@ LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
 6.422
 
-Denken wir daran, wie sich dieser Widerspruch in der Physik darstellt: Ungefahr so, dass ein Teilchen nicht zu gleicher Zeit zwei Geschwindigkeiten haben kann; das heisst, dass es nicht zu gleicher Zeit an zwei Orten sein kann; das heisst, dass Teilchen an verschiedenen Orten zu Einer Zeit nicht identisch sein kénnen.
+Denken wir daran, wie sich dieser Widerspruch in der Physik darstellt: Ungefahr so, dass ein
+Teilchen nicht zu gleicher Zeit zwei Geschwindigkeiten haben kann; das heisst, dass es nicht zu gleicher Zeit an zwei Orten sein kann; das heisst, dass Teilchen an verschiedenen Orten zu Einer Zeit nicht identisch sein kénnen.
 
-(Es ist klar, dass das logische Produkt zweier Elementarsatze weder eine Tautologie noch eine Kontradiktion sein kann. Die Aussage, dass ein Punkt des Gesichtsfeldes zu gleicher Zeit zwei verschiedene Farben hat, ist eine Kontradiktion.)
+(Es ist klar, dass das logische Produkt zweier
+Elementarsatze weder eine Tautologie noch eine
+Kontradiktion sein kann. Die Aussage, dass ein
+Punkt des Gesichtsfeldes zu gleicher Zeit zwei
+verschiedene Farben hat, ist eine Kontradiktion.)
 
 Alle Satze sind gleichwertig.
 
@@ -6566,7 +7123,8 @@ In der Welt ist alles wie es ist und geschieht alles wie es geschieht ; es gibt 
 Wenn es einen Wert gibt, der Wert hat, so muss er ausserhalb alles Geschehens und So-Seins liegen.
 Denn alles Geschehen und So-Sein ist zufallig.
 
-Was es nicht-zufallig macht, kann nicht in der Welt liegen, denn sonst ware dies wieder zufallig.
+Was es nicht-zufallig macht, kann nicht in der
+Welt liegen, denn sonst ware dies wieder zufallig.
 
 Es muss ausserhalb der Welt liegen.
 
@@ -6580,7 +7138,9 @@ Die Ethik ist transscendental.
 
 (Ethik und Aesthetik sind Eins.)
 
-Der erste Gedanke bei der Aufstellung eines ethischen Gesetzes von der Form ,,du sollst... .“ ist: Und was dann, wenn ich es nicht tue? Es ist aber klar, dass die Ethik nichts mit Strafe und Lohn 1m gewohnlichen Sinne zu tun hat. Also muss diese Frage nach den Folgen einer Handlung belanglos sein.—Zum Mindesten diirfen diese Folgen nicht Ereignisse sein. Denn etwas muss doch an jener Fragestellung richtig sein. Es muss
+Der erste Gedanke bei der Aufstellung eines ethischen Gesetzes von der Form ,,du sollst... .“ ist: Und was dann, wenn ich es nicht tue? Es ist aber klar, dass die Ethik nichts mit Strafe und
+Lohn 1m gewohnlichen Sinne zu tun hat. Also muss diese Frage nach den Folgen einer Handlung belanglos sein.—Zum Mindesten diirfen diese
+Folgen nicht Ereignisse sein. Denn etwas muss doch an jener Fragestellung richtig sein. Es muss
 
 182
 
@@ -6637,30 +7197,39 @@ LOGISCH PHILOSOPHISCHE ABHANDLUNG
 
 6.4312
 
-zwar eine Art von ethischem Lohn und ethischer Strafe geben, aber diese miissen in der Handlung selbst liegen.
+zwar eine Art von ethischem Lohn und ethischer
+Strafe geben, aber diese miissen in der Handlung selbst liegen.
 
-(Und das ist auch klar, dass der Lohn etwas Angenehmes, die Strafe etwas Unangenehmes sein muss. )
+(Und das ist auch klar, dass der Lohn etwas
+Angenehmes, die Strafe etwas Unangenehmes sein muss. )
 
 Vom Willen als dem Trager des Ethischen kann nicht gesprochen werden.
 
 Und der Wille als Phanomen interessiert nur die Psychologie.
 
-Wenn das gute oder bése Wollen die Welt andert, so kann es nur die Grenzen der Welt andern, nicht die Tatsachen; nicht das, was durch die Sprache ausgedriickt werden kann.
+Wenn das gute oder bése Wollen die Welt andert, so kann es nur die Grenzen der Welt andern, nicht die Tatsachen; nicht das, was durch die
+Sprache ausgedriickt werden kann.
 
-Kurz, die Welt muss dann dadurch tiberhaupt eine andere werden. Sie muss sozusagen als Ganzes abnehmen oder zunehmen.
+Kurz, die Welt muss dann dadurch tiberhaupt eine andere werden. Sie muss sozusagen als
+Ganzes abnehmen oder zunehmen.
 
 Die Welt des Gliicklichen ist eine andere als die des Ungliicklichen.
 
 Wie auch beim Tod die Welt sich nicht andert, sondern aufhort.
 
-Der Tod ist kein Ereignis des Lebens. Den Tod erlebt man nicht.
+Der Tod ist kein Ereignis des Lebens. Den
+Tod erlebt man nicht.
 
-Wenn man unter Ewigkeit nicht unendliche Zeitdauer, sondern Unzeitlichkeit versteht, dann lebt der ewig, der in der Gegenwart lebt.
+Wenn man unter Ewigkeit nicht unendliche
+Zeitdauer, sondern Unzeitlichkeit versteht, dann lebt der ewig, der in der Gegenwart lebt.
 
-Unser Leben ist ebenso endlos, wie unser Gesichtsfeld grenzenlos ist.
+Unser Leben ist ebenso endlos, wie unser
+Gesichtsfeld grenzenlos ist.
 
-Die zeitliche Unsterblichkeit der Seele des Menschen, das heisst also ihr ewiges Fortleben auch nach dem Tode, ist nicht nur auf keine Weise verbiirgt, sondern vor allem leistet diese Annahme gar nicht das, was man immer mit ihr erreichen wollte. Wird denn dadurch ein Ratsel gelést, dass ich ewig fortlebe? Ist denn dieses ewige Leben dann nicht ebenso ratselhaft wie das gegenwartige?
-Die Lésung des Ratsels des Lebens in Raum und Zeit liegt ausserhalb von Raum und Zeit.
+Die zeitliche Unsterblichkeit der Seele des
+Menschen, das heisst also ihr ewiges Fortleben auch nach dem Tode, ist nicht nur auf keine Weise verbiirgt, sondern vor allem leistet diese Annahme gar nicht das, was man immer mit ihr erreichen wollte. Wird denn dadurch ein Ratsel gelést, dass ich ewig fortlebe? Ist denn dieses ewige Leben dann nicht ebenso ratselhaft wie das gegenwartige?
+Die Lésung des Ratsels des Lebens in Raum und
+Zeit liegt ausserhalb von Raum und Zeit.
 
 184
 
@@ -6747,7 +7316,8 @@ Skeptizismus ist nicht unwiderleglich, sondern offenbar unsinnig, wenn er bezwei
 
 Denn Zweifel kann nur bestehen, wo eine Frage besteht ; eine Frage nur, wo eine Antwort besteht; und diese nur, wo etwas gesagt werden kann.
 
-Wir fiihlen, dass selbst, wenn alle méglichen wissenschaftlichen Fragen beantwortet sind, unsere Lebensprobleme noch gar nicht beriihrt sind.
+Wir fiihlen, dass selbst, wenn alle méglichen wissenschaftlichen Fragen beantwortet sind, unsere
+Lebensprobleme noch gar nicht beriihrt sind.
 Freilich bleibt dann eben keine Frage mehr; und eben dies ist die Antwort.
 
 Die Lésung des Problems des Lebens merkt man am Verschwinden dieses Problems.
@@ -6820,7 +7390,8 @@ The right method of philosophy would be this.
 
 LOGISCH-PHILOSOPHISCHE ABHANDLUNG
 
-eigentlich die: Nichts zu sagen, als was sich sagen lasst, also Sdtze der Naturwissenschaft—also etwas, was mit Philosophie nichts zu tun hat—, und dann immer, wenn ein anderer etwas Metaphysisches sagen wollte, ihm nachzuweisen, dass er gewissen Zeichen in seinen Satzen keine Bedeutung gegeben hat. Diese Methode ware fir den anderen unbefriedigend—er hatte nicht das Gefiihl, dass wir ihn Philosophie lehrten—aber sie ware die einzig streng richtige.
+eigentlich die: Nichts zu sagen, als was sich sagen lasst, also Sdtze der Naturwissenschaft—also etwas, was mit Philosophie nichts zu tun hat—, und dann immer, wenn ein anderer etwas Metaphysisches sagen wollte, ihm nachzuweisen, dass er gewissen
+Zeichen in seinen Satzen keine Bedeutung gegeben hat. Diese Methode ware fir den anderen unbefriedigend—er hatte nicht das Gefiihl, dass wir ihn Philosophie lehrten—aber sie ware die einzig streng richtige.
 
 Meine Sdtze erlautern dadurch, dass sie der, welcher mich versteht, am Ende als unsinnig erkennt, wenn er durch sie—auf ihnen—iiber sie hinausgestiegen ist. (Er muss sozusagen die Leiter wegwerfen, nachdem er auf ihr hinaufgestiegen ist.)
 
@@ -6858,11 +7429,17 @@ geometry is, 6.35 (1) intuitions, scientific principles as, 6.34 no part of expe
 6.33
 what logic’s being, consists in,
 53-4731
-Accident, none in logic, 2.012 Aesthetics, 6.421 (3) Affirmation, logical property of,
+Accident, none in logic, 2.012
+Aesthetics, 6.421 (3)
+Affirmation, logical property of,
 6.231 (1)
-Alphabet, 4.016 (2) Ambiguity, of ‘“ property ’ and other words, 4.123 (3) Analysis of propositions, 2.0201,
+Alphabet, 4.016 (2)
+Ambiguity, of ‘“ property ’ and other words, 4.123 (3)
+Analysis of propositions, 2.0201,
 3-201, 3.25, 4.221 (1)
-‘* Ambulo,’”’ a composite proposition, 4,032 (2) Analytical propositions, 6.11 Application, successive defined, 5.2521 (1) equivalent to ‘‘and so on”,
+‘* Ambulo,’”’ a composite proposition, 4,032 (2)
+Analytical propositions, 6.11
+Application, successive defined, 5.2521 (1) equivalent to ‘‘and so on”,
 5.2523
 Argument function cannot be its own,
 
@@ -6870,7 +7447,8 @@ Argument function cannot be its own,
 
 places, and generality,
 4.0411 (2)
-Assertion and deducibility, 5.124 (1) cannot give a sense, 4.064 Assertion sign, meaningless,
+Assertion and deducibility, 5.124 (1) cannot give a sense, 4.064
+Assertion sign, meaningless,
 4-442 (2)
 Atomic facts (Sachverhalt) are combinations of things,
 2.01, 2.03
@@ -6878,7 +7456,9 @@ are mutually independent,
 2.061, 2.062, 4.27 (2)
 number of combinations of,
 4-27 (1)
-possible infinity of, 4.2211 possibility of, 2.012, 2.0124 possibility of occurrence of things in, 2.0121 (2) relation to elementary propositions, 4.21, 4.25 relation to facts, 2 relation to propositions, 4.1 structure of, 2.032 Axiom of Infinity, 5.535 (2, 3) Axiom of Reducibility, 6.1232,
+possible infinity of, 4.2211 possibility of, 2.012, 2.0124 possibility of occurrence of things in, 2.0121 (2) relation to elementary propositions, 4.21, 4.25 relation to facts, 2 relation to propositions, 4.1 structure of, 2.032
+Axiom of Infinity, 5.535 (2, 3)
+Axiom of Reducibility, 6.1232,
 6.1233
 
 Brackets, their importance, 5.461
@@ -6894,7 +7474,8 @@ I9I
 
 INDEX
 
-Case, the (dev Fall) and substance, 2.024 and the world, 1 equated with fact, 2 is existence of atomic facts, 2 Causality: no causal nexus,
+Case, the (dev Fall) and substance, 2.024 and the world, 1 equated with fact, 2 is existence of atomic facts, 2
+Causality: no causal nexus,
 5.136, 5.1361
 Causality, law of as limit of the describable,
 6.362
@@ -6902,7 +7483,12 @@ cannot be said, 6.36 (2) is form of a law, 6.32, 6.321,
 6.361
 Certainty as limiting case of probability,
 5.152 (3)
-of truth of tautology, 4.464 (1) opposed to possibility and impossibility, 4.464 (2) Clarity : everything can be said and thought clearly, 4.116 Classes, theory of, superfluous in mathematics, 6.031 (1) Colloquial language. See Ordinary language Colour a form of objects, 2.0251 logical structure of, 6.3751 ‘*Complex,’’ a formal concept,
+of truth of tautology, 4.464 (1) opposed to possibility and impossibility, 4.464 (2)
+Clarity : everything can be said and thought clearly, 4.116
+Classes, theory of, superfluous in mathematics, 6.031 (1)
+Colloquial language. See Ordinary language
+Colour a form of objects, 2.0251 logical structure of, 6.3751
+‘*Complex,’’ a formal concept,
 4.1272 (7, 8)
 Complexes and definition, 3.24 (4) given only by descriptions,
 3.24 (2)
@@ -6910,7 +7496,8 @@ how perceived, 5.5423 propositions about, in internal relation to a statement ab
 3.24 (I)
 statements about, analysable,
 2.0201
-Configuration of objects, 2.0272, 3.21. (See also Structure) Constant : expression as,
+Configuration of objects, 2.0272, 3.21. (See also Structure)
+Constant : expression as,
 3.312 (2)
 Contradiction. (See also Denial) defined, 4.46 (4)
 
@@ -6926,7 +7513,9 @@ between objects and picture elements, 2.13
 
 of configuration of simple signs and objects, 3.21
 
-Darwinian theory, irrelevant to philosophy, 4.1122 Death, 6.431, 6.4311 Deducibility and identity, 5.141 and obviousness, 5.1363 and relative content, 5.14 and structure, 5.13 relation to form, illustrated,
+Darwinian theory, irrelevant to philosophy, 4.1122
+Death, 6.431, 6.4311
+Deducibility and identity, 5.141 and obviousness, 5.1363 and relative content, 5.14 and structure, 5.13 relation to form, illustrated,
 5.1311 (1)
 Definition as analysis, 3.26 as rule of translation, 3.343 effect upon _ signification,
 3.261 (1)
@@ -6950,11 +7539,13 @@ of ‘ range’, 4.463 of ‘sign’, 3.32 of ‘ simple sign ’, 3.201 of ‘s
 2.032
 of ‘successive application ’,
 5.2521 (1)
-of ‘ successor ’, 4.1252 (4) of ‘ tautology ’, 4.46 (4) of ‘ truth-grounds ’, 5.101 (2) of ‘ truth-operations ’, 5.234 of ‘ truth-possibilities ’, 4.3 only an expedient in presentation, 4.242 rules for, 5.451 (2) Denia} as determining logical place,
+of ‘ successor ’, 4.1252 (4) of ‘ tautology ’, 4.46 (4) of ‘ truth-grounds ’, 5.101 (2) of ‘ truth-operations ’, 5.234 of ‘ truth-possibilities ’, 4.3 only an expedient in presentation, 4.242 rules for, 5.451 (2)
+Denia} as determining logical place,
 4.0641
 by means of what is common to all negation symbols,
 5.512 (2)
-is an operation, 5.2341 (2) needs a single definition, 5.451 possibility of, presupposed in affirmation, 5.44 (4) occurrence of, does not characterize sense, 4.0621 (2) reverses sense, 5.2341 (3) Denial, sign of corresponds to nothing in reality, 4.0621 does not refer to an object,
+is an operation, 5.2341 (2) needs a single definition, 5.451 possibility of, presupposed in affirmation, 5.44 (4) occurrence of, does not characterize sense, 4.0621 (2) reverses sense, 5.2341 (3)
+Denial, sign of corresponds to nothing in reality, 4.0621 does not refer to an object,
 5-44 (5)
 Description of a fact by a proposition,
 4.023 (3)
@@ -6966,17 +7557,29 @@ of reality by a proposition,
 
 of states of affairs, 3.144
 
-of the world Descriptions, systems of, 6.341 Distinguishability, 2.02331 ‘“ Dynamic models’, 4.04 (2)
+of the world
+Descriptions, systems of, 6.341
+Distinguishability, 2.02331
+‘“ Dynamic models’, 4.04 (2)
 
-Ego, the non-psychological, 5.641 Elucidation of primitive signs,
+Ego, the non-psychological, 5.641
+Elucidation of primitive signs,
 3.263
 Equality, meaning of sign of,
 6.23 (1)
-Equations as expressing substitutability, O.245(2) characterize a
+Equations as expressing substitutability,
+O.245(2) characterize a
 6.2323
-not needed to express synonymity, 6.232 (2) Equiprobability, 5.154 (3) Essence and general form of proposition, 5.471 of notation, 3.342 of pictorial nature, 4.013 of propositions, 3.341, 4.027,
+not needed to express synonymity, 6.232 (2)
+Equiprobability, 5.154 (3)
+Essence and general form of proposition, 5.471 of notation, 3.342 of pictorial nature, 4.013 of propositions, 3.341, 4.027,
 4.03, 4.016, 4.5 (2), 5-471
-of representation, 4.016 of symbol, 3.341, 3.343, 4.465 of the world, 5.4711 Essential property, of a thing, to be a possible constituent of atomic fact, 2.011 Eternity, 6.4311 Ethics, 6.421, 6.422 Existence of atomic facts, 2.11, 4.1 of logical place, 3.4 Expedients, in logic, 5.452
+of representation, 4.016 of symbol, 3.341, 3.343, 4.465 of the world, 5.4711
+Essential property, of a thing, to be a possible constituent of atomic fact, 2.011
+Eternity, 6.4311
+Ethics, 6.421, 6.422
+Existence of atomic facts, 2.11, 4.1 of logical place, 3.4
+Expedients, in logic, 5.452
 
 standpoint,
 
@@ -6994,10 +7597,16 @@ Expressions—continued guarantee existence of the logical place, 3.4 have meani
 
 presented by a_ variable,
 3-313 (1)
-the proposition is a function of them, 3.318 the term defined, 3.31 (1) External property, 2.01231, 2.0233. (See also Internal property) “Fact’’, a formal concept,
+the proposition is a function of them, 3.318 the term defined, 3.31 (1)
+External property, 2.01231, 2.0233. (See also Internal property)
+“Fact’’, a formal concept,
 4.1272 (7, 8)
 
-Facts (Tatsache). (See also States of affairs and Atomic facts) and pictures, 2.1, 2.11 compose the world, 1.1, 1.2 existence of, 2 mutual independence of, 1.21 negative, 2.06 (2) required for expression of sense, 3.142 the world divides into, 1.2 totality of, 1.11 Fate, and the ancients, 6.372 (1) Feature, explained, 4.1221 Features of symbols, express formal properties, 4.125 (6) Form. (See also Possibility) and possibility of structure,
+Facts (Tatsache). (See also States of affairs and Atomic facts) and pictures, 2.1, 2.11 compose the world, 1.1, 1.2 existence of, 2 mutual independence of, 1.21 negative, 2.06 (2) required for expression of sense, 3.142 the world divides into, 1.2 totality of, 1.11
+Fate, and the ancients, 6.372 (1)
+Feature, explained, 4.1221
+Features of symbols, express formal properties, 4.125 (6)
+Form. (See also Possibility) and possibility of structure,
 2.033
 and substance, 2.025 cannot be said to have properties, 4.1241 general, of propositions, 4.5,
 5:47
@@ -7016,13 +7625,19 @@ of objects, 2.0141, 2.0233,
 
 of propositions, 3.311 of reality, 2.18 of representation defined, 2.151 function of, in pictures, 2.22 is shown forth, 2.172 of the world consists of objects
 2.022-3
-of values ofa variable, 4.1271 (2) Formal, equated with logical Gr2 (1) Formal concept already given with object to which it applies, 4.12721 as primitive idea, 4.12721 characteristics of, 4.126 (5, 7) defined, 4.126 (1) examples of, 4.1272 (7, 8) expressed by variables,
+of values ofa variable, 4.1271 (2)
+Formal, equated with logical
+Gr2 (1)
+Formal concept already given with object to which it applies, 4.12721 as primitive idea, 4.12721 characteristics of, 4.126 (5, 7) defined, 4.126 (1) examples of, 4.1272 (7, 8) expressed by variables,
 4.126 (8), 4.127
 opposed to “ proper ”’ concept,
 4.126 (2)
-questions about existence of, senseless, 4.127 Formal law, as determining formal series, 5.501 (6) Formal properties connexion with structure,
+questions about existence of, senseless, 4.127
+Formal law, as determining formal series, 5.501 (6)
+Formal properties connexion with structure,
 5.321
-explained, 4.122 (1) expressed by features of symbols, 4.126 (6) Formal series defined, 4.1252 (1)
+explained, 4.122 (1) expressed by features of symbols, 4.126 (6)
+Formal series defined, 4.1252 (1)
 
 194
 
@@ -7032,14 +7647,16 @@ example of, 4.45 (2) expression for general term of,
 5.2522
 general term of, 4.1273 (2) needs variables, 4.1273 of truth functions, 5.1 (1) progress from term to term of,
 5.252
-Freedom of the will, 5.1362 (1) Frege, 3.143, 3.318, 3.325, 4.063
+Freedom of the will, 5.1362 (1)
+Frege, 3.143, 3.318, 3.325, 4.063
 
 (1), 4.1272 (8), 4.1273,
 4.4431, 5.02 (3), 5-132 (4),
 5:42, 5451. 54735 (1),
 
 5.521, 6.1271, 6.232 (1)
-Frequency, of occurrence of events, 5.154 (1) ‘Function ’’, a formal concept,
+Frequency, of occurrence of events, 5.154 (1)
+‘Function ’’, a formal concept,
 4.1273 (7, 8)
 Function and composition, 5.47 (3) cannot be its own argument,
 3-333) 5-251
@@ -7059,11 +7676,15 @@ mathematics,
 
 symbol for, occurs as an argument, 5.523 symbolism for, makes constants prominent, 5.522 refers to logical prototype,
 5.522
-Geometrical place, bility, 3.411 Geometry, as a priori, 6.35 (1) God, 6.432, 6.372 (1) “ Green is green ’’, 3.323 (3)
+Geometrical place, bility, 3.411
+Geometry, as a priori, 6.35 (1)
+God, 6.432, 6.372 (1)
+“ Green is green ’’, 3.323 (3)
 
 and possi-
 
-Hertz, 4.04 (2), 6.361 Hieroglyphic writing, 4.016
+Hertz, 4.04 (2), 6.361
+Hieroglyphic writing, 4.016
 
 Idealists, their explanation of
 seeing spatial relations,
@@ -7101,19 +7722,28 @@ has only psychological foundation, 6.3631 (1)
 
 INDEX
 
-Induction, law of not a logical law, 6.31 not a priori, 6.31 Inference is a priori, 5.133 “ Laws of ’’, senseless, 5.132(4) Internal properties. (See also Formal properties) and features, 4.1221 and inconceivability, 4.123 (1) and structure, 4.122 (2) knowledge of, needed for knowledge of objects, 2.01231 of a proposition, describe reality, 4.023 (4) of possible states of affairs,
+Induction, law of not a logical law, 6.31 not a priori, 6.31
+Inference is a priori, 5.133
+“ Laws of ’’, senseless, 5.132(4)
+Internal properties. (See also
+Formal properties) and features, 4.1221 and inconceivability, 4.123 (1) and structure, 4.122 (2) knowledge of, needed for knowledge of objects, 2.01231 of a proposition, describe reality, 4.023 (4) of possible states of affairs,
 4.124 (1), 4.125
-their holding is shown, 4.122(4) Internal relations and deducibility, 5.131 and definition of formal series,
+their holding is shown, 4.122(4)
+Internal relations and deducibility, 5.131 and definition of formal series,
 4.1252 (1)
 between structures of propositions, 5.2 equivalent to operations, 5.232 of statement about a complex to a statement about constituents, 3.24 (1) representation as an instance,
 4.014 (I)
-Internal similarity, 4.0141 “Ts,”’ meanings of, 3.323 (2)
+Internal similarity, 4.0141
+“Ts,”’ meanings of, 3.323 (2)
 
-Language (See also Ordinary Language) able to express every sense,
+Language (See also Ordinary
+Language) able to express every sense,
 4.022 (1)
-as supplying intuition, 6.233 “ critique of ’’, 4.0031 disguises the thought, 4.002 (4) is totality of propositions,
+as supplying intuition, 6.233
+“ critique of ’’, 4.0031 disguises the thought, 4.002 (4) is totality of propositions,
 4.001
-limits of my, 5.6 logic of, 4.002 (3), 4.003 (1) translation of, 3.343 Law of least action, 6.3211
+limits of my, 5.6 logic of, 4.002 (3), 4.003 (1) translation of, 3.343
+Law of least action, 6.3211
 
 196
 
@@ -7121,7 +7751,8 @@ Laws of nature, not explanations,
 
 6.371
 
-Life, the problem of, 6.52, 6.521 Logic. (See also Logical proposi-
+Life, the problem of, 6.52, 6.521
+Logic. (See also Logical proposi-
 
 tions) all is accident outside, 6.3 all questions of, answerable off-hand, 5.551 (1) and mechanics, 6.342 application of, 5.5521, 5.557 as all-embracing, world reflecting, 5.511 calculation in, 6.121 (1) cannot cross limits of world,
 
@@ -7196,13 +7827,17 @@ proof in, 6.126 (2-4), 6.1262 propositions of, say nothing,
 5-43 (2)
 reflects the world, 6.13 (1) role of postulation in, 6.1223 searches for regularity, 6.3 simplicity of, 5.4541 whole philosophy of, 6.113 why called theory of forms,
 6.1224
-“‘ zero-method ”’ in, 6.121 (2) Logical, equated with formal,
+“‘ zero-method ”’ in, 6.121 (2)
+Logical, equated with formal,
 6.12 (1)
 Logical constants disappearance of, 5.441 do not represent, 4.0312 (2) only one of them, 5.47 (4),
 5-472
-there are none, 5.4 Logical coordinates, as determining logical place, 3.41 Logical forms, are anumerical,
+there are none, 5.4
+Logical coordinates, as determining logical place, 3.41
+Logical forms, are anumerical,
 4.128 (1)
-Logical grammar, 3.325 (1) (See also Logical syntax) “‘ Logical objects ’’, there are no,
+Logical grammar, 3.325 (1) (See also Logical syntax)
+“‘ Logical objects ’’, there are no,
 4-441, 5-4
 Logical place (See also Logical space) denial as determining, 4.0641 proposition determines one,
 3-42 (1)
@@ -7283,12 +7918,17 @@ Mathematics—continued method of, working with equations, 6.2341 no accidental 
 6.031 (2)
 proof in, significance of, 6.2321 propositions of all self-evident, 6.2341 are equations, 6.2 (2) as links in inference, 6.211 express no thoughts, 6.21 show logic of the world, 6.22 uses method of substitution,
 6.24 (1)
-Mauthner, 4.0031 Mechanics its generality, 6.3432 nature of, 6.343 relation to logic, 6.342 Microcosm, the, 5.63 Meaning of names, 3.3 of primitive signs, 3.263 Modus Ponens, 6.1264 (2)
+Mauthner, 4.0031
+Mechanics its generality, 6.3432 nature of, 6.343 relation to logic, 6.342
+Microcosm, the, 5.63
+Meaning of names, 3.3 of primitive signs, 3.263
+Modus Ponens, 6.1264 (2)
 
 Multiplicity and number of dimensions of signs, 5.474 and symbol for generality,
 4.0411 (3)
 
-cannot be represented, 4.041 the same in the proposition and the state of affairs represented, 4.04 Mystical, the, 6.44, 6.45, 6.522
+cannot be represented, 4.041 the same in the proposition and the state of affairs represented, 4.04
+Mystical, the, 6.44, 6.45, 6.522
 
 Names
 
@@ -7395,7 +8035,8 @@ can only be named, 3.221
 
 cannot be asserted, 3.221
 
-common characteristics of, not shown by similarity of Signs, 3.322
+common characteristics of, not shown by similarity of
+Signs, 3.322
 
 configuration of, 3.21
 
@@ -7420,7 +8061,8 @@ Obviousness, and deducibility,
 
 5-1363
 
-Occam’s razor, 3.328, 5.47321 (1) Operations
+Occam’s razor, 3.328, 5.47321 (1)
+Operations
 
 assert nothing, 5.25 (2)
 
@@ -7477,9 +8119,11 @@ adjust-
 
 Philosophy
 
-an activity, not a _ theory, A112 (2)
+an activity, not a _ theory,
+A112 (2)
 
-and the Darwinian theory, Anin22
+and the Darwinian theory,
+Anin22
 
 danger of confusion with psychology, 4.1121 (3)
 
@@ -7513,7 +8157,9 @@ thinkable,
 
 INDEX
 
-Philosophy—continued of states of affairs, 2.014, 2.202, right method of, 6.53 2.203 value of questions about pur- how shown, 5.525 (2) pose of symbolism in, of structure is form, 2.033 6.211 (1) ‘“Postulation’’ of “logical Physical laws, refer to obejcts of truths’, 6:122¢ the world, 6.3431 Primitive ideas, formal concepts Pictures as, 4.12721 and logical space, 2.11 Primitive signs
+Philosophy—continued of states of affairs, 2.014, 2.202, right method of, 6.53 2.203 value of questions about pur- how shown, 5.525 (2) pose of symbolism in, of structure is form, 2.033 6.211 (1) ‘“Postulation’’ of “logical
+Physical laws, refer to obejcts of truths’, 6:122¢ the world, 6.3431 Primitive ideas, formal concepts
+Pictures as, 4.12721 and logical space, 2.11 Primitive signs
 
 are compared with reality,
 2228
@@ -7526,7 +8172,8 @@ include representing relation,
 logical are thoughts, 3.
 propositions as, 4.03 (3) the term defined, 2.181 made by us, 2.1 none a priori true, 2.224, 2.225 possibility of, requires substance, 2.0212 propositions are, 4.012 propositions as, of reality,
 4.021
-represent their sense, 2.221 Possibility, 2.0122-3 and conceivability, 3.02 and form of representation,
+represent their sense, 2.221
+Possibility, 2.0122-3 and conceivability, 3.02 and form of representation,
 2.151
 and logic, 2.0121 (3), 5.473 (2) and logical place, 3.411 and nature of the world, 3.3421 of atomic facts, 2.012, 2.0124 of connexion of things,
 
@@ -7586,17 +8233,23 @@ unit of, 5.155
 
 INDEX
 
-Problems, the deepest, are no problems, 4.003 (3) Projection and translation, 4.0141 method of, as thought, 3.11 (2) possibility of, belongs to proposition, 3.13 (2) Proof in logic, a mechanical expedient, 6.1263 of significant proposition contrasted with proof in logic, 6.1263 of twice two, 6.241 Propositional connexion (Satzverband), 4.221 Propositional sign as determining logical place,
+Problems, the deepest, are no problems, 4.003 (3)
+Projection and translation, 4.0141 method of, as thought, 3.11 (2) possibility of, belongs to proposition, 3.13 (2)
+Proof in logic, a mechanical expedient, 6.1263 of significant proposition contrasted with proof in logic, 6.1263 of twice two, 6.241
+Propositional connexion (Satzverband), 4.221
+Propositional sign as determining logical place,
 3.41
 cannot contain itself, 3.332 defined, 3.12 elements of, 3.2 essential nature of, 3.1431 (1) is a fact, 3.14, 3.143 relation of, to proposition, elgi V sense of, needs no explanation,
 4-02, 4.021
-truth table as, 4.44, 4.442 (1) Propositional variable ~ bar symbol for, 5.501 defined, 3.313 (3) determination of values of,
+truth table as, 4.44, 4.442 (1)
+Propositional variable ~ bar symbol for, 5.501 defined, 3.313 (3) determination of values of,
 3.316
 expresses a formal concept,
 4.126 (8)
 every variable conceivable as,
 3-314
-relation to logical form, 3.315 Propositions _ accidental features of, 3.34 about complexes, 3.24 all of equal value, 6.4
+relation to logical form, 3.315
+Propositions _ accidental features of, 3.34 about complexes, 3.24 all of equal value, 6.4
 
 always complete pictures,
 5-156 (4)
@@ -7742,13 +8395,20 @@ Psychology,
 
 and philosophy,
 
-Range, defined, 4.463 Reality as existence of atomic facts,
+Range, defined, 4.463
+Reality as existence of atomic facts,
 2.06 (1)
 completely described by proposition, 4.023 (2) described by internal properties of proposition,
 4.023 (4)
-empirical, bounded by totality of objects, 5.5561 (1) form of, 2.18 how linked to pictures, 2.1511- 2AUST2I logical features of, 4.023 (5) not pictured by tautology or contradiction, 4.462 pictures are models of, 2.12 pictures compared with, 2.21, D2E3 proposition as picture of,
+empirical, bounded by totality of objects, 5.5561 (1) form of, 2.18 how linked to pictures, 2.1511- 2AUST2I logical features of, 4.023 (5) not pictured by tautology or contradiction, 4.462 pictures are models of, 2.12 pictures compared with, 2.21,
+D2E3 proposition as picture of,
 4.01 (I), 4.021
-propositions are with, 4.05 total, is the world, 2.063 Representation, logic of, 4.015 (See also Form of representation) Representing relation, belongs to the picture, 2.1513 Right and left hand, Kantian problem of, 6.36111 Rules, as equivalent to symbols,
+propositions are with, 4.05 total, is the world, 2.063
+Representation, logic of, 4.015
+(See also Form of representation)
+Representing relation, belongs to the picture, 2.1513
+Right and left hand, Kantian problem of, 6.36111
+Rules, as equivalent to symbols,
 5-514
 Russell, 3.318, 3.325, 3-331, 3-333
 4.0031, 4.12721, 4.1272 (8),
@@ -7764,9 +8424,11 @@ compared
 
 Russell’s paradox, 3.333 (4)
 
-Saying by propositions, 4.022 (2) impossibility of, what we cannot think, 5.61 (4) Scaffolding, logical, 3.42 (3),
+Saying by propositions, 4.022 (2) impossibility of, what we cannot think, 5.61 (4)
+Scaffolding, logical, 3.42 (3),
 4.023 (5), 6.124
-Scepticism, 6.51 (1) Self-evidence (See also Obviousness) how discarded in logic, 5.4731 not a criterion of logical propositions, 6.1271 of mathematical propositions,
+Scepticism, 6.51 (1)
+Self-evidence (See also Obviousness) how discarded in logic, 5.4731 not a criterion of logical propositions, 6.1271 of mathematical propositions,
 6.2341
 Sense and deducibility, 5.122 cannot be supplied by assertion, 4.064 characterized by expressions,
 3.31 (1)
@@ -7851,16 +8513,24 @@ that one proposition follows from another, 4.1211 (2) that the world is my world
 
 the inexpressible, 6.522 what it says, by proposition,
 4.461 (1)
-Sight, field of, 5.633, 5.6331 Sign and symbol, 3.326 application of, 3.262 as likeness of the signified,
+Sight, field of, 5.633, 5.6331
+Sign and symbol, 3.326 application of, 3.262 as likeness of the signified,
 4.012
-as perceptible part of symbol, Salk, 3ag2 cannot receive a wrong sense,
+as perceptible part of symbol,
+Salk, 3ag2 cannot receive a wrong sense,
 5-4732
-complex, 3.1432 equivalence of, 5.47321 (2) how it determines a logical form, 3.327 identity of tokens of, 3.203 possible, 5.473 (2) primitive (See Primitive signs) propositional (See Propositional sign) simple, 3.201, 3.202 the same, may belong to different symbols, 3.321 unused, 3.328 (1) Similes, 4.015 Simplicity of objects, 2.02, 2.021 ‘‘ Socrates is identical ’’,
+complex, 3.1432 equivalence of, 5.47321 (2) how it determines a logical form, 3.327 identity of tokens of, 3.203 possible, 5.473 (2) primitive (See Primitive signs) propositional (See Propositional sign) simple, 3.201, 3.202 the same, may belong to different symbols, 3.321 unused, 3.328 (1)
+Similes, 4.015
+Simplicity of objects, 2.02, 2.021
+‘‘ Socrates is identical ’’,
 5-473 (2), 5-4733 (3)
 Solipsism.
-coincides with realism, 5.64 correct in intention, 5.62 Soul, 5.5421 (See also Subject) Space a form of objects, 2.0251 congruence in, 6.36111 geometrical figures cannot contradict laws of, 3.032 logical (See Logical space) spatial objects must hie in,
+coincides with realism, 5.64 correct in intention, 5.62
+Soul, 5.5421 (See also Subject)
+Space a form of objects, 2.0251 congruence in, 6.36111 geometrical figures cannot contradict laws of, 3.032 logical (See Logical space) spatial objects must hie in,
 2.0131 (1)
-spatial objects unthinkable apart from, 2.0121 (4) symmetry in, 6.3611 (3) visual, 2.0131 (2) ‘“‘ Spatial spectacles ’’, 4.0412
+spatial objects unthinkable apart from, 2.0121 (4) symmetry in, 6.3611 (3) visual, 2.0131 (2)
+‘“‘ Spatial spectacles ’’, 4.0412
 
 204
 
@@ -7884,7 +8554,11 @@ is a limit of the world, 5.632,
 5-641 (3)
 no such thing exists, 5.542 (1),
 5-631 (1)
-Substance of the world, identified with objects, 2.021 exists independently of what is the case, 2.024 is form and content, 2.025 Successor, definition of, 4.1252(4) Superstition, 5.1361 (2) Symbolizing, methods of, 3.322 Symbols and signs, 3.326 as equivalent to rules, 5.541 composite, criterion of,
+Substance of the world, identified with objects, 2.021 exists independently of what is the case, 2.024 is form and content, 2.025
+Successor, definition of, 4.1252(4)
+Superstition, 5.1361 (2)
+Symbolizing, methods of, 3.322
+Symbols and signs, 3.326 as equivalent to rules, 5.541 composite, criterion of,
 5.5261 (2)
 difference of, 3.323 (3) different, may have common sign, 3.321 equated with expressions, 3.31
 
@@ -7949,7 +8623,8 @@ says nothing, 4.461 (1), 5.142,
 shared by propositions,
 5-143 (1)
 
-shows that it is a tautology, O127(2)
+shows that it is a tautology,
+O127(2)
 
 Theory of knowledge, how related to psychology and philosophy, 4.1121 (2)
 
@@ -7960,7 +8635,8 @@ Theory of types, 3.331-3.333,
 
 INDEX
 
-Things (See Objects) Thinkable and picturable, 3.001 and possible, 3.02 is demarcated by philosophy,
+Things (See Objects)
+Thinkable and picturable, 3.001 and possible, 3.02 is demarcated by philosophy,
 4.114
 only uniform connexions are,
 6.361
@@ -7968,26 +8644,34 @@ Thought a priori, criterion of, 3.04 as a logical picture, 3 as method of projec
 3211 (2)
 contains possibility of a state of affairs, 3.02 (r) disguised by language, 4.002(4) expressed by signs, 3.1 form of, 4.002 (4) how expressed in propositions,
 3.2
-is applied propositional sign, 3°39 is the significant proposition, 4 Time a form of objects, 2.0251 ‘‘ passage ”’ of, 6.3611 (1) sequence of events in,
+is applied propositional sign, 3°39 is the significant proposition, 4
+Time a form of objects, 2.0251
+‘‘ passage ”’ of, 6.3611 (1) sequence of events in,
 6.3611 (1, 2)
-temporal objects unthinkable apart from, 2.0121 (4) Totality of atomic facts, 2.05 Translation and projection, 4.0141
+temporal objects unthinkable apart from, 2.0121 (4)
+Totality of atomic facts, 2.05
+Translation and projection, 4.0141
 
 as criterion for ‘‘ what is
 common’’ to symbols,
 3-343
 
-Truth and falsity, not coordinate relations, 4.061 concept of, explained, 4.063 concept of, Frege’s account false, 4.431 (3) its connexion with pictorial nature of proposition, 4.06 not a property, 6.111 Truth-arguments, elementary propositions are, 5.01
+Truth and falsity, not coordinate relations, 4.061 concept of, explained, 4.063 concept of, Frege’s account false, 4.431 (3) its connexion with pictorial nature of proposition, 4.06 not a property, 6.111
+Truth-arguments, elementary propositions are, 5.01
 
 Truth-conditions groups of, can be ordered in a series, 4.45 how expressed, 4.442 (4) of propositions, and truth possibilities of elementary propositions, 4.41 symbolism for, 4.43 relation to truth-possibilities,
 4-431 (1)
 Truth-functions and truth-operations, 5.3 (2, 3) are results of operations, 5.234 can be ordered in series, 5.1 (1) general form of, 6 (1) not material functions, 5.44 (1) notations for, 3.3441 of two variables,
 5.101 (1)
-result from application of simultaneous denial, Spe ( 1) the term introduced, 5.
+result from application of simultaneous denial,
+Spe ( 1) the term introduced, 5.
 Truth-grounds and deducibility, 5.11, 5.12,
 5.121
 as measure of probability, 5.15,
 5-151
-defined, 5.101 (2) Truth-operations and truth-functions, 5.3 (2, 3) defined, 5.234 Truth-possibilities defined, 4.3 of combinations of elementary propositions, 4.28 schemata for, 4.31
+defined, 5.101 (2)
+Truth-operations and truth-functions, 5.3 (2, 3) defined, 5.234
+Truth-possibilities defined, 4.3 of combinations of elementary propositions, 4.28 schemata for, 4.31
 
 itemized,
 
@@ -8005,11 +8689,13 @@ of propositions, 4.02, 4.024
 
 INDEX
 
-of synonyms, 4.243 Unspeakable, the, and _ philos-
+of synonyms, 4.243
+Unspeakable, the, and _ philos-
 
 ophy, 4.115
 
-Value, 6.4, 6.41 Variable (See also Propositional
+Value, 6.4, 6.41
+Variable (See also Propositional
 
 variable)
 
@@ -8118,7 +8804,8 @@ ANC ANG OOO AUT OO NU OO aN
 
 x
 
-The International Library
+The
+International Library
 
 OF
 PSYCHOLOGY, PHILOSOPHY
@@ -8134,7 +8821,8 @@ The older philosophers were preoccupied by metaphysical interests which for the 
 
 Published by
 
-ROUTLEDGE & KEGAN PAUL LTD BROADWAY HOUSE: 68-74 CARTER LANE, LONDON, E.C.4.
+ROUTLEDGE & KEGAN PAUL LTD
+BROADWAY HOUSE: 68-74 CARTER LANE, LONDON, E.C.4.
 
 1959
 
@@ -8146,7 +8834,8 @@ SS SAS AS AS AS AS AS AS AS ASASASS
 
 ss
 
-INTERNATIONAL LIBRARY OF PSYCHOLOGY, PHILOSOPHY AND SCIENTIFIC METHOD
+INTERNATIONAL LIBRARY OF PSYCHOLOGY,
+PHILOSOPHY AND SCIENTIFIC METHOD
 
 All prices are net
 
@@ -8158,7 +8847,8 @@ The Mind and its Place in Nature. By C. D. Broad. £1 15s.
 Thought and the Brain. By Henri Piéron. Trans. by C. K. Ogden. £1.
 The Nature of Laughter. By J. C. Gregory. 18s.
 
-The Gestalt Theory and the Problem of Configuration. By Bruno Petermann. Illustrated. £1 5s.
+The Gestalt Theory and the Problem of Configuration. By Bruno
+Petermann. Illustrated. £1 5s.
 
 Principles of Gestalt Psychology. By K. Koffka. £2 2s.
 Analysis of Perception. By J. R. Smythies. £1 1s.
@@ -8172,7 +8862,8 @@ Problems of Personality: a Volume of Essays in honour of Morton Prince. Edited b
 
 Personality. By R.G. Gordon. £1 3s.
 
-ANALYSIS The Practice and Theory of Individual Psychology. By Alfred Adler £1 5s.
+ANALYSIS
+The Practice and Theory of Individual Psychology. By Alfred Adler £1 5s.
 
 Psychological Types. By C. G. Jung. Translated with a Foreword by H. Godwin Baynes. £1 12s.
 
@@ -8227,7 +8918,8 @@ ANIMAL PSYCHOLOGY, BIOLOGY, ETC.
 
 The Mentality of Apes, with an Appendix on the Psychology of Chimpanzees. By W. Koehler. With 9 plates and 19 figures. £1 5s.
 
-The Psychology of Animals, in Relation to Human Psychology. By F. Alverdes. 15s.
+The Psychology of Animals, in Relation to Human Psychology. By
+F. Alverdes. 15s.
 
 The Social Insects: Their Origin and Evolution. By William Morton Wheeler. With 48 plates. £1 8s.
 
@@ -8256,12 +8948,14 @@ Foreword by Jacob Epstein. £1 ls.
 
 The Metaphysical Foundations of Modern Physical Science, with special reference to Man’s Relation to Nature. By E. A. Burtt. £1 8s.
 
-Bentham’s Theory of Fictions. Edited with an Introduction and Notes by C. K. Ogden. With three plates. £1 ls.
+Bentham’s Theory of Fictions. Edited with an Introduction and
+Notes by C. K. Ogden. With three plates. £1 ls.
 
 Ideology and Utopia: an Introduction to the Sociology of Knowledge.
 By Karl Mannheim. £1 8s.
 
-The Philosophy of Peirce. Selected Writings. Edited by Justus Biichler. £1 15s.
+The Philosophy of Peirce. Selected Writings. Edited by Justus
+Biichler. £1 15s.
 
 Ethics and the History of Philosophy: Selected Essays. By C. D.
 Broad. £1 3s.
@@ -8279,9 +8973,11 @@ Reasons and Faiths. By Ninian Smart. £1 5s.
 
 LOGIC
 
-Tractatus Logico-Philosophicus. By L. Wittgenstein. German text, with an English Translation en regard, and an Introduction by Bertrand Russell, F.R.S. £1.
+Tractatus Logico-Philosophicus. By L. Wittgenstein. German text, with an English Translation en regard, and an Introduction by
+Bertrand Russell, F.R.S. £1.
 
-Foundations of Geometry and Induction. By Jean Nicod. With an Introduction by Bertrand Russell, F.R.S. £1 3s.
+Foundations of Geometry and Induction. By Jean Nicod. With an
+Introduction by Bertrand Russell, F.R.S. £1 3s.
 
 The Foundations of Mathematics, and other Logical Essays. By F. P.
 Ramsey. £1 3s.
@@ -8302,11 +8998,13 @@ By C. D. Broad. £1 12s.
 
 Dynamic Social Research. By John T. Haderand E.C. Lindeman. 18s.
 
-The Limits of Science: Outline of Logic and of the Methodology of the Exact Sciences. By Leon Chwistek. Introduction and Appendix by H. C. Brodie. £1 12s.
+The Limits of Science: Outline of Logic and of the Methodology of the Exact Sciences. By Leon Chwistek. Introduction and
+Appendix by H. C. Brodie. £1 12s.
 
 HISTORY, ETC.
 
-An Historical Introduction to Modern Psychology. By Gardner Murphy. With a Supplement by H. Kluver. £2.
+An Historical Introduction to Modern Psychology. By Gardner
+Murphy. With a Supplement by H. Kluver. £2.
 
 The History of Materialism and Criticism of its Present Importance.
 By F. A. Lange. Introduction by Bertrand Russell. £2 10s.
@@ -8325,14 +9023,17 @@ Plato’s Theory of Education. By R. C. Lodge, F.R.S. (Canada). £1 3s.
 Plato’s Theory of Art. By R. C. Lodge. £1 5s.
 The Philosophy of Plato. By R. C. Lodge. £1 8s.
 
-Plato’s Phaedo. A translation with an Introduction, Notes and Appendices, by R. S. Bluck. £1 Is.
+Plato’s Phaedo. A translation with an Introduction, Notes and
+Appendices, by R. S. Bluck. £1 Is.
 
 Plato’s Theory of Knowledge. The Theaetetus and the Sophist of Plato.
 Translated, with a Running Commentary, by F. M. Cornford. £1 8s.
 
 Plato’s Cosmology: The Timaeus of Plato. Translated, with a Running Commentary, by F. M. Cornford. £1 12s.
 
-Plato and Parmenides. Parmenides’ “‘ Way of Truth ’’ and Plato’s ‘**Parmenides ’’. Translated with an Introduction and Running Commentary, by F. M. Cornford. £1 4s.
+Plato and Parmenides. Parmenides’ “‘ Way of Truth ’’ and Plato’s
+‘**Parmenides ’’. Translated with an Introduction and Running
+Commentary, by F. M. Cornford. £1 4s.
 
 Aristotle’s Theory of Contrariety. By John P. Anton. £1 5s.
 

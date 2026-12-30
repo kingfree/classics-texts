@@ -35,7 +35,8 @@ A.D. 1582
 
 With Annotations
 
-The Whole Revised and Diligently Compared with the Latin Vulgate by Bishop Richard Challoner A.D. 1749-1752
+The Whole Revised and Diligently Compared with the Latin Vulgate by Bishop Richard Challoner
+A.D. 1749-1752
 
 VOLUME III:  THE NEW TESTAMENT OF OUR LORD AND SAVIOUR JESUS CHRIST
 
@@ -43,7 +44,9 @@ CREDITS
 
 Without the assistance of many individuals and groups, this text of the Douay-Rheims Version of the Holy Bible would not be available for the Project Gutenberg collection.  Our most grateful and sincere thanks goes to those at 'Catholic Software' who have provided the electronic plain texts of the 73 books of the Bible.  'Catholic Software' also produces a Douay Bible program on CD-ROM that features a fully searchable Douay-Rheims Bible, footnotes, Latin text and dictionary, topical index, maps, Biblical art gallery, and other features.  For more information of this and many other products contact:
 
-Catholic Software Box 1914 Murray, KY 42071
+Catholic Software
+Box 1914
+Murray, KY 42071
 (502) 753-8198
 http://www.catholicity.com/market/CSoftware/ waubrey@aol.com
 
@@ -128,7 +131,8 @@ And Esron begot Aram.
 
 1:11. And Josias begot Jechonias and his brethren in the transmigration of Babylon.
 
-1:12. And after the transmigration of Babylon, Jechonias begot Salathiel.  And Salathiel begot Zorobabel.
+1:12. And after the transmigration of Babylon, Jechonias begot
+Salathiel.  And Salathiel begot Zorobabel.
 
 1:13. And Zorobabel begot Abiud.  And Abiud begot Eliacim.  And Eliacim begot Azor.
 
@@ -1335,7 +1339,8 @@ All his followers must deny themselves.
 
 16:11. Why do you not understand that it was not concerning bread I said to you:  Beware of the leaven of the Pharisees and Sadducees?
 
-16:12. Then they understood that he said not that they should beware of the leaven of bread, but of the doctrine of the Pharisees and Sadducees.
+16:12. Then they understood that he said not that they should beware of the leaven of bread, but of the doctrine of the Pharisees and
+Sadducees.
 
 16:13. And Jesus came into the quarters of Cesarea Philippi:  and he asked his disciples, saying:  Whom do men say that the Son of man is?
 
@@ -1491,7 +1496,8 @@ Scandalize thee. . .That is, cause thee to offend.
 
 18:20. For where there are two or three gathered together in my name, there am I in the midst of them.
 
-There am I in the midst of them. . .This is understood of such assemblies only as are gathered in the name and authority of Christ; and in unity of the church of Christ.  St. Cyprian, De Unitate Ecclesiae.
+There am I in the midst of them. . .This is understood of such assemblies only as are gathered in the name and authority of Christ; and in unity of the church of Christ.  St. Cyprian, De Unitate
+Ecclesiae.
 
 18:21. Then came Peter unto him and said:  Lord, how often shall my brother offend against me, and I forgive him?  till seven times?
 
@@ -2668,7 +2674,8 @@ Christ heals the sick of the palsy.  He calls Matthew and excuses his disciples.
 
 2:14. And when he was passing by, he saw Levi, the son of Alpheus, sitting at the receipt of custom; and he saith to him:  Follow me.  And rising up, he followed him.
 
-2:15. And it came to pass as he sat at meat in his house, many Publicans and sinners sat down together with Jesus and his disciples.
+2:15. And it came to pass as he sat at meat in his house, many
+Publicans and sinners sat down together with Jesus and his disciples.
 For they, with Jesus who also followed him.  For they were many, who also followed him.
 
 2:16. And the scribes and the Pharisees, seeing that he ate with publicans and sinners, said to his disciples:  Why doth your master eat and drink with publicans and sinners?
@@ -4304,7 +4311,8 @@ Luke Chapter 3
 
 John's mission and preaching.  Christ is baptized by him.
 
-3:1. Now in the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and Philip his brother tetrarch of Iturea and the country of Trachonitis, and Lysanias tetrarch of Abilina:
+3:1. Now in the fifteenth year of the reign of Tiberius Caesar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and Philip his brother tetrarch of Iturea and the country of
+Trachonitis, and Lysanias tetrarch of Abilina:
 
 3:2. Under the high priests Anna and Caiphas:  the word of the Lord was made unto John, the son of Zachary, in the desert.
 
@@ -5441,7 +5449,8 @@ Depart, and get thee hence, for Herod hath a mind to kill thee.
 
 13:32. And he said to them:  Go and tell that fox:  Behold, I cast out devils and do cures, to-day and to-morrow, and the third day I am consummated.
 
-13:33. Nevertheless, I must walk to-day and to-morrow and the day following, because it cannot be that a prophet perish, out of Jerusalem.
+13:33. Nevertheless, I must walk to-day and to-morrow and the day following, because it cannot be that a prophet perish, out of
+Jerusalem.
 
 13:34. Jerusalem, Jerusalem, that killest the prophets; and stonest them that are sent to thee, how often would I have gathered thy children as the bird doth her brood under her wings, and thou wouldest not?
 
@@ -8282,7 +8291,8 @@ Take him you, and crucify him:  for I find no cause in him.
 
 19:12. And from henceforth Pilate sought to release him.  But the Jews cried out, saying:  If thou release this man, thou art not Caesar's friend.  For whosoever maketh himself a king speaketh against Caesar.
 
-19:13. Now when Pilate had heard these words, he brought Jesus forth and sat down in the judgment seat, in the place that is called Lithostrotos, and in Hebrew Gabbatha.
+19:13. Now when Pilate had heard these words, he brought Jesus forth and sat down in the judgment seat, in the place that is called
+Lithostrotos, and in Hebrew Gabbatha.
 
 19:14. And it was the parasceve of the pasch, about the sixth hour:  and he saith to the Jews:  Behold your king.
 
@@ -9657,7 +9667,8 @@ And they caused great joy to all the brethren.
 15:13. And after they had held their peace, James answered, saying:
 Men, brethren, hear me.
 
-15:14. Simon hath related how God first visited to take to the Gentiles, a people to his name.
+15:14. Simon hath related how God first visited to take to the
+Gentiles, a people to his name.
 
 15:15. And to this agree the words of the prophets, as it is written:
 
@@ -10823,7 +10834,8 @@ He declares who are the true Jews.
 
 2:23. Thou, that makest thy boast of the law, by transgression of the law dishonourest God.
 
-2:24. (For the name of God through you is blasphemed among the Gentiles, as it is written.)
+2:24. (For the name of God through you is blasphemed among the
+Gentiles, as it is written.)
 
 2:25. Circumcision profiteth indeed, if thou keep the law:  but if thou be a transgressor of the law, thy circumcision is made uncircumcision.
 
@@ -11716,7 +11728,8 @@ He concludes with salutations, bidding them beware of all that should oppose the
 
 16:14. Salute Asyncritus, Phlegon, Hermas, Patrobas, Hermes:  and the brethren that are with them.
 
-16:15. Salute Philologus and Julia, Nereus and his sister, and Olympias:  and all the saints that are with them.
+16:15. Salute Philologus and Julia, Nereus and his sister, and
+Olympias:  and all the saints that are with them.
 
 16:16. Salute one another with an holy kiss.  All the churches of Christ salute you.
 
@@ -12317,7 +12330,8 @@ One bread. . .or, as it may be rendered, agreeably both to the Latin and Greek, 
 
 1 Corinthians Chapter 11
 
-Women must have a covering over their heads.  He blameth the abuses of their love feasts and upon that occasion treats of the Blessed Sacrament.
+Women must have a covering over their heads.  He blameth the abuses of their love feasts and upon that occasion treats of the Blessed
+Sacrament.
 
 11:1. Be ye followers of me, as I also am of Christ.
 
@@ -12729,7 +12743,8 @@ Of collection of alms.  Admonitions and salutations.
 
 16:4. And if it be meet that I also go, they shall go with me.
 
-16:5. Now I will come to you, when I shall have passed through Macedonia.  For I shall pass through Macedonia.
+16:5. Now I will come to you, when I shall have passed through
+Macedonia.  For I shall pass through Macedonia.
 
 16:6. And with you perhaps I shall abide, or even spend the winter: that you may bring me on my way whithersoever I shall go.
 
@@ -15302,7 +15317,8 @@ An evangelist. . .a diligent preacher of the gospel.
 
 4:8. As to the rest, there is laid up for me a crown of justice which the Lord the just judge will render to me in that day:  and not only to me, but to them also that love his coming.  Make haste to come to me quickly.
 
-4:9. For Demas hath left me, loving this world, and is gone to Thessalonica:
+4:9. For Demas hath left me, loving this world, and is gone to
+Thessalonica:
 
 4:10. Crescens into Galatia, Titus into Dalmatia.
 
@@ -15684,7 +15700,8 @@ The office of a high priest.  Christ is our high priest.
 
 5:9. And being consummated, he became, to all that obey him, the cause of eternal salvation:
 
-5:10. Called by God a high priest, according to the order of Melchisedech.
+5:10. Called by God a high priest, according to the order of
+Melchisedech.
 
 5:11. Of whom we have much to say and hard to be intelligibly uttered: because you are become weak to hear.
 
@@ -16867,7 +16884,8 @@ Amen.
 
 THE FIRST EPISTLE OF ST. JOHN THE APOSTLE
 
-The same vein of divine love and charity towards our neighbour, which runs throughout the Gospel written by the beloved disciple and Evangelist, St. John, is found also in his Epistles.  He confirms the two principal mysteries of faith:  The mystery of the Trinity and the mystery of the incarnation of Jesus Christ the Son of God.  The sublimity and excellence of the evangelical doctrine he declares:  And this commandment we have from God, that he, who loveth God, love also his brother (chap. 4,21).  And again:  For this is the charity of God, that we keep his commandments, and:  His commandments are not heavy (chap. 5,3).  He shews how to distinguish the children of God from those of the devil:  marks out those who should be called Antichrists: describes the turpitude and gravity of sin.  Finally, he shews how the sinner may hope for pardon.  It was written, according to Baronius' account, sixty-six years after our Lord's Ascension.
+The same vein of divine love and charity towards our neighbour, which runs throughout the Gospel written by the beloved disciple and
+Evangelist, St. John, is found also in his Epistles.  He confirms the two principal mysteries of faith:  The mystery of the Trinity and the mystery of the incarnation of Jesus Christ the Son of God.  The sublimity and excellence of the evangelical doctrine he declares:  And this commandment we have from God, that he, who loveth God, love also his brother (chap. 4,21).  And again:  For this is the charity of God, that we keep his commandments, and:  His commandments are not heavy (chap. 5,3).  He shews how to distinguish the children of God from those of the devil:  marks out those who should be called Antichrists: describes the turpitude and gravity of sin.  Finally, he shews how the sinner may hope for pardon.  It was written, according to Baronius' account, sixty-six years after our Lord's Ascension.
 
 1 John Chapter 1
 
@@ -18366,7 +18384,10 @@ The explication of certaine vvordes in this translation, not familiar to the vul
 
 A
 
-Abstracted.  Dravven avvay.  [James 1:14] Acquisition.  Getting, purchasing.  [Eph 1:14] Aduent.  The comming.  [Matt 24:27] Adulterating.  Corrupting.  [2 Cor 2:17]  The Greeke vvord signifieth to
+Abstracted.  Dravven avvay.  [James 1:14]
+Acquisition.  Getting, purchasing.  [Eph 1:14]
+Aduent.  The comming.  [Matt 24:27]
+Adulterating.  Corrupting.  [2 Cor 2:17]  The Greeke vvord signifieth to
   to make commoditie of the vvord of God, as vulgar Vinteners do of their
   vvine.  Vvhereby is expressed the peculiar trade of al Heretikes, and
   exceding proper to the Protestants, that so corrupt Scriptures
@@ -18378,7 +18399,8 @@ Abstracted.  Dravven avvay.  [James 1:14] Acquisition.  Getting, purchasing.  [E
   entirely, in the same sense and sort as the fathers left them to the
   Church, interpreting them by the same Spirit by vvhich they vvere
   vvritten or spoken.
-Agnition.  Knovvledge or acknovvledging.  [Philemon 1:6] Allegorie.  A Mystical speache, more then the bare letter.  [Gal 4:24]
+Agnition.  Knovvledge or acknovvledging.  [Philemon 1:6]
+Allegorie.  A Mystical speache, more then the bare letter.  [Gal 4:24]
   Here vve learne that the holy Scriptures haue beside the litteral
   sense, a deeper spiritual and more principal meaning:  which is not
   only to be taken of the holy vvordes, but of the very factes and
@@ -18386,23 +18408,34 @@ Agnition.  Knovvledge or acknovvledging.  [Philemon 1:6] Allegorie.  A Mystical 
   significatiue ouer and aboue the letter.
 Amen.  What is it vvhen our Lord saith, Amen, amen?  He doth much commend
   and vrge the thing he so vttereth, doubling it.  Amen in Hebrue
-  signifieth verum, a truth.  [John 8:34] Anathema.  By vse of Scripture is either that vvhich by separation from
+  signifieth verum, a truth.  [John 8:34]
+Anathema.  By vse of Scripture is either that vvhich by separation from
   profane vse, and by dedication to God, is holy, dreadful, and not
   vulgarly to be touched:  or contrarievvise, that which is reiected,
   seuered or abandoned from God, as cursed and detested, and therfore is
-  to be auoided.  [Rom 9:3] Archisynagogue.  Cheefe gouerner of a Synagogue.  [Mark 5:22] Assist.  Signifieth the Angels standing and attending, alvvaies readie
-  to doe their ministerie.  [Luke 1:19] Assumption.  Christs departure out of this vvorld by his death and
-  Ascension.  [Luke 9:51] Azymes.  Vnleauened bread.  [Matt 26:17]
+  to be auoided.  [Rom 9:3]
+Archisynagogue.  Cheefe gouerner of a Synagogue.  [Mark 5:22]
+Assist.  Signifieth the Angels standing and attending, alvvaies readie
+  to doe their ministerie.  [Luke 1:19]
+Assumption.  Christs departure out of this vvorld by his death and
+  Ascension.  [Luke 9:51]
+Azymes.  Vnleauened bread.  [Matt 26:17]
 
 C
 
 Calumniate.  By this vvord is signified violent oppression by vvord or
-  deede.  [Luke 3:14] Catechizeth, and, Catechized.  He catechizeth that teacheth the
+  deede.  [Luke 3:14]
+Catechizeth, and, Catechized.  He catechizeth that teacheth the
   principles of the Christian faith:  and they that heare and learne,
   are catechized, and are therfore called often in the Annotations,
-  Catechumens.  [Gal 6:6] Character.  A marke or stampe.  [Apoc 13:16] Commessations.  Immoderate bankets, and belly cheere, vvith vvanton
-  riotousnes.  [Gal 5:21] Condigne.  Comparable.  [Rom 8:18] Contristate.  This vvord signifieth to make heauie and sad.  [Eph 4:30] Cooperate.  Signifieth vvorking vvith others, likevvise Cooperation,
-  Cooperatours.  [Rom 8:28] Corbana.  This Corbana was a place about the Temple, which receiued the
+  Catechumens.  [Gal 6:6]
+Character.  A marke or stampe.  [Apoc 13:16]
+Commessations.  Immoderate bankets, and belly cheere, vvith vvanton
+  riotousnes.  [Gal 5:21]
+Condigne.  Comparable.  [Rom 8:18]
+Contristate.  This vvord signifieth to make heauie and sad.  [Eph 4:30] Cooperate.  Signifieth vvorking vvith others, likevvise Cooperation,
+  Cooperatours.  [Rom 8:28]
+Corbana.  This Corbana was a place about the Temple, which receiued the
   peoples gifts or offerings.  [Matt 27:6]
 
 D
@@ -18419,8 +18452,10 @@ Depositum.  The vvhole doctrine of our Christianity being taught by the
   goode deedes and sufferings for Christ, and al the vvorldly losses
   susteined for defense or confession of their faith, be extant vvith
   God, and kept as depositum, to be repaied or receiued againe in heauen.
-  [2 Tim 1:12,14] Didrachme.  These didrachmes were peeces of money which they payed for
-  tribute.  [Matt 17:23,24] Dominical day.  Sunday.  [Apoc 1:10]  It is to be marked, that this holy
+  [2 Tim 1:12,14]
+Didrachme.  These didrachmes were peeces of money which they payed for
+  tribute.  [Matt 17:23,24]
+Dominical day.  Sunday.  [Apoc 1:10]  It is to be marked, that this holy
   day by the Apostles tradition also, vvas named Dominicus dies, our
   Lordes day, or the Dominike, vvhich is also an old Ecclesiastical vvord
   in our language, for the name Sunday is a heathenish calling, as al
@@ -18431,14 +18466,16 @@ E
 
 Euacuated from Christ.  That is, Made voide and hauing no part vvith
   him.  [Gal 5:4]  The scandal of the crosse euacuated, that is, made
-  voide, cleane taken avvay.  [Gal 5:11] Euangelize.  Signifieth such preaching of good tidinges, as concerneth
+  voide, cleane taken avvay.  [Gal 5:11]
+Euangelize.  Signifieth such preaching of good tidinges, as concerneth
   the Gospel.  How is it possible to expresse Euangelizo, but as vve do,
   Euangelize?  for Euangelium being the Gospel, what is, Euangelizo or to
   Euangelize, but to shew the glad tydings of the Gospel, of the time of
   grace, of al Christs benefites?  Al which signification is lost, by
   translating as the English bibles do, "I bring you good tydings."
 Eunuches.  Gelded men.
-Euro-aquilo.  A north-eastvvinde.  [Acts 27:14] Exinanited.  Abased excedingly.  [Phil 2:7]
+Euro-aquilo.  A north-eastvvinde.  [Acts 27:14]
+Exinanited.  Abased excedingly.  [Phil 2:7]
 
 G
 
@@ -18448,13 +18485,15 @@ Gratis.  An vsual vvord to signifie, for nothing, freely, for
 H
 
 Holocauste.  A kinde of sacrifice vvhere al vvas burnt in the honour
-  of God.  [Hebr 10:6] Hostes.  Sacrifices.  [1 Cor 10:18]
+  of God.  [Hebr 10:6]
+Hostes.  Sacrifices.  [1 Cor 10:18]
 
 I
 
 Inuocated.  Called vpon, praied vnto.  [Acts 9:21]  Hereof vve say,
   Inuocation of Saincts, and to inuocate.
-Issue.  Good euent.  [1 Cor 10:13] Iustice.  Taken in the nevv Testament, not as it is contrarie to vvrong
+Issue.  Good euent.  [1 Cor 10:13]
+Iustice.  Taken in the nevv Testament, not as it is contrarie to vvrong
   or iniurie, but for that qualitie vvhereof a man is iust and
   iustified.  [Rom 4:9]
 
@@ -18467,29 +18506,37 @@ P
 
 Paraclete.  By interpretation is either a comforter, or an aduocate: and
   therfore to translate it by any one of them only, is perhaps to
-  abridge the sense of this place.  [John 14:16] Parasceue.  The Ievves Sabboth-eue, Good friday.  [Mark 15:42]
+  abridge the sense of this place.  [John 14:16]
+Parasceue.  The Ievves Sabboth-eue, Good friday.  [Mark 15:42]
   Parasceue is as solemne a word for the Sabboth eue, as Sabboth is for
   the Iewes seuenth day, and now among Christians much more solemner,
   taken for Good-friday onely.  These wordes then we thought it far
   better to keepe in the text, and to tel their signification in the
   margent or in a table for that purpose, then to disgrace bothe the text
   and them with translating them.
-Pasche.  Easter, and the Paschal lambe.  [Luke 22:1] Pentecost.  Vvhitsuntide, &, the space of fiftie daies.
-Prefinition.  A determination before.  [Eph 3:11] Prepuce.  The foreskinne not circumcised, & therfore signifieth the
-  Gentiles:  as circumcision, the Ievves and their state.  [Rom 2:25] Prescience.  Foreknovvledge.  [Acts 2:23] Preuaricatour.  Transgressor:  and preuarication, transgression.
-  [Rom 2:25] Loaues of Proposition.  So called, because they vvere proposed and set
+Pasche.  Easter, and the Paschal lambe.  [Luke 22:1]
+Pentecost.  Vvhitsuntide, &, the space of fiftie daies.
+Prefinition.  A determination before.  [Eph 3:11]
+Prepuce.  The foreskinne not circumcised, & therfore signifieth the
+  Gentiles:  as circumcision, the Ievves and their state.  [Rom 2:25] Prescience.  Foreknovvledge.  [Acts 2:23]
+Preuaricatour.  Transgressor:  and preuarication, transgression.
+  [Rom 2:25]
+Loaues of Proposition.  So called, because they vvere proposed and set
   vpon the table in the Temple, before God.  [Matt 12:4]
 
 R
 
 Repropitiate the sinnes.  That is, make a reconciliation for them.
-  [Heb 2:17] Resolution.  The separation of the body and the soule, the departing out
-  of this life.  [2 Tim 4:6] Resuscitate the grace.  That is, Raise, quicken, renew and reviue the
+  [Heb 2:17]
+Resolution.  The separation of the body and the soule, the departing out
+  of this life.  [2 Tim 4:6]
+Resuscitate the grace.  That is, Raise, quicken, renew and reviue the
   grace vvhich othervvise languisheth and decaieth.  [2 Tim 1:6]
 
 S
 
-Sabbatisme.  A time of resting and ceasing from labours.  [Heb 4:9] Sacrament.  For mysterie.  [Eph 1:9] Sancta Sanctorum.  The holie of holies, that is, the inmost and holiest
+Sabbatisme.  A time of resting and ceasing from labours.  [Heb 4:9] Sacrament.  For mysterie.  [Eph 1:9]
+Sancta Sanctorum.  The holie of holies, that is, the inmost and holiest
   place of the Ievves Temple, as it vvere the Chauncel.  [Heb 9:3] Superedified.  Builded vpon Christ the principal stone.  [1 Pet 2:5]
 
 T

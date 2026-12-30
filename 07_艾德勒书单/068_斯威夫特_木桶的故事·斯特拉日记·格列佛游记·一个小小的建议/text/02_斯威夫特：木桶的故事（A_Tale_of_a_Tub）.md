@@ -101,7 +101,8 @@ _A Critical Effay upon the Art of_ Canting, _Philofophically_, _Phyfically_, _an
 
      [Picture: Facsimile of title page of the second (1704) edition]
 
-TO THE RIGHT HONOURABLE JOHN LORD SOMERS.
+TO THE RIGHT HONOURABLE
+JOHN LORD SOMERS.
 
 My LORD,
 
@@ -129,7 +130,8 @@ I can put no greater compliment on your Lordship’s than by giving you so ample
                                                 and most faithful Servant,
                                                            THE BOOKSELLER.
 
-THE BOOKSELLER TO THE READER.
+THE
+BOOKSELLER TO THE READER.
 
 IT is now six years since these papers came first to my hand, which seems to have been about a twelvemonth after they were written, for the Author tells us in his preface to the first treatise that he had calculated it for the year 1697; and in several passages of that discourse, as well as the second, it appears they were written about that time.
 
@@ -769,7 +771,8 @@ FOOTNOTES.
 
 {56c}  Spleen.—_Horace_.
 
-{59}  “But to return, and view the cheerful skies, In this the task and mighty labour lies.”
+{59}  “But to return, and view the cheerful skies,
+In this the task and mighty labour lies.”
 
                                                     —_Dryden’s_ “_Virgil_”
 
@@ -835,7 +838,8 @@ Jack, from John Calvin.  The coats are the coats of righteousness, in which all 
 
 {85}  _Vide_ excerpta ex eo apud Photium—S.
 
-{86}  “Near Helicon and round the learned hill Grow trees whose blossoms with their odour kill.”—_Hawkesworth_.
+{86}  “Near Helicon and round the learned hill
+Grow trees whose blossoms with their odour kill.”—_Hawkesworth_.
 
 {88}  A quotation after the manner of a great author.  _Vide_ Bentley’s “Dissertation,” &c.—S.
 
@@ -867,7 +871,8 @@ Jack, from John Calvin.  The coats are the coats of righteousness, in which all 
 
 {111b}  The contraction of the word mobile to mob first appeared in the time of Charles the Second.
 
-{112}  Jack the Bald, Calvin, from calvus, bald; Jack with a Lanthorn, professing inward lights, Quakers; Dutch Jack, Jack of Leyden, Anabaptists; French Hugh, the Huguenots; Tom the Beggar, the Gueuses of Flanders; Knocking Jack of the North, John Knox of Scotland.  Æolists pretenders to inspiration.
+{112}  Jack the Bald, Calvin, from calvus, bald; Jack with a Lanthorn, professing inward lights, Quakers; Dutch Jack, Jack of Leyden,
+Anabaptists; French Hugh, the Huguenots; Tom the Beggar, the Gueuses of Flanders; Knocking Jack of the North, John Knox of Scotland.  Æolists pretenders to inspiration.
 
 {116}  Herodotus, l. 4.—S.
 

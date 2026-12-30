@@ -9,7 +9,7 @@ retrieved: "2026-12-30"
 converter: "build.mjs/url"
 note: "GRETIL 文件：sa_garbhopaniSad.txt；Atharva 系小奧義書"
 cleaned: "2026-12-30"
-clean_ops: "trailingWs,blankCollapse,reflow"
+clean_ops: "trailingWs,blankCollapse"
 src_sha256: "fccdaa436d5506c24e66af30f50ad73d48299ab578f3724c34acc5a2e08ef845"
 ---
 
@@ -44,7 +44,11 @@ Garbhopaniṣad
 ## Notes:
    This file has been created by mass conversion of GRETIL's Sanskrit corpus from garbhupu.htm. Due to the heterogeneity of the sources the header markup might be suboptimal. For the sake of transparency the header of the legacy file is documented in the note element below:
 
-	 Garbha-Upanisad (Garbhopanisad) Based on the edition by Ramamaya Tarkaratna in: The Atharvana-Upanishads, Calcutta : Ganesha Press, 1872 (Bibliotheca Indica ; 76) Input by Oliver Hellwig
+	 Garbha-Upanisad (Garbhopanisad)
+Based on the edition by Ramamaya Tarkaratna
+in: The Atharvana-Upanishads, Calcutta : Ganesha Press, 1872
+(Bibliotheca Indica ; 76)
+Input by Oliver Hellwig
 
 ## Revisions:
    - 2020-07-31: TEI encoding by mass conversion of GRETIL's Sanskrit corpus
@@ -61,7 +65,8 @@ saptadhātukam iti kasmāt śuklo raktaḥ kṛṣṇo dhūmraḥ pītaḥ kapil
 
 ṛtukāle samprayogād ekarātroṣitaṃ kalalaṃ bhavati saptarātroṣitaṃ budbudam ardhamāsābhyantare piṇḍaṃ māsābhyantare kaṭhinaṃ māsadvayena śiraḥ māsatrayeṇa pādapradeśaḥ caturthe gulphajaṭharakaṭipradeśāḥ pañcame pṛṣṭhavaṃśaḥ ṣaṣṭhe mukhanāsikākṣiśrotrāṇi saptame jīvena saṃyuktaḥ aṣṭame sarvalakṣaṇasampūrṇaḥ / pitū reto'tirekāt puruṣaḥ mātū reto'tirekāt strī ubhayor vojatulyatvān napaṃusakaṃ vyākulitamanaso 'ndhāḥ khañcāḥ kubjā vāmanā bhavanti / anyo 'nyavāyuparipīḍitaśukradvaidhyād dvidhā tanū syād yugmāḥ prajāyante / pañcātmakaḥ samarthaḥ pañcātmikā cetasā buddhir gandharasādijñānākṣarākṣaram oṃkāraṃ cintayatīti tad ekākṣaraṃ jñātvāṣṭau prakṛtayaḥ ṣoḍaśa vikārāḥ śarīre tasyaiva dehinaḥ / atha mātrāśitapītanāḍīsūtragatena prāṇa āpyāyate / atha navame māsi sarvalakṣaṇajñānasampūrṇo bhavati pūrvajātiṃ smarati śubhāśubhaṃ ca karma vindati || garup_4
 
-pūrvayonisahasrāṇi dṛṣṭvā caiva tato mayā / āhārā vividhā bhuktāḥ pītā nānāvidhāḥ stanāḥ /
+pūrvayonisahasrāṇi dṛṣṭvā caiva tato mayā /
+āhārā vividhā bhuktāḥ pītā nānāvidhāḥ stanāḥ /
 jātaś caiva mṛtaś caiva janma caiva punaḥ punaḥ || garup_5
 
 yan mayā parijanasyārthe kṛtaṃ karma śubhāśubham /

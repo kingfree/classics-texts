@@ -31,11 +31,14 @@ ULYSSES
 
 BY  THE  SAME  WRITER
 
-CHAMBER  MUSIC DUBLIN ERS
+CHAMBER  MUSIC
+DUBLIN ERS
 
-A  PORTRAH  OF  THE  ARTIST  AS  A  YOUNG  MAN EXILES
+A  PORTRAH  OF  THE  ARTIST  AS  A  YOUNG  MAN
+EXILES
 
-THE  EGOIST  PRESS LONDON
+THE  EGOIST  PRESS
+LONDON
 
 ULYSSES
 
@@ -44,14 +47,16 @@ by
 JAMES  JOYCE
 
 PUBLISHED    FOR  THE
-EGOIST  PRESS,  LONDON BY  JOHN  RODKER,  PARIS
+EGOIST  PRESS,  LONDON
+BY  JOHN  RODKER,  PARIS
 1922
 
 Tons  droits  de  reproduction,  de  traduction et  d'adaptation  riservis  pour  tons  les  pays  y  compris  la  Russie.
 
 Copyright  by  James  Joyce.
 
-THIS  EDITION  IS  LIMITED  TO 2000  COPIES  ON  HANDMADE  PAPER
+THIS  EDITION  IS  LIMITED  TO
+2000  COPIES  ON  HANDMADE  PAPER
 NUMBERED    FROM    I    TO  2000.
 
 N"  441
@@ -144,7 +149,8 @@ line
 
 6,
 
-Page Page
+Page
+Page
 
 40,
 
@@ -616,9 +622,11 @@ for     ^rtw/y  read  he  bawls
 
 for  o;z  behalf  on  read  o«  behalf  of
 
-Page  328,  line  28 Page  338,  line  3
+Page  328,  line  28
+Page  338,  line  3
 
-Page  341,  line  31 Page  352,  line  19,
+Page  341,  line  31
+Page  352,  line  19,
 
 Page  360,  line  14.
 
@@ -802,7 +810,8 @@ Page  624,  line  12,  for  particular^  ve-SLd  particularly
 
 Page  625,  line  13,  for  infaillibility  read  infallibility
 
-Page  625,  line  20, Page  626,  line  27
+Page  625,  line  20,
+Page  626,  line  27
 
 Page  627,  last  line,
 
@@ -972,7 +981,8 @@ Page  670,
 Page  671,
 Page  672,
 
-Page  674, Page  674,
+Page  674,
+Page  674,
 
 Page  675,
 Page  676,
@@ -2064,9 +2074,12 @@ They  bundled  their  books  away,  pencils  clacking,  pages  rustling.  Crowdi
 
 —  This  is  the  riddle,  Stephen  said  :
 
-The  cock  crew The  sky  was  blue  :
-The  bells  in  heaven Were  striking  eleven.
-'Tis  time  for  this  poor  soul To  go  to  heaven.
+The  cock  crew
+The  sky  was  blue  :
+The  bells  in  heaven
+Were  striking  eleven.
+'Tis  time  for  this  poor  soul
+To  go  to  heaven.
 
 What  is  that?
 
@@ -2288,7 +2301,8 @@ He  stepped  swiftly  off,  his  eyes  coming  to  blue  life  as  they  passed 
 
 —  Dying,  he  said,  if  not  dead  by  now.
 
-The  harlot's  cry  from  street  to  street Shall  weave  old  England's  winding  sheet.
+The  harlot's  cry  from  street  to  street
+Shall  weave  old  England's  winding  sheet.
 
 His  eyes  open  wide  in  vision  stared  sternly  across  the  sunbeam  in  which he  halted.
 
@@ -2332,7 +2346,8 @@ between  his  fingers.  Looking  up  again  he  set  them  free.
 
 not  the  one  sin.  I  am  a  struggler  now  at  the  end  of  my  days.  But  I  will  fight for  the  right  till  the  end.
 
-For  Ulster  will  fight And  Ulster  will  he  right.
+For  Ulster  will  fight
+And  Ulster  will  he  right.
 
 Stephen  raised  the  sheets  in  his  hand.
 
@@ -2406,7 +2421,8 @@ Limit  of  the  diaphane  in.  Why  in  ?  Diaphane,  adiaphane.  If  you  can p
 Stephen  closed  his  eyes  to  hear  his  boots  crush  crackling  wrack  and shells.  You  are  walking  through  it  howsomever.  I  am,  a  stride  at  a  time.  A very  short  space  of  time  through  very  short  times  of  space.  Five,  six  :  the nacheinander .  Exactly  :  and  that  is  the  ineluctable  modality  of  the  audible.
 Open  your  eyes.  No.  Jesus !  If  I  fell  over  a  cliff  that  beetles  o'er  his  base,  fell through  the  nebeneinander  ineluctably.  I  am  getting  on  nicely  in  the  dark.  My ash  sword  hangs  at  my  side.  Tap  with  it  :  they  do.  My  two  feet  in  his  boots are  at  the  end  of  his  legs,  nebeneinander .  Sounds  solid  :  made  by  the  mallet  of Los  Demiurges.  Am  I  walking  into  eternity  along  Sandymount  strand  ?  Crush, crack,  crick,  crick.  Wild  sea  money.  Dominic  Deasy  kens  them  a'.
 
-Won't  you  come  to  Sandymount, Madeline  the  mare  ?
+Won't  you  come  to  Sandymount,
+Madeline  the  mare  ?
 
 Rhythm  begins,  you  see.  I  hear.  A  catalectic  tetrameter  of  iambs  march  ing.
 No,  agallop  :  deline  the  mare.
@@ -2561,7 +2577,8 @@ Spurned  lover.  I  was  a  strapping  young  gossoon  at  that  time,  I  tell 
 canary  and  two  buck  lodgers.  Peachy  cheeks,  a  zebra  skirt,  frisky  as  a  young-: thing's.  Spurned  and  undespairing.  Tell  Pat  you  saw  me,  won't  you  ?  1  wanted to  get  poor  Pat  a  job  one  time.  Mon  fils,  soldier  of  France.  I  taught  him  to sing.  The  hoys  of  Kilkenny  arc  stout  roaring  blades.  Know  that  old  lay?  I  taught Patrice  that.  Old  Kilkenny  :  saint  Canice,  Strongbow's  castle  on  the  Nore.
 Goes  like  this.  0,  0.  He  takes  me,  Napper  Tandy,  by  the  hand.
 
-0,  O  th  boys  of Kilkenny...
+0,  O  th  boys  of
+Kilkenny...
 
 Weak  wasting  hand  on  mine.  They  have  forgotten  Kevin  Egan,  not  hethem.  Remembering  thee,  O  Sion.
 
@@ -3032,7 +3049,8 @@ O  well  :  she  knows  how  to  mind  herself.  But  if  not?  No,  nothing  ha
 
 He  smiled  with  troubled  affection  at  the  kitchen  window.  Day  I  caught  her in  the  street  pinching  her  cheeks  to  make  them  red.  Anemic  a  little.  Was given  milk  too  long.  On  the  Erin's  King  that  day  round  the  Kish.  Damned  old tub  pitching  about.  Not  a  bit  funky.  Her  pale  blue  scarf  loose  in  the  wind  with iier  hair.
 
-All  dimpled  cheeks  and  curls, Your  head  it  simply  swirls.
+All  dimpled  cheeks  and  curls,
+Your  head  it  simply  swirls.
 
 Seaside  girls.  Torn  envelope.  Hands  stuck  in  his  trousers'  pockets,  jarvey off  for  the  day,  singing.  Friend  of  the  family.  Swurls,  he  says.  Pier  with lamps,  summer  evening,  band,
 
@@ -3143,7 +3161,8 @@ He  thanked  and  glanced  rapidly  at  the  typed  envelope.
 
 Henry  Flower,  Esq,
 
-c/o  P.  O.  Westland  Row, City.
+c/o  P.  O.  Westland  Row,
+City.
 
 70
 
@@ -3302,7 +3321,8 @@ He  drew  the  letter  from  his  pocket  and  folded  it  into  the  newspaper 
 He  passed  the  cabman's  shelter.  Curious  the  life  of  drifting  cabbies, all  weathers,  all  places,  time  or  setdown,  no  will  of  their  own.  Voglio  e  non.
 Like  to  give  them  an  odd  cigarette.  Sociable.  Shout  a  few  flying  syllables  as they  pass.  He  hummed  :
 
-La  ci  darem  la  mano La  la  Jala  la  la.
+La  ci  darem  la  mano
+La  la  Jala  la  la.
 
 He  turned  into  Cumberland  street  and,  going  on  some  paces,  halted  in  the lee  of  the  station  wall.  No-one.  Meade's  timberyard.  Piled  balks.  Ruins  and tenements.  With  careful  tread  he  passed  over  a  hopscotch  court  with  its  forgotten pickeystone.  Not  a  sinner.  Near  the  timberyard  a  squatted  child  at marbles,  alone,  shooting  the  taw  with  a  cunnythumb.  A  wise  tabby,  a  blinking sphinx,  watched  from  her  warm  sill.  Pity  to  disturb  them.  Mohammed  cut  a piece  out  of  his  mantle  not  to  wake  her.  Open  it.  And  once  I  played  marbles when  I  went  to  that  old  dame's  school.  She  liked  mignonette.  Mrs  Ellis's.
 And  Mr?  He  opened  the  letter  within  the  newspaper.
@@ -3885,7 +3905,8 @@ Martin  Cunningham  drew  out  his  watch  briskly,  coughed  and  put  it  back
 Mr  Bloom,  about  to  speak,  closed  his  lips  again.  Martin  Cunningham's large  eyes.  Looking  away  now.  Sympathetic  human  man  he  is.  Intelligent.
 Like  Shakespeare's  face.  Always  a  good  word  to  say.  They  have  no  mercy  on that  here  or  infanticide.  Refuse  christian  burial.  They  used  to  drive  a  stake  of wood  through  his  heart  in  the  grave.  As  if  it  wasn't  broken  already.  Yet sometimes  they  repent  too  late.  Found  in  the  riverbed  clutching  rushes.  He looked  at  me.  And  that  awful  drunkard  of  a  wife  of  his.  Setting  up  house  for her  time  after  time  and  then  pawning  the  furniture  on  him  every  Saturday almost.  Leading  him  the  life  of  the  damned.  Wear  the  heart  out  of  a  stone, that.  Monday  morning  start  afresh.  Shoulder  to  the  wheel.  Lord,  she  must have  looked  a  sight  that  night,  Dedalus  told  me  he  was  in  there.  Drunk about  the  place  and  capering  with  Martin's  umbrella  :
 
-—  And  they  call  me  the  jewel  of  Asia, Of  Asia,
+—  And  they  call  me  the  jewel  of  Asia,
+Of  Asia,
 
 The  geisha.
 
@@ -4278,7 +4299,8 @@ Now  who  is  he  I'd  like  to  know  ?  Now,  I'd  give  a  trifle  to  know  
 Always  someone  turns  up  you  never  dreamt  of.  A  fellow  could  live  on  his lonesome  all  his  life.  Yes,  he  could.  Still  he'd  have  to  get  someone  to  sod  1  im after  he  died  though  he  could  dig  his  own  grave.  We  all  do.  Only  man  buries.
 No  ants  too.  First  thing  strikes  anybody.  Bury  the  dead.  Say  Robinson  Crusoe was  true  to  life.  Well  then  Friday  buried  him.  Every  Friday  buries  a  Thurst'.ay if  you  come  to  look  at  it.
 
-O,  poor  Robinson  Crusoe, How  could  you  possibly  do  so  ?
+O,  poor  Robinson  Crusoe,
+How  could  you  possibly  do  so  ?
 
 Poor  Dignam  1  His  last  lie  on  the  earth  in  his  box.  When  you  think  of them  all  it  does  seem  a  waste  of  wood.  All  gnawed  through.  They  could  invent a  handsome  bier  with  a  kind  of  panel  sliding  let  it  down  that  way.  Ay  but
 
@@ -4481,7 +4503,8 @@ Red  Murray's  long  shears  sliced  out  the  advertisement  from  the newspape
 —  Right,  Mr  Bloom  said  with  a  nod.  I'll  rub  that  in.
 We.
 
-WILLIAM  BRAYDEN,  ESQUIRE,  OF  OAKLANDS, SANDYMOUNT
+WILLIAM  BRAYDEN,  ESQUIRE,  OF  OAKLANDS,
+SANDYMOUNT
 
 Red  Murray  touched  Mr  Bloom's  arm  with  the  shears  and  whispered :
 
@@ -4502,7 +4525,8 @@ Our  Saviour :  beardframed  oval  face  :  talking  in  the  dusk  Mary,  Marth
 
 Jesus  Mario  with  rougy  cheeks,  doublet  and  spindle  legs.  Hand  on  his heart.  In  Martha.
 
-Co-ome  thou  lost  one, Co-ome  thou  dear  one
+Co-ome  thou  lost  one,
+Co-ome  thou  dear  one
 
 8
 
@@ -4550,7 +4574,8 @@ Soon  be  calling  him  my  lord  mayor.  Long  John  is  backing  him  they  sa
 
 The  foreman,  without  answering,  scribbled  press  on  a  corner  of  the  sheet and  made  a  sign  to  a  typesetter.  He  handed  the  sheet  silently  over  the  diiiy  glass screen.
 
-—  Right.:  thanks,  Hynes  said  moving  off, Mr  Bloom  stood  in  his  way.
+—  Right.:  thanks,  Hynes  said  moving  off,
+Mr  Bloom  stood  in  his  way.
 
 —  If  you  want  to  draw  the  cashier  is  just  going  to  lunch,  he  said,  pointing backward  with  his  thumb.
 
@@ -4622,7 +4647,8 @@ Looks  as  good  as  new  now.  See  his  phiz  then.
 
 Silt.  The  nethermost  deck  of  the  first  machine  jogged  forward  its  flyboard with  silt  the  first  batch  of  quirefolded  papers.  Silt.  Almost  human  the  way  it silt  to  call  attention.  Doing  its  level  best  to  speak.  That  door  too  silt  creaking, asking  to  be  shut.  Everything  speaks  ki  its  own  way.  Slit.
 
-NOTED  CHURCHMAN  AN  OCCASIONAL CONTRIBUTOR
+NOTED  CHURCHMAN  AN  OCCASIONAL
+CONTRIBUTOR
 
 The  foreman  handed  back  the  galleypage  suddenly,  saying :
 
@@ -4903,7 +4929,8 @@ He  made  a  comic  face  and  whined,  rubbing  his  knee:
 
 He  went  to  the  door  and,  holding  it  ajar,  paused.  J.  J.  O'Molloy  slapped the  heavy  pages  over.  The  noise  of  two  shrill  voices,  a  mouthorgan,  echoed in  the  bare  hallway  from  the  newsboys  squatted  on  the  doersteps  :
 
-IVe  are  the  hoys  of  Wexford Who  fought  with  heart  and  hand.
+IVe  are  the  hoys  of  Wexford
+Who  fought  with  heart  and  hand.
 
 EXIT  BLOOM
 
@@ -4954,7 +4981,8 @@ He  offered  a  cigarette  to  the  professor  and  took  one  himself.  Lenehan
 
 The  editor  came  from  the  inner  office,  a  straw  hat  awry  on  his  brow.  He declaimed  in  song,  pointing  sternly  at  professor  Mac  Hugh  :
 
-'Twas  rank  and  fame  that  tempted  thee, 'Twos  empire  charmed  thy  heart.
+'Twas  rank  and  fame  that  tempted  thee,
+'Twos  empire  charmed  thy  heart.
 
 The  professor  grinned,  locking  his  long  lips.
 
@@ -5046,7 +5074,8 @@ Professor  Mac  Hugh  turned  on  him.
 
 —  I'll  tell  you  how  it  was,  Myles  Crawford  began.  A  Hungarian  it  was ■one  day...
 
-LOST  CAUSES NOBLE  MARQUESS  MENTIONED
+LOST  CAUSES
+NOBLE  MARQUESS  MENTIONED
 
 —  We  were  always  loyal  to  lost  causes,  the  professor  said.  Success  for  us is  the  death  of  the  intellect  and  of  the  imagination.  We  were  never  loyal  to the  successful.  We  serve  them.  I  teach  the  blatant  Latin  language.  I  speak  the tongue  of  a  race  the  acme  of  whose  mentality  is  the  maxim  :  time  is  money.
 Material  domination.  Dominus  !  Lord  !  Where  is  the  spiritualitj'  ?  Lord  Jesus  !  .
@@ -5069,7 +5098,8 @@ He  whispered  then  near  Stephen's  ear  :
 
 LENEHAN'S  LIMERICK
 
-—  There's  a  ponderous  pundit  Mac  Hugh Who  wears  goggles  of  ebony  hue.
+—  There's  a  ponderous  pundit  Mac  Hugh
+Who  wears  goggles  of  ebony  hue.
 
 As  he  mostly  sees  double
 
@@ -5548,7 +5578,8 @@ THOSE  SLIGHTLY  RAMBUNCTIOUS  FEMALES
 —  Onehandled  adulterer  !  the  professor  cried.  I  like  that.  I  see  the  idea.
 I  see  what  you  mean.
 
-DAMES  DONATE  DUBLIN'S  CITS SPEEDPILLS  VELOCITOUS  AEROLITHS,  BELIEF
+DAMES  DONATE  DUBLIN'S  CITS
+SPEEDPILLS  VELOCITOUS  AEROLITHS,  BELIEF
 
 —  It  gives  them  a  crick  in  their  necks,  Stephen  said,  and  they  are  toO' tired  to  look  up  or  down  or  to  speak.  They  put  the  bag  of  plums  berv^^een them  and  eat  the  plums  out  of  it,  one  after  another,  wiping  olf  with  their handkerchiefs  the  plumjuice  that  dribbles  out  of  their  mouths  and  spitting  the plumstones  slowly  out  berw^een  the  railings.
 
@@ -5578,7 +5609,8 @@ WHAT?  —  AND  LIKEWISE  —  WHERE?
 
 —  But  M'hat  do  you  call  it?  Myles  Crawford  asked.  Where  did  they  get the  plums  ?
 
-VIRGILIAN,  SAYS  PEDAGOGUE.  SOPHOMORE PLUMPS  FOR  OLD  MAN  MOSES
+VIRGILIAN,  SAYS  PEDAGOGUE.  SOPHOMORE
+PLUMPS  FOR  OLD  MAN  MOSES
 
 —  Call  it,  wait,  the  professor  said,  opening  his  long  lips  wide  to  reflect.
 Call  it,  let  me  see.  Call  it  :  deus  nobis  hax  otia  fecit.
@@ -5995,7 +6027,8 @@ His  eyes  followed  the  high  figure  in  homespun,  beard  and  bicycle,  a l
 
 Her  stockings  are  loose  over  her  ankles.  I  detest  that  :  so  tasteless.  Those literary  etherial  people  they  are  all.  Dreamy,  cloudy,  symbolistic.  Esthetes  they are.  I  wouldn't  be  surpised  if  it  was  that  kind  of  food  you  see  produces  the like  waves  of  the  brain  the  poetical.  For  example  one  of  those  policemen sweating  Irish  stew  into  their  shirts;  you  couldn't  squeeze  a  line  of  poetry  out of  him.  Don't  know  what  poetry  is  even.  Must  be  in  a  certain  mood.
 
-The  dreamy  cloudy  gull Waves  o'er  the  waters  dull.
+The  dreamy  cloudy  gull
+Waves  o'er  the  waters  dull.
 
 He  crossed  at  Nassau  street  corner  and  stood  before  the  window  of  Yeates and  Son,  pricing  the  field  glasses.  Or  will  I  drop  into  old  Harris's  and  have  a chat  with  young  Sinclair  ?  Wellmannered  fellow.  Probably  at  his  lunch.  Must get  those  old  glasses  of  mine  set  right.  Goerz  lenses,  six  guineas.  Germans making  their  way  everywhere.  Sell  on  easy  terms  to  capture  trade.  Undercutting.
 Might  chance  on  a  pair  in  the  railway  lost  property  office.  Astonishing  the things  people  leave  behind  them  in  trains  and  cloak  rooms.  What  do  they be  thinking  about?  Women  too.  Incredible.  Last  year  travelling  to  Ennis  had to  pick  up  that  farmer's  daughter's  bag  and  hand  it  to  her  at  Limerick  junction.
@@ -6430,7 +6463,8 @@ Ruminants.  His  second  course.  Their  upper  jaw  they  move.  Wonder  if  To
 
 He  hummed,  prolonging  in  solemn  echo,  the  closes  of  the  bars  :
 
-Don  Giavanni,  a  cenar  teco M'invitasti.
+Don  Giavanni,  a  cenar  teco
+M'invitasti.
 
 Feel  better.  Burgundy.  Good  pick  me  up.  Who  distilled  first?  Some  chap in  the  blues.  Dutch  courage.  That  Kilkenny  People  in  the  national  library  now I  must.
 
@@ -6699,7 +6733,8 @@ i8o
 
 Cranly,  I  his  mute  orderly,  following  battles  from  afar.
 
-Whelps  and  dams  of  murderous  foes  whom  none Bat  we  had  spared...
+Whelps  and  dams  of  murderous  foes  whom  none
+Bat  we  had  spared...
 
 Between  the  Saxon  smile  and  yankee  yawp.  The  devil  and  the  deep  sea.
 
@@ -6816,7 +6851,8 @@ Come !
 
 He  murmured  then  with  blond  delight  for  all :
 
-Betiueen  the  acres  of  the  rye These  pretty  countryfolk  would  lie.
+Betiueen  the  acres  of  the  rye
+These  pretty  countryfolk  would  lie.
 
 Paris :  the  wellpleased  pleaser.
 
@@ -7123,7 +7159,8 @@ A  patient  silhouette  waited,  listening.
 Voluble,  dutiful,  he  led  the  way  to  all  the  provincial  papers,  a  bowing  dark figure  following  his  hasty  heels.
 The  door  closed.
 
-—  The  sheeny  !  Buck  Mulligan  cried, He  jumped  up  and  snatched  the  card.
+—  The  sheeny  !  Buck  Mulligan  cried,
+He  jumped  up  and  snatched  the  card.
 
 —  What's  his  name.?Ikey  Moses  ?  Bloom.
 He  rattled  on.
@@ -7377,7 +7414,8 @@ Buck  Mulligan
 
 (Piano,  diminuendo.)
 
-Then  outspoke  medical  Dick To  his  comrade  medical  Davy..,
+Then  outspoke  medical  Dick
+To  his  comrade  medical  Davy..,
 
 Stephen
 
@@ -7648,7 +7686,8 @@ Everyman  His  Own  Wife
 
 or
 
-A  Honeymoon  in  the  Hana (a  national  immorality  in  three  orgasms')
+A  Honeymoon  in  the  Hana
+(a  national  immorality  in  three  orgasms')
 
 by
 
@@ -7701,7 +7740,8 @@ Manner  of  Oxenford.
 
 Day.  Wheelbarrow  sun  over  arch  of  bridge.
 
-A  dark  back  went  before  them.  Step  of  a  pard,  down,  out  by  the  gateway, under  portcullis  barbs.
+A  dark  back  went  before  them.  Step  of  a  pard,  down,  out  by  the  gateway,
+under  portcullis  barbs.
 They  followed.
 Oflfend  me  still.  Speak  on.
 
@@ -8668,7 +8708,9 @@ Ben  Dollard  halted  and  stared,  his  loud  orifice  open,  a  dangling  butt
 
 —  He  has.  Father  Cowley  said.
 
-—  Then  our  friend's  writ  is  not  worth  the  paper  it's  printed  on,  Ben Dollard  said.  The  landlord  has  the  prior  claim.  I  gave  him  all  the  particulars. 29  Windsor  avenue.  Love  is  the  name  ?
+—  Then  our  friend's  writ  is  not  worth  the  paper  it's  printed  on,  Ben
+Dollard  said.  The  landlord  has  the  prior  claim.  I  gave  him  all  the  particulars.
+29  Windsor  avenue.  Love  is  the  name  ?
 
 —  That's  right,  Father  Cowley  said.  The  reverend  Mr  Love.  He's  a minister  in  the  country  somewhere.  But  are  you  sure  of  that  ?
 
@@ -9205,7 +9247,8 @@ With  grace  of  alacrity  towards  the  mirror  gilt  Cantrell  and  Cochrane's
 
 —  By  Jove,  he  mused.  I  often  wanted  to  see  the  Mourne  moutains.  Must be  a  great  tonic  in  the  air  down  there.  But  a  long  threatening  comes  at  last, they  say.  Yes,  yes.
 
-Yes.  He  fingered  shreds  of  hair,  her  maidenhair,  her  mermaid's,  into  the bowl.  Chips.  Shreds.  Musing.  Mute.
+Yes.  He  fingered  shreds  of  hair,  her  maidenhair,  her  mermaid's,  into  the
+bowl.  Chips.  Shreds.  Musing.  Mute.
 None  not  said  nothing.  Yes.
 Gaily  Miss  Douce  polished  a  tumbler,  trilling  :
 
@@ -10146,7 +10189,8 @@ Scaring  eavesdropping  boots  croppy  bootsboy  Bloom  in  the  Ormond hallway 
 
 —  Lablache,  said  Father  Cowley.
 
-Ben  Dollard  bulkily  cachuchad  towards  the  bar,  mightily  praisefed  and  all big  roseate,  on  heavyfooted  feet,  his  gouty  fingers  nakkering  castagnettes  in the  air-Big  Benaben  Dollard.  Big  Benben.  Big  Benben.
+Ben  Dollard  bulkily  cachuchad  towards  the  bar,  mightily  praisefed  and  all big  roseate,  on  heavyfooted  feet,  his  gouty  fingers  nakkering  castagnettes  in the  air-
+Big  Benaben  Dollard.  Big  Benben.  Big  Benben.
 Rrr.
 
 And  deepmoved  all,  Simon  trumping  compassion  from  foghorn  nose,  all laughing,  they  brought  him  forth,  Ben  Dollard,  in  right  good  cheer.
@@ -10597,7 +10641,8 @@ So  Bloom  slopes  in  with  his  cod's  eye  on  the  dog  and  he  asks  Terry
 
 And  he  starts  reading  out  one.
 
-7,  Hunter  Street, Liverpool.
+7,  Hunter  Street,
+Liverpool.
 
 To  the  High  Sheriff  of  Dublin,
 
@@ -10616,7 +10661,8 @@ The  citizen  made  a  grab  at  the  letter.
 
 —  Hold  hard,  says  Joe,  i  have  a  special  nack  of  putting  the  noose  once  in  he can't  get  out  hoping  to  be  favoured  i  remain,  honoured  sir,  my  terms  is  five  ginnees.
 
-H.  Rumbold, Master  Barber.
+H.  Rumbold,
+Master  Barber.
 
 —  And  a  barbarous  bloody  barbarian  he  is  too,  says  the  citizen.
 
@@ -11892,7 +11938,8 @@ Excitement.  When  she  leaned  back  felt  an  ache  at  the  butt  of  my  ton
 Your  head  it  simply  swirls.  He's  right.  Might  have  made  a  woBse  fool  of  myself however.  Instead  of  talking  about  nothing.  Then  I  will  tell  you  all.  Still  it  was a  kind  of  language  between  us.  It  couldn't  be  ?  No,  Gerty  they  called  her.
 Might  be  false  name  however  like  my  and  the  address  Dolphin's  barn  a  blind.
 
-Her  maiden  name  was  Jemima  Brown And  she  lived  with  her  mother  in  Irishtown.
+Her  maiden  name  was  Jemima  Brown
+And  she  lived  with  her  mother  in  Irishtown.
 
 35*
 
@@ -12757,7 +12804,8 @@ I  was  just  f^oing  back  for  that  loiio  i  whitewax,  orangeflower  water.
 
 THE  SOAP
 
-We're  a  capital  couple  are  Bloom  and He  brightens  the  earth,  I  polisli  tlie  sky.
+We're  a  capital  couple  are  Bloom  and
+He  brightens  the  earth,  I  polisli  tlie  sky.
 
 (^The  Jreckled  face  of  Sweny,  the  druggist,  appears  in  the  disc  of  the  soapsuti.}
 
@@ -14110,7 +14158,8 @@ Little  father !  Little  father
 
 THE  BABES  and  SUCKLINGS
 
-Clap  clap  hands  till  Poldy  comes  home, Cakes  in  his  pocket  for  Leo  alone.
+Clap  clap  hands  till  Poldy  comes  home,
+Cakes  in  his  pocket  for  Leo  alone.
 
 (Bloom,  bending  down,  pokes  Baby  Boardman  gently  in  the  stomach.)
 
@@ -14161,7 +14210,8 @@ BLOOM
 
 (Obdurately.)  Sirs,  take  notice  that  by  the  law  of  torts  you  are  bound  over in  your  own  recognisances  for  six  months  in  the  sum  of  five  pounds.
 
-J.  J.  o'molloy A  Daniel  did  I  say  ?  Nay  I  A  Peter  O'Brien  !
+J.  J.  o'molloy
+A  Daniel  did  I  say  ?  Nay  I  A  Peter  O'Brien  !
 
 NOSEY  FLYNN
 
@@ -14240,7 +14290,8 @@ I  stand  for  the  reform  of  municipal  morals  and  the  plain  ten  command
 New  worlds  for  old.  Union  of  all,  jew,  moslem  and  gentile.  Three  acres and  a  cow  for  all  children  of  nature.  Saloon  motor  hearses.  Compulsory  manual labour  for  all.  All  parks  open  to  the  public  day  and  night.  Electric dishscrubbers.  Tuberculosis,  lunacy,  war  and  mendicancy  must  now  cease.
 General  amnesty,  weekly  carnival,  with  masked  licence,  bonuses  for  all, esperanto  the  universal  brotherhood.  No  more  patriotism  of  barspongers  and dropsical  impostors.  Free  money,  free  love  and  a  free  lay  church  in  a  free  lay state.
 
-o'maddek  burke Free  fox  in  a  free  henroost.
+o'maddek  burke
+Free  fox  in  a  free  henroost.
 
 DAVY  BYRNE
 
@@ -14438,7 +14489,8 @@ THE  IRISH  EVICTED  TENANTS
 
 THE  ARTANE  ORPHANS
 
-You  hig,  you  hog,  you  dirty  dog  I You  think  the  ladies  love  you  I
+You  hig,  you  hog,  you  dirty  dog  I
+You  think  the  ladies  love  you  I
 
 THE  PRISON  GATE  GIRLS
 
@@ -14748,7 +14800,8 @@ THE  GRAMOPHONE
 
 Jerusalem  !
 
-Open  your  gates  and  sing Hosanna...
+Open  your  gates  and  sing
+Hosanna...
 
 (A  rocket  rushes  up  the  sky  and  bursts.  A  white  star  falls  from  if, proclaiming  the  consummation  of  all  things  and  second  coming  of Elijah.  Along  an  infinite  invisible  tightrope  taut  from  :(enith  to  nadir the  End  of  the  World,  a  twoheaded  octopus  in  gillie's  kilts,  busby and  tartan  filibegs  whirls  through  the  murk,  head  over  heels,  in  the form  of  the  Three  Legs  of  Man.)
 
@@ -15964,7 +16017,8 @@ She  scaled  just  eleven  stone  nine.  She  put  on  nine  pounds  after  wean
 
 THE  WATERFALL
 
-Poulaphouca  Poulaphouca Poulaphouca  Poulaphouca.
+Poulaphouca  Poulaphouca
+Poulaphouca  Poulaphouca.
 
 THE  YEWS
 
@@ -16015,7 +16069,8 @@ THE  YEWS
 
 THE  WATERFALL
 
-Poulaphouca  Poulaphouca Phoucaphouca  Phoucaphouca
+Poulaphouca  Poulaphouca
+Phoucaphouca  Phoucaphouca
 
 THE  NYMPH
 
@@ -16120,7 +16175,8 @@ It  overpowers  me.  The  warm  impress  of  her  warm  form.  Even  to  sit  wh
 
 THE  WATERFALL
 
-Phillaphulla  Poulaphouca Poulaphouca  Poulaphouca
+Phillaphulla  Poulaphouca
+Poulaphouca  Poulaphouca
 
 THE  YEWS
 
@@ -16320,7 +16376,11 @@ Hoopla  !
 
 [STEPHEN
 
-The  fox  crew,  the  cocks  flew, The  bells  in  heaven Were  striking  eleven. 'Tis  lime  for  her  poor  soul To  get  out  of  heaven.
+The  fox  crew,  the  cocks  flew,
+The  bells  in  heaven
+Were  striking  eleven.
+'Tis  lime  for  her  poor  soul
+To  get  out  of  heaven.
 
 BLOOM
 
@@ -16539,7 +16599,8 @@ FLORRY
 
 What?
 
-(^A  hackneycar,  number  three  hundred  and  twentyfour,  with  a  gallant buttocked  mare,  driven  by  James  Barton,  Harmony  Avenue, Donnybrook,  trots  past.  Blades  Boylan  and  Lenehan  sprawl  swaying on  the  sideseats.  The  Ormond  hoots  crouches  behind  on  the  axle.  Sadly over  the  crossblind  Lydia  Douce  and  Mina  Kennedy  ga:(e.)
+(^A  hackneycar,  number  three  hundred  and  twentyfour,  with  a  gallant buttocked  mare,  driven  by  James  Barton,  Harmony  Avenue,
+Donnybrook,  trots  past.  Blades  Boylan  and  Lenehan  sprawl  swaying on  the  sideseats.  The  Ormond  hoots  crouches  behind  on  the  axle.  Sadly over  the  crossblind  Lydia  Douce  and  Mina  Kennedy  ga:(e.)
 
 THE  BOOTS
 
@@ -16837,7 +16898,8 @@ bearbaiters  with  tomtoms,  toreadors  with  bullswords,  grey  negroes waving 
 
 THE  CROWD
 
-Card  of  the  races.  Racing  card  1 Ten  to  one  the  field  I
+Card  of  the  races.  Racing  card  1
+Ten  to  one  the  field  I
 
 Tommy  on  the  clay  here  1  Tommy  on  the  clay  I
 Ten  to  one  bar  one.  Ten  to  one  bar  one.
@@ -16880,7 +16942,8 @@ ZOE
 
 PRIVATE  CARR,  PRIVATE  COMPTON  and  CISSY  CAFFREY
 
-Yet  I've  a  sort  a Yorkshire  relish  for  ...
+Yet  I've  a  sort  a
+Yorkshire  relish  for  ...
 
 ZOE
 
@@ -16948,7 +17011,8 @@ HOURS
 
 CAVALIERS
 
-THE  PIANOLA My  little  shy  little  lass  has  a  waist.
+THE  PIANOLA
+My  little  shy  little  lass  has  a  waist.
 
 {Zoe  and  Stephen  turn  boldly  with  looser  swing.  The  twilight  hours advance,  from  long  landshadows,  dispersed,  lagging,  languideyed,  their cheeks  delicate  unth  cipria  and  false  faint  bloom.  They  are  in  grey gau:(e  with  dark  bat  sleeves  that  flutter  in  the  land  breeze.)
 
@@ -16992,7 +17056,8 @@ Danse:(^  avec  vos  dames  I  Change^  de  dames !  Donne^  le  petit  bouquet 
 
 THE  PIANOLA
 
-Best,  best  of  all, Baraabum  !
+Best,  best  of  all,
+Baraabum  !
 
 KITTY
 
@@ -17000,7 +17065,8 @@ KITTY
 
 (She  runs  to  Stephen.  He  leaves  Florry  brusquely  and  sei:(es  Kitty.  A screaming  bittern's  harsh  high  whistle  shrieks.  GroangrousegurgHng Toft's  cumbersome  whirligig  turns  slowly  the  room  right  roundabout the  room.)
 
-THE  PIANOLA My  girl's  a  Yorkshire  girl.
+THE  PIANOLA
+My  girl's  a  Yorkshire  girl.
 
 538
 
@@ -17020,7 +17086,8 @@ Pas  seuU
 
 THE  PIANOIA
 
-Though  she's  a  factory  lass And  wears  no  fancy  clothes.
+Though  she's  a  factory  lass
+And  wears  no  fancy  clothes.
 
 (Closeclutched  swift  swifter  with  glareblareflare  scudding  they  scotlootshooi lumbering  by.  Baraabum  I)
 
@@ -17544,7 +17611,8 @@ Knife  with  which  Voisin  dismembered  the  wife  of  a  compatriot  and  hid 
 
 (He  jerks  the  rope,  the  assistants  leap  at  the  victim's  legs  and  drag  him doiunward,  grunting  :  the  croppy  boy's  tongue  protrudes  violently.)
 
-THE  CROPI'Y  BOV Horhot  ho  hray  ho  rhotlier's  liest
+THE  CROPI'Y  BOV
+Horhot  ho  hray  ho  rhotlier's  liest
 
 (He  gives  up  the  ghost.  A  violent  erection  of  the  hanged  sends  gouts  of sperm  spouting  through  his  death  clothes  on  to  the  cobblestones.
 Mrs  Belling  ham,  Mrs  Yelverton  Barry  and  the  Honourable  Mrs Mervy  Talboys  rush  forward  with  their  handkerchiefs  to  sop  it  up.)
@@ -17671,7 +17739,8 @@ CUNTY  KATE
 
 STEPHEN
 
-The  harlot's  cry  from  street  to  street Shall  weave  old  Ireland's  windingsheet.
+The  harlot's  cry  from  street  to  street
+Shall  weave  old  Ireland's  windingsheet.
 
 PRIVATE  CARR
 
@@ -17693,7 +17762,8 @@ STEPHEN
 
 (Ecstatically,  to  Cissy  Caffrey.)
 
-White  thy  fambles,  red  thy  gan And  thy  quarrons  dainty  is.
+White  thy  fambles,  red  thy  gan
+And  thy  quarrons  dainty  is.
 
 VOICES
 
@@ -18457,7 +18527,8 @@ He  let  go  of  the  skin  so  that  the  profile  resumed  the  normal  expres
 
 And  then  he  added,  with  rather  gallowsbird  humour,  considering  his alleged  end  :
 
-—  As  bad  as  old  Antonio, For  he  left  me  on  my  ownio.
+—  As  bad  as  old  Antonio,
+For  he  left  me  on  my  ownio.
 
 The  face  of  a  streetwalker,  glazed  and  haggard  under  a  black  straw  hat, peered  askew  round  the  door  of  the  shelter,  palpably  reconnoitring  on  her  own with  the  object  of  bringing  more  grist  to  her  mill.  Mr  Bloom,  scarcely  knowing which  way  to  look,  turned  away  on  the  moment,  flusterfied  but  outwardly calm,  and  picking  up  from  the  table  the  pink  sheet  of  the  Abbey  street organ  which  the  jarvey,  if  such  he  was,  had  laid  aside,  he  picked  it  up and  looked  at  the  pink  of  the  paper  though  why  pink  ?  His  reason  for so  doing  was  he  recognised  on  the  moment  round  the  door  the  same face  he  had  caught  a  fleeting  glimpse  of  that  afternoon  on  Ormond  Quay,  the partially  idiotic  female,  namely,  of  the  lane,  who  knew  the  lady  in  the  brown costume  does  be  with  you  (Mrs  B.),  and  begged  the  chance  of  his  washing.
 Also  why  washing,  which  seemed  rather  vague  than  not?
@@ -18576,7 +18647,8 @@ That  worthv.  picking  up  the  scent  of  the  fagerd  of  the  song  or  word
 —  The  biscuits  was  as  hard  as  brass,
 
 And  the  beef  as  salt  as  Lot's  ivife's  arse.
-0  Johnny  Lever  I Johnny  Lever,  0 1
+0  Johnny  Lever  I
+Johnny  Lever,  0 1
 
 After  which   effusion  the  redoutable  specimen  duly  arrived  on  the
 
@@ -18880,7 +18952,8 @@ Still,  supposing  he  had  his  father's  gift,  as  he  more  than  suspected,
 Exquisite  variations  he  was  now  describing  on  a  air  Youth  here  has  End  by-Jans  Pieter  Sweehnck,  a  Dutchman  of  Amsterdam  where  the  frows  come  from.
 Even  more  he  liked  an  old  German  song  of  Johannes  Jeep  about  the  clear  sea and  the  voices  of  sirens,  sweet  murderers  of  men,  which  boggled  Bloom  a  bit  :
 
-Von  der  Sirenen  Lisligkeit Tun  die  Poeten  dichten.
+Von  der  Sirenen  Lisligkeit
+Tun  die  Poeten  dichten.
 
 These  opening  bars  he  sang  and  translated  extempore.  Bloom,  nodding, said  he  perfectly  understood  and  begged  him  to  go  on  by  all  means,  which he  did.
 
@@ -19130,7 +19203,8 @@ In  spite  of  careful  and  repeated  reading  of  certain  classical  passages
 
 What  lines  concluded  his  first  piece  of  original  verse  written  by  him, potential  poet,  at  the  age  of  ri  in  1877  on  the  occasion  of  the  oflering  of three  prizes  of  10/-,  5/-  and  2/6  respectively  by  t!ie  Siiamrock,  a  weekly newspaper  ?
 
-An  ambition  to  squint At  my  verses  in  print
+An  ambition  to  squint
+At  my  verses  in  print
 
 Makes  nie  hope  that  for  these  you'll  find  room
 
@@ -19373,7 +19447,8 @@ The  presence  of  guttural  sounds,  diacritic  aspirations,  epenthetic  and s
 
 What  anthem  did  Bloom  chant  partially  in  anticipation  of  that  multiple, ethnically  irreducible  consummation  ?
 
-Kolod  balejwaw  pnimah Nefesch,  jehudi,  homijah.
+Kolod  balejwaw  pnimah
+Nefesch,  jehudi,  homijah.
 
 Why  was  the  chant  arrested  at  the  conclusion  of  this  first  distich  ?
 In  consequence  of  defective  mnemotechnic.
@@ -19417,7 +19492,8 @@ Reassuringly,  their  place  where  none  could  hear  them  talk  being  seclud
 
 Recite  the  first  (major)  part  of  this  chanted  legend  ?
 
-Little  Harry  Hughes  and  his  schoolfellows  all Went  out  for  to  play  ball.
+Little  Harry  Hughes  and  his  schoolfellows  all
+Went  out  for  to  play  ball.
 
 And  the  very  first  ball  Utile  Harry  Hughes  played
 He  drove  it  ow'er  the  je's  garden  wall.
@@ -19611,9 +19687,11 @@ That  as  a  competent  keyless  citizen  he  had  proceeded  energetically  fro
 
 In  what  order  of  precedence,  with  what  attendant  ceremony  was  the exodus  from  the  house  of  bondage  to  the  wilderness  of  inhabitation  effected  ?
 
-Lighted  Candle  in  Stick  borne  by Bloom
+Lighted  Candle  in  Stick  borne  by
+Bloom
 
-Diaconal  Hat  on  Ashplant  borne  by Stephen.
+Diaconal  Hat  on  Ashplant  borne  by
+Stephen.
 
 651
 
@@ -19726,7 +19804,8 @@ Jubilaniium  te  virginum.  Chorus  excipiat.
 
 By  Bloom :
 
-Heigho,  heighOf Heigho,  heigho.
+Heigho,  heighOf
+Heigho,  heigho.
 
 6)7
 
@@ -19924,7 +20003,8 @@ Tramfare   o.  o.  i
 
 1  Lunch   o.  o.  7
 
-I  Renewal  fee  for  book  ....  o.  i .  o 1  Packet  notepaper  and  envelopes  o.  0.  2
+I  Renewal  fee  for  book  ....  o.  i .  o
+1  Packet  notepaper  and  envelopes  o.  0.  2
 
 1  Dinner  and  gratification.  .  .  o.  2.  o
 

@@ -15,7 +15,8 @@ src_sha256: "a16414716e2c3b7df16ab059e9b8753d521fd831a0d7fdd3ce69986ef6541e91"
 
 # 塔西佗：日耳曼尼亚志与阿古利可拉传（The Germany and the Agricola of Tacitus）
 
-Produced by Anne Soulard, Charles Aldarondo, Tiffany Vergon, Eric Casteleijn and the Online Distributed Proofreading Team
+Produced by Anne Soulard, Charles Aldarondo, Tiffany Vergon,
+Eric Casteleijn and the Online Distributed Proofreading Team
 
 THE GERMANY AND THE AGRICOLA OF TACITUS.
 
@@ -459,7 +460,8 @@ Various other conjectures have been formed concerning him and his son Mannus, bu
 
 [17] Conringius interprets the names of the sons of Mannus into Ingäff, Istäf, and Hermin.
 
-[18] Pliny, iv. 14, embraces a middle opinion between these, and mentions five capital tribes. The Vindili, to whom belong the Burgundiones, Varini, Carini, and Guttones; the Ingaevones, including the Cimbri, Teutoni, and Chauci; the Istaevones, near the Rhine, part of whom are the midland Cimbri; the Hermiones, containing the Suevi, Hermunduri, Catti, and Cherusci; and the Peucini and Bastarnae, bordering upon the Dacians.
+[18] Pliny, iv. 14, embraces a middle opinion between these, and mentions five capital tribes. The Vindili, to whom belong the
+Burgundiones, Varini, Carini, and Guttones; the Ingaevones, including the Cimbri, Teutoni, and Chauci; the Istaevones, near the Rhine, part of whom are the midland Cimbri; the Hermiones, containing the Suevi, Hermunduri, Catti, and Cherusci; and the Peucini and Bastarnae, bordering upon the Dacians.
 
 [19] The Marsi appear to have occupied various portions of the northwest part of Germany at various times. In the time of Tiberius (A.D. 14) they sustained a great slaughter from the forces of Germanicus, who ravaged their country for fifty miles with fire and sword, sparing neither age nor sex, neither things profane nor sacred. (See Ann. i. 51.) At this period they were occupying the country in the neighborhood of the Rura (Ruhr), a tributary of the Rhine. Probably this slaughter was the destruction of them as a separate people; and by the time that Trajan succeeded to the imperial power they seem to have been blotted out from amongst the Germanic tribes. Hence their name will not be found in the following account of Germany.
 
@@ -648,7 +650,8 @@ The Saxons had their Weregeld,--the Scotch their Cro, Galnes, and Kelchin,--and 
 
 [98] The danger of fire was particularly urgent in time of war; for, as Caesar informs us, these people were acquainted with a method of throwing red-hot clay bullets from slings, and burning javelins, on the thatch of houses. (Bell. Gall. v. 42.)
 
-[99] Thus likewise Mela (ii. 1), concerning the Sarmatians: "On account of the length and severity of their winters, they dwell under ground, either in natural or artificial caverns." At the time that Germany was laid waste by a forty years' war, Kircher saw many of the natives who, with their flocks, herds, and other possessions, took refuge in the caverns of the highest mountains. For many other curious particulars concerning these and other subterranean caves, see his Mundus Subterraneus, viii. 3, p. 100. In Hungary, at this day, corn is commonly stored in subterranean chambers.
+[99] Thus likewise Mela (ii. 1), concerning the Sarmatians: "On account of the length and severity of their winters, they dwell under ground, either in natural or artificial caverns." At the time that Germany was laid waste by a forty years' war, Kircher saw many of the natives who, with their flocks, herds, and other possessions, took refuge in the caverns of the highest mountains. For many other curious particulars concerning these and other subterranean caves, see his Mundus
+Subterraneus, viii. 3, p. 100. In Hungary, at this day, corn is commonly stored in subterranean chambers.
 
 [100] Near Newbottle, the seat of the Marquis of Lothian, are some subterraneous apartments and passages cut out of the live rock, which had probably served for the same purposes of winter-retreats and granaries as those dug by the ancient Germans. Pennant's Tour in 1769, 4to, p.63.
 
@@ -678,7 +681,8 @@ Thus Caesar (Bell. Gall. vi. 21): "They use skins for clothing, or the short rhe
 
 [112] The Germans had a great regard for the hair, and looked upon cutting it off as a heavy disgrace; so that this was made a punishment for certain crimes, and was resented as an injury if practised upon an innocent person.
 
-[113] From an epistle of St. Boniface, archbishop of Mentz, to Ethelbald, king of England, we learn that among the Saxons the women themselves inflicted the punishment for violated chastity; "In ancient Saxony (now Westphalia), if a virgin pollute her father's house, or a married woman prove false to her vows, sometimes she is forced to put an end to her own life by the halter, and over the ashes of her burned body her seducer is hanged: sometimes a troop of females assembling lead her through the circumjacent villages, lacerating her body, stripped to the girdle, with rods and knives; and thus, bloody and full of minute wounds, she is continually met by new tormenters, who in their zeal for chastity do not quit her till she is dead, or scarcely alive, in order to inspire a dread of such offences." See Michael Alford's Annales Ecclesiae Anglo-Saxon., and Eccard.
+[113] From an epistle of St. Boniface, archbishop of Mentz, to
+Ethelbald, king of England, we learn that among the Saxons the women themselves inflicted the punishment for violated chastity; "In ancient Saxony (now Westphalia), if a virgin pollute her father's house, or a married woman prove false to her vows, sometimes she is forced to put an end to her own life by the halter, and over the ashes of her burned body her seducer is hanged: sometimes a troop of females assembling lead her through the circumjacent villages, lacerating her body, stripped to the girdle, with rods and knives; and thus, bloody and full of minute wounds, she is continually met by new tormenters, who in their zeal for chastity do not quit her till she is dead, or scarcely alive, in order to inspire a dread of such offences." See Michael Alford's Annales Ecclesiae Anglo-Saxon., and Eccard.
 
 [114] A passage in Valerius Maximus renders it probable that the Cimbrian states were of this number: "The wives of the Teutones besought Marius, after his victory, that he would deliver them as a present to the Vestal virgins; affirming that they should henceforth, equally with themselves, abstain from the embraces of the other sex. This request not being granted, they all strangled themselves the ensuing night."--Lib. vi. 1.3.
 
@@ -894,7 +898,8 @@ Pacorus, and entirely restored the Roman affairs.
 (Epit. Livy, lxvii.)
 
 [200] Florus, in like manner, considers these two affairs separately:--"Neither could Silanus sustain the first onset of the barbarians; nor Manlius, the second; nor Caepio, the third." (iii. 3.)
-Livy joins them together:--"By the same enemy (the Cimbri) Cn. Manlius the consul, and Q. Servilius Caepio the proconsul, were defeated in an engagement, and both dispossessed of their camps." (Epit. lxvii.) Paulus Orosius relates the affair more particularly:--"Manlius the consul, and Q. Caepio, proconsul, being sent against the Cimbri, Teutones, Tigurini, and Ambronae, Gaulish and German nations, who had conspired to extinguish the Roman empire, divided their respective provinces by the river Rhone. Here, the most violent dissensions prevailing between them, they were both overcome, to the great disgrace and danger of the Roman name. According to Antias, 80,000 Romans and allies were slaughtered.
+Livy joins them together:--"By the same enemy (the Cimbri) Cn. Manlius the consul, and Q. Servilius Caepio the proconsul, were defeated in an engagement, and both dispossessed of their camps." (Epit. lxvii.) Paulus Orosius relates the affair more particularly:--"Manlius the consul, and Q. Caepio, proconsul, being sent against the Cimbri, Teutones,
+Tigurini, and Ambronae, Gaulish and German nations, who had conspired to extinguish the Roman empire, divided their respective provinces by the river Rhone. Here, the most violent dissensions prevailing between them, they were both overcome, to the great disgrace and danger of the Roman name. According to Antias, 80,000 Romans and allies were slaughtered.
 Caepio, by whose rashness this misfortune was occasioned, was condemned, and his property confiscated by order of the Roman people." (Lib. v. 16.) This happened in the year of Rome 649; and the anniversary was reckoned among the unlucky days.
 
 [201] The Republic; in opposition to Rome when governed by emperors.
@@ -1265,7 +1270,8 @@ Batavians, whose skill in this practice is related by Tacitus, Hist. iv.
 
 [90] In like manner Suetonius says of Julius Caesar, "He neither noticed nor punished every crime; but while he strictly inquired into and rigorously punished desertion and mutiny, he connived at other delinquencies."--Life of Julius Caesar, s. 67.
 
-[91] Many commentators propose reading "exaction," instead of "augmentation." But the latter may be suffered to remain, especially as Suetonius informs us that "Vespasian, not contented with renewing some taxes remitted under Galba, added new and heavy ones: and augmented the tributes paid by the provinces, even doubling some."--Life of Vesp. s.
+[91] Many commentators propose reading "exaction," instead of
+"augmentation." But the latter may be suffered to remain, especially as Suetonius informs us that "Vespasian, not contented with renewing some taxes remitted under Galba, added new and heavy ones: and augmented the tributes paid by the provinces, even doubling some."--Life of Vesp. s.
 19.
 
 [92] In the year of Rome 832. A.D. 79.

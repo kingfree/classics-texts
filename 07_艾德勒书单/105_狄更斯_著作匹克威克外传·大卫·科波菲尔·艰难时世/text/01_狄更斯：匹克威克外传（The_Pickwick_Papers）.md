@@ -148,7 +148,8 @@ CHAPTER LVII.   IN WHICH THE PICKWICK CLUB IS FINALLY DISSOLVED
 DETAILED CONTENTS
 
 1. The Pickwickians 2. The first Day’s Journey, and the first Evening’s
-Adventures; with their Consequences 3. A new Acquaintance--The Stroller’s Tale--A disagreeable Interruption, and an unpleasant Encounter 4. A Field Day and Bivouac--More new Friends--An Invitation to the Country 5. A short one--Showing, among other Matters, how Mr.
+Adventures; with their Consequences 3. A new Acquaintance--The
+Stroller’s Tale--A disagreeable Interruption, and an unpleasant Encounter 4. A Field Day and Bivouac--More new Friends--An Invitation to the Country 5. A short one--Showing, among other Matters, how Mr.
 Pickwick undertook to drive, and Mr. Winkle to ride, and how they both did it 6. An old-fashioned Card-party--The Clergyman’s verses--The Story of the Convict’s Return 7. How Mr. Winkle, instead of shooting at the Pigeon and killing the Crow, shot at the Crow and wounded the Pigeon; how the Dingley Dell Cricket Club played All-Muggleton, and how All-Muggleton dined at the Dingley Dell Expense; with other interesting and instructive Matters 8. Strongly illustrative of the Position, that the Course of True Love is not a Railway 9. A Discovery and a Chase 10.
 Clearing up all Doubts (if any existed) of the Disinterestedness of Mr.
 A. Jingle’s Character 11. Involving another Journey, and an Antiquarian Discovery; Recording Mr. Pickwick’s Determination to be present at an Election; and containing a Manuscript of the old Clergyman’s 12.
@@ -178,7 +179,8 @@ The first ray of light which illumines the gloom, and converts into a dazzling b
 
 ‘That this Association has heard read, with feelings of unmingled satisfaction, and unqualified approval, the paper communicated by Samuel Pickwick, Esq., G.C.M.P.C. [General Chairman--Member Pickwick Club], entitled “Speculations on the Source of the Hampstead Ponds, with some Observations on the Theory of Tittlebats;” and that this Association does hereby return its warmest thanks to the said Samuel Pickwick, Esq., G.C.M.P.C., for the same.
 
-‘That while this Association is deeply sensible of the advantages which must accrue to the cause of science, from the production to which they have just adverted--no less than from the unwearied researches of Samuel Pickwick, Esq., G.C.M.P.C., in Hornsey, Highgate, Brixton, and Camberwell--they cannot but entertain a lively sense of the inestimable benefits which must inevitably result from carrying the speculations of that learned man into a wider field, from extending his travels, and, consequently, enlarging his sphere of observation, to the advancement of knowledge, and the diffusion of learning.
+‘That while this Association is deeply sensible of the advantages which must accrue to the cause of science, from the production to which they have just adverted--no less than from the unwearied researches of Samuel Pickwick, Esq., G.C.M.P.C., in Hornsey, Highgate, Brixton, and
+Camberwell--they cannot but entertain a lively sense of the inestimable benefits which must inevitably result from carrying the speculations of that learned man into a wider field, from extending his travels, and, consequently, enlarging his sphere of observation, to the advancement of knowledge, and the diffusion of learning.
 
 ‘That, with the view just mentioned, this Association has taken into its serious consideration a proposal, emanating from the aforesaid, Samuel Pickwick, Esq., G.C.M.P.C., and three other Pickwickians hereinafter named, for forming a new branch of United Pickwickians, under the title of The Corresponding Society of the Pickwick Club.
 
@@ -357,7 +359,8 @@ Poet, Sir?’
 Sportsman, sir?’ abruptly turning to Mr. Winkle.
 
 * A remarkable instance of the prophetic force of Mr. Jingle’s
-imagination; this dialogue occurring in the year 1827, and the Revolution in 1830.
+imagination; this dialogue occurring in the year 1827, and the
+Revolution in 1830.
 
 ‘A little, Sir,’ replied that gentleman.
 
@@ -478,7 +481,8 @@ The wine was passed, and a fresh supply ordered. The visitor talked, the Pickwic
 
 ‘So should I,’ said the stranger--‘confounded luggage,--heavy smacks-- nothing to go in--odd, ain’t it?’
 
-Now general benevolence was one of the leading features of the Pickwickian theory, and no one was more remarkable for the zealous manner in which he observed so noble a principle than Mr. Tracy Tupman.
+Now general benevolence was one of the leading features of the
+Pickwickian theory, and no one was more remarkable for the zealous manner in which he observed so noble a principle than Mr. Tracy Tupman.
 The number of instances recorded on the Transactions of the Society, in which that excellent man referred objects of charity to the houses of other members for left-off garments or pecuniary relief is almost incredible.
 
 ‘I should be very happy to lend you a change of apparel for the purpose,’ said Mr. Tracy Tupman, ‘but you are rather slim, and I am--’
@@ -878,7 +882,8 @@ The dismal individual took a dirty roll of paper from his pocket, and turning to
 
 ‘Will you make another glass before you begin, Sir?’ said Mr. Pickwick.
 
-The dismal man took the hint, and having mixed a glass of brandy-andwater, and slowly swallowed half of it, opened the roll of paper and proceeded, partly to read, and partly to relate, the following incident, which we find recorded on the Transactions of the Club as ‘The Stroller’s Tale.’
+The dismal man took the hint, and having mixed a glass of brandy-andwater, and slowly swallowed half of it, opened the roll of paper and proceeded, partly to read, and partly to relate, the following incident, which we find recorded on the Transactions of the Club as ‘The
+Stroller’s Tale.’
 
 THE STROLLER’S TALE
 
@@ -2383,7 +2388,9 @@ The man gasped for breath, and faintly ejaculated--
 
 ‘Who’s gone?’ said Mr. Wardle fiercely.
 
-‘Mus’r Jingle and Miss Rachael, in a po’-chay, from Blue Lion, Muggleton. I was there; but I couldn’t stop ‘em; so I run off to tell ‘ee.’
+‘Mus’r Jingle and Miss Rachael, in a po’-chay, from Blue Lion,
+Muggleton. I was there; but I couldn’t stop ‘em; so I run off to tell
+‘ee.’
 
 ‘I paid his expenses!’ said Mr. Tupman, jumping up frantically. ‘He’s got ten pounds of mine!--stop him!--he’s swindled me!--I won’t bear it!- -I’ll have justice, Pickwick!--I won’t stand it!’ and with sundry incoherent exclamations of the like nature, the unhappy gentleman spun round and round the apartment, in a transport of frenzy.
 
@@ -2590,7 +2597,8 @@ Mr. Pickwick paused, bottled up his vengeance, and corked it down. ‘How far is
 
 So sending forward one of the boys on horseback, to procure a fresh chaise and horses, and leaving the other behind to take care of the broken one, Mr. Pickwick and Mr. Wardle set manfully forward on the walk, first tying their shawls round their necks, and slouching down their hats to escape as much as possible from the deluge of rain, which after a slight cessation had again begun to pour heavily down.
 
-CHAPTER X. CLEARING UP ALL DOUBTS (IF ANY EXISTED) OF THE DISINTERESTEDNESS OF MR. A. JINGLE’S CHARACTER
+CHAPTER X. CLEARING UP ALL DOUBTS (IF ANY EXISTED) OF THE
+DISINTERESTEDNESS OF MR. A. JINGLE’S CHARACTER
 
 There are in London several old inns, once the headquarters of celebrated coaches in the days when coaches performed their journeys in a graver and more solemn manner than they do in these times; but which have now degenerated into little more than the abiding and bookingplaces of country wagons. The reader would look in vain for any of these ancient hostelries, among the Golden Crosses and Bull and Mouths, which rear their stately fronts in the improved streets of London. If he would light upon any of these old places, he must direct his steps to the obscurer quarters of the town, and there in some secluded nooks he will find several, still standing with a kind of gloomy sturdiness, amidst the modern innovations which surround them.
 
@@ -3082,7 +3090,8 @@ Mr. Pickwick’s eyes sparkled with delight, as he sat and gloated over the trea
 
 ‘To-morrow!’ exclaimed his admiring followers.
 
-‘To-morrow,’ said Mr. Pickwick. ‘This treasure must be at once deposited where it can be thoroughly investigated and properly understood. I have another reason for this step. In a few days, an election is to take place for the borough of Eatanswill, at which Mr. Perker, a gentleman whom I lately met, is the agent of one of the candidates. We will behold, and minutely examine, a scene so interesting to every Englishman.’
+‘To-morrow,’ said Mr. Pickwick. ‘This treasure must be at once deposited where it can be thoroughly investigated and properly understood. I have another reason for this step. In a few days, an election is to take place for the borough of Eatanswill, at which Mr. Perker, a gentleman whom I lately met, is the agent of one of the candidates. We will behold, and minutely examine, a scene so interesting to every
+Englishman.’
 
 ‘We will,’ was the animated cry of three voices.
 
@@ -3308,7 +3317,8 @@ This behaviour was not lost upon Mr. Pickwick. He remarked their incredulity. Th
 
 ‘There is a man in the passage now,’ said Mr. Tupman.
 
-‘It’s the man I spoke to you about,’ said Mr. Pickwick; ‘I sent for him to the Borough this morning. Have the goodness to call him up, Snodgrass.’
+‘It’s the man I spoke to you about,’ said Mr. Pickwick; ‘I sent for him to the Borough this morning. Have the goodness to call him up,
+Snodgrass.’
 
 Mr. Snodgrass did as he was desired; and Mr. Samuel Weller forthwith presented himself.
 
@@ -4385,7 +4395,8 @@ So although Mrs. Leo Hunter professed her perfect willingness to recite the ode 
 
 ‘Won’t you come up here?’
 
-‘Oh, pray don’t mind him,’ said Mrs. Pott, in the most obliging voice-- ‘you give yourself a great deal of unnecessary trouble, Mrs. Hunter.
+‘Oh, pray don’t mind him,’ said Mrs. Pott, in the most obliging voice--
+‘you give yourself a great deal of unnecessary trouble, Mrs. Hunter.
 You’ll do very well there, won’t you--dear?’
 
 ‘Certainly--love,’ replied the unhappy Pott, with a grim smile. Alas for the knout! The nervous arm that wielded it, with such a gigantic force on public characters, was paralysed beneath the glance of the imperious Mrs. Pott.
@@ -6409,7 +6420,8 @@ True enough, that, Mr. Weller,’ said the breathless Mr. Pickwick goodhumouredl
 
 ‘Jump up in front, Sammy,’ said Mr. Weller. ‘Now Villam, run ‘em out.
 Take care o’ the archvay, gen’l’m’n. “Heads,” as the pieman says.
-That’ll do, Villam. Let ‘em alone.’ And away went the coach up Whitechapel, to the admiration of the whole population of that pretty densely populated quarter.
+That’ll do, Villam. Let ‘em alone.’ And away went the coach up
+Whitechapel, to the admiration of the whole population of that pretty densely populated quarter.
 
 ‘Not a wery nice neighbourhood, this, Sir,’ said Sam, with a touch of the hat, which always preceded his entering into conversation with his master.
 
@@ -9769,7 +9781,8 @@ Pickwick was being ‘wictimised.’ Finding that it was of no use to discuss th
 
 ‘And empties it afore he comes back, I s’pose?’ said Sam.
 
-‘Clean!’ replied Mr. Weller; ‘never leaves nothin’ in it but the cork and the smell; trust him for that, Sammy. Now, these here fellows, my boy, are a-goin’ to-night to get up the monthly meetin’ o’ the Brick Lane Branch o’ the United Grand Junction Ebenezer Temperance Association. Your mother-in-law wos a-goin’, Sammy, but she’s got the rheumatics, and can’t; and I, Sammy--I’ve got the two tickets as wos sent her.’ Mr. Weller communicated this secret with great glee, and winked so indefatigably after doing so, that Sam began to think he must have got the _Tic Doloureux_ in his right eyelid.
+‘Clean!’ replied Mr. Weller; ‘never leaves nothin’ in it but the cork and the smell; trust him for that, Sammy. Now, these here fellows, my boy, are a-goin’ to-night to get up the monthly meetin’ o’ the Brick Lane Branch o’ the United Grand Junction Ebenezer Temperance
+Association. Your mother-in-law wos a-goin’, Sammy, but she’s got the rheumatics, and can’t; and I, Sammy--I’ve got the two tickets as wos sent her.’ Mr. Weller communicated this secret with great glee, and winked so indefatigably after doing so, that Sam began to think he must have got the _Tic Doloureux_ in his right eyelid.
 
 ‘Well?’ said that young gentleman.
 
@@ -10679,7 +10692,8 @@ Dowler on his arm. Into the tea-room Mr. Pickwick turned; and catching sight of 
 
 ‘Confounded,’ assented the Honourable Mr. Crushton.
 
-‘Have you seen his Lordship’s mail-cart, Bantam?’ inquired the Honourable Mr. Crushton, after a short pause, during which young Lord Mutanhed had been endeavouring to stare Mr. Pickwick out of countenance, and Mr. Crushton had been reflecting what subject his Lordship could talk about best.
+‘Have you seen his Lordship’s mail-cart, Bantam?’ inquired the
+Honourable Mr. Crushton, after a short pause, during which young Lord Mutanhed had been endeavouring to stare Mr. Pickwick out of countenance, and Mr. Crushton had been reflecting what subject his Lordship could talk about best.
 
 ‘Dear me, no,’ replied the M.C. ‘A mail-cart! What an excellent idea.
 Re-markable!’
@@ -11872,7 +11886,9 @@ Namby’s shining beaver, interfered.
 
 ‘Observe this, Mr. Pickwick,’ said the disconcerted officer, gasping for breath. ‘I’ve been assaulted in the execution of my dooty by your servant in your chamber. I’m in bodily fear. I call you to witness this.’
 
-‘Don’t witness nothin’, Sir,’ interposed Sam. ‘Shut your eyes up tight, Sir. I’d pitch him out o’ winder, only he couldn’t fall far enough, ‘cause o’ the leads outside.’
+‘Don’t witness nothin’, Sir,’ interposed Sam. ‘Shut your eyes up tight,
+Sir. I’d pitch him out o’ winder, only he couldn’t fall far enough,
+‘cause o’ the leads outside.’
 
 ‘Sam,’ said Mr. Pickwick, in an angry voice, as his attendant made various demonstrations of hostilities, ‘if you say another word, or offer the slightest interference with this person, I discharge you that instant.’
 
@@ -12618,7 +12634,8 @@ But the long gallery ceased to re-echo the sound of footsteps. Sam Weller was go
 
 CHAPTER XLIII. SHOWING HOW MR. SAMUEL WELLER GOT INTO DIFFICULTIES
 
-In a lofty room, ill-lighted and worse ventilated, situated in Portugal Street, Lincoln’s Inn Fields, there sit nearly the whole year round, one, two, three, or four gentlemen in wigs, as the case may be, with little writing-desks before them, constructed after the fashion of those used by the judges of the land, barring the French polish. There is a box of barristers on their right hand; there is an enclosure of insolvent debtors on their left; and there is an inclined plane of most especially dirty faces in their front. These gentlemen are the Commissioners of the Insolvent Court, and the place in which they sit, is the Insolvent Court itself.
+In a lofty room, ill-lighted and worse ventilated, situated in Portugal Street, Lincoln’s Inn Fields, there sit nearly the whole year round, one, two, three, or four gentlemen in wigs, as the case may be, with little writing-desks before them, constructed after the fashion of those used by the judges of the land, barring the French polish. There is a box of barristers on their right hand; there is an enclosure of insolvent debtors on their left; and there is an inclined plane of most especially dirty faces in their front. These gentlemen are the
+Commissioners of the Insolvent Court, and the place in which they sit, is the Insolvent Court itself.
 
 It is, and has been, time out of mind, the remarkable fate of this court to be, somehow or other, held and understood, by the general consent of all the destitute shabby-genteel people in London, as their common resort, and place of daily refuge. It is always full. The steams of beer and spirits perpetually ascend to the ceiling, and, being condensed by the heat, roll down the walls like rain; there are more old suits of clothes in it at one time, than will be offered for sale in all Houndsditch in a twelvemonth; more unwashed skins and grizzly beards than all the pumps and shaving-shops between Tyburn and Whitechapel could render decent, between sunrise and sunset.
 
@@ -12739,7 +12756,9 @@ Sam nodded.
 
 ‘How should I know who you wos?’ responded the son. ‘Do you s’pose I wos to tell you by the weight o’ your foot?’
 
-‘Vell, that’s wery true, Sammy,’ replied Mr. Weller, mollified at once; ‘but wot are you a-doin’ on here? Your gov’nor can’t do no good here, Sammy. They won’t pass that werdick, they won’t pass it, Sammy.’ And Mr.
+‘Vell, that’s wery true, Sammy,’ replied Mr. Weller, mollified at once;
+‘but wot are you a-doin’ on here? Your gov’nor can’t do no good here,
+Sammy. They won’t pass that werdick, they won’t pass it, Sammy.’ And Mr.
 Weller shook his head with legal solemnity.
 
 ‘Wot a perwerse old file it is!’ exclaimed Sam, ‘always a-goin’ on about werdicks and alleybis and that. Who said anything about the werdick?’
@@ -14607,7 +14626,8 @@ The lady was at the farther end of the room, and once she ventured to wave her h
 
 ‘“Confound his impudence!” said my uncle, bestowing a very contemptuous look on the dying heir of Filletoville.
 
-‘“As you may guess from what you have seen,” said the young lady, “the party were prepared to murder me if I appealed to any one for assistance. If their accomplices find us here, we are lost. Two minutes hence may be too late. The mail!” With these words, overpowered by her feelings, and the exertion of sticking the young Marquess of Filletoville, she sank into my uncle’s arms. My uncle caught her up, and bore her to the house door. There stood the mail, with four long-tailed, flowing-maned, black horses, ready harnessed; but no coachman, no guard, no hostler even, at the horses’ heads.
+‘“As you may guess from what you have seen,” said the young lady, “the party were prepared to murder me if I appealed to any one for assistance. If their accomplices find us here, we are lost. Two minutes hence may be too late. The mail!” With these words, overpowered by her feelings, and the exertion of sticking the young Marquess of
+Filletoville, she sank into my uncle’s arms. My uncle caught her up, and bore her to the house door. There stood the mail, with four long-tailed, flowing-maned, black horses, ready harnessed; but no coachman, no guard, no hostler even, at the horses’ heads.
 
 ‘Gentlemen, I hope I do no injustice to my uncle’s memory, when I express my opinion, that although he was a bachelor, he had held some ladies in his arms before this time; I believe, indeed, that he had rather a habit of kissing barmaids; and I know, that in one or two instances, he had been seen by credible witnesses, to hug a landlady in a very perceptible manner. I mention the circumstance, to show what a very uncommon sort of person this beautiful young lady must have been, to have affected my uncle in the way she did; he used to say, that as her long dark hair trailed over his arm, and her beautiful dark eyes fixed themselves upon his face when she recovered, he felt so strange and nervous that his legs trembled beneath him. But who can look in a sweet, soft pair of dark eyes, without feeling queer? I can’t, gentlemen. I am afraid to look at some eyes I know, and that’s the truth of it.
 
@@ -16959,7 +16979,8 @@ Arabella, who was sitting at work, rose on beholding a stranger--a little confus
 
 Arabella inclined her head.
 
-‘Mrs. Nathaniel Winkle, who married the son of the old man at Birmingham?’ said the stranger, eyeing Arabella with visible curiosity.
+‘Mrs. Nathaniel Winkle, who married the son of the old man at
+Birmingham?’ said the stranger, eyeing Arabella with visible curiosity.
 
 Again Arabella inclined her head, and looked uneasily round, as if uncertain whether to call for assistance.
 
@@ -17082,7 +17103,8 @@ With these words, Mr. Pickwick filled and drained a bumper with a trembling hand
 
 There were few preparatory arrangements to be made for the marriage of Mr. Snodgrass. As he had neither father nor mother, and had been in his minority a ward of Mr. Pickwick’s, that gentleman was perfectly well acquainted with his possessions and prospects. His account of both was quite satisfactory to Wardle--as almost any other account would have been, for the good old gentleman was overflowing with hilarity and kindness--and a handsome portion having been bestowed upon Emily, the marriage was fixed to take place on the fourth day from that time--the suddenness of which preparations reduced three dressmakers and a tailor to the extreme verge of insanity.
 
-Getting post-horses to the carriage, old Wardle started off, next day, to bring his mother back to town. Communicating his intelligence to the old lady with characteristic impetuosity, she instantly fainted away; but being promptly revived, ordered the brocaded silk gown to be packed up forthwith, and proceeded to relate some circumstances of a similar nature attending the marriage of the eldest daughter of Lady Tollimglower, deceased, which occupied three hours in the recital, and were not half finished at last.
+Getting post-horses to the carriage, old Wardle started off, next day, to bring his mother back to town. Communicating his intelligence to the old lady with characteristic impetuosity, she instantly fainted away; but being promptly revived, ordered the brocaded silk gown to be packed up forthwith, and proceeded to relate some circumstances of a similar nature attending the marriage of the eldest daughter of Lady
+Tollimglower, deceased, which occupied three hours in the recital, and were not half finished at last.
 
 Mrs. Trundle had to be informed of all the mighty preparations that were making in London; and, being in a delicate state of health, was informed thereof through Mr. Trundle, lest the news should be too much for her; but it was not too much for her, inasmuch as she at once wrote off to Muggleton, to order a new cap and a black satin gown, and moreover avowed her determination of being present at the ceremony. Hereupon, Mr.
 Trundle called in the doctor, and the doctor said Mrs. Trundle ought to know best how she felt herself, to which Mrs. Trundle replied that she felt herself quite equal to it, and that she had made up her mind to go; upon which the doctor, who was a wise and discreet doctor, and knew what was good for himself, as well as for other people, said that perhaps if Mrs. Trundle stopped at home, she might hurt herself more by fretting, than by going, so perhaps she had better go. And she did go; the doctor with great attention sending in half a dozen of medicine, to be drunk upon the road.

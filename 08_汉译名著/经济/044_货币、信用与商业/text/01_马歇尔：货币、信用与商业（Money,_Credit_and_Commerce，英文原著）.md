@@ -25,7 +25,8 @@ MELBOURNE
 
 THE  MACMILLAN  COMPANY
 
-NEW  YORK  *  BOSTON  *  CHICAGO DALLAS  •  SAN  FRANCISCO
+NEW  YORK  *  BOSTON  *  CHICAGO
+DALLAS  •  SAN  FRANCISCO
 
 THE  MACMILLAN  CO.  OF  CANADA,  Ltd
 
@@ -37,7 +38,8 @@ BY
 
 ALFRED  MARSHALL
 
-MACMILLAN  &  CO.  LIMITED ST  MARTIN’S  STREET,  LONDON
+MACMILLAN  &  CO.  LIMITED
+ST  MARTIN’S  STREET,  LONDON
 
 PRINTED  IN  GREAT  BRITAIN
 
@@ -731,7 +733,8 @@ Something  is  said  in  Appendix  A  as  to  the  inconveniences  of  barter  a
 
 CHAPTER  II
 
-THE  MEASUREMENT  OF  GENERAL PURCHASING  POWER
+THE  MEASUREMENT  OF  GENERAL
+PURCHASING  POWER
 
 1.  The  term  “ general  purchasing  power”  is  elastic:  its
 context  must  indicate  whether  it  is  to  be  interpreted  broadly or  narrowly.  In  regard  to  distant  times  or  places ,  its  best measure  is  often  in  terms  of  unskilled  labour ,  or  of  a  staple grain.
@@ -833,7 +836,8 @@ I,  ii,  4.  from  year  to  year  in  the  selected  prices,  a  particular  ye
 
 But,  unless  care  is  taken  in  the  selection  of  prices  to  be  thus treated,  the  result  may  be  misleading:  for  an  increase  by  one-half in  the  price  of  an  unimportant  commodity,  may  be  of  less  im¬ portance  than  an  increase  by  a  hundredth  part  in  the  price  of, say,  steel.  Therefore  wholesale  prices  of  leading  commodities, either  raw  materials,  or  elementary  manufactures  (such  as  staple yarns),  are  taken  as  representative  of  all  others.  The  further  task of  estimating  the  costs  of  working  them  up  into  complex  finished commodites  is  not  at  present  capable  of  treatment  by  any  simple rule :  though  in  some  cases,  as  for  instance  in  that  of  elementary cotton  goods,  that  can  be  done.
 
-On  this  plan  everything,  which  has  a  separate  column  in  the list,  counts  on  equal  terms  with  every  other:  the  fist  is  therefore said  to  be  “simple”  or  “unweighted.”  So  a  further  step  is  often taken:  the  figures  in  every  column  are  each  multiplied  by  a number  which  represents  approximately  the  importance,  or “weight”  of  the  commodity  with  which  it  is  concerned:  and  the average  of  these  for  any  year  is  called  a  “  weighted  arithmetical
+On  this  plan  everything,  which  has  a  separate  column  in  the list,  counts  on  equal  terms  with  every  other:  the  fist  is  therefore said  to  be  “simple”  or  “unweighted.”  So  a  further  step  is  often taken:  the  figures  in  every  column  are  each  multiplied  by  a number  which  represents  approximately  the  importance,  or
+“weight”  of  the  commodity  with  which  it  is  concerned:  and  the average  of  these  for  any  year  is  called  a  “  weighted  arithmetical
 
 index  number.”
 
@@ -855,7 +859,8 @@ suited  for  the  purpose  of  measuring  general  changes  in  the  prices  of 
 
 CHAPTER  III
 
-MEASUREMENT  OF  VARIATIONS  IN  THE PURCHASING  POWER  OF  MONEY
+MEASUREMENT  OF  VARIATIONS  IN  THE
+PURCHASING  POWER  OF  MONEY
 
 1 .  Difficulties  in  the  consto'uction  of  an  index  number  which will  truly  represent  the  purchasing  power  of  money  even  at  a single  time  and  for  a  single  place .
 
@@ -1014,7 +1019,8 @@ It  is  therefore  doubtful  whether  any  index  number  has  been, or  can  be
 
 ot  the  costa  of  sea-fish  carried  alive  in  sea-water  to  luxurious mediaeval  magnates.
 
-took  account Roman  and
+took  account
+Roman  and
 
 35
 
@@ -3891,7 +3897,8 @@ or  abroad,  during  the  period,  whether  short  or  long,  in  which  he  is 
 
 CHAPTER  VIII
 
-INFLUENCES  OF  ELASTICITY  OF  DEMAND  ON  THE TERMS  OF  INTERNATIONAL  TRADE  AND  ON  THE
+INFLUENCES  OF  ELASTICITY  OF  DEMAND  ON  THE
+TERMS  OF  INTERNATIONAL  TRADE  AND  ON  THE
 
 INCIDENCE  OF  IMPORT  DUTIES1
 
@@ -3964,7 +3971,8 @@ imports
 
 WO  "bates  bfCuite  of  these  Grinds  are  represented  by  the  positions  X  and  Z,
 
-suggested  for  the  new  equilibrium  r of  Gte Next,  let  us  go  to  the  opposite  extrem  ©  means  that  however
+suggested  for  the  new  equilibrium  r of  Gte
+Next,  let  us  go  to  the  opposite  extrem  ©  means  that  however
 
 demand,  and  suppose  that  it  is  very  be  increa€€d,  there  will  be  only
 
@@ -4557,7 +4565,8 @@ CHAPTER  XI
 
 III,  XI,  1.
 
-IMPORT  DUTIES  DESIGNED  TO  FOSTER PARTICULAR  DOMESTIC  INDUSTRIES
+IMPORT  DUTIES  DESIGNED  TO  FOSTER
+PARTICULAR  DOMESTIC  INDUSTRIES
 
 1.  Introductory  observations.
 
@@ -4822,7 +4831,8 @@ Here  may  be  found  an  additional  reason  against  an  intricate system  of 
 
 CHAPTER  XII
 
-NATIONAL  CURRENCIES  IN  RELATION  TO  INTER¬ NATIONAL  TRADE  UNDER  STABLE  CONDITIONS 1
+NATIONAL  CURRENCIES  IN  RELATION  TO  INTER¬
+NATIONAL  TRADE  UNDER  STABLE  CONDITIONS 1
 
 1 .  Introductory .
 
@@ -5011,7 +5021,8 @@ FLUCTUATIONS  OF  INDUSTRY,  TRADE  AND  CREDIT
 
 CHAPTER  I
 
-A  GENERAL  VIEW  OF  CAUSES  THAT  AFFECTED CONTINUITY  OF  EMPLOYMENT  IN  EARLY  TIMES
+A  GENERAL  VIEW  OF  CAUSES  THAT  AFFECTED
+CONTINUITY  OF  EMPLOYMENT  IN  EARLY  TIMES
 
 iv,  i,  i.
 
@@ -5089,7 +5100,8 @@ CHAPTER  II
 
 IV,  n,  1.
 
-INFLUENCES  ON  STABILITY  OF  EMPLOYMENT EXERTED  BY  DEVELOPMENTS  OF  TECHNIQUE
+INFLUENCES  ON  STABILITY  OF  EMPLOYMENT
+EXERTED  BY  DEVELOPMENTS  OF  TECHNIQUE
 
 1.  A  fluctuation  of  credit  directly  affects  a  larger  part  of
 the  working  classes  now  than  formerly :  but  they  have  the means  of  making  much  ampler  defences  against  it.
@@ -5259,7 +5271,8 @@ fitly  adapted  to  corning  needs  and  business  credit  mu y  develop more  s
 
 CHAPTER  III
 
-RELATIONS  OF  THE  MONEY-MARKET  TO  FLUCTUA¬ TIONS  OF  INDUSTRY  AND  TRADE
+RELATIONS  OF  THE  MONEY-MARKET  TO  FLUCTUA¬
+TIONS  OF  INDUSTRY  AND  TRADE
 
 iv,  m,  i.  1.  The  gradual  growth  of  organized  markets  for  capital  to be  invested  in  business  developments .
 
@@ -5370,7 +5383,8 @@ CHAPTER  IV
 
 XV,  IT,  1.
 
-RELATIONS  OF  THE  MONEY-MARKET  TO  FLUCTUA¬ TIONS  OF  INDUSTRY  AND  TRADE,  CONTINUED
+RELATIONS  OF  THE  MONEY-MARKET  TO  FLUCTUA¬
+TIONS  OF  INDUSTRY  AND  TRADE,  CONTINUED
 
 1.  Some  variations  in  the  rate  of  interest  obtainable  for
 the  use  of  capital  ( with  good  security)  correspond  to  changes in  the  prospects  of  high  profits  to  be  obtained  in  the  develop¬ ment  of  industries  new  and  old:  others  correspond  to  varia¬ tions  in  the  supply  of  capital,  relatively  to  the  development of  existing  enterprises,  and  the  inception  of  others.
@@ -5769,7 +5783,8 @@ ARITHMETICAL  INDEX  NUMBERS
 275
 
 2.  Weaknesses  in  series  of  averaged  prices  extending  over
-considerable  periods ,  commonly  called  Arithmetical  Index Numbers .
+considerable  periods ,  commonly  called  Arithmetical  Index
+Numbers .
 
 The  weighted  arithmetical  index  number  for  any  year  represents the  total  money  cost,  in  each  succeeding  year  on  its  list,  of  the purchases  of  each  group  of  commodities  to  the  same  amount  as was  assumed  for  the  basal  year,  for  which  the  total  cost  of  the purchases  of  each  was  set  at  100.  If  this  total  shows  an  average of,  say,  115,  the  general  level  of  prices  is  inferred  to  have  risen 15  per  cent,  above  that  in  the  basal  year:  it  is  thus  an  item  in  a list  of  “index  numbers.”
 
@@ -6123,7 +6138,8 @@ in  values .
 
 APPENDIX  E1
 
-NOTES  ON  THE  DEVELOPMENT  OF  BANKING,  WITH SPECIAL  REFERENCE  TO  ENGLAND’S  EXPERIENCES
+NOTES  ON  THE  DEVELOPMENT  OF  BANKING,  WITH
+SPECIAL  REFERENCE  TO  ENGLAND’S  EXPERIENCES
 
 1.  Early  origins  of  banking .  The  enterprise  of  Italy  and  app.  b,  i.
 
@@ -6365,7 +6381,8 @@ APP.  E,  6.
 stock  banks  of  the  type  now  common  in  England  were  founded.
 As  is  well  known,  they  have  increased  in  number:  several  of  them have  numerous  branches,  and  banking  facilities  are  thus  brought close  to  almost  the  whole  population1.
 
-G.  Relations  of  the  Bank  of  England  with  the  British Government  during  the  Napoleonic  wars .
+G.  Relations  of  the  Bank  of  England  with  the  British
+Government  during  the  Napoleonic  wars .
 
 For  a  long  while  before  the  wars  with  the  French  Republic  and Napoleon  issuers  of  notes  in  England,  Scotland  and  Ireland  had looked  to  the  Bank  of  England  for  support  in  case  of  need ;  and  the possession  of  its  notes  gave  an  unfailing  command  over  the  means of  finally  discharging  debts  either  in  London  or  abroad.  So  a stock  of  them  was  held  as  a  reserve  by  all  prudent  bankers.  Even in  London,  the  private  banks  had  found  that  their  customers gave  a  preference  to  Bank  of  England  notes.  Moreover,  their own  notes  could  be  easily  collected  and  suddenly  presented  by their  enemies;  at  last  the  panic  of  1793  confirmed  them  in  the resolution  of  quietly  withdrawing  their  own  notes.
 
@@ -7183,7 +7200,8 @@ PM*
 
 PM*
 
-P'R.OT PM*  :
+P'R.OT
+PM*  :
 
 MAT  TM
 P'R  ~  P  M 9
@@ -7191,7 +7209,8 @@ MM'  .PM  ^TM.  P'R.
 
 The  proportionate  change  in  the  price  paid  by  E  is  therefore
 
-P'R.OT  OM  P'R.OT PM*
+P'R.OT  OM  P'R.OT
+PM*
 
 or
 
@@ -7268,9 +7287,12 @@ is  given  in  Fig.  9.  A  is  the  exchange-point,  0  is  giving  up  AB (70,
 
 Let  OR  be  the  tangent  to  OG  at  0.  Through  P,  any  point  on  OG , draw  OPp  to  cut  DR  in  p\  and  produce  MP  to  P' ;  so  that,  M' being  the  point  in  which  it  cuts  HK ,  M'P'  may  be  equal  to  Kp\ Then  G  is  willing  to  pay  for  the  03/' th  bale  from  E  at  the  rate  of PM  bales  of  her  own  for  OM  bales  from  E:  that  is,  at  the  rate  of pD  bales  of  her  own  for  OD  bales  from  E.  She  therefore  obtains a  surplus  on  that  03/th  bale  at  the  rate  of  Kp;  which  is  the  same as  M'P'  for  OD  bales  from  E.  Thus  her  surplus  on  that  OMth bale  is  represented  by  an  ODth  part  of  M'P'  bales  of  her  own.
 
-If  P,  starting  from  0,  is  made  to  move  along  OG;  then  P'  will start  from  Z7,  the  foot  of  the  perpendicular  drawn  from  R  on  Oy; and  it  will  trace  out  a  curve  ending  at A\  the  point  at  which  BA'  produced meets  HK.  Then  the  aggregate  sur¬ plus  or  net  benefit  which  G  derives from  her  trade  will  be  an  ODth  part of  the  aggregate  of  the  lines  M'P'  as P'  passes  from  U  to  A':  that  is,  it  will be  an  ODth  part  of  the  area  UHA'.
+If  P,  starting  from  0,  is  made  to  move  along  OG;  then  P'  will start  from  Z7,  the  foot  of  the  perpendicular  drawn  from  R  on  Oy; and  it  will  trace  out  a  curve  ending  at
+A\  the  point  at  which  BA'  produced meets  HK.  Then  the  aggregate  sur¬ plus  or  net  benefit  which  G  derives from  her  trade  will  be  an  ODth  part of  the  aggregate  of  the  lines  M'P'  as
+P'  passes  from  U  to  A':  that  is,  it  will be  an  ODth  part  of  the  area  UHA'.
 
-Draw  VW  parallel  to  Ox,  so  that  the rectangle  VHKW  is  equal  to  the  area UHA'.  Then  VH ,  a  line  of  unit  breadth corresponding  to  a  single  bale,  will  be an  ODth  part  of  the  rectangle  VHKW ; and  will  be  the  representation,  which
+Draw  VW  parallel  to  Ox,  so  that  the rectangle  VHKW  is  equal  to  the  area
+UHA'.  Then  VH ,  a  line  of  unit  breadth corresponding  to  a  single  bale,  will  be an  ODth  part  of  the  rectangle  VHKW ; and  will  be  the  representation,  which
 
 we  are  seeking,  of  O’ s  total  (direct)  net  or  surplus  benefit  from  the trade.
 
@@ -7405,7 +7427,9 @@ We  are  now  to  apply  the  diagrammatic  method  to  the  problem of  the  pr
 
 NORMAL  ELASTICITIES  OF  NATIONAL  DEMAND
 
-perpendicular  to  Ox :  take  a  point  OMf  in  OM  such  that  OMf  =  five-  app.  j.  g. sixths  of  OM,  and  draw  M'P'  vertically  equal  to  MP;  then  P' is  a  point  on  Eys  new  demand curve  OE'.  For  if  PM  of  Gys  bales are  offered  in  F’s  markets  they will  command  OM  of  Eys  bales: but  MM'  of  these  will  be  taken  by E9s  Government;  and  therefore OM'  will  go  back  to  G.  Let  OE' cut  OG  in  A' ;  then  A '  is  the  new position  of  equilibrium ;  while  the tax  is  represented  by  Aa,  a  being the  point  of  intersection  of  a
+perpendicular  to  Ox :  take  a  point  OMf  in  OM  such  that  OMf  =  five-  app.  j.  g. sixths  of  OM,  and  draw  M'P'  vertically  equal  to  MP;  then  P' is  a  point  on  Eys  new  demand curve  OE'.  For  if  PM  of  Gys  bales are  offered  in  F’s  markets  they will  command  OM  of  Eys  bales: but  MM'  of  these  will  be  taken  by
+E9s  Government;  and  therefore
+OM'  will  go  back  to  G.  Let  OE' cut  OG  in  A' ;  then  A '  is  the  new position  of  equilibrium ;  while  the tax  is  represented  by  Aa,  a  being the  point  of  intersection  of  a
 
 horizontal  line  through  A  with  E' .  0  M  M  x
 
@@ -7413,7 +7437,8 @@ Draw  OA  and  Oa,  straight  lines ;  Flg‘  13,
 
 and  aF  vertically  to  OA :  then  A'  must  lie  within  the  rectilinear triangle  OaF.  For,  as  in  the  preceding  case,  since  OG  is  of  the Normal  class,  A  A'  must  lie  within  the  angle  OAa:  and,  since  OE' is  of  the  Normal  class,  a  A'  must  lie  within  the  angle  OaF.
 
-The  movement  of  the  terms  of  trade  in  Ey s  favour  is  repre¬ sented  by  the  angle  AO  A':  and  we  have  to  inquire  what  are  the conditions  which  make  that angle  large,  the  amount  of the  tax  Aa  being  given.  It is  obvious  that  it  will  be  the greater  (if  we  first  take  the shape  of  OE'  for  granted) the  less  be  the  angle  A’ Aa ; that  is,  the  less  be  the  elas¬ ticity  of  Gy s  demand  in  the neighbourhood  of  A.  And, if  we  next  take  the  shape  of OG  for  granted,  then  the angle  AO  A'  will  be  the greater  the  greater  be  the
+The  movement  of  the  terms  of  trade  in  Ey s  favour  is  repre¬ sented  by  the  angle  AO  A':  and  we  have  to  inquire  what  are  the conditions  which  make  that angle  large,  the  amount  of the  tax  Aa  being  given.  It is  obvious  that  it  will  be  the greater  (if  we  first  take  the shape  of  OE'  for  granted) the  less  be  the  angle  A’ Aa ; that  is,  the  less  be  the  elas¬ ticity  of  Gy s  demand  in  the neighbourhood  of  A.  And, if  we  next  take  the  shape  of
+OG  for  granted,  then  the angle  AO  A'  will  be  the greater  the  greater  be  the
 
 angle  AaA ',  that  is,  the  greater  be  the  elasticity  of  Eys  demand.
 Combining  the  two  results,  the  amount  of  the  tax  being  given,  the movementof  the  rate  of  interchange  in  0*8  favour  will  be  the  less,  the loss  bo  the  elasticity  of  Q'a  demand,  and  the  greater  be  that  of  /Ts.
@@ -7473,7 +7498,8 @@ Fig.  18.
 
 In  each  curve  a  light  general  tax  (import  or  export)  levied  by E  proportional  to  the  value  of  the  trade,  but  not  used  as  a  means of  increasing  her  Government’s  consumption  of  G's  goods,  shifts E's  curve  from  OE  to  OE',  and  the  equilibrium  point  from  A to  A':  while  a  very  heavy  tax  of  the  same  kind  shifts  E’s  curve to  OE ",  and  the  equilibrium  point  to  A".  But  the  first  change has  comparatively  little  effect  on  the  rate  of  interchange ;  for  the angle  A* OH9  is  only  a  little  greater  than  the  angle  AOH  in  each of  the  figures.  But  the  heavy  tax  moves  the  rate  of  interchange disastrously  to  G:  for  in  Fig.  17  the  angle  A"OH*  is  much  greater than  the  angle  AOH ;  and  in  Fig.  18  it  is  very  much  greater.
 
-The  position  would  however  have  been  much  altered  if  E  had been  bound  to  deliver  annually an  amount  of  her  goods,  repre¬ sented  by  OLy  to  Gy  as  interest and  profits  on  investments  of capital  in  various  ways  by  G  in E.  For  then  all  Ey s  demand curves,  OEt  OE't  and  OEM  would have  been  moved  to  the  right by  a  horizontal  distance  OL ; that  is,  they  would  have  started from  L  instead  of  from  O,  and would  have  followod  courses
+The  position  would  however  have  been  much  altered  if  E  had been  bound  to  deliver  annually an  amount  of  her  goods,  repre¬ sented  by  OLy  to  Gy  as  interest and  profits  on  investments  of capital  in  various  ways  by  G  in
+E.  For  then  all  Ey s  demand curves,  OEt  OE't  and  OEM  would have  been  moved  to  the  right by  a  horizontal  distance  OL ; that  is,  they  would  have  started from  L  instead  of  from  O,  and would  have  followod  courses
 
 350
 
@@ -7590,7 +7616,9 @@ the  other  hand,  Propositions  VI  and  XII  are  valid  in  regard  to  Excep
 
 Supply.
 
-If  OE  belongs  to  the  Exceptional  Supply  class,  it  may  cut  OG  several times,  even  if  OG  belong  to  the  Normal  class,  as  in  Fig.  23:  while  if  OG  also be  an  Exceptional  Supply  curve,  the two  will  have  larger  opportunities  for sportively  crossing  one  another.  If  OE lie  above  OG  in  the  neighbourhood  of O,  so  that  O  is  a  point  of  stable  equi¬ librium,  Ay  the  first  subsequent  point of  intersection  must  be  unstable:  and it  must  be  followed  by  an  odd  number of  points  of  intersection,  not  an  even one,  as  in  the  more  natural  case  when A  is  stable.
+If  OE  belongs  to  the  Exceptional  Supply  class,  it  may  cut  OG  several times,  even  if  OG  belong  to  the  Normal  class,  as  in  Fig.  23:  while  if  OG  also be  an  Exceptional  Supply  curve,  the two  will  have  larger  opportunities  for sportively  crossing  one  another.  If  OE lie  above  OG  in  the  neighbourhood  of
+O,  so  that  O  is  a  point  of  stable  equi¬ librium,  Ay  the  first  subsequent  point of  intersection  must  be  unstable:  and it  must  be  followed  by  an  odd  number of  points  of  intersection,  not  an  even one,  as  in  the  more  natural  case  when
+A  is  stable.
 
 If  OG  belong  throughout  to  the  Ex¬ ceptional  Demand  class,  and  OE  to  the  Exceptional  Supply  class,  they cannot  easily  cut  twice,  unless  O  is  an  unstable  point.  But  very  intricate
 
@@ -7642,7 +7670,8 @@ Of  the  above  cases,  that  which  has  the  greatest  general  interest  is  
 
 By  giving  a  special  interpretation  to  the  curves  in  Fig.  2G  we  may  cause them  to  correspond  closely  to  the  actual  circumstances  of  some  important practical  problems.  E  may  here  be  taken  to  represent  England;  and  O to  represent  Germany.
 
-Instead  of  using  distances  along  Ox  to  measure  cloth  as  representative of  the  whole  of  E's  exports  to  O ,  let  us  use  these distances  to  mcasuro  only  one  of  the  wares  which E  exports,  viz.  coal.
+Instead  of  using  distances  along  Ox  to  measure  cloth  as  representative of  the  whole  of  E's  exports  to  O ,  let  us  use  these distances  to  mcasuro  only  one  of  the  wares  which
+E  exports,  viz.  coal.
 
 OE  can  no  longer  be  called  E's  demand  curve  but may  bo  called  E's  coal  export  curve;  and  OG  may now  be  called  G's  demand  curve  for  coal.  OE  will now  be  a  curve  such  that  if  any  point  P  be  taken on  it  and  PM  drawn  perpendicular  to  Ox,  OM represents  the  amount  of  coal  which  England  is
 
@@ -7691,7 +7720,8 @@ an  independent  geometrical  proof  can  be  given  of  this  result.
 
 Next,  let  us  assume  that  A  is  a  point  of  stable  equilibrium  for  the  curves
 
-OE  and  OG:  and  that  F  is  the  point of  stable  equilibrium  for  OE'  and  OG to  whioh  the  exchange-index  moves after  the  change.  And  let  us  inquire what  are  the  positions  in  which  it  is possible  for  F  to  lie.  Let  straight lines  be  drawn  as  in  Fig.  27.  That is,  let  the  horizontal  line  TA'AR  be drawn  through  A  cutting  Oxj  in  T and  OE'  in  A'.  Let  the  vertical  line HASV  be  drawn  cutting  Ox  in  H
+OE  and  OG:  and  that  F  is  the  point of  stable  equilibrium  for  OE'  and  OG to  whioh  the  exchange-index  moves after  the  change.  And  let  us  inquire what  are  the  positions  in  which  it  is possible  for  F  to  lie.  Let  straight lines  be  drawn  as  in  Fig.  27.  That is,  let  the  horizontal  line  TA'AR  be drawn  through  A  cutting  Oxj  in  T and  OE'  in  A'.  Let  the  vertical  line
+HASV  be  drawn  cutting  Ox  in  H
 
 and  the  straight  line  OA'  produced  in  V:  and  let  the  vertical  line  H  UA  V be  drawn  cutting  Ox  in  H'  and  the  straight  line  OA  in  U.  [F  is  not  shown on  the  diagram,  because  its  movements  from  one  part  of  the  diagram  to another  are  under  discussion:  and  they  could  not  be  shown  without drawing  a  separate  diagram  for  each  possible  combination  of  conditions.]
 
@@ -7741,11 +7771,13 @@ OE'  Normal  lies  in  /_  OA'H'  OG  Normal  lies  in  Z.  OAT
 
 „  Class  II  „  OH' A  or  OA'T  j  „  Class  II  „  OAS  or  OAH.
 
-If  OG  belongs  to Class
+If  OG  belongs  to
+Class
 
 Normal
 
-While  OE  belongs  to Class
+While  OE  belongs  to
+Class
 
 Normal
 
@@ -7769,7 +7801,9 @@ F  may  move  to  the points
 
 a
 
-a  or  b a,  b  or  c a  or  d a,  b,  d  or  e a ,  b,  c,  dy  e  or/ Oy.d  or  g  O. a,  by  d,  e,  g  or  h
+a  or  b a,  b  or  c a  or  d a,  b,  d  or  e a ,  b,  c,  dy  e  or/
+Oy.d  or  g  O.
+a,  by  d,  e,  g  or  h
 
 dy  by  Cy  dy  Cy  /,  ^  OP  7l
 
@@ -7780,12 +7814,16 @@ INDEX
 [ References  under  each  heading  are  arranged  generally  in  numerical  order:  but when  the  chief  discussion  of  a  subject  is  concentrated  in  a  single  place ,  that  place is  mentioned  first.']
 
 Adam  Smith,  on  migration  3-4,  109;
-on  price  of  labour  3n.,  22;  changes  in local  interests  since  his  time  10-11; his  genius  41  n. ;  on  the  value  of money  47  n. ;  on  Joint  Stock  banks  85; and  the  purpose  of  his  Wealth  of Nations  108;  on  the  Bank  of  Amster¬ dam  147  n.,  297;  his  fear  of  Govern¬ ment  intervention  220,  224;  on  “ori¬ gin  of  money”  267/1.;  on  advantages of  foreign  trade  351 Adjusted  mean  29  n.
-“Alternative-metallism”  62,  64 Anderson’s  history  of  Commerce  90  n., 118,  301  n.
+on  price  of  labour  3n.,  22;  changes  in local  interests  since  his  time  10-11; his  genius  41  n. ;  on  the  value  of money  47  n. ;  on  Joint  Stock  banks  85; and  the  purpose  of  his  Wealth  of
+Nations  108;  on  the  Bank  of  Amster¬ dam  147  n.,  297;  his  fear  of  Govern¬ ment  intervention  220,  224;  on  “ori¬ gin  of  money”  267/1.;  on  advantages of  foreign  trade  351
+Adjusted  mean  29  n.
+“Alternative-metallism”  62,  64
+Anderson’s  history  of  Commerce  90  n., 118,  301  n.
 
 “Arithmetical  index  numbers”  26—7;
 
-weaknesses  of  275-6,  278-9 Ashley,  Sir  W.  118?t.
+weaknesses  of  275-6,  278-9
+Ashley,  Sir  W.  118?t.
 
 Auspitz  and  Lieben  330-1  ?/.
 
@@ -7793,11 +7831,15 @@ Bacon,  on  banks  81
 
 Bagohot,  on  unit  of  purchasing  power 21/i.;  on  joint-stock  and  private banks  85;  on  early  forms  of  banking 298;  on  Bank  of  England  directors 307  n.
 
-“Balance  of  trade”  130 “Bales”  as  representative  of  a  country’s products  157,  161
+“Balance  of  trade”  130
+“Bales”  as  representative  of  a  country’s products  157,  161
 
 Bank  81;  of  Amsterdam  15».,  297-300, 304;  of  Hamburg  297,  300  n.
 
-Banking,  functions  of  14-15,  81-2;  de¬ posit  16n. ;  in  relation  to  early  forms of  trade  and  manufacture  71-2,  295- 300;  and  note  issue  72,  298-300;  de¬ velopment  of  British  81-5,  300-307; history  of  during  19th  century  87-8; private  and  joint  stock  85-8;  in Greece  and  Rome  295;  in  Italy  296-7 Bank  of  England,  as  the  bank  of  bankers 83-5;  ana  Act  of  1844  84  n. ;  printing of  its  notes  49  n. ;  effects  of  its  prompt notion  on  the  rate  of  discount  258-9; foundation  of  300-1;  its  exclusive privileges  301-2;  charter  of  1697  301, of  1708  302,  of  1742  302;  owed  much to  oounselof  William  III  302  a.;  during the  Napoleonic  wars  306-7 Bank  money  10,  297  n.
+Banking,  functions  of  14-15,  81-2;  de¬ posit  16n. ;  in  relation  to  early  forms of  trade  and  manufacture  71-2,  295- 300;  and  note  issue  72,  298-300;  de¬ velopment  of  British  81-5,  300-307; history  of  during  19th  century  87-8; private  and  joint  stock  85-8;  in
+Greece  and  Rome  295;  in  Italy  296-7
+Bank  of  England,  as  the  bank  of  bankers 83-5;  ana  Act  of  1844  84  n. ;  printing of  its  notes  49  n. ;  effects  of  its  prompt notion  on  the  rate  of  discount  258-9; foundation  of  300-1;  its  exclusive privileges  301-2;  charter  of  1697  301, of  1708  302,  of  1742  302;  owed  much to  oounselof  William  III  302  a.;  during the  Napoleonic  wars  306-7
+Bank  money  10,  297  n.
 
 Bank  notes,  their  relation  to  currency
 13;  origin  and  early  history  of  298-
@@ -7816,11 +7858,13 @@ Beames’  Lex  Mercatorxa  70  n.
 
 Beissel  54  n.
 
-Bills  of  Exchange,  their  relation  to Currency  14—15;  economy  effected  by 140-4;  history  of  141  n.,  142;  “round¬ about”  operations  of  143;  “fictitious” 141 ;  “long”  and  “short”  147-8;  value of  148-9;  called  in  China  “ flying money ”  295n.
+Bills  of  Exchange,  their  relation  to
+Currency  14—15;  economy  effected  by 140-4;  history  of  141  n.,  142;  “round¬ about”  operations  of  143;  “fictitious” 141 ;  “long”  and  “short”  147-8;  value of  148-9;  called  in  China  “ flying money ”  295n.
 
 Bimetallism  or  “fixed-ratio  mintage” 62—4,  225;  likely  to  become  “alter¬ native-metallism”  62
 
-Bisschop,  on  Rise  of  London  Money Market  299
+Bisschop,  on  Rise  of  London  Money
+Market  299
 
 Bosanquet,  Charles,  on  the  organization of  banking  in  London  83  n.
 
@@ -7835,13 +7879,19 @@ Bowley,  Prof.,  on  comparison  of  British and  German  trade  1 16  n. ;  on 
 Bread,  change  in  ita  quality  during  last century’  34;  and  in  the  weight  of  the loaf  in  mediaeval  England  234  a,
 
 British,  system  of  currency  67-9;
-sovereign,  its  prestige  in  international finance  57-8;  foreign  trade  113;  and German  trade  compared  116  a.;  ex¬ ternal  trade  118—29;  in  17th  and  18th centuries  118-19;  changes  in  it  since 1850  119-20;  export  trade  121-6; trade  smaller  and  less  important  than it  appears  126-9;  imports  and  exports
+sovereign,  its  prestige  in  international finance  57-8;  foreign  trade  113;  and
+German  trade  compared  116  a.;  ex¬ ternal  trade  118—29;  in  17th  and  18th centuries  118-19;  changes  in  it  since 1850  119-20;  export  trade  121-6; trade  smaller  and  less  important  than it  appears  126-9;  imports  and  exports
 
 362
 
 INDEX
 
-since  1850  120,  121-6;  loans  during the  World  war  120-1  to.;  exports  of cotton  121-2,  wool  122,  clothing  123; trade  with  colonies  123^4,  with France  123,  with  backward  and “new”  countries  compared  124-6; re-exports,  character  of  127;  special exports  126-7;  “cross  trade”  128; exports  of  “articles  wholly  or  mainly manufactured”  128-9;  “invisible” exports  129;  trade,  effects  of  Suez Canal  on  126;  imports  exceed  exports 137-9;  demand  for  wheat  174;  coal, demand  for  174;  import  and  export taxes,  burden  of  192,  213;  economists and  import  duties  214—17;  gains  from Free  Trade  218;  trade  with  Russia
+since  1850  120,  121-6;  loans  during the  World  war  120-1  to.;  exports  of cotton  121-2,  wool  122,  clothing  123; trade  with  colonies  123^4,  with
+France  123,  with  backward  and
+“new”  countries  compared  124-6;
+re-exports,  character  of  127;  special exports  126-7;  “cross  trade”  128; exports  of  “articles  wholly  or  mainly manufactured”  128-9;  “invisible” exports  129;  trade,  effects  of  Suez
+Canal  on  126;  imports  exceed  exports 137-9;  demand  for  wheat  174;  coal, demand  for  174;  import  and  export taxes,  burden  of  192,  213;  economists and  import  duties  214—17;  gains  from
+Free  Trade  218;  trade  with  Russia
 315-17
 
 Biichsenschutz  295  to.
@@ -7861,35 +7911,52 @@ Cantillon  41  to.,  47 ti.,  142 ti.,  147 to.
 Capital,  its  investment  at  home  and abroad  contrasted  9-11;  origin  of term  69,  266;  early  forms  of  68-9; influences  of  its  migration  135-7; growth  of  organized  markets  for 246-7;  gross  and  net  interest  on  285; supply  of  relatively  to  demand  288; business  profits  on  290-4 ;  investment of  in  various  forms  287-9;  “rate  of interest”  on  new  and  old  compared
 289
 
-Carey,  on  courses  of  trade  100;  on Protective  policy  219 Cartels,  protection  of  by  import  duties 189-90;  in  relation  to  “dumping”
+Carey,  on  courses  of  trade  100;  on
+Protective  policy  219
+Cartels,  protection  of  by  import  duties 189-90;  in  relation  to  “dumping”
 206-8
 
 Chamberlayn  301
 
-Channel  Islands,  trade  with  105,  1 14 Cheques,  in  relation  of  currency  15,  46 Child,  Sir  Josiah,  on  bills  of  exchange 141  TO.
+Channel  Islands,  trade  with  105,  1 14
+Cheques,  in  relation  of  currency  15,  46
+Child,  Sir  Josiah,  on  bills  of  exchange
+141  TO.
 
-China,  trade  of  174 “Clearing  house”  86-7 Climate,  its  influence  on  courses  of  trade
+China,  trade  of  174
+“Clearing  house”  86-7
+Climate,  its  influence  on  courses  of  trade
 99-100,  106
-Coal  export  curve  357 Coins  57;  artistic  merit  of  56;  Boulton’s massive  production  of  55  n.;  distri¬
+Coal  export  curve  357
+Coins  57;  artistic  merit  of  56;  Boulton’s
+massive  production  of  55  n.;  distri¬
 
 bution  of  silver  and  bronze,  among various  classes  57to.;  standard  14; supply  of  British  58-9;  debasements of  54r-6,  237
 
-Colonies,  British  trade  with  123-4 Commercial  crisis,  events  leading  up  to 249-250;  occasion  and  cause  of  com¬ pared  251
+Colonies,  British  trade  with  123-4
+Commercial  crisis,  events  leading  up  to 249-250;  occasion  and  cause  of  com¬ pared  251
 
-Competition,  tends  to  equalize  re¬ muneration  within  and  between different  strata  240-1 Composite  demand  for  gold  in  various uses  28 2-4
+Competition,  tends  to  equalize  re¬ muneration  within  and  between different  strata  240-1
+Composite  demand  for  gold  in  various uses  28 2-4
 
 Conrad,  on  history  of  banking  295  to.
 Consols,  high  price  of  relatively  to  yield 80;  as  an  investment  92;  fluctuations in  price  of  254
 
-Constant  Outlay  curve,  in  relation  to demand  for  money  283 Convertible  notes  50 Cooperation,  in  relation  to  fluctuations of  industry  262
+Constant  Outlay  curve,  in  relation  to demand  for  money  283
+Convertible  notes  50
+Cooperation,  in  relation  to  fluctuations of  industry  262
 
 Cooperative  stores,  give  information  as to  relation  of  wholesale  and  retail prices  24-5;  as  supplying  material  for index  numbers  24,  3 1-2 to.
 
 Copernicus,  and  Gresham’s  Law  60  n.
-Cost  of  production,  relates  to  whole processes  206;  and  value  321 Costs  of  transport,  as  an  item  in  the balance  of  trade  131-5;  Gillen’s  esti¬ mate  of  134 to.;  in  relation  to  the theory  of  international  values  322-9 Credit  II;  its  effect  on  demand  for  cur¬ rency  13,  18-19;  elementary  forms  of 265 to.,  267;  cost  of  to  purchaser  44 n.; early  phases  of  69-70;  in  relation  to trade  and  manufacture  71-2;  for  long and  short  periods  78;  influences  of  its fluctuations  on  imports  and  exports 137,  and  on  earnings  of  shipping  mdustry  138-9;  increasing  area  of  its fluctuations  247-8;  the  ordinary course  of  its  fluctuations  249-51; international  fluctuations  of  251-3; money  market  influences  on  254-61 Cunningham  118  to.,  237  to.
+Cost  of  production,  relates  to  whole processes  206;  and  value  321
+Costs  of  transport,  as  an  item  in  the balance  of  trade  131-5;  Gillen’s  esti¬ mate  of  134 to.;  in  relation  to  the theory  of  international  values  322-9
+Credit  II;  its  effect  on  demand  for  cur¬ rency  13,  18-19;  elementary  forms  of 265 to.,  267;  cost  of  to  purchaser  44 n.; early  phases  of  69-70;  in  relation  to trade  and  manufacture  71-2;  for  long and  short  periods  78;  influences  of  its fluctuations  on  imports  and  exports 137,  and  on  earnings  of  shipping  mdustry  138-9;  increasing  area  of  its fluctuations  247-8;  the  ordinary course  of  its  fluctuations  249-51; international  fluctuations  of  251-3; money  market  influences  on  254-61
+Cunningham  118  to.,  237  to.
 
 Cunynghame,  Sir  H.  H.  331  to.
-“Currency”  13,  14,  16;  functions  of 38-40;  total  value  of  needed  by  a country  38-50;  diagrammatic  note  on 281-84;  sound  system  of  57;  British system  of  57-9;  debasement  of  41, 54,  237;  based  on  gold  and  silver  at a  fixed  ratio  62-4;  trade  among countries  with  dissimilar  bases  of Appendix  G  (See  Money)
+“Currency”  13,  14,  16;  functions  of 38-40;  total  value  of  needed  by  a country  38-50;  diagrammatic  note  on 281-84;  sound  system  of  57;  British system  of  57-9;  debasement  of  41, 54,  237;  based  on  gold  and  silver  at a  fixed  ratio  62-4;  trade  among countries  with  dissimilar  bases  of
+Appendix  G  (See  Money)
 
 Curves,  representing  supply  of  and  two¬ fold  demand  for  gold  282-4;  method of  “smoothing”  311-12;  freehand  as contrasted  with  smoothed  3 12 to.; conditions  governing  shapes  of  in
 
@@ -7897,7 +7964,13 @@ INDEX
 
 363
 
-international  trade  330-1;  'positively and  negatively  inclined  333;  belonging to  the  Exceptional  Demand  and Supply  class  351-6;  representing England’s  export  of  coal  357-8 Custom,  its  influence  on  wages  237 “Customs,”  origin  of  term  130
+international  trade  330-1;  'positively
+and  negatively  inclined  333;  belonging
+to  the  Exceptional  Demand  and
+Supply  class  351-6;  representing
+England’s  export  of  coal  357-8
+Custom,  its  influence  on  wages  237
+“Customs,”  origin  of  term  130
 
 Dana  Horton  on  “the  standard  cur¬ rency”  14  n.
 
@@ -7905,27 +7978,33 @@ D’Avenel  54  n.,  296  n.
 
 Dawson,  W.  H.  211  n.
 
-“Debentures”  79,  91-2 Deloume  on  Greek  and  Roman  banking 295  n.
+“Debentures”  79,  91-2
+Deloume  on  Greek  and  Roman  banking 295  n.
 
 Demand,  guidance  to  intensity  of  166  n.;
 of  a  large  and  small  country  com¬ pared  168-70;  terms  of  trade  in¬ fluenced  by  changes  of  163-6,  and  by resourcefulness  of  168-70;  of  leading industrial  countries  172—0 ;  effect  of variations  of  on  fluctuations  of  in¬ dustry  244;  curve  for  gold  284  n. ;  its influence  on  domestic  and  inter¬ national  values  11,  157,  321—2;
 
-elasticity  of,  for  gold  and  silver  152 (See  Elasticity  of  demand) Diagrammatic,  note  on  a  metallic currency  Appendix  C;  presentation of  some  proolems  of  international trade  Appendix  J
+elasticity  of,  for  gold  and  silver  152
+(See  Elasticity  of  demand)
+Diagrammatic,  note  on  a  metallic currency  Appendix  C;  presentation of  some  proolems  of  international trade  Appendix  J
 
 Diagrams,  use  of  177 n.,  178 n.,  186n., 189n.,  284 n.,  330-1  n.
 
 Diamonds,  effect  of  large  increase  of supply  of  49  n.
 
-Differential  duties  211-12,  214 Diminishing  Return,  as  applied  to  rate of  profits  294
+Differential  duties  211-12,  214
+Diminishing  Return,  as  applied  to  rate of  profits  294
 
-Discount,  rate  of  14,  73-4;  its  relation to  interest  73-4,  255-6,  267-8;  how determined  75;  effeot  of  influx  of  gold on  75-6,  266-7;  variations  of  141, 257;  its  effeot  in  maintaining  equi¬ librium  of  commercial  obligations 147-9;  in  relation  to  the  Bank  of England  268-9
+Discount,  rate  of  14,  73-4;  its  relation to  interest  73-4,  255-6,  267-8;  how determined  75;  effeot  of  influx  of  gold on  75-6,  266-7;  variations  of  141, 257;  its  effeot  in  maintaining  equi¬ librium  of  commercial  obligations 147-9;  in  relation  to  the  Bank  of
+England  268-9
 
 Domestio  servants,  their  complaints  of unemployment  in  1720  239  n.
 “Dumping^’  104 n. ;  effeot  of  import duties  on  207-9
 
 Earnings,  adjustments  of  in  industry 239-41  (See  Wa^es)
 
-Economic  nationality,  growth  of  1-3 Eoonomio  terms,  need  for  elasticity  in use  of  13  n.
+Economic  nationality,  growth  of  1-3
+Eoonomio  terms,  need  for  elasticity  in use  of  13  n.
 
 Economists,  and  Free  Trade  213-
 17;  older  and  more  recent  compared
@@ -7949,14 +8028,17 @@ Ehrenberg,  on  stock  exchanges  89,  90  n.
 
 Elasticity,  in  use  of  economic  terms  13  n.
 
-Elasticity  of  demand,  for  gold  and  silver 152;  of  a  country  for  imports  167-70; resourcefulness  of  supply  one  cause  of 171-2;  of  some  leading  countries  172- 6;  influences  of,  on  terms  of  inter¬ national  trade  177-90,  195-8;  gra¬ phical  versions  of  331-3,  342-57 Elasticity  of  national  demand”  167 Elasticity  of  Supply,”  in  international values  338  n.
+Elasticity  of  demand,  for  gold  and  silver 152;  of  a  country  for  imports  167-70; resourcefulness  of  supply  one  cause  of 171-2;  of  some  leading  countries  172- 6;  influences  of,  on  terms  of  inter¬ national  trade  177-90,  195-8;  gra¬ phical  versions  of  331-3,  342-57
+Elasticity  of  national  demand”  167
+Elasticity  of  Supply,”  in  international values  338  n.
 
 Employer,  his  work  of  substitution
 239-41
 
 Employment,  influences  of  harvests  on 234—6;  conditions  of  in  early  times 234-7;  influences  of  technique  on  its stability  238—45;  how  affected  by competition  240-1;  remedies  for fluctuations  of  260-3
 
-England,  growth  of  national  spirit  in 2—7;  her  “local  patriotism”  2-3;  her banking  system  based  on  Dutch  298 (See  British)
+England,  growth  of  national  spirit  in 2—7;  her  “local  patriotism”  2-3;  her banking  system  based  on  Dutch  298
+(See  British)
 
 “Equation  of  International  Demand”
 160-1
@@ -7967,7 +8049,9 @@ Essars,  M.  des  300  n.
 
 “Exceptional  Demand”  182  n.;  dia¬ grams  representing  333-7,  362-6
 
-Exceptional  Supply  351,  352,  354;  dia¬ grams  representing  354—6 Exchange”  origin  of  the  name  298 n.
+Exceptional  Supply  351,  352,  354;  dia¬
+grams  representing  354—6
+Exchange”  origin  of  the  name  298 n.
 Exchange  banks”  150
 
 Exchange  index  340
@@ -7976,7 +8060,8 @@ Exchanges,  limits  to  their  variation between  countries  whose  currencies a
 
 Exports,  of  cotton  121—2,  wool  122, clothing  123;  special  126-7;  of  articles wholly  or  mainly  manufactured  128—
 
-9;  “invisible”  129;  duties  on  mono¬ poly  204-6;  curves  illustrating  elas¬ ticity  of  supply  of  354-6;  of  ooal  357-8 (See  Imports  and  exports)
+9;  “invisible”  129;  duties  on  mono¬ poly  204-6;  curves  illustrating  elas¬ ticity  of  supply  of  354-6;  of  ooal  357-8
+(See  Imports  and  exports)
 
 Factory  work,  makes  unemployment more  conspicuous  than  in  earlier times  242
 
@@ -8010,7 +8095,8 @@ Galton,  on  fixing  wages  of  tailors  238- 9  ft.
 
 Gee,  estimate  of  unemployment  239  ft.
 
-“General  purchasing  power,”  elasticity of  term  21;  measurement  of  I  n,  m, Appendix  B  (See  Purchasing  power)
+“General  purchasing  power,”  elasticity of  term  21;  measurement  of  I  n,  m,
+Appendix  B  (See  Purchasing  power)
 
 Geometrical  index  numbers  27;  their advantages  and  difficulties  279-81
 
@@ -8033,7 +8119,8 @@ national  distribution  of  152-4,  228-
 
 Oold-point  145,  227
 
-Gonner,  on  note  issue  by  Liverpool Municipality  304  ft.
+Gonner,  on  note  issue  by  Liverpool
+Municipality  304  ft.
 
 Goschen,  on  relative  indebtedness  ol countries  136
 
@@ -8056,7 +8143,8 @@ Harris  41ft.,  56  n.;  on  foreign  ex¬ changes  142ft.,  145ft.;  on  defect
 
 Harvests,  their  influences  on  employ¬ ment  234-5
 
-Hoarding,  influence  of  46,  226 Holland,  her  leadership  in  banking  297-
+Hoarding,  influence  of  46,  226
+Holland,  her  leadership  in  banking  297-
 
 300
 
@@ -8067,12 +8155,17 @@ Import  duties,  incidence  of  in  general
 175-6,  180-4,  191-8,  228,  349-50,
 356-60;  indirect  results  of  189-90;
 irregular  immediate  effects  of  205-7 ;
-in  relation  to  dumping  208-9;  in favour  of  special  industries  210-17; favouring  a  nascent  industry  218-220 Imports,  causes  of  excess  of  131—9 Imports  and  exports,  methods  of measuring  1 15-16;  character  of  British 126-8;  balance  of  130-9,  248;  how affected  by  shipping  services  133-5, and  by  loans  135-7;  influences  of fluctuations  of  credit  on  137-9;  in¬ cidence  of  taxes  on  191-209,  342-50 Inconvertible  currency,  effects  of  illconsidered  increase  of  on  its  value 47-8;  conditions  of  its  stability  of purchasing  power  49;  in  relation  to units  of  purchasing  power  50,  144; bears  a  seignorage  of  100  per  cent.  58; silver  and  bronze  coins  a  form  of  58-9; an  early  form  of  267  n.;  in  relation to  international  trade  230,  315-47 Increasing  return,  diagrams  relating  to
+in  relation  to  dumping  208-9;  in favour  of  special  industries  210-17; favouring  a  nascent  industry  218-220
+Imports,  causes  of  excess  of  131—9
+Imports  and  exports,  methods  of measuring  1 15-16;  character  of  British 126-8;  balance  of  130-9,  248;  how affected  by  shipping  services  133-5, and  by  loans  135-7;  influences  of fluctuations  of  credit  on  137-9;  in¬ cidence  of  taxes  on  191-209,  342-50
+Inconvertible  currency,  effects  of  illconsidered  increase  of  on  its  value 47-8;  conditions  of  its  stability  of purchasing  power  49;  in  relation  to units  of  purchasing  power  50,  144; bears  a  seignorage  of  100  per  cent.  58; silver  and  bronze  coins  a  form  of  58-9; an  early  form  of  267  n.;  in  relation to  international  trade  230,  315-47
+Increasing  return,  diagrams  relating  to
 
 352,  354-6
 
 Index  numbers,  their  purpose  26-7;
-arithmetical  261,  275-6;  geometrical 27;  weighted  25-7,  29-30,  276-9;  and “working  men’s  budgets”  31-2;
+arithmetical  261,  275-6;  geometrical 27;  weighted  25-7,  29-30,  276-9;  and
+“working  men’s  budgets”  31-2;
 
 INDEX
 
@@ -8082,25 +8175,34 @@ difficulties  in  their  construction  and interpretation  28-36,  275-9;  worke
 
 grouping  of  things  supplying  similar wants,  29  n.,  277
 
-Indian,  imports  of  expensive  young  men 134—5;  trade  173-4;  Currency  Com¬ mission  45 7i.,  225,  229ti.,  317  n.;  cur¬ rency,  reasons  for  not  copying  Eng¬ land’s  monetary  system  229  n.;  ex¬ changes  317-19;  railways  319 Industry,  influences  of  technique  on  its stability  238-45;  increasing  width  of fluctuations  of  247-8 Insurance  against  risk  as  an  element  in gross  interest  285-7
+Indian,  imports  of  expensive  young  men 134—5;  trade  173-4;  Currency  Com¬ mission  45 7i.,  225,  229ti.,  317  n.;  cur¬ rency,  reasons  for  not  copying  Eng¬ land’s  monetary  system  229  n.;  ex¬ changes  317-19;  railways  319
+Industry,  influences  of  technique  on  its stability  238-45;  increasing  width  of fluctuations  of  247-8
+Insurance  against  risk  as  an  element  in gross  interest  285-7
 
 Interest  73,  285,  290;  rate  of  255,  258, 289-90;  affected  by  changes  in  pur¬ chasing  power  of  money  73-4,  257; its  relation  to  “discount”  73-4, 255-6,  and  to  permanent  loans  79-80, 255;  causes  of  variations  of  254;  net and  gross  285-7;  equilibrium  level  of
 256,  290
 
-International  currency,  a  scheme  for setting  it  up  on  a  basis  of  gold  and silver  combined  64—7 International  credit  135;  its  effect  on exports  and  imports  135-9,  173; fluctuations  of  251-3 International  distribution  of  precious metals  152^4,  228-30;  and  price  com¬ parisons  230-33
+International  currency,  a  scheme  for setting  it  up  on  a  basis  of  gold  and silver  combined  64—7
+International  credit  135;  its  effect  on exports  and  imports  135-9,  173; fluctuations  of  251-3
+International  distribution  of  precious metals  152^4,  228-30;  and  price  com¬ parisons  230-33
 
-International  exchanges  140-54  (See Bills  of  exchange.  Exchanges) “International  securities”  96-7,  151,
+International  exchanges  140-54  (See
+Bills  of  exchange.  Exchanges)
+“International  securities”  96-7,  151,
 226,  248,  252-3
 
-International  trade  III;  characteristics of  1,  10-11,  108-15,  321-2;  influence of  transport  facilities  on  98-106,  112, 155;  and  national  efficiency  110-12, 168-72,  325-6;  benefits  derived  from 109—10,  162—3,  338—40;  of  largo  and small  countries  1 14,  of  Britain  1 18-29; with  backward  and  “new”  countries compared  124-6,  202-3;  its  value  can be  measured  but  not  its  volume  115-6; money  unsuitable  as  a  measure  of value  in  156-7;  statistics  of  116-17, 308—314;  influonoes  of  changes  in demand  on  163-6,  177-84,  330-7,  and of  resourcefulness  168-70;  and  incon¬ vertible  paper  currency  315-17;  in  relation  to  wholesale  and  retail  prices 230-3;  under  dissimilar  currencies 315-20;  graphical  versions  of  Appen¬ dix  J ;  Stability  of  equilibrium  of 340-2;  schedules  162-6,  330,  338  (See International  values)
+International  trade  III;  characteristics of  1,  10-11,  108-15,  321-2;  influence of  transport  facilities  on  98-106,  112, 155;  and  national  efficiency  110-12, 168-72,  325-6;  benefits  derived  from 109—10,  162—3,  338—40;  of  largo  and small  countries  1 14,  of  Britain  1 18-29; with  backward  and  “new”  countries compared  124-6,  202-3;  its  value  can be  measured  but  not  its  volume  115-6; money  unsuitable  as  a  measure  of value  in  156-7;  statistics  of  116-17, 308—314;  influonoes  of  changes  in demand  on  163-6,  177-84,  330-7,  and of  resourcefulness  168-70;  and  incon¬ vertible  paper  currency  315-17;  in  relation  to  wholesale  and  retail  prices 230-3;  under  dissimilar  currencies 315-20;  graphical  versions  of  Appen¬ dix  J ;  Stability  of  equilibrium  of 340-2;  schedules  162-6,  330,  338  (See
+International  values)
 
 International  values,  and  domestic compared  11,  108.  321-2;  law  of.  an extension  of  the  law  of  value  160-1,
 
-321-8,  326;  and  comparative  costs Appendix  H;  efficiency  in  relation  to 325-6;  graphical  versions  of  Appendix
+321-8,  326;  and  comparative  costs
+Appendix  H;  efficiency  in  relation  to 325-6;  graphical  versions  of  Appendix
 
 J
 
-Inventions,  as  affecting  fluctuations  of employment  244-5,  260 Investments  of  capital,  their  effect  on exports  and  imports  135-9;  as  a  bul¬ wark  against  heavy  taxes  188-9, 348-50;  flow  of  consists  of  two streams  288-9
+Inventions,  as  affecting  fluctuations  of employment  244-5,  260
+Investments  of  capital,  their  effect  on exports  and  imports  135-9;  as  a  bul¬ wark  against  heavy  taxes  188-9, 348-50;  flow  of  consists  of  two streams  288-9
 
 “Invisible”  exports  of  shipping  services
 129,  138
@@ -8108,9 +8210,12 @@ Inventions,  as  affecting  fluctuations  of employment  244-5,  260 Investments
 Jacob,  on  bread  made  with  potato  flour
 34
 
-Japan,  resembles  new  countries  173 Jevons,  Prof.  H.  S.,  245 Jevons,  W.  S.,  20//.,  29 //.,  280  a. ;  on the  geometric  mean  27;  definition  of coin  57 ;  on  steel  money  2G7 ;  on  price statistics  279//.
+Japan,  resembles  new  countries  173
+Jevons,  Prof.  H.  S.,  245
+Jevons,  W.  S.,  20//.,  29 //.,  280  a. ;  on the  geometric  mean  27;  definition  of coin  57 ;  on  steel  money  2G7 ;  on  price statistics  279//.
 
-Joint  “factors  of  production,”  incidence of  import  duties  on  194 Joint  Stock  Banks,  contrasted  with private  banks  85-8;  Adam  Smith  on 85;  Lord  Overstone  on  85;  publicity of  87-8;  foundation  and  growth  of
+Joint  “factors  of  production,”  incidence of  import  duties  on  194
+Joint  Stock  Banks,  contrasted  with private  banks  85-8;  Adam  Smith  on 85;  Lord  Overstone  on  85;  publicity of  87-8;  foundation  and  growth  of
 305-6
 
 Joint  Stock  Companies  79;  early  forms of  77-8;  classes  of  shares  of  79
@@ -8128,11 +8233,17 @@ Labour,  mobility  of  7-8,  155;  as
 measure  of  purchasing  power  21-2;
 skilled  and  unskilled  22  n. ;  price  of food  of,  a  century  ago  and  now  30; yearly  hirings  of  236;  discontinuity of  261
 
-Lardner’s  Law  of  Squares  99 Laspevres  on  usury  m  Holland  70 n,
+Lardner’s  Law  of  Squares  99
+Laspevres  on  usury  m  Holland  70 n,
 
-Latin  "Monetary  Union  62—4;  compared with  a  “World-union”  63-4 Law,  John  41  300,  301
+Latin  "Monetary  Union  62—4;  compared with  a  “World-union”  63-4
+Law,  John  41  300,  301
 
-Law  of  Squares  in  transport  and  trade  99 Leadership,  in  relation  to  a  country's exports  and  imports  113-14 “Legal  tender"  12,  13a,;  in  relation  to “the  standard  currency”  14a.
+Law  of  Squares  in  transport  and  trade  99
+Leadership,  in  relation  to  a  country's
+exports  and  imports  113-14
+“Legal  tender"  12,  13a,;  in  relation  to
+“the  standard  currency”  14a.
 
 Levi  118  a.
 
@@ -8144,45 +8255,65 @@ INDEX
 
 Lieben,  Dr,  on  International  trade  dia¬ grams  331  n.
 
-List,  on  spirit  of  nationality  1 Liverpool,  Lord  54%.,  56  n.
+List,  on  spirit  of  nationality  1
+Liverpool,  Lord  54%.,  56  n.
 
 Lloyd,  Lewis  142  n.
 
-Loans,  their  effect  on  exports  and  im¬ ports  135-7,  202,  348 “Local  patriotism”  in  England  2-3 Locke,  on  grain  as  a  measure  of  pur¬ chasing  power  22  ». ;  on  money  41  n.,
+Loans,  their  effect  on  exports  and  im¬ ports  135-7,  202,  348
+“Local  patriotism”  in  England  2-3
+Locke,  on  grain  as  a  measure  of  pur¬ chasing  power  22  ». ;  on  money  41  n.,
 4771.,  301
 
 Lowe,  Joseph,  on  measures  of  purchasing power  22;  on  effects  of  war  on  prices 23  7i.;  on  international  price  com¬ parisons  233  n. ;  on  circulation  of  Bank of  England  307  n.
 
-McCulloch,  on  wages  3  n.;  on  price  of wheat  194;  on  unemployment  23971.
+McCulloch,  on  wages  3  n.;  on  price  of
+wheat  194;  on  unemployment  23971.
 Macgregor’s  Commercial  Statistics  1 19  n.
 Macleod,  on  banking  30 1  n.
 
 Macpherson  118,  301  n.
 
-Management,  work  of  compared  in different  businesses  290-4 Marginal  utility,  in  relation  to  barter 269,  272;  and  to  the  forces  of  demand and  supply  321-2
+Management,  work  of  compared  in different  businesses  290-4
+Marginal  utility,  in  relation  to  barter 269,  272;  and  to  the  forces  of  demand and  supply  321-2
 
 Meat,  its  price  in  working  class  quarters 31  n.
 
 Monger,  Prof.  Carl,  on  Money  16  n.
-Mercantilists,  regarded  commerce  as  an industry  131-2,  135 Migration,  its  effects  on  wages  3-5; within  a  country  7-8,  155;  abroad 8-9  7i.;  and  the  doctrine  of  inter¬ national  values  10-11;  of  capital 135-7;  of  stock  exchange  securities
+Mercantilists,  regarded  commerce  as  an industry  131-2,  135
+Migration,  its  effects  on  wages  3-5;
+within  a  country  7-8,  155;  abroad 8-9  7i.;  and  the  doctrine  of  inter¬ national  values  10-11;  of  capital 135-7;  of  stock  exchange  securities
 150-2
 
 Mill,  J.  S.,  and  measurement  of  a country’s  products  157;  on  Inter¬ national  Values  160-1,  163,  177  w., 225,  231w.,  328-971.,  351,  354-5ti.
 Money  I;  various  uses  of  term  12-13;
-“value”  of  14;  functions  of  15-16, 38-9,  267;  aa  standard  for  deferred payment  17-20;  relative  values  of  at different  times  23-4;  total  value  of needed  by  a  country  I,  rv,  230;  de¬ mand  for  38-40, 43-8 ;  supply  of  40-^2 ; theories  of  value  of  40-3;  quantity doctrine  of  48 ;  increase  in  its  amount does  not  increase  the  total  services  it renders  49 ;  unsuitable  as  a  measure  of value  in  international  trade  166-7;  as an  instrument  of  civilization  264-5; early  use  of  at  fairs  265-6;  origins  of 266;  services  rendered  by  even  crude forms  of  268-9;  fish  hooks  an  early form  of  inconvertible  267  n.;  of ‘  account  269  n. ;  diagrammatic  note  on metallic  282-4;  demand  for  repre¬ sented  by  Constant  Outlay  curve  283
+“value”  of  14;  functions  of  15-16, 38-9,  267;  aa  standard  for  deferred payment  17-20;  relative  values  of  at different  times  23-4;  total  value  of needed  by  a  country  I,  rv,  230;  de¬ mand  for  38-40, 43-8 ;  supply  of  40-^2 ; theories  of  value  of  40-3;  quantity doctrine  of  48 ;  increase  in  its  amount does  not  increase  the  total  services  it renders  49 ;  unsuitable  as  a  measure  of value  in  international  trade  166-7;  as an  instrument  of  civilization  264-5; early  use  of  at  fairs  265-6;  origins  of 266;  services  rendered  by  even  crude forms  of  268-9;  fish  hooks  an  early form  of  inconvertible  267  n.;  of
+‘  account  269  n. ;  diagrammatic  note  on metallic  282-4;  demand  for  repre¬ sented  by  Constant  Outlay  curve  283
 
 Money-changing,  a  chief  task  of  early banks  296-7
 
-“Money  market”  14;  influences  on fluctuations  246-60;  increasing  solid¬ arity  of  international  253 Monopoly,  taxation  of  189,  206-7,  213; as  affecting  terms  of  international trade  199,  202,  206;  of  raw  products by  new  countries,  might  injuriously affect  densely  peopled  countries  201-2 ; export  duties  on  have  seldom  much force  204 ;  influence  of  Cartels  on  206-8 Montague,  his  coinage  scheme  301 Mun  on  services  of  ships  as  exports  132  n.
+“Money  market”  14;  influences  on fluctuations  246-60;  increasing  solid¬ arity  of  international  253
+Monopoly,  taxation  of  189,  206-7,  213;
+as  affecting  terms  of  international trade  199,  202,  206;  of  raw  products by  new  countries,  might  injuriously affect  densely  peopled  countries  201-2 ; export  duties  on  have  seldom  much force  204 ;  influence  of  Cartels  on  206-8
+Montague,  his  coinage  scheme  301
+Mun  on  services  of  ships  as  exports  132  n.
 
 Nascent  industries,  taxes  for  defence  of
 
 211,  217,  218,  219,  222
 “Nation”  130
 
-National  debt,  fluctuations  of  254 Nationality,  gradual  rise  of  its  spirit  3-7 “Natural  selection,”  its  influence  on wages  5
+National  debt,  fluctuations  of  254
+Nationality,  gradual  rise  of  its  spirit  3-7
+“Natural  selection,”  its  influence  on
+wages  5
 
-“Neighbourhood  monopoly”  204 Net  interest  285;  compared  with  gross interest  286-8;  tends  to  equality  288 New  and  old  countries,  their  trade compared  172-3,  201-4 Newton  301
+“Neighbourhood  monopoly”  204
+Net  interest  285;  compared  with  gross
+interest  286-8;  tends  to  equality  288
+New  and  old  countries,  their  trade
+compared  172-3,  201-4
+Newton  301
 
 Official  units  of  purchasing  power  20, 36-7;  as  a  remedy  for  fluctuations  of industry  261
 
@@ -8192,21 +8323,27 @@ Overstone,  Lord  85;  on  trade  cycles
 
 246  n.
 
-Palermo,  unemployment  in  242 Palgrave,  on  Gresham’s  Law  60  w. ;  on “Banks  and  banking”  Sin.;  on banker’s  balances  84  n.,  295 n.
+Palermo,  unemployment  in  242
+Palgrave,  on  Gresham’s  Law  60  w. ;  on
+“Banks  and  banking”  Sin.;  on
+banker’s  balances  84  n.,  295 n.
 
 Panics,  in  the  eighteenth  century  305
 
 Pantaleoni  330  n.  "
 
-Paper  money,  advantages  of  66;  objec¬ tions  to  for  small  dealing  267 ;  used  in China  2000  years  ago  295  n.
+Paper  money,  advantages  of  66;  objec¬ tions  to  for  small  dealing  267 ;  used  in
+China  2000  years  ago  295  n.
 
-Paterson  301 Personal  risks  287
+Paterson  301
+Personal  risks  287
 
 Petty,  on  influence  of  credit  on  value of  money  41  n.;  on  the  amount  of money  “sufficient  for”  the  nation  47; on  measures  of  value  60 ;  on  publicity in  banking  87;  on  commerce  as  an industry  131-2
 
 Pierson,  on  index  numbers  27 on.
 
-Pigou,  Prof.,  on  trade  fluctuations  245 Population,  amount  of  trade  relatively
+Pigou,  Prof.,  on  trade  fluctuations  245
+Population,  amount  of  trade  relatively
 
 to  116-17  ,  ,  .
 
@@ -8218,13 +8355,17 @@ INDEX
 
 3G7
 
-Preferential  duties  170,  211 “Preferred”  shares  79,  91-2 Prices,  wholesale  and  retail  as  bases for  index  numbers  24—5,  30-32 n.; differences  in  importance  of  29-33; do  not  measure  costs  in  international trade  10-11,  156-7,  198-9;  levels  of  in different  countries  230—1;  influences of  a  country's  external  trade  on  231-3 ; effects  of  a  fall  of  on  employment  243, 261 ;  effeot  of  influx  of  precious  metals on  256;  difficulties  of  statistics  of  273-
+Preferential  duties  170,  211
+“Preferred”  shares  79,  91-2
+Prices,  wholesale  and  retail  as  bases for  index  numbers  24—5,  30-32 n.; differences  in  importance  of  29-33; do  not  measure  costs  in  international trade  10-11,  156-7,  198-9;  levels  of  in different  countries  230—1;  influences of  a  country's  external  trade  on  231-3 ; effects  of  a  fall  of  on  employment  243, 261 ;  effeot  of  influx  of  precious  metals on  256;  difficulties  of  statistics  of  273-
 
-Printing  press,  its  influence  on  growth of  national  spirit  3,  6 Profits,  Adam  Smith  on  290;  include some  earnings  of  work  291-2;  in  large and  small  businesses  compared  291; causes  of  inequalities  in  different trades  291-4
+Printing  press,  its  influence  on  growth of  national  spirit  3,  6
+Profits,  Adam  Smith  on  290;  include some  earnings  of  work  291-2;  in  large and  small  businesses  compared  291; causes  of  inequalities  in  different trades  291-4
 
 Progress,  in  relation  to  wages  238;
 involves  change  244,  and  risk  246;
-its  influence  on  prices  276 Protection  170,  210—11;  waste  due  to 211,  214;  in  relation  to  nascent  in¬ dustries  211,  217,  218,  219,  222;  as  an aid  to  economies  of  production  218; in  America  219-222;  in  Germany 222-3;  difficulties  in  tracing  various effects  of  310
+its  influence  on  prices  276
+Protection  170,  210—11;  waste  due  to 211,  214;  in  relation  to  nascent  in¬ dustries  211,  217,  218,  219,  222;  as  an aid  to  economies  of  production  218; in  America  219-222;  in  Germany 222-3;  difficulties  in  tracing  various effects  of  310
 
 Purchasing  power  of  Money  I,  r,  §  3,  ii-iii  ;
 in  relation  to  speculation  17-19;
@@ -8233,12 +8374,16 @@ Looke  on  22  r». ;  in  relation  to  whole¬ sale  and  retail  prices  24-5
 
 “  Quantity  doctrine”  of  money,  does  not explain  “rapidity  of  circulation”  48
 
-Rapidity  of  circulation,  governed  by  the amount  of  purchasing  power  which is  kept  in  the  form  of  currency  44—5 “Rato  of  exohange”  contrasted  with “terms  of  trade”  or  “rates  of  inter¬ change”  161
+Rapidity  of  circulation,  governed  by  the amount  of  purchasing  power  which is  kept  in  the  form  of  currency  44—5
+“Rato  of  exohange”  contrasted  with
+“terms  of  trade”  or  “rates  of  inter¬ change”  161
 
-“Rate  of  interest”  application  of  phrase to  new  and  old  investments  289; complex  influences  on  290 Ready  purchasing  power,  a  country's need  of  43-7,  230;  various  needs  for
+“Rate  of  interest”  application  of  phrase to  new  and  old  investments  289; complex  influences  on  290
+Ready  purchasing  power,  a  country's need  of  43-7,  230;  various  needs  for
 47-8
 
-Re-exports,  in  Britain's  trade  126-9 Rent,  ohanges  in  the  charges  whioh  it inoludes  31
+Re-exports,  in  Britain's  trade  126-9
+Rent,  ohanges  in  the  charges  whioh  it inoludes  31
 
 Rioardo,  on  gold  as  a  measure  of  pur¬ chasing  power  22;  his  genius  4i«*-;
 
@@ -8307,12 +8452,15 @@ Speculation,  and  changes  in  purchasing power  of  money  18—90;  on  the  
 
 INDEX
 
-“Stability  of  value,’’  incapable  of  exact definition  16 Standard  coin  14
+“Stability  of  value,’’  incapable  of  exact definition  16
+Standard  coin  14
 
 Standard  of  Value  I,  n-m,  App.  B;
 16-20;  imperfections  of  36;  gold  and silver  as  52-4  (See  Purchasing  power of  Money)
 
-Standardization,  in  relation  to  index numbers  24-5;  to  stock  exchange transactions  89,  91,  252 Statistics,  308;  and  index  numbers  24— 5;  some  difficulties  connected  with 33-4,  273-81;  of  price  of  fish  in  early times  35  n.;  of  a  country’s  foreign trade  are  liable  to  misinterpretation 113,  129;  of  value  and  volume  of exports  and  imports  115-16;  dealing with  absolute  and  relative  amounts 116-17;  of  British  trade  127  ti.; material  of  273;  qualities  of  trust¬ worthy  273-4;  of  mortality  274 ti.; of  international  trade  308-14;  full completeness  and  accuracy  unattain¬ able  308—10;  and  devices  for  tracing causal  connections  310-12;  and “smoothed”  tables  and  curves  311, 314;  use  of  per  capita  314
+Standardization,  in  relation  to  index numbers  24-5;  to  stock  exchange transactions  89,  91,  252
+Statistics,  308;  and  index  numbers  24— 5;  some  difficulties  connected  with 33-4,  273-81;  of  price  of  fish  in  early times  35  n.;  of  a  country’s  foreign trade  are  liable  to  misinterpretation 113,  129;  of  value  and  volume  of exports  and  imports  115-16;  dealing with  absolute  and  relative  amounts 116-17;  of  British  trade  127  ti.; material  of  273;  qualities  of  trust¬ worthy  273-4;  of  mortality  274 ti.; of  international  trade  308-14;  full completeness  and  accuracy  unattain¬ able  308—10;  and  devices  for  tracing causal  connections  310-12;  and
+“smoothed”  tables  and  curves  311, 314;  use  of  per  capita  314
 
 Stock  brokers,  dealers  and  jobbers  93
 
@@ -8332,7 +8480,8 @@ sourceful,  makes  demand  elastic
 
 “Surrogates”  in  silver  and  bronze  57
 
-Sykes,  Colonel,  on  “Free  Trade  in Banking”  305tt.
+Sykes,  Colonel,  on  “Free  Trade  in
+Banking”  305tt.
 
 Symmetallism,  a  scheme  for  setting  up an  international  currency  on  a  basis of  gold  and  silver  together  64-7
 
@@ -8340,13 +8489,17 @@ Symons,  1833,  on  protective  tariffs  119  ti.
 
 Tailors,  wages  of  in  1720  239  n
 
-Taxation,  incidence  of  175-6,  192-209, 211—13;  its  effects  on  rate  of  inter¬ change  180-90,  and  on  elasticity  of demand  185-9,  195-8;  of  monopolies 189,  197-8,  204-8,  213;  on  joint “factors  of  production”  194;  pre¬ ferential  and  differential  211;  prin¬ ciple  of  economy  in  211,  214;  on imports  in  relation  to  consumer 212?t.,  213,  and  to  the  foreign  pro¬
+Taxation,  incidence  of  175-6,  192-209, 211—13;  its  effects  on  rate  of  inter¬ change  180-90,  and  on  elasticity  of demand  185-9,  195-8;  of  monopolies 189,  197-8,  204-8,  213;  on  joint
+“factors  of  production”  194;  pre¬ ferential  and  differential  211;  prin¬ ciple  of  economy  in  211,  214;  on imports  in  relation  to  consumer 212?t.,  213,  and  to  the  foreign  pro¬
 
-ducer  212-13;  diagrammatic  illustra¬ tions  of  incidence  of  on  imports  342- 50,  356-60  (See  Import  duties) Technique,  its  advance  as  affecting fluctuations  of  employment  244-5.
+ducer  212-13;  diagrammatic  illustra¬ tions  of  incidence  of  on  imports  342- 50,  356-60  (See  Import  duties)
+Technique,  its  advance  as  affecting fluctuations  of  employment  244-5.
 260
 
-Thornton,  83 tz. ;  on  note  issue  304;  on directors  of  the  Bank  of  England  307 Time,  element  of  in  foreign  trade  175, 205;  in  the  problem  of  value  321  n.
-Tithes,  calculation  of  by  “smoothed” table  and  curve  311 Tooke  and  Newmarch  22,  54  n.>  306 n.
+Thornton,  83 tz. ;  on  note  issue  304;  on directors  of  the  Bank  of  England  307
+Time,  element  of  in  foreign  trade  175, 205;  in  the  problem  of  value  321  n.
+Tithes,  calculation  of  by  “smoothed” table  and  curve  311
+Tooke  and  Newmarch  22,  54  n.>  306 n.
 Torrens  161
 
 Trade,  characteristics  of  long-distance 98-106;  influences  of  natural  re¬ sources  on  105-6;  relatively  to  popu¬ lation  116-17;  between  old  and  new countries  123-6  (See  International trade)
@@ -8356,17 +8509,23 @@ Trade  risks  286
 “Trading  schedules”  161-3,  165-166,
 330,  338
 
-Transport  facilities,  their  influence  on trade  98-106;  cost  of,  provisionally neglected  in  Ricardo’s  theory  of international  trade  322-6 Transport,  in  relation  to  statistics  of prices  of  fruit  and  fish  35;  influences of  on  trade  98-106;  and  on  the  history of  civilization  101-2  n.
+Transport  facilities,  their  influence  on trade  98-106;  cost  of,  provisionally neglected  in  Ricardo’s  theory  of international  trade  322-6
+Transport,  in  relation  to  statistics  of prices  of  fruit  and  fish  35;  influences of  on  trade  98-106;  and  on  the  history of  civilization  101-2  n.
 
 Trust  funds,  investment  of  92
 
 Unemployment,  early  in  18th  century 238-9 n.;  evils  of  260-1;  suggested remedies  for  261-3
 
 Unit,  of  purchasing  power  20,  28,  36-7;
-an  ideally  perfect  one  is  unthinkable 28;  imperfections  of  36;  its  use  for long  period  obligations  36-7,  261;  in relation  to  an  inconvertible  paper currency  50,  144 Usury,  Patristic  writers  on  70  n.
+an  ideally  perfect  one  is  unthinkable 28;  imperfections  of  36;  its  use  for long  period  obligations  36-7,  261;  in relation  to  an  inconvertible  paper currency  50,  144
+Usury,  Patristic  writers  on  70  n.
 
-Value,  in  domestic  and  international trade  compared  11,  108,  321-2;
-Ricardo  on  321 ;  influence  of  demand and  supply  on  321 “Value  of  money”  14 Verden,  on  mushroom  banks  305  tj.
+Value,  in  domestic  and  international
+trade  compared  11,  108,  321-2;
+Ricardo  on  321 ;  influence  of  demand
+and  supply  on  321
+“Value  of  money”  14
+Verden,  on  mushroom  banks  305  tj.
 
 Wages,  effects  of  migration  on  4-5;  of ordinary  labour  as  a  measure  of  pur¬ chasing  power  21-2;  influence  of custom  on  237;  seriously  injured  by fall  in  value  of  currency  237;  reduced by  Com  Laws  237;  rapid  rise  of  238; fixing  of  238-97t.;  fall  in  rates  of  in many  employments  is  consistent  with rise  in  average  243 ;  effect  of  education on  262-3
 
@@ -8422,7 +8581,8 @@ $
 
 PRINCIPLES  OF  ECONOMICS
 
-AN  INTRODUCTORY  VOLUME Eighth  Edition .  8 vo.  i  8s.  net
+AN  INTRODUCTORY  VOLUME
+Eighth  Edition .  8 vo.  i  8s.  net
 
 ELEMENTS  OF  ECONOMICS
 

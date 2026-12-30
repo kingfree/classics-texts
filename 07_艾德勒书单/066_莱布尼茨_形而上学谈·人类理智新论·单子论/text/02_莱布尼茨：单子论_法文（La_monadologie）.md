@@ -15,7 +15,8 @@ src_sha256: "28ddf35048afe4ffe4559aeaac8aba4443858fb170c0f1e62e5e66f76e742c2d"
 
 # 莱布尼茨：单子论 法文（La monadologie）
 
-Produced by Zoran Stefanovic, Renald Levesque and the Online Distributed Proofreaders Europe at http://dp.rastko.net. This file was produced from images generously made available by the Bibliothèque nationale de France (BnF/Gallica)
+Produced by Zoran Stefanovic, Renald Levesque and the
+Online Distributed Proofreaders Europe at http://dp.rastko.net. This file was produced from images generously made available by the Bibliothèque nationale de France (BnF/Gallica)
 
                                 CLODIUS PIAT
 
@@ -338,7 +339,8 @@ Malebranche a bien vu que les êtres créés ne peuvent avoir entre eux des rela
 
 Le P. Malebranche exagère, et de la façon la plus dangereuse, le souverain domaine de Dieu; son surnaturalisme contredit les données de l'expérience et mène tout droit au panthéisme. Il faut donc «supposer l'établissement d'un autre ordre». Et cet ordre, voici quel il doit être.
 
-Il n'existe, comme on l'a déjà vu, «aucune communication physique» entre les substances créées[71]. Les monades portent en leur fond «une spontanéité merveilleuse», qui est le principe unique de tous leurs changements[72]: «Il y a une suffisance ({~GREEK SMALL LETTER ALPHA~}{~GREEK SMALL LETTER IOTA WITH TONOS~}{~GREEK SMALL LETTER TAU~}{~GREEK SMALL LETTER ALPHA WITH TONOS~}{~GREEK SMALL LETTER RHO~}{~GREEK SMALL LETTER KAPPA~}{~GREEK SMALL LETTER EPSILON~}{~GREEK SMALL LETTER IOTA~}{~GREEK SMALL LETTER ALPHA~}) qui les rend sources de leurs actions internes et pour ainsi dire des automates incorporels[73].»
+Il n'existe, comme on l'a déjà vu, «aucune communication physique» entre les substances créées[71]. Les monades portent en leur fond «une spontanéité merveilleuse», qui est le principe unique de tous leurs changements[72]: «Il y a une suffisance ({~GREEK SMALL LETTER
+ALPHA~}{~GREEK SMALL LETTER IOTA WITH TONOS~}{~GREEK SMALL LETTER TAU~}{~GREEK SMALL LETTER ALPHA WITH TONOS~}{~GREEK SMALL LETTER RHO~}{~GREEK SMALL LETTER KAPPA~}{~GREEK SMALL LETTER EPSILON~}{~GREEK SMALL LETTER IOTA~}{~GREEK SMALL LETTER ALPHA~}) qui les rend sources de leurs actions internes et pour ainsi dire des automates incorporels[73].»
 
     [Note 71: _Ibid._, p. 519b, 59.]
 
@@ -1764,7 +1766,10 @@ qui en dépend, est _inexplicable par des raisons mécaniques_, c'est-à-dire pa
     [Note 344: _Préf._ *** 2, b, p. 474a.]
 
 18. On pourrait donner le nom d'Entéléchies à toutes les substances
-simples ou Monades créées[345], car elles ont en elles une certaine perfection ({~GREEK SMALL LETTER EPSILON WITH TONOS~}{~GREEK SMALL LETTER CHI~}{~GREEK SMALL LETTER OMICRON~}{~GREEK SMALL LETTER UPSILON~}{~GREEK SMALL LETTER SIGMA~}{~GREEK SMALL LETTER IOTA~} {~GREEK SMALL LETTER TAU~}{~GREEK SMALL LETTER OMICRON WITH TONOS~} {~GREEK SMALL LETTER EPSILON WITH TONOS~}{~GREEK SMALL LETTER NU~}{~GREEK SMALL LETTER TAU~}{~GREEK SMALL LETTER EPSILON~}{~GREEK SMALL LETTER LAMDA~}{~GREEK SMALL LETTER EPSILON WITH TONOS~}{~GREEK SMALL LETTER FINAL SIGMA~}), il y a une suffisance ({~GREEK SMALL LETTER ALPHA~}{~GREEK SMALL LETTER UPSILON WITH TONOS~}{~GREEK SMALL LETTER TAU~}{~GREEK SMALL LETTER ALPHA WITH TONOS~}{~GREEK SMALL LETTER RHO~}{~GREEK SMALL LETTER KAPPA~}{~GREEK SMALL LETTER EPSILON~}{~GREEK SMALL LETTER IOTA~}{~GREEK SMALL LETTER NU~}) qui les rend sources de leurs actions internes et pour ainsi dire des Automates incorporels[346].
+simples ou Monades créées[345], car elles ont en elles une certaine perfection ({~GREEK SMALL LETTER EPSILON WITH TONOS~}{~GREEK SMALL LETTER CHI~}{~GREEK SMALL LETTER OMICRON~}{~GREEK SMALL LETTER
+UPSILON~}{~GREEK SMALL LETTER SIGMA~}{~GREEK SMALL LETTER IOTA~} {~GREEK SMALL LETTER TAU~}{~GREEK SMALL LETTER OMICRON WITH TONOS~} {~GREEK SMALL LETTER EPSILON WITH TONOS~}{~GREEK SMALL LETTER NU~}{~GREEK SMALL LETTER TAU~}{~GREEK SMALL LETTER EPSILON~}{~GREEK SMALL LETTER
+LAMDA~}{~GREEK SMALL LETTER EPSILON WITH TONOS~}{~GREEK SMALL LETTER FINAL SIGMA~}), il y a une suffisance ({~GREEK SMALL LETTER
+ALPHA~}{~GREEK SMALL LETTER UPSILON WITH TONOS~}{~GREEK SMALL LETTER TAU~}{~GREEK SMALL LETTER ALPHA WITH TONOS~}{~GREEK SMALL LETTER RHO~}{~GREEK SMALL LETTER KAPPA~}{~GREEK SMALL LETTER EPSILON~}{~GREEK SMALL LETTER IOTA~}{~GREEK SMALL LETTER NU~}) qui les rend sources de leurs actions internes et pour ainsi dire des Automates incorporels[346].
 
     [Note 345: _Théod._, § 87, p. 526b;--_Syst. nouv. de la nature_, p.
     125a, 3;--_Epist. ad Wagnerum_, p. 466a, II;--_Comment. de anima
@@ -2813,4 +2818,5 @@ I.--Notice.
 
 II.--Texte et notes.
 
-_____________________________________________ Tours, imp. Deslisle Frères, 6, rue Gambetta.
+_____________________________________________
+Tours, imp. Deslisle Frères, 6, rue Gambetta.

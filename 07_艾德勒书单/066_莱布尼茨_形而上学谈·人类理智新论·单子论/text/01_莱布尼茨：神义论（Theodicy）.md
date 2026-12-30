@@ -112,7 +112,8 @@ In one politically important particular the theological attitude of Leibniz diff
 Leibniz was impelled to a compromise with 'popery', not only by the religious divisions of Germany, but (at one stage) by the political weakness of the German Protestant States. At the point of Louis XIV's highest success, the Protestant princes had no hope but in Catholic Austria, and Austria was distracted by Turkish pressure in the rear.
 Leibniz hoped to relieve the situation by preaching a crusade. Could not the Christian princes sink their differences and unite against the infidel?
 And could not the Christian alliance be cemented by theological agreement?
-Hence Leibniz's famous negotiation with Bossuet for a basis of Catholic-Lutheran concord. It was plainly destined to fail; and it was bound to recoil upon its author. How could he be a true Protestant who treated the differences with the Catholics as non-essentials? How could he have touched pitch and taken no defilement? Leibniz was generally admired, but he was not widely trusted. As a mere politician, he may be judged to have over-reached himself.
+Hence Leibniz's famous negotiation with Bossuet for a basis of
+Catholic-Lutheran concord. It was plainly destined to fail; and it was bound to recoil upon its author. How could he be a true Protestant who treated the differences with the Catholics as non-essentials? How could he have touched pitch and taken no defilement? Leibniz was generally admired, but he was not widely trusted. As a mere politician, he may be judged to have over-reached himself.
 
 It has been the object of the preceding paragraphs to show that Leibniz[11] the politician and Leibniz the theologian were one and the same person; not at all to suggest that his rational theology was just political expediency.
 We may apply to him a parody of his own doctrine, the pre-established harmony between nature and grace. Everything happens as though Leibniz were a liberal politician, and his theology expressed his politics. Yes, but equally, everything happens as though Leibniz were a philosophical theologian, and his politics expressed his theology. His appreciation of Catholic speculation was natural and sincere; his dogmatic ancestry is to be looked for in Thomism and Catholic humanism as much as anywhere. Above all, he had himself a liberal and generous mind. It gave him pleasure to appreciate good wherever he could see it, and to discover a soul of truth in every opinion.
@@ -3359,7 +3360,8 @@ our illustrious author thinks that it has been sufficiently answered, and that h
 
        *       *       *       *       *
 
-CAUSA DEI ASSERTA PER JUSTITIAM EJUS
+CAUSA DEI ASSERTA
+PER JUSTITIAM EJUS
 
 _cum caeteris ejus perfectionibus cunctisque actionibus conciliatam._
 

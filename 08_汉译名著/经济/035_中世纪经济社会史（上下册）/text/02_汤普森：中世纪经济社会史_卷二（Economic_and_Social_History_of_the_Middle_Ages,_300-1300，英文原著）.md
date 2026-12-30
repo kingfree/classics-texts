@@ -21,7 +21,8 @@ GOVERNMENT OF INDIA
 
 DEPARTilENT OF ARCHAEOLOG?
 
-CENTRAL ARCHAEOLOGICAL LIBRARY
+CENTRAL ARCHAEOLOGICAL
+LIBRARY
 
 Class____
 
@@ -107,7 +108,8 @@ UBBABV.
 
 No-..-'—>•'—7
 
-First published 1928 Republished 1959
+First published 1928
+Republished 1959
 
 Printed in the United States of America
 
@@ -137,7 +139,8 @@ XXII MOHAMMEDAN AND CHRISTIAN SPAIN (711-1284)
 
 XXIII MERCHANT TRAVEL IN THE MIDDLE ACES, MARKETS AND pairs, the champagne fairs, THE CONDUCT OF TRADE
 
-XXTV THE NEW MONASTIC ORDERS—CLUNIaCS. CISTERCIANS PREMONSTRATENSIANSp FRANCrSCASSp DOMINICANS
+XXTV THE NEW MONASTIC ORDERS—CLUNIaCS. CISTERCIANS
+PREMONSTRATENSIANSp FRANCrSCASSp DOMINICANS
 
 ■^XXV THE CHURCH AND FEUDAL SOCIETY _ ..XXVi rfeCDALISM AND THE FEUDAL CLARES . . . . ,
 
@@ -263,7 +266,8 @@ Not until the commercial effect of the Crusades was fully felt did the cities of
 While the long war of Frederick I with Milan and the cities of the Lotnbard League niust have seriously deranged and impaired trans-Alpine commerce, there is nevertheless evidence that the commercta] relations bet wen Germany and Italy still continued, Italian merchants were certainly in Flanders by 1127+ who must have traveled Over the Alps and down the Rhine, and may have extended their operations into the dties of lower Germany, unless the foreign merchants'* re¬ ported as fretjuenting Goslar, Hildesheim^ Brunswick, etc., were Flem* ings and not Italians. As for the southern German cities, the presence of Italian merchants in them must have been a familiar one after the middle of the twelfth century. The merchants of Lodi who appealed to Frederick I at Constance in J153 to solicit his protection against Milan's TOmmercial tyranny, presented thetr cause in the German language.
 Regensburg seems to have had a permanent colony of Italian merchants before 1200.
 
-Of even greater significance, or at least of greater novelty, is the evidence that German merchants found their way into Italy during century. In a toll record of Genoa for the year 1128, trans-Alpine merchants with balls of wool and linen are mentioned. These probably came from the Rhinelands or Flanders, where the weaving in¬ dustry was developing. In a contract of 1168 signed by Como and Milan, wch promised that it would not prevent German merchants from visit¬ ing the markets of the other. An agreement of 1193 between Lombard towns hostile to Milan mentions trans-Alpine merchants who doubtless fr^om Germany. A municipal statute of 1209 shows that citizens of Como often went security for trans-Alpine merchants. In 1220 a German merchant was plundered between Cremona and Ferrara, and two years later two merchants from Lille were robbed of their merchandise^ consisting of cloth from Lille, Bruges, and Beauvais, and breeches from Bruges. The latter deed occurred near Como and the city paid an indemnity of ninety-seven pounds to the merchants, A toll register of 1228 menttons German merchants along with those of France and many Italian cities. Important to observe is the e.stablishment of a German commercial connection with ^'enice in the twelfth century.
+Of even greater significance, or at least of greater novelty, is the evidence that German merchants found their way into Italy during century. In a toll record of Genoa for the year 1128, trans-
+Alpine merchants with balls of wool and linen are mentioned. These probably came from the Rhinelands or Flanders, where the weaving in¬ dustry was developing. In a contract of 1168 signed by Como and Milan, wch promised that it would not prevent German merchants from visit¬ ing the markets of the other. An agreement of 1193 between Lombard towns hostile to Milan mentions trans-Alpine merchants who doubtless fr^om Germany. A municipal statute of 1209 shows that citizens of Como often went security for trans-Alpine merchants. In 1220 a German merchant was plundered between Cremona and Ferrara, and two years later two merchants from Lille were robbed of their merchandise^ consisting of cloth from Lille, Bruges, and Beauvais, and breeches from Bruges. The latter deed occurred near Como and the city paid an indemnity of ninety-seven pounds to the merchants, A toll register of 1228 menttons German merchants along with those of France and many Italian cities. Important to observe is the e.stablishment of a German commercial connection with ^'enice in the twelfth century.
 But whether this devdopnienl was due to the partial diversion of Lomterd trade with Germany during the war in Lombardy, or due to the fact that Venice was a convenient port of debarkation for Germans on their way to the Holy Land as well as an important place of importa¬ tion of Levantine wares, cannot he determined. Although no records remain to bear out the statement, German merchants had doubtless Mriy visited Venice. The first authentic mention of the famous Fondaco . ^ Tedeschi is for the year 1228, but German merchants had shared Similar quarters with German pilgrims in Venice before t20D. The
 
 HOITEXSTAUFEN GERMANY (IT25-I273) 503
@@ -290,7 +294,8 @@ Arras gave its name to the hanging curtain called arras; Camhrai to cambric; Val
 
 The Rhine was the most natural route of ingress into Flanders, but the flatness of the land made the overland road from Cologne through Aachen, Maestricht, where the Meuse was crossed, Louvain, where was the crossing of the Dyle, to Ghent and Bruges almost equally convcnicnt, A toll of Coblenz of 110'4 shows ih'C corrtncTCial inter-
 
-course between lower Germany and Flanders. In 11/3 Frederick f, at the request of the count of Flanders, established fairs at Aachen and Duisburg.
+course between lower Germany and Flanders. In 11/3
+Frederick f, at the request of the count of Flanders, established fairs at Aachen and Duisburg.
 
 Bruges was altogether a city of commerce and became the great middleman of North Europe. We have a remarkable list of foreign wares imported into Bruges about
 
@@ -319,7 +324,8 @@ nOITENSTAUFEN GERMANY (1I25-I273)
 507
 
 espcdally asserted at the diet of Frank fort in 1220. Duisburgp Doetchenip Amhem, and Zutphen early acquired more than local tmportancej and from the end of the twelfth century foreign merchants were accustomed to visit them, A document of 1190 makes reference to Zutphen, which lay north of Amhem on the Yssel. By the end of the twelfth century Zutphen was recognized as a central point for trade and commerce.
-The importance of the place and the extent of its trade relations are in¬ dicated in a commercial treaty of I >Oo between the count of Guelders and the bishop of Utrecht in w^hich it was provided that coins struck at Zutphen should not lie the same as those coined at Utrecht, On the Vecht, which w^as the most eastern of the northern tiranches of the Rhine^ lay Utrecht Here was a toll station mention of which goes back as far as the tenth century. Through Utrecht passed fish and salt from the coast, and wane and grain from the inland. There was a regular trade lictween Utrecht and Col<^e, wine being the most important article of commerce. Only a portion of this was for home consumption, as Utrecht became the centre of the wane market for sliiptnents to Eng¬ land and to the north. Kext to wine, grain was a most important article of the river traffic. The delta region w’as noted for its cattle breeding, but as no grain could be raised here it had to be brought from the south. As in the case of the wine trade Utrecht became the centre of the grain trade, wdiich was brought from above and below Duisburg. The salt trade was especially carried on by tlie merchants of Friesland, who brought it in Over the Zuider Zee. Their most important city was Stavoren, which lay far up the Zuider Zee at its narrowest point. There arc no docu¬ ments to show that any trade existed between this city and Utrecht; hut it seems reasonable to suppose that there was, as this was the larg¬ est city of Friesland and its merchants were often found trading far up the Rhine. As early as the first quarter of the twelfth century Henry V had given protection to these merchants trading in German territory.
+The importance of the place and the extent of its trade relations are in¬ dicated in a commercial treaty of I >Oo between the count of Guelders and the bishop of Utrecht in w^hich it was provided that coins struck at Zutphen should not lie the same as those coined at Utrecht, On the Vecht, which w^as the most eastern of the northern tiranches of the Rhine^ lay Utrecht Here was a toll station mention of which goes back as far as the tenth century. Through Utrecht passed fish and salt from the coast, and wane and grain from the inland. There was a regular trade lictween Utrecht and Col<^e, wine being the most important article of commerce. Only a portion of this was for home consumption, as
+Utrecht became the centre of the wane market for sliiptnents to Eng¬ land and to the north. Kext to wine, grain was a most important article of the river traffic. The delta region w’as noted for its cattle breeding, but as no grain could be raised here it had to be brought from the south. As in the case of the wine trade Utrecht became the centre of the grain trade, wdiich was brought from above and below Duisburg. The salt trade was especially carried on by tlie merchants of Friesland, who brought it in Over the Zuider Zee. Their most important city was Stavoren, which lay far up the Zuider Zee at its narrowest point. There arc no docu¬ ments to show that any trade existed between this city and Utrecht; hut it seems reasonable to suppose that there was, as this was the larg¬ est city of Friesland and its merchants were often found trading far up the Rhine. As early as the first quarter of the twelfth century Henry V had given protection to these merchants trading in German territory.
 
 We now lunt to the left arms of the delta. Here the Waal surpassed the Leek in commercial importance, just as the \^echt surp3S,s^ tlie Yssel in the north. There is no evidence that there was any commerciat life at all on the Leek. On the other hand the Waal was dotted with a TOW of trading stations. On the left bank of the Waal not far lielow the point where it branched from the Rhine, was Nimwegen. This was tlie customs station for all im] 5 orls coming in on this arm of the delta, but its importance for this period is not known with any degree of certainty, Tiel was another city on the WaaU which since the tenth century- is meiilioned along with the most important cities of North Germany as a place of toll. How-ever, in the twelfth century- the customhouse there was moved farther up the stream to Kai,^erwerth on the Rhine, svhicli gave great ofifense to Cologne, There is little that can Ikt gathered as to the commercial importance of TieL Probably at the beginning of the eleventh
 
@@ -329,10 +335,12 @@ century Ticl was the leading trading city of the Netherlands; but be¬ tween 113
 
 The was the principal route of the left delta region. From the middle of the twelfth century, and even before, merchants used this route to reach middle and upper Germany. Wood was an important item. Rafts were brought down from the upper Rhine as far as Goblenz, but the exact point where the rafts were broken up is not known. Per¬ haps next in importance to the grain trade was the trade in fish. The delta was the door through which fish entered Europe. Ships came down the Rhine bearing wine and on the return voyage went back to Cologne laden with salted fish.
 
-Through Flanders or Holland naturally passed all trade between Germany and England. We have seen in a former chapter that Ger¬ man merchants were accorded royal trading privileges in England as far back as the reign of Ethelred (978-1016). They were distinguished as “men of the emperor." “The great privilege seems to have been that they were, with certain exceptions, allowed to buy and sell on board their own ships, which doubtless exempted them from certain tolls to which others were liable.” As the Norman Conquest quickened Anglo-French trade, so it also quickened this Anglo-German trade. William of Malmes¬ bury, an English historian of the twelfth century, mentions the im¬ portance of the trade of the German merchants in London in his time.
+Through Flanders or Holland naturally passed all trade between
+Germany and England. We have seen in a former chapter that Ger¬ man merchants were accorded royal trading privileges in England as far back as the reign of Ethelred (978-1016). They were distinguished as “men of the emperor." “The great privilege seems to have been that they were, with certain exceptions, allowed to buy and sell on board their own ships, which doubtless exempted them from certain tolls to which others were liable.” As the Norman Conquest quickened Anglo-French trade, so it also quickened this Anglo-German trade. William of Malmes¬ bury, an English historian of the twelfth century, mentions the im¬ portance of the trade of the German merchants in London in his time.
 Henry of Huntingdon, writing in 1155, refers to the English trade with lower Germany as “extensive” and mentions as English exports lead, tin, fish, cattle, jet, and above all wool. German exports in return were chiefly copper, silver, and iron.
 
-In 1157 Henry II of England granted extensive privileges to the gild or hanse of German merchants resident in London. The document dis¬ tinctly mentions the house {domus sua) of the men of Colt^ne. These privileges were confirmed or extended by Richard I (1194), by John (1213), by Henry HI (1232), by Edward I. The German House or Steelyard in London was an important place, a walled area enclosing warehouses, a weighing house, dwelling houses, a church, and was in essence not dissimilar to the fondachi established by the Italian merchant colonies in Constantinople, Alexandria, and the ports of Syria and the Holy I^nd during the Crusades. The trade between London and Cologne was the core of this cross-sea traffic, but one finds record of German merchants from other Rhine cities, from l.ubeck and Bremen, not only in London, but in York. Hull, Boston. Newcastle, Lynn.
+In 1157 Henry II of England granted extensive privileges to the gild or hanse of German merchants resident in London. The document dis¬ tinctly mentions the house {domus sua) of the men of Colt^ne. These privileges were confirmed or extended by Richard I (1194), by John (1213), by Henry HI (1232), by Edward I. The German House or
+Steelyard in London was an important place, a walled area enclosing warehouses, a weighing house, dwelling houses, a church, and was in essence not dissimilar to the fondachi established by the Italian merchant colonies in Constantinople, Alexandria, and the ports of Syria and the Holy I^nd during the Crusades. The trade between London and Cologne was the core of this cross-sea traffic, but one finds record of German merchants from other Rhine cities, from l.ubeck and Bremen, not only in London, but in York. Hull, Boston. Newcastle, Lynn.
 
 A letter from Frederick P»arbarossa to Henry II hopes for security and freedom of commerce between England and Germany. In 1176 the men of Lubeck were freed from the law of wreckage. Richard I on his return from his captivity passed through Cologne and made
 
@@ -515,7 +523,8 @@ HOJrEivSTAUFEN CERMAKY (1125-I273)
 Proud in Bavaria. For during his struggle with Conrad III the burghers of Regensburg and Passau, who wished nothing so much as peace and commercial and industrial prosperity, had steadfastly supported him.
 When Henry the Lion inherited his father’s possessions he continued his father's course in Bavaria and translated the same liberal economic promotion to Saxony, which he iidierited from his mother* He founded Munich on the Isar. over which he constructed a bridge; the new city caught some of the Italian and oriental trade coming over the Brenner Pass and in time rivaled older cities like Augsburg* Regensburg, and Passau as a mart in southeastern Germany. Henry the Lion perceived the importance of this burgher movement in Germany as no other prince and adentilied himself with it. The Guelfs founded Brunswick. Got¬ tingen, Munden, Nordhausen. Finbcck^ and greatly developed Naumburg and Lubeck. Even Cologne* altliough never a Guelf or Saxon city, was Gtieif in sympathy in the feud between the Guclf and Hohenstaufen parties* It was too closely attached to the metal industries of Goslar and Rainmelsberg in the Harz and the Saxon hinterland not to be so*
 
-The industrial development of the Saxon towns under Henry the Lion went hand in hand whh their commercial prosperity'* Not only the grosser industries but the fine arts were stimulated* His capital, Brunswick, became a German Florence because of its architects, artists, goldsmiths, silversmiths, wood, stone, and ivory carvers. Henry the Lion was not always just iti his dealings, but he w'as ever keenly intelli¬ gent and ah VC to economic opport unities.
+The industrial development of the Saxon towns under Henry the
+Lion went hand in hand whh their commercial prosperity'* Not only the grosser industries but the fine arts were stimulated* His capital, Brunswick, became a German Florence because of its architects, artists, goldsmiths, silversmiths, wood, stone, and ivory carvers. Henry the Lion was not always just iti his dealings, but he w'as ever keenly intelli¬ gent and ah VC to economic opport unities.
 
 For nearly tw'o hundred years the Danes had almost monopolized the commerce of the Baltic* Danish merchant colonies were established in Stettin, Wollin, Danzig, at the mouths of the Peene, the Oder* the \'istula rivers* amid the Slavonic population. Henry' the Lion's ambition was to supplant the Danes and to establish German commercial su¬ premacy in the Baltic. It is not too much to say that effective German commercial life in Dallk Germany begins with Henry the Lion^s seizure of Lubeck, on an island in the little river Wochnitz* in 1158. The place had once been a formidable Slavonic stronghold* but in 1143 Count Adolph of Holstein established a community of Holstciners there. The
 new town speedily began to com|)cte with Bardowick* Charlemagne's
@@ -574,7 +583,11 @@ It is as suggestive to contemplate the trade routes of Germany as it IS those of
 Ordained by natural resources and above all, by physical features. Italy js a longj boot-shaped peninsula whose axis is the Apennines, with three sides open to the sea and only one river of importance, the Po. France IS a great hexagon open to the sea on south, west, and north and connected with central Europe all along its eastern frontier and easy of access from Lombardy^ Germany, and Flanders. With the exception of the Garonne all important rivers of France flow from the centre to the circumference, or in other words, radiate as spokes from a hub.
 The centre of gravity of France is naturally in the Seine basin. Political France merely conforms to uaturah physiographic France.
 
-Medieval Germany, on the other hand, was rectangular in form; or rather, it was formed of two rectangular parts^ upper or southern Gertnany, and lower or northern Germany. These two halves were separated from each other by the hfain and Eger nvers^ the former flowing west Into the RhinCj the latter east into the Elbe through a great natural trough formed by parallel ranges of mountains. Except for the Elbe River (the long diagonal feature of physical Germany), all important German rivers flow along either horizontal or vertical lines. This makes the road map of Germany somewhat resemble a gridiron, at the intersc^ion of whose bars one finds the cities. Careful scrutiny of the map will disclose the fact that there were five horizontal routes of commerce across Germany, and a like number of vertical ones. Horizontal routes i (i) the Danube Valley Route from Basel or Strassburg over Ulm, Augsburg, Regensburg, Passau to Vienna and Buda Pesth; (2) the Main-Eger Route from the middle Rhine to the upper Elbe from Mainz through Frankfort, Bamberg, Nuremberg, Eger^ Prague; (3) Colognet Cassel, Erfurt^ Leipzig, Bautzen, Breslau: (4) Cologne, Dort¬ mund, Soest, Goslar., Magdeburg, Berlin, Frank fort-on-the-Oder; (5) Cologne. Munster, Bremen. Hamburg, Lubeck. Stralsund, Stettin* Danlig. Vertical routes: (i) the Meuse, from Verdun to Ghent in Flanders; fa) the Rhine from Basel to Utrecht, in reality a triple route* for there was a road on each bank and the river between; (3) from the Brenner Pass to the Baltic, through Augsburg, Nuremberg* Bamberg,
+Medieval Germany, on the other hand, was rectangular in form; or rather, it was formed of two rectangular parts^ upper or southern Gertnany, and lower or northern Germany. These two halves were separated from each other by the hfain and Eger nvers^ the former flowing west Into the RhinCj the latter east into the Elbe through a great natural trough formed by parallel ranges of mountains. Except for the Elbe River (the long diagonal feature of physical Germany), all important German rivers flow along either horizontal or vertical lines. This makes the road map of Germany somewhat resemble a gridiron, at the intersc^ion of whose bars one finds the cities. Careful scrutiny of the map will disclose the fact that there were five horizontal routes of commerce across Germany, and a like number of vertical ones. Horizontal routes i (i) the Danube Valley Route from Basel or Strassburg over Ulm,
+Augsburg, Regensburg, Passau to Vienna and Buda Pesth; (2) the
+Main-Eger Route from the middle Rhine to the upper Elbe from
+Mainz through Frankfort, Bamberg, Nuremberg, Eger^ Prague; (3)
+Colognet Cassel, Erfurt^ Leipzig, Bautzen, Breslau: (4) Cologne, Dort¬ mund, Soest, Goslar., Magdeburg, Berlin, Frank fort-on-the-Oder; (5) Cologne. Munster, Bremen. Hamburg, Lubeck. Stralsund, Stettin* Danlig. Vertical routes: (i) the Meuse, from Verdun to Ghent in Flanders; fa) the Rhine from Basel to Utrecht, in reality a triple route* for there was a road on each bank and the river between; (3) from the Brenner Pass to the Baltic, through Augsburg, Nuremberg* Bamberg,
 
 5 i6 economic and social history oe the middle ages
 
@@ -608,7 +621,8 @@ In the time of the Ottos, the Saxon peasant fed his cattle in the plains of the 
 
 Nothing in history so resembles this history of German eastward expansion and colonization as that of the westward expansion of the American people from the Atlantic seaboard, first to the head of tide¬ water, then up the Mohawk or over the Alleghenies into the Ohio and Mississippi country. At bottom both movements were a search for free and cheap land by a fanning people. For it is estimated that land values in Germany rose forty per cent between 900 and 1300, especially in the rich Moselle and Rhine lands.
 
-The conquests of Charlemagne had been the first stage in this long and bloody history of German expansion. In his reign Frankish ex¬ pansion had reached the Saale and the lower Elbe, and in the Danube Valley by the middle of the ninth century the German sphere extended beyond the Enns, which had been the farthest east of German extension in pre-Avar times, and had reached the Raab. What is now modem Austria, with Carinthia and Styria, was not merely politically but cul¬ turally from now on affiliated with Germany.
+The conquests of Charlemagne had been the first stage in this long and bloody history of German expansion. In his reign Frankish ex¬ pansion had reached the Saale and the lower Elbe, and in the Danube Valley by the middle of the ninth century the German sphere extended beyond the Enns, which had been the farthest east of German extension in pre-Avar times, and had reached the Raab. What is now modem
+Austria, with Carinthia and Styria, was not merely politically but cul¬ turally from now on affiliated with Germany.
 
 But the break-up of Charlemagne’s Empire and the evil days of civil war and Norse and Magyar invasion arrested this ea.stward expansion.
 The movement was not resumed again until the accession of the Saxon d)'nasty in 919. Under Henry the Fowler and Otto the Great, German trade and commerce increased, population grew, and with this develop¬ ment came the demand for more land. Moreover, the intimate alliance between the Church and the Saxon crown entailed an obligation upon the
@@ -651,7 +665,8 @@ I '• ^ ^he country in 1066
 
 and settled in the Harz.
 
-The desolaiion »-as complete. In the twelfth century, when lower Germany u^er the leadership of Adolph of Holstrin. Henry the Lion^and Albert the ^r again recovered the “lost provinces." HeLold of Holstein, whose mtelhgent observation entitles him to no mean honor as an ar^olopst. found a melancholy charm in surveying the rums of churches and monasteries in Schleswig and Mecklt^btfrt— OTmbled memorials of German power there in the days of fhe
+The desolaiion »-as complete. In the twelfth century, when lower Germany u^er the leadership of Adolph of Holstrin. Henry the
+Lion^and Albert the ^r again recovered the “lost provinces." HeLold of Holstein, whose mtelhgent observation entitles him to no mean honor as an ar^olopst. found a melancholy charm in surveying the rums of churches and monasteries in Schleswig and Mecklt^btfrt— OTmbled memorials of German power there in the days of fhe
 
 “1 '’'■dences of that former occuna-
 
@@ -680,7 +695,8 @@ This territory was a sort of No Man's Land where every man's hand was liable to 
 
 pioneers out of Germany. The first positive evi^Gice of German set¬ tlement east of the Wiener wild is found in I002.
 
-At some unknown date in the career of Duke Adalbert of Austria CtoiS^5S)> the site of Vieitna had been occupied by him, probably as an advance-post to cover the German settlements which by that time had succeeded in penetrating the Wienerwald. Their appsrance in this region was the signal for an intensification of the border strife in w'hicli the settlers w^ere apparently the aggressors, and w^hich soon led to in¬ tervention of the Magyar king Stqjhen. It was not long before the narrow strip of territory between the Fischa and the Leitha rivers, like the Scottish Border, was the scene of a strife which has left an itidelihle and picturesque mark upon medieval German literature in the greatest of German epics. Nevertheless, German settlers persisted in pushing into the land, and even some adventurous traders. Who made the first trading journey into Austria, no source tells us, but there are clear evidences of the coming of traders from the tenth centurj- on. The Regensburgers were the first who came in any number. Austria, at that time, scarcely had a distinct trading class of her own. The progress of German culture tovi'ard the southeast during this pertexi is no less important than the political development. By the time O'f Henry IV, under the able administration of Bishop Altmann of Passau ([065-91), this portion of the Oanubian lands had begun to lose the shaggy fron¬ tier aspect of a border diocese, and to acquire some of the material anienlttes of civihitation which might be enjoyed in older Germany.
+At some unknown date in the career of Duke Adalbert of Austria
+CtoiS^5S)> the site of Vieitna had been occupied by him, probably as an advance-post to cover the German settlements which by that time had succeeded in penetrating the Wienerwald. Their appsrance in this region was the signal for an intensification of the border strife in w'hicli the settlers w^ere apparently the aggressors, and w^hich soon led to in¬ tervention of the Magyar king Stqjhen. It was not long before the narrow strip of territory between the Fischa and the Leitha rivers, like the Scottish Border, was the scene of a strife which has left an itidelihle and picturesque mark upon medieval German literature in the greatest of German epics. Nevertheless, German settlers persisted in pushing into the land, and even some adventurous traders. Who made the first trading journey into Austria, no source tells us, but there are clear evidences of the coming of traders from the tenth centurj- on. The Regensburgers were the first who came in any number. Austria, at that time, scarcely had a distinct trading class of her own. The progress of German culture tovi'ard the southeast during this pertexi is no less important than the political development. By the time O'f Henry IV, under the able administration of Bishop Altmann of Passau ([065-91), this portion of the Oanubian lands had begun to lose the shaggy fron¬ tier aspect of a border diocese, and to acquire some of the material anienlttes of civihitation which might be enjoyed in older Germany.
 
 The War of Investiture stimulated this extension of German coloniza¬ tion farther down the Danube, as it did that cast of the Elbe. The anarchy in Germany led to an exodus of the population into the lands of the east. In the next century one finds a surprising number of Ger¬ man communities m these colonial lands. Further tangible evidence of German extension is found in the charters of the monasteries, especially in Austria, The colonizing activity of the bishops and the abbots in the March, in Steiermarkj in Carinthia in the late eleventh, and through the twelfth century, was very great. The multiplication of German placenames shows it. This is when Melk, Kloslemeuburg, Heiligenkreuz, Lilienfeld, St. Maria Zell, Zwettl, Seitenstetten, Geras and other al> l>eys began to grow rich and fal on gifts of land. At the same time families of the high feudality' like the Ebersberger, the Schala-Burghai^en, the Bogner, the Plaien-PleiSteiner, the Sulzbacher. the Falksteiner, who naturally brought with them a crowd of colonists, free and serf, began to rise up. Some of these probably drifted into the Danube lands during the early Crusades. North of the Danube the progress of German colonizatton was no less, German and Bohemian backwoodsmen clashed in the great Edhmerwald where their spheres; of “squatter sov¬ ereignty** met.
 
@@ -695,7 +711,8 @@ The result of the reduction of tlie Wagri in 1143 wa,‘i a large influx of colo
 
 to the exasperation of the Wends who could do nothing but sullenly submit. Nothing so much resembles it as the American "rush” after the War of 1812 into the Western Reserve and the Ohio Valley, In the older parts of Germany the exodus was so great that manorial pro¬ prietors were compelled to ameliorate the condition of their peasantry lest they run away to the new lands beyond the Elbe.
 
-ft was a rough and uncouth frontier community* predominantly Wendish, but with a considerable sprinkling of a hardy, lawless pioneer element—Helmold says it was a gens bruia. But mixed with that negative ingredient found in every rough, frontier society seeking a way out of its discontent by change, was a very large clement of the best blood and bone of the German race in this migration. ,A large pro-
+ft was a rough and uncouth frontier community* predominantly
+Wendish, but with a considerable sprinkling of a hardy, lawless pioneer element—Helmold says it was a gens bruia. But mixed with that negative ingredient found in every rough, frontier society seeking a way out of its discontent by change, was a very large clement of the best blood and bone of the German race in this migration. ,A large pro-
 
 524 ECONOMIC AND SOCIAL HISTORY OF THE MIDDLE AGES
 
@@ -834,7 +851,8 @@ The inlclligenc-e of these two early Pfungarian sovereigns in promoting economic
 
 The eonuuercE of the Danube has^n and of the northern Adriatic which had been mined by the pagan Magyars^ revived under the first Christian kings of Hungary: ibe com of the Hungarian plain became a valuable ex¬ port to Constantinople, and furs and iron were exchanged for silks, gems, wines, and chased armor. Merchants and pilgrims from the West were again free to cross the ancient Dacia as they had not been for seven cen¬ turies, and the reopening of this new avenue gave an imniediate and con¬ siderable impulse to the Crusades. As early as 1092 Mohammedan mcrchanta are found in Hungary. Earlier than this an Hungarian colony is settled in Constantinople.*
 
-But while Hungarian culture was thus predominantly German and Latin Christian, it is interesting to observe that a considerable amount of Syzanltne culture poured into Hungary from Constantinople. Hun¬ gary in the twelfth century touched the large commerce of the Levant at two points: Constantinople, and Zara on the Adriatic. The quickened trade with Constantinople also brought missionaries of the Greek Church
+But while Hungarian culture was thus predominantly German and
+Latin Christian, it is interesting to observe that a considerable amount of Syzanltne culture poured into Hungary from Constantinople. Hun¬ gary in the twelfth century touched the large commerce of the Levant at two points: Constantinople, and Zara on the Adriatic. The quickened trade with Constantinople also brought missionaries of the Greek Church
 
 * Bcazlcy, Daum e/ Modern Croffrophy, II, 4S4.
 
@@ -890,7 +908,8 @@ Artisans and craftsmen also came to minister to the wants of the new monastic se
 
 In course of time German traders found their way into Poland and established themselves in "quarters” as they had done in Prague and other Bohemian towns.
 
-The old Polish towns of Cracoiv, Lwow (Lemberg), Poznan (Posen), and Plock received a great influx of German merchants, and
+The old Polish towns of Cracoiv, Lwow (Lemberg), Poznan
+(Posen), and Plock received a great influx of German merchants, and
 
 538 ECONOMIC AND SOCIAL HISTORY OF THE MIDDLE AGES
 
@@ -1023,7 +1042,8 @@ For years of drought, provisions were laid up, and grain was stored in large und
 
 MOHAMMEDAN AND CHRISTIAN SPAIN ( 7 II-I 284 ) 549
 
-The most fertile provinces of Moorish Spain were Andalusia and Murcia. Andalusia with its half-tropical climate was the garden r^on of the Spanish peninsula, w'here dates, sugar-cane, cotton, olives, etc., were cultivated, while the plains of the Guadalquivir were a veritable granary. Wine also was an important production, especially in the Xerez (whence ‘'sherry”) district. Malaga also was a famous vineyard region and exported raisins in vast quantities. Murcia, like Andalusia, under the scientific farming of the Moors, produced wheat, olives, tc.\<iles, oranges, sugar-cane.
+The most fertile provinces of Moorish Spain were Andalusia and
+Murcia. Andalusia with its half-tropical climate was the garden r^on of the Spanish peninsula, w'here dates, sugar-cane, cotton, olives, etc., were cultivated, while the plains of the Guadalquivir were a veritable granary. Wine also was an important production, especially in the Xerez (whence ‘'sherry”) district. Malaga also was a famous vineyard region and exported raisins in vast quantities. Murcia, like Andalusia, under the scientific farming of the Moors, produced wheat, olives, tc.\<iles, oranges, sugar-cane.
 
 The Moors exploited the rich mineral resources of the country they had conquered. Gold, silver, tin, lead, quicksilver, copper, red and yellow ochre, alum, and iron were mined. The raw products of these mines were valuable in themselves, but many of these substances w’ere more valuable in the industrial arts. The chief industr)' w’as the manufacture of sword blades. Those of Toledo had a reputation over Europe on account of their excellence, both in beauty and in temper. Near Cordova, Al-Mansur founded an establishment for the manufacture of shields, which was said to turn out twelve thousand finished shields each year.
 Murcia was a centre for the manufacture of all kinds of instruments of brass and iron. Almost every Moorish town was engaged in leather manufacturing. The so-called Cordovan and Moroccan leathers were the product of the best tanneries of the world. The Moors introduced cotton raising and the silk industry into Spain. Both raw silk and finished cloths fabricated by the Moors of Spain were in great demand through¬ out Europe. Sashes famed the world over for their brilliance of color and fineness of texture w'ere manufactured in Almeria. Carpets were made at Teulala, and bright-colored woolens were manufactured in Gra¬ nada and Baza. Vases of glass or pottery, mosaics, and jewelry were other commodities which were produced by Mohammedan w’orkmen.
@@ -1186,7 +1206,8 @@ Tlius, of the two great states which divided almost all the Spanish peninsula be
 
 CHAPTER XXIIl
 
-MERCHANT TRAVEL IK THE MIDDLE ACES. MARKETS, TTiB CHAMTACNE EAlRS. THE CONDlJCT OF TRADE*
+MERCHANT TRAVEL IK THE MIDDLE ACES. MARKETS, TTiB
+CHAMTACNE EAlRS. THE CONDlJCT OF TRADE*
 
 All medteval travel was either on foot or on horseback or niulebaek.
 Wagons were not in use even for heavy freight mi.tiJ_thi^twelfthj:entury and then~thejr etuployment was lin>jted t o certain most favorable re¬ gions. Carts were used for transporting heavy stuff on farms and to the local market. The magniftcent road system of the Romans had gone to pieces in the course of centuries and even ffthe ancient routes were still followed» the face of the highivay had changed. Instead of the ancient paving blocks and cemented causeways w^ere now mere din roads, hes.\y and miry in winter, deep with dust in summer: sinkholes w'cre fTequent^. bridges few and poor. The roads had no *‘crown^' and no ditches beside them to drain off the waler7Tn~tfie~worsl places rushes or boughs of trees made a ^'corduroy," Fords were used ivherever practicable: if not. then a rude ferry w^as in vogue. When w^e add to these inconven¬ iences the no t uimsuai pe ril of highwaymen or ro bber nobles, insufficient shelter, and the trying influence of the elements like storm, snow, flood, it may easily be perceived that medieval travel was no light mat¬ ter, TTiere is a world of history in those words of the Litany: “That it may please Thee to preserve aJl that travel by land or by water^ all women labouring of child^ all sick persons and young children; and to shew Thy pity upon all prisoners and captives," It lias been well said that “the persons thus interceded for arc not mixed together casually ot carelessly." Women were not peddlers and merchants in the Middle Ages, but many were wayfarers traveling of necessity or pilgrims en route to some shrine.
@@ -1311,7 +1332,8 @@ The conveyance of merchandise on land during the Middle Ages, as has been .said,
 
 574 ECONOMIC AND SOCIAL HISTORY OF THE MIDDLE AGES
 
-expose its contents to the operation of the Grundruhrrecht, the law by which a local feudal lord seized all goods which accidentally fell off to the ground. The difficulties and dangers of transportation upon the roads led to the use of rivers wherever available, especially for the carriage of the heavicriomis of merchan^se. Waterways furnished a cheaper as well as an easier conveyance, since a single boat might carry the burden of five hundred pack animals. Incorporated gilds of “keelmcn" or “water¬ men,” who made a business of freighting goods, were to be found in many river towns. We have already seen such at Rouen, Paris, and on the Yonne above Paris. The merchants of Amiens, Abbeville, and Corbie controlled the Somme. The Loire in like manner was divided into "reaches” under separate associations of rivermen, which, how¬ ever. were not united until the fourteenth century. At Bayonne was the socictas naviuin Baionensium upon the Adour. Upon the lower Rhone, .'\rles by 1150 had an elaborate scries of statutes for police of the river and exaction of tolls. There is fragmentary evidence for the exist-»^ence of gilds of bargemen upon other French rivers like the Saone and the Garonne. In like manner in Germany we find gilds of keelmen on the Rhine, at Strassburg, Mainz, and Cologne. In Lombardy there were many on the Po and its affluents.
+expose its contents to the operation of the Grundruhrrecht, the law by which a local feudal lord seized all goods which accidentally fell off to the ground. The difficulties and dangers of transportation upon the roads led to the use of rivers wherever available, especially for the carriage of the heavicriomis of merchan^se. Waterways furnished a cheaper as well as an easier conveyance, since a single boat might carry the burden of five hundred pack animals. Incorporated gilds of “keelmcn" or “water¬ men,” who made a business of freighting goods, were to be found in many river towns. We have already seen such at Rouen, Paris, and on the Yonne above Paris. The merchants of Amiens, Abbeville, and
+Corbie controlled the Somme. The Loire in like manner was divided into "reaches” under separate associations of rivermen, which, how¬ ever. were not united until the fourteenth century. At Bayonne was the socictas naviuin Baionensium upon the Adour. Upon the lower Rhone, .'\rles by 1150 had an elaborate scries of statutes for police of the river and exaction of tolls. There is fragmentary evidence for the exist-»^ence of gilds of bargemen upon other French rivers like the Saone and the Garonne. In like manner in Germany we find gilds of keelmen on the Rhine, at Strassburg, Mainz, and Cologne. In Lombardy there were many on the Po and its affluents.
 
 It was usual, especially in the earlier centuries of the Middle Ages, for the merchant to accopipany his goocls on the journey. If he were wealthy, he mTght take with him a band of hired men fqr__a- guar d; but the more common method was so to arrange the time and place of ^ starting that he might join a qaravan of other merchants and travelers i going in the same direction or to the same place as himself. The greatest I' travelers of the time were the pilgrms and the traders, two unarmed classes who gladly joined each other's company to increase security with numbers, the purse of the merchant and the arm of the pilgrim supplementing each other in dealing w’ith the demands of highwaymen and . robber barons.vThe necessity of fellow travelers prevented the free choice of the trader as to the time of transporting his wares; but this was not so disadvantageous to commerce as might be inferred, for the periodicity of the fairs made possible a more or less periodical regular¬ ity in the movement of caravans. Not infrequently, however, the mer¬ chant traveling unaccompanied attached himself to the retinue of a noble who happened to be journeying the way he wished to go.
 
@@ -1466,11 +1488,15 @@ biiili: halls and necessary huildingis, and as was fining he buik with dili¬ ge
 
 In these niarkets foreign merchants and strangers to the town entered into competition with the local trade. Thus at Paris on Saturday, which was “great'^ ntarket day^ the drapers of St, Denis, Beauvais, and Cambrat cajne to sell their cloths; they had a special rocni in the Place des Metiers, only it was provided that all these merthants must not sell until the clock gave the signal for ilve opening of the market, and when the clock sounded the hour of closure all sale had to cease and the foreign merchants retire. Permanent conunerce, i.t.. every-day commerce, was the privilege of the local bourgeois. On the '*greal”^ market day of Paris, merchants ivho had stores in the city had to close them and sell in the market under penalty of a fine of forty sons, which was doubled for each offense, 'ilerchants and artisans were conipelled to go to the kiiig^s market and were forbidden to sell in their shops. Only a few jiirftcrs obtained the privilege of selling at home on market day: and they paid the king a fee of forty sous annually for the privilege. But as a rule the obligation to sell in the market was maintained. These measures were taken for fiscal interests chiefly. It was easier to make the merchants pay their dues in the market than to go around and col¬ lect them. In Paris the market was royal. In these iiattcs the king rented the stalls; and therefore had an interest in seeing that the kallcs were thronged on market days. In France, in ihc reign of St, Louis the crown claimed the right over markets as part of the regalia. It asserted the principle that no one could start a market anywhere in the kingdom of France without the king’^s consent, and what is said of markets is also true of fairs. When application was made to the king for the establishment of a market, ati Investigation was made by his agents^ bailiffs, or seneschals. If the investigation iva.s unfavorable the retjuest was refused. In 1265 a decision of the Curia Regis abolished the market created by a feudal lord.
 
-In the twelfth and thirteenth centuries the. awakening of commerce and industrj' enormously increased the number of fairs, so that every country had many. Most of these, of course, were relatively local in nature, hut still served a w'ider zone than the old markets. The towns quite naturally became the important seats of the fairs. The most fa¬ mous fairs in Italy were at: Pisa, Venice, Genoa. Pavia, Modena, Padua, Milan, Bergamo, Viterbo, Piacenza, Bari, Capua, Gaeta, Salerno. Manfredonia, and Brindisi, Significantly, Rome had none. In Germany we find: Cologne, Erfurt, Naumburg, Brunswick, Leipzig, Hamburg, SlagdebuTg, Regensburg, Frank fort-on-the-Main and Frankfort-on-the-
+In the twelfth and thirteenth centuries the. awakening of commerce and industrj' enormously increased the number of fairs, so that every country had many. Most of these, of course, were relatively local in nature, hut still served a w'ider zone than the old markets. The towns quite naturally became the important seats of the fairs. The most fa¬ mous fairs in Italy were at: Pisa, Venice, Genoa. Pavia, Modena, Padua, Milan, Bergamo, Viterbo, Piacenza, Bari, Capua, Gaeta, Salerno. Manfredonia, and Brindisi, Significantly, Rome had none. In Germany we find: Cologne, Erfurt, Naumburg, Brunswick, Leipzig, Hamburg,
+SlagdebuTg, Regensburg, Frank fort-on-the-Main and Frankfort-on-the-
 
 588 ECONOMIC AND SOCIAL HISTORY OF THE MIDDLE AGES
 
-Oder. In Flanders and the Low Countries were: St. Omcr, Bruges, Courtrai, Lille, Thourout, Douai, Cambrai, Orchies, Ypres, Alost, Audenbourg, Axel, Malines, Poperinghe, Mons, Ghent, and Antwerp. France was thick with them, among the most important in Normandy l)eing Rouen, Caudebec, Elboeuf, Harfleur, Caen, Evreux, Montmartin-sur-Mer (Cotentin), Avranches, Mont St. Michel, Coutances, Carentan, X'alognes, Bemay. In Brittany were St. Malo, Rennes, Pontorson, Guingamp (whence the word gingham) Treguier, Quimperlc, Plouescat. In the Ile-de-France one finds: Paris, Dreux, St. Denis, Orleans, Puiscaux, Morigny, Etampes, Mantes, Montlhery, Melun, Beauvais. In Anjou: V'erger, Beaupr^u, Marillais, Brissac, Saumur and Angers. In central France: Bourges, Nevers, Poitiers, Angouleme, Gourvilic, Perigueux, Chalon-sur-Saone, Dijon, Auxerre, Autun, Tonnerre, Beauvray, Tours, Chartres, Chateau-du-Loir, St. Aignan, Chinon.
+Oder. In Flanders and the Low Countries were: St. Omcr,
+Bruges, Courtrai, Lille, Thourout, Douai, Cambrai, Orchies, Ypres, Alost, Audenbourg, Axel, Malines, Poperinghe, Mons, Ghent, and
+Antwerp. France was thick with them, among the most important in Normandy l)eing Rouen, Caudebec, Elboeuf, Harfleur, Caen, Evreux, Montmartin-sur-Mer (Cotentin), Avranches, Mont St. Michel, Coutances, Carentan, X'alognes, Bemay. In Brittany were St. Malo, Rennes, Pontorson, Guingamp (whence the word gingham) Treguier, Quimperlc, Plouescat. In the Ile-de-France one finds: Paris, Dreux, St. Denis, Orleans, Puiscaux, Morigny, Etampes, Mantes, Montlhery, Melun,
+Beauvais. In Anjou: V'erger, Beaupr^u, Marillais, Brissac, Saumur and Angers. In central France: Bourges, Nevers, Poitiers, Angouleme, Gourvilic, Perigueux, Chalon-sur-Saone, Dijon, Auxerre, Autun, Tonnerre, Beauvray, Tours, Chartres, Chateau-du-Loir, St. Aignan, Chinon.
 In the English provinces, Bordeaux, Bayonne, Agen, Chatillon. In the Midi far the most famous were the fairs of St. Gilles and Bcaucaire.
 Among Spanish fairs of importance were Medina del Campio, the great¬ est, Seville, Cuenca, X'alladolid, Segovia, Toledo, and Burgos. In Eng¬ land the fairs of Stourbridge and St. Ives were very famous; others were Chester, Winchester, Boston, Stamford, Portsmouth, Abingdon, Northampton, Bury St. Edmunds.
 
@@ -1543,13 +1569,15 @@ The counts provided commodious halls and great storehouses in each of the towns.
 
 Of the goods exchanged at the Fairs of Champagne, cloth^and especially woolen cloth, stood first in importance. Not the last of the sources for this commc^ty were the Champagne towns themselves.
 Provins early became well developed in this industry. In 1230 it is said that in this town of 5txx) hearths there were 3000 loom workers, with fullers and carders for the manufacture of wool. Qoth of many kinds ■ 4 rom the very finest to the coarsest and for every purpose was woven.
-Dydng was far ad’V’anced. The gilds were highly organized and the business of cloth-making was minutely regulated by the counts and the kings who succeeded them. At Troyes. Bar, and Lagny there were cloth industries, though not so extensive as at Provins. At Chalons-sur-Mame and Rheims were weaving industries. From many towns in France came woolen goods, among them Rouen, Arras, Beauvais, Paris, St. Denis, Toulouse, Montpellier, and Limoges. From Flanders—Malines, Ypres, St. Omer, Dicst, Ghent, Valenciennes, Lille, Bruges. Na¬ mur, Douai, Dixmude, Cambrai, Louvain, and other places—came still more. Linens came from the four towns of the Fairs and Rheims, from Germany, especially from Ulm, and very famous ones from Burgundy, as well as from Besancon and Lorraine.'^Silks from far-off countries, and especially from and through the Italian towns, were important.
+Dydng was far ad’V’anced. The gilds were highly organized and the business of cloth-making was minutely regulated by the counts and the kings who succeeded them. At Troyes. Bar, and Lagny there were cloth industries, though not so extensive as at Provins. At Chalons-sur-Mame and Rheims were weaving industries. From many towns in
+France came woolen goods, among them Rouen, Arras, Beauvais, Paris, St. Denis, Toulouse, Montpellier, and Limoges. From Flanders—Malines, Ypres, St. Omer, Dicst, Ghent, Valenciennes, Lille, Bruges. Na¬ mur, Douai, Dixmude, Cambrai, Louvain, and other places—came still more. Linens came from the four towns of the Fairs and Rheims, from Germany, especially from Ulm, and very famous ones from Burgundy, as well as from Besancon and Lorraine.'^Silks from far-off countries, and especially from and through the Italian towns, were important.
 
 MERCHANT TRAVEL IN THE MIDDLE AGES 595
 
 Lucca’s silk products had a great reputation at the Fairs, as they did throughout the western world. Besides, there were other textiles of a rarer sort. From the Levant, Syria, Persia, and Egypt came w’onderful cloth of gold and silver for the vestments and garments of the great folk and for the ceremonial robes of the priesthood.
 
-.Abundance of hides, furs, peltry, came to all of the Fairs, but especially to the fair of Lagny. Some hides, especially sheep skins for which it was famous, were furnished by Champagne itself. Cor¬ dovan leather came from Barcelona or Lerida in Spain or from Montpellier, Aurillac, Limoges, and Toulouse in southern France; for this famous product was imitated more or less successfully in many places. Paris itself sent some hides to the Fairs of Champagne. Peltries and furs came from every direction and were of many and varied types, skins of sheep, goats, rabbits, hares, squirrels, the lerot (a species of dormouse), ermine, marten, otter, civet, sable, deer (this not valued highly), beaver, cats both wild and tame, fox, polecat, wolf, and others. ^ Under the name of avoir de poids were sold every kind of spices from the Orient, drugs of all kinds, dyes such as indigo and cochineal, the j latter from Provence, salt, silk, hemp cord, ointments, lard, tallow, honeycomb, sugar, wax, dates, lemons, and fruits.
+.Abundance of hides, furs, peltry, came to all of the Fairs, but especially to the fair of Lagny. Some hides, especially sheep skins for which it was famous, were furnished by Champagne itself. Cor¬ dovan leather came from Barcelona or Lerida in Spain or from
+Montpellier, Aurillac, Limoges, and Toulouse in southern France; for this famous product was imitated more or less successfully in many places. Paris itself sent some hides to the Fairs of Champagne. Peltries and furs came from every direction and were of many and varied types, skins of sheep, goats, rabbits, hares, squirrels, the lerot (a species of dormouse), ermine, marten, otter, civet, sable, deer (this not valued highly), beaver, cats both wild and tame, fox, polecat, wolf, and others. ^ Under the name of avoir de poids were sold every kind of spices from the Orient, drugs of all kinds, dyes such as indigo and cochineal, the j latter from Provence, salt, silk, hemp cord, ointments, lard, tallow, honeycomb, sugar, wax, dates, lemons, and fruits.
 
 Provisions and drinks included many things. Many of these w’ere of loc^ production and were brought to the fairs for the necessities of the inhabitants and the crpwds of strangers drawn to the fairs. Provins alone Iwd two great halls for the selling of wheat and taking of tolls thereon, one'ln the lower and one in the upper tow’n, and two halls for butchers and two for fish stalls hardly suffic^ for her needs. The butchers’ halls each contained an abattoir as well as stalls for the sale of foods,. Among 4hc foods mflFs sol d were cereals and vegetables—wheat, beans, peas, cab¬ bages, garlics, leeks,—cattle, sheep, hogs, and kids, and the flesh of each.
 Salted and fresh-water fish of ever>' kind were sold in the great fish stalls. The cheese of Brie was already renowned in the Middle Ages. .-'Though much of this foodstuff came from Champagne and Brie, evi¬ dence is not lacking that much also, particularly such things as cattle on hoof, came from Flanders. Brabant, and Hainaut as well as adjacent French counties. Native and foreign wines played an important part in the grand exchange of the fairs, as the numerous tolls and taxes placed upon them would indicate. The wines of Champagne w'ere famous in story and verse, as was ccrvoisc, or beer brewed there and consumed principally in Flanders and Picardy. The tariffs contain many references to this merchandise.
@@ -1640,7 +1668,8 @@ to mere provincial markets.
 
 CHAPTER XXIV
 
-THE NEW MONASTIC ORDERS—CLUNIACS, CISTERCIANS, PREMONSTKATENSIANS, FRANCISCANS, DOMINICANS
+THE NEW MONASTIC ORDERS—CLUNIACS, CISTERCIANS,
+PREMONSTKATENSIANS, FRANCISCANS, DOMINICANS
 
 The influ^ce of monasticism reached its height in the tenth, eleventh, and twelfth centuries, and indeed, was so great that a somewhat close study of the institution in this period is necessary. Even contemporaries were struck by the wide and rapid spread of monasticism then. This multiplication of new orders is a singular testimony to the faith of the Middle Ages. For every new order without exception was founded to reform the corruption of the older orders. “The history of monachism is one long record of corruptions and reforms.” So the Quniacs followed the Benedictines in the tenth century, the Cistercians followed the Qun¬ iacs in the twelfth, the Franciscans and Dominicans followed all three of the previous great orders in the thirteenth. The remedy for monastic corruption always was more monks—the founding of a new order to redress the evils of the former, to reintegrate the system. It rarely seems to have struck the medieval mind that perhaps the proper remedy was not more, but fewer monks; any more than today, w'ith the evils of unrestricted democracy so evident, few suggest the remedy of en¬ deavoring to make the world less democratic.
 
@@ -1670,7 +1699,8 @@ Martin lost trace of its charter and even was ignorant of where Ferrieres was si
 
 6o6 ECONOMIC AND SOCIAL HISTORY OF THE MIDDLE AGES
 
-and restored. Imola, though it had a bishop^ and was located on one of the principal roads ot Ttaly^ not far from Bologna, was not well informed about public events* Thus for more than two years after the accession of Henry V in l io6 it was believed that the emperor was named CharleSr
+and restored. Imola, though it had a bishop^ and was located on one of the principal roads ot Ttaly^ not far from Bologna, was not well informed about public events* Thus for more than two years after the accession of Henry V in l io6 it was believed that the emperor was named
+CharleSr
 
 Monastic life possessed great allurement for the medieval mind, especially for men: who were studiously inclined or who shrank from the violent civili^tion of the feudal period. Gnibert de Nogent in his Dc viia jwt, one of the very few medieval autobiographies^ has described this charm in eloquent language. The quiet life of cell, library, and scriptorium, the opportunity to read and to study, the sheltered walks in cloister and garden, excited the derision or contempt of lustier menat-arms, who ridiculed the literary and academic labors of the monks* Ordcricus \''italis bitterly records this contempt of the feudality for what they did not understand and what was far superior in worth to their own violent activities. In the epic poem Girart dtr Roitssilhn this contempt of the w'arrior class for the cloister Is very pronounced* One of the characters swears that if he finds a coward among his sons he will make a monk of him.
 
@@ -2020,7 +2050,8 @@ ji. Gardener’s bouse with kitchen garden adjoining, ja. Cemetery.
 
 jj. Clolaters sad Itving-room of the oblatea.
 
-J4. Church for the novices and for invalida JJ. Hospital.
+J4. Church for the novices and for invalida
+JJ. Hospital.
 
 j6. Hospital garden.
 
@@ -2099,7 +2130,8 @@ THE NEW MONASTIC ORDERS
 Ghi^lsin at Hotna^ and AndTan for its village in Alsace were granted W ednesday markets. But Thursday \s*as the favorite day for many mon¬ astery markets. There are no records for Friday markets (the day of the passion) and very few for Saturday, if any monasteries re¬ ceived grants for conducting both weekly and annual markets. The annual markets were usually held on the patron saint^s day and for several days or weeks after it. St. Denis held its annual market in Octofjer, opening it on the ninths the feast of St. Dionysius^ and con¬ tinuing for four weeks to accommodate strangers who came from foreign lands. Monastery St. John at Bishopsburg opened its market on June 34, St. Jqhn^s Day; St. Matthias* on the feast day of its patron saint. The monastery at Essen conducted its annual market three days he fore and three days after its saint's day, the feast of Cosmas and Damianus* September 27.
 
 If the market was not held upon the feast day of its patron saint it was held upon some other great holy day, the aim being to buy and sell at the time when the greatest number of people assembled.
-Complaint was made that it was difficult to gel the crowds into the church for the mass after they had assembled at the market. Fulda conducted its annual market on Palm Sunday* extending it on to Easter Day. Merten opened one of its markets on Whitsunday* the other in the autumn* on St. Michael's Day, September 29. Kaufhngton held its annual market on St. John's Day.
+Complaint was made that it was difficult to gel the crowds into the church for the mass after they had assembled at the market. Fulda conducted its annual market on Palm Sunday* extending it on to
+Easter Day. Merten opened one of its markets on Whitsunday* the other in the autumn* on St. Michael's Day, September 29. Kaufhngton held its annual market on St. John's Day.
 
 Proximity to a church edihee gave added protection* especially after the enforcement of the peace of God. The neighboring graveyard or cemetery was a favorite location, although often the church edifice it¬ self was used. The chronicler relating the miracles of St. Philibert tells of a market belonging to St, Denis that was held ivithin the church itself. When the merchandise was not actually present at the market the buyer was compelled to assume the risk of transportation, that is to say, to protect k from the thieves that infested the highways and the pirates on the rivers. A record shows that the abbot of St.
 Gereon bought wine at the monastery market in Cologne but was obliged to go to Worms for it* This was one of the peculiarities of the monastery trade of the Middle Ages.
@@ -2113,7 +2145,8 @@ The prevalence of a money economy in their time—the twelfth cen¬ tury—made 
 
 In theory the monasteries* in disposing of their surplus, were sup~ posed to use their gains for religious purposes. When we read of the v'ast amount of charitable work done by these monasteries and see the beautiful buildings that were erected during this period, we reaiiie that much O'! their gain was used for this purpose, but the monasteries aisO’ heaped up vast treasures as a result of their commercial activity.
 
-The amount of surplus at the disposal of the monasteries can be judged only by the extent of their holdings. A few records mention specific things in connection with some of the monasteries. Fabo at Regensburg and St. Emmeran on the left bank of the Regen near Li liter Afensbach had permission to cut down timber for two days each week from the Nord W'ald. The chronicler states that the neighbor¬ ing secular lords tried to prevent the monks from driving across their land with this wood, thus makirig it hard for the monasteries to conduct their lumber trade.
+The amount of surplus at the disposal of the monasteries can be judged only by the extent of their holdings. A few records mention specific things in connection with some of the monasteries. Fabo at Regensburg and St. Emmeran on the left bank of the Regen near
+Li liter Afensbach had permission to cut down timber for two days each week from the Nord W'ald. The chronicler states that the neighbor¬ ing secular lords tried to prevent the monks from driving across their land with this wood, thus makirig it hard for the monasteries to conduct their lumber trade.
 
 The manors furnished a surplus of wheat, rye, oats, barley, and spelt; hogs, sheep, lambs, goats* fowl, ducks and geese, etc Only a small part of the monastery lands was under cultivation by the monks, the rentainder was allotted out to laborers, dairvmen foresters serfs etc., all of whom paid their dues and rents in kind. Eggs, chees^ mus¬ tard. shingles* posts, torches, kegs, casks, etc., are anjong the articles enumerated in the records* Women spun and wove linen doth and sewed garments for the monks. The s^fs worked in the forest, made char¬ coal, conducted the fish hatcheries and the bee culture for which the monastenes of the Middle Ages were noted. They tilled the fields cul¬ tivated the vine, furnished oxen* horses* and carts for transport serv¬ ice. and propelled rude craft along the waterways,
 
@@ -2276,7 +2309,8 @@ THE NEW MONASTIC ORDERS
 
 century, compelled monasteries caught in such plight to mortgage their own lands, usually to Jews. Bad or unwise management of monastic property was a commod cause of decline and even of bankruptcy. Abbot Hugh of Ve^elay was deposed in 1206 lor having put the abbey in debt to the amount of 2220 livtes silver. St. Omer was nearly bankrupt at the end of the thirteenth century. The abbot of Bury St. Edmunds bor¬ rowed money f rom a Jew named Benedict in order to make some repairs to the abbey, but was unable tq repay it. When his creditor pressed him he went on a futile pilgrimage to the shrine of St Thomas a Becket in the hope of recruiting his fortune. He died en route and there were not pence enough in the coffers of the abbey to defray his funeral expenses-The debts of the monastery when Samson became abbot amounted to 5952 pounds, which must be multiplied six or eight times to arrive at the present value of money. Jocelin of Brakelonde gives a vivid account of the penury of the monastery at the accession of Abbot Samson.
 "Hugh the abbot was old and his eyes were dim. a pious and kindly man, yet not wise in worldly affairs, * . , Everything got worse and worse. There was but one resource and relief to the abbot and that was to negotiate a loan on interest [notice that he is paying, not collecting interest], in order in some measure to keep up the dignity of his house."
-He borrowed 880 pounds—an enormous sum—from a Jew of Norwich (the same who later brought the downfall of the abbot of Bury St.
+He borrowed 880 pounds—an enormous sum—from a Jew of Norwich
+(the same who later brought the downfall of the abbot of Bury St.
 Edmunds). Fortunately-Samson was an able manager and within twelve years had paid off the debt.
 
 The commonest financial device to effect recuperation of a monastery thus involved was the sale of annuities, pensions, and corrodies, which were mere food pensions. But unless the capital thus acquired was wisely employed or invested, these measures were a precarious resource.
@@ -2811,7 +2845,8 @@ The new religious zeal became so fervid that it actuated all classes
 
 672 ECONOMIC A NO SOCIAL iriSTORV OF TITE MIDDLE AGES
 
-of society to labor together without reference to caste or class. Noble and peasant, serf and freeman labored side by side in the common cause of the community, and over the whole movement was spread the Qiurch's garment of light. There are many examples of the participa¬ tion of the whole village or community, priests and Ia>tnen, peasants and nobles* men and women* A real rivalry existed between the architects of one district and those of another, between churches here and there* between monasteries of this place and of that. Carvers were selfimposed by the jieople to further the work. Sermons were preached to stimtiJate the enterprise and gifts w^cre lavished by rich and poor. En¬ cyclical letters were circulated asking for help, miracles and legends were told about workmen who fell from scaffolds and were miraculously saved: concessions, often very' liberal ones* were made to the builders.
+of society to labor together without reference to caste or class. Noble and peasant, serf and freeman labored side by side in the common cause of the community, and over the whole movement was spread the
+Qiurch's garment of light. There are many examples of the participa¬ tion of the whole village or community, priests and Ia>tnen, peasants and nobles* men and women* A real rivalry existed between the architects of one district and those of another, between churches here and there* between monasteries of this place and of that. Carvers were selfimposed by the jieople to further the work. Sermons were preached to stimtiJate the enterprise and gifts w^cre lavished by rich and poor. En¬ cyclical letters were circulated asking for help, miracles and legends were told about workmen who fell from scaffolds and were miraculously saved: concessions, often very' liberal ones* were made to the builders.
 
 We fortunately have preserved for us several very vivid letters of the eleventh century depicting this enthusiasm for church building* At (^rtres it was so intense that it took the form of a crusade. The arch¬ bishop of Rouen, w^ho saw the movement and described It to his friend the bishop of Amiens, wrote:
 
@@ -2903,7 +2938,8 @@ Yet curiously enough h white the Church kept step with, and even walked in advan
 
 For if any man and Ills wife . , , commit in partncrsbip a grievous and inexcusable fault, for which they are justly degraded and reduced to ^■'fdom, who would assert that their children whom they beget after their condemnation should not be subjected to the same servitude?
 
-The Church in the iliddle Ages never objected to the slave trade of the times. Its protest—even then often a gesture of profession and not a conviction—was only against the traffic in Christian captives with Mohammedan lands. It made no demur against the sale of heathen Danes and Slavs—thousands of Wendish captives were dislributed to German monasteries after the great campaigns across the Elbe: Saracen
+The Church in the iliddle Ages never objected to the slave trade of the times. Its protest—even then often a gesture of profession and not a conviction—was only against the traffic in Christian captives with Mohammedan lands. It made no demur against the sale of heathen
+Danes and Slavs—thousands of Wendish captives were dislributed to German monasteries after the great campaigns across the Elbe: Saracen
 captives In the Moorish wars in S|jain, Corsica, Sardinia, Sicily, and
 on the sea were sold not only to lay, hut to clerical Christian masters.
 Chattel slavery existed on church lands in Italy, even in the papal slates, in the eleventh century and later.
@@ -3540,7 +3576,8 @@ The lighter, nK)re romantic, more idealistic side of nobility was ex¬ pressed i
 
 coat of arms, insig;nia consisting of colored shield with a heln^, which was not transferable. Like the cleric, he was free from taxes and was distin^ished from his inferiors by his costume and his cingutum militare which consisted of girdle and sword. In 834, when Louis the Pious was humiliated at Attigny, he took off his sword and belt and laid them at the foot of the altar, and abstained from resuming his sword until he was again belted by the hand of a bishop. The knight belonged to a cer¬ tain class which again had its subclasses according to the rule that who¬ soever is another's vassal is not his equal, although both are knights. The rearon of this change is not far to seek. In early feudal times when ba¬ ronial war was common, a noble had need of a great number of armed re^ners and was able to support them out of the profits of his cam¬ paigns. But with the growing pacification of Europe, thanks to the peace movement df the Church and the increase of royal authority, the baron s need of knights to follow him and his means to support them diminished. Then the order of knighthood began to harden into a close, aristocratic corporation, entrance into which was jealously guarded. This policy of exclusion is manifest in the latter half of the twelfth century, and by the thirteenth century knighthood was almost a closed circle everywhere in feudal Europe, except in Germany.
 
-Christian ingredient in chivalry naturally came through the Church. When the Church became feudalized and bishops and abbots performed military service, a revolution began in Christian ideals.
+Christian ingredient in chivalry naturally came through the
+Church. When the Church became feudalized and bishops and abbots performed military service, a revolution began in Christian ideals.
 W hile the church had nominally deplored all war as sinful, it justified war against pagans and infidels. But even then it deprecated the particiliation of churchmen in campaigns. But practice was stronger than principle. Fulbert of Chartres early in the eleventh century told King Robert the Pious that no occasion justified a bishop in taking the held.
 But his son Henry I bluntly told the pope that the bishops and abbots could not attend the council of Rheims because he needed them to crush a feudal rebellion. Abbo of .Fleury (died 1004) discourses at length de militantibus clericis et corum stipendiis.
 
@@ -3831,7 +3868,8 @@ The character of the occupations of the medieval peasantry and their seasonal na
 
 744 ECONOMIC AND SOCIAL HISTORY OF THE MIDDLE AGES
 
-SO manifestly wai5 erected amid an agricultural community- Millei's picture, the Angelus, illustrates the part the village evening bell played in every h^let. The speech oi the medieval peasant was racy with figures derived from his dally life. JThere is sornettmes interesting psychology in these expressions. The English peasant called his field his plowland or his ^'furrows/' The German peasant called it Morgenhnd, or ToQ-werk, (day*s-work), in both terms the element of Lime being the factor rather than the work itseli or G^Ufoide (from “to turn"), in allusion to the plow-turns. The end of the plowland where the team was turned in the furrow was always the last part plowed, and was sometimes called a “headland/' It marked the term nf the day’s work. '^So this last work of the jaded plowman and wornout oxen at the end of the season became the familiar symbol of the last struggle at the end O'f a life of toiL The Breton pheasant nearing his end mHiH labored breath is said to be ‘plowing his headlands.' "
+SO manifestly wai5 erected amid an agricultural community- Millei's picture, the Angelus, illustrates the part the village evening bell played in every h^let. The speech oi the medieval peasant was racy with figures derived from his dally life. JThere is sornettmes interesting psychology in these expressions. The English peasant called his field his plowland or his ^'furrows/' The German peasant called it Morgenhnd, or ToQ-werk, (day*s-work), in both terms the element of Lime being the factor rather than the work itseli or G^Ufoide (from
+“to turn"), in allusion to the plow-turns. The end of the plowland where the team was turned in the furrow was always the last part plowed, and was sometimes called a “headland/' It marked the term nf the day’s work. '^So this last work of the jaded plowman and wornout oxen at the end of the season became the familiar symbol of the last struggle at the end O'f a life of toiL The Breton pheasant nearing his end mHiH labored breath is said to be ‘plowing his headlands.' "
 
 We are not to think of the social structure of a manor as consisting of a series of superimposed “layers," one over another. The word "texture" better describes the condition, for the classes were Intricately interwoven one w'ith another and formed a compact social group, al¬ though of variegated pattern. The meanest class were slaves. But slavery so rapidly declined in medieval Europe after the eighth century that by the year looo it was practically negligible as an institution. The few riaves which are found are not field laborers but household servants The practices of manorial economy were repugnant to the perpetua¬ tion of slavery^ in Europe. Of the total dependent population upon the Crown lands of England when the Domesday suHi'ey was made (ioB6) only nine per cent was slave. Slavery gradually declined In medieval Eu¬ rope not because of humanitarian feeling, or a new conscience but be¬ cause Its prevalence was incompatible with the economic condition and social structure of the time. Even southern Europe gradually reduced slavery and went over to serfdom instead, substituting "the Germanic code which was the outgroivth of serf economy for the classic law^ of Rome t^t was the product of slavery. , , , By the twelfth century Roman jurisprudence and the books of Justinian had fallen into oblivion in Italy and the code of the Lombards held full sway." The later revival of the Roman law was due to wholly new and different economic con¬ ditions.
 
@@ -3862,7 +3900,8 @@ Serfs might be made so m mffjj'r by reduction of an eniire free village; vUJeins
 
 of serfdom. The very' words sometimes used to describe them—/xorm'nrj fowjMC/wdiiT^rij, men of the custumals—are indicative of this fact. The villein was not tsilloNf d JUfrci, that is to say, he could not be taxed without limit or beyond a fixed rate or amount; he could leave his personal properly to his children; the terms of his tenurCd however hard the conditions of its holding, were fixed by customary contract, not written, yet having the force of law; his labor could not be indis¬ criminately and almost boundlessly exploited like that of the serf. The villein was a perpetual tenant, but not in person bound to the glebe like the serf; hb condition so to speak, w'as less personal than rca/; not be¬ cause his father was a villein before bim but because he held a villein tenure (land in l Urna^h) was he a villein. The enfranchisement of the serfs, as we shall see. will go along the line of relief indicated by the status of the villein. For the tangency and even fusion of the two classes had the effect of adjusting things according to the higher rather than according to the lower condition. The villein pulled the serf up to bis status and both together ultimately emerged into freedom. In the twelfth and thirteenth centuries many serfs became villeins ]>y enfranchisement.
 
-Villein tenure, while it seems analogous to the fief, must be sharply distinguished from it. The manorial world was the lower side of the feudal world. Politically a fief was a territory ruled by a noble who held it in vassalage under a superior noble. Economically a fief was an aggregation of "domains/' and a domain was an aggregation of “manors.*' Every manor was a unit in a domain, and every domain was an entity in a fief. The lord was a noble of some degree, lower or higher, his tenantry on each and every manor were serfs and villeins. Their hold¬ ings were called ienures. As the peasants were non-noble, so their tenures were non-noble, whether servile or villein in nature and origin. In a single document of 1251 we find upon the same area three possessors holding under different titles: the suzerain, the vassaNn-chief> and the villein tenant.
+Villein tenure, while it seems analogous to the fief, must be sharply distinguished from it. The manorial world was the lower side of the feudal world. Politically a fief was a territory ruled by a noble who held it in vassalage under a superior noble. Economically a fief was an aggregation of "domains/' and a domain was an aggregation of
+“manors.*' Every manor was a unit in a domain, and every domain was an entity in a fief. The lord was a noble of some degree, lower or higher, his tenantry on each and every manor were serfs and villeins. Their hold¬ ings were called ienures. As the peasants were non-noble, so their tenures were non-noble, whether servile or villein in nature and origin. In a single document of 1251 we find upon the same area three possessors holding under different titles: the suzerain, the vassaNn-chief> and the villein tenant.
 
 When the free villein had performed his services and jiaid the taxes (redevances) imposed upon his tenure he had the full and entire dis¬ posal of it; theoretically he could alienate it, subject to payment of a fee to the lord* though in practice this rarely happened, for villein tenure inclined to be a perpetual relation and condition; moreover, the burdens were generally so heavy as to prevent a villein from getting ahead far enough to be so economically independent.
 
@@ -4009,9 +4048,11 @@ Md brut^ nature. It must also be remembered that the collection ol them vras uMu
 
 aulhori y as s^l-bore men are prone to do. Frequently the lord was unfamiliar with onerous or abusive conditions until he happened to visit
 
-""■"“S'' “ •>««"ect>on of his peas-""r observed that “unpopularity in medi-
+""■"“S'' “ •>««"ect>on of his peas-
+""r observed that “unpopularity in medi-
 
-°.f"" *«"« hand in hand with eflidency, and violence P'"'«™on o{ energy.” The real responsibility for manorial of bailiffs ?* ^ better attributed to the oppressive practices
+°.f"" *«"« hand in hand with eflidency, and violence
+P'"'«™on o{ energy.” The real responsibility for manorial of bailiffs ?* ^ better attributed to the oppressive practices
 
 110^!.*!^' m” i* remembered that complaint against taxa-
 
@@ -4097,13 +4138,15 @@ Hamster, mole.
 
 Marmot, cony.
 
-Young and old Leave the land,
+Young and old
+Leave the land,
 
 I command.
 
 You are banned!
 
-Up above and down below From the fields get you hence.
+Up above and down below
+From the fields get you hence.
 
 Pestilence!
 
@@ -4145,7 +4188,8 @@ the terrible devastation of southern France in the Albigensian Crusades.
 
 manor: peasant conditions in middle ages 763
 
-which wasted whole provinces. There is a curious periodicity and also often a curious r^onalism about many famines. Central Europe suf¬ fered greatly in the time of Charlemagne between the years 790 and 793 and again between 805 and 809; France suffered in 842—43 and the dis¬ tress actually had an influence upon the treaty of V'^erdun; in the tenth century there was relative relief. But the eleventh century was a time of terrible and widely prevalent famine which indubitably was responsible for the remarkable restlessness of the population, group movements and religious exaltation extending sometimes to sheer mania. Lorraine and eastern France suffered for three years together twice in this century —1003 to 1006 and again between 1031 and 1033. Of the latter R^ph Glaber, a monk of Burgundy, has preserved a fearful account, including cannibalism. Western and southern Germany during the reign of Henry IV was visited nine times by famine, twice in cycles of three years (1060-62 and 1092-94) while northern Germany suffered four successive crop failures in the years 1066-72. The influence of these adversities upon the turbulence of Germany in Henry IV’s reign the rebellion of the Saxons and of the feudality, the violence of the War of Investiture—is certain. The twelfth centur>' opened with three years of famine in South Germany and in 1125 famine was general through¬ out Germany and Flanders. The middle of the centurj’ (1145-47) saw famine all over Europe. The Wendish Crusade and the Second Crusade, both in 1147, must have felt something of the recoil of this widespread suffering. As the twelfth century opened, so it closed, with general famine (1195-98). In the thirteenth century the years 1224-26, 1269-73, 1280-S2 were hard years. The first quarter of the fourteenth saw famine or semi-famine years in 1310-17- Invariably these visitations were as¬ sociated with hard, cold, long winters or drought in summer. A summary shows four general famines in the ninth centur>', two in the eleventh, five in the twelfth, and one in the thirteenth. Local study of Germany and the Low Countries shows that between the ninth and the thirteenth centuries Belgium had 11, the Rhinelands 8, Southwest Germany 12, Bavaria 13, Saxony 13, Austria 7, Bohemia 4. No competent survey has yet been made for other countries of Europe. Counting together general and local famines, Belgium had 18 famines in four centuries, the Rhinelands 18, Southwest Germany 22, Bav.i-ia 19, Saxony 22, Austria 11, and Bohemia 6. The result of further study undoubtedly would throw much light upon our understanding of metlieval economic’ and social conditions—increase of serfdom and, per contra, escape from serfdom, movements of population, deserted hamlets and abandoned farms, sometimes the flight of whole rillages, colonization and settle¬ ment of new regions, the decline of agriculture owing to the necessity of slaughtering the working oxen, the depravation of morals, like brig¬ andage, vagabondage and vagrancy, the pest of wolves which came
+which wasted whole provinces. There is a curious periodicity and also often a curious r^onalism about many famines. Central Europe suf¬ fered greatly in the time of Charlemagne between the years 790 and 793 and again between 805 and 809; France suffered in 842—43 and the dis¬ tress actually had an influence upon the treaty of V'^erdun; in the tenth century there was relative relief. But the eleventh century was a time of terrible and widely prevalent famine which indubitably was responsible for the remarkable restlessness of the population, group movements and religious exaltation extending sometimes to sheer mania. Lorraine and eastern France suffered for three years together twice in this century —1003 to 1006 and again between 1031 and 1033. Of the latter R^ph Glaber, a monk of Burgundy, has preserved a fearful account, including cannibalism. Western and southern Germany during the reign of
+Henry IV was visited nine times by famine, twice in cycles of three years (1060-62 and 1092-94) while northern Germany suffered four successive crop failures in the years 1066-72. The influence of these adversities upon the turbulence of Germany in Henry IV’s reign the rebellion of the Saxons and of the feudality, the violence of the War of Investiture—is certain. The twelfth centur>' opened with three years of famine in South Germany and in 1125 famine was general through¬ out Germany and Flanders. The middle of the centurj’ (1145-47) saw famine all over Europe. The Wendish Crusade and the Second Crusade, both in 1147, must have felt something of the recoil of this widespread suffering. As the twelfth century opened, so it closed, with general famine (1195-98). In the thirteenth century the years 1224-26, 1269-73, 1280-S2 were hard years. The first quarter of the fourteenth saw famine or semi-famine years in 1310-17- Invariably these visitations were as¬ sociated with hard, cold, long winters or drought in summer. A summary shows four general famines in the ninth centur>', two in the eleventh, five in the twelfth, and one in the thirteenth. Local study of Germany and the Low Countries shows that between the ninth and the thirteenth centuries Belgium had 11, the Rhinelands 8, Southwest Germany 12, Bavaria 13, Saxony 13, Austria 7, Bohemia 4. No competent survey has yet been made for other countries of Europe. Counting together general and local famines, Belgium had 18 famines in four centuries, the Rhinelands 18, Southwest Germany 22, Bav.i-ia 19, Saxony 22, Austria 11, and Bohemia 6. The result of further study undoubtedly would throw much light upon our understanding of metlieval economic’ and social conditions—increase of serfdom and, per contra, escape from serfdom, movements of population, deserted hamlets and abandoned farms, sometimes the flight of whole rillages, colonization and settle¬ ment of new regions, the decline of agriculture owing to the necessity of slaughtering the working oxen, the depravation of morals, like brig¬ andage, vagabondage and vagrancy, the pest of wolves which came
 
 764 ECONOMIC AND SOCIAL HISTORY OF THE MIDDLE ACES
 
@@ -4184,7 +4228,8 @@ General auscs for the emer^encc_oi_the towns are to be found in the economic and
 
 . the develop^nt of g roup con sciousness among the masses, decline of ^rfd(^, the rise of'coffimerce and industry, with a corresponding growth in impirtance of a money economy which tended to displace the older natural economy, increase of public order, improvement of roads and construaion of bridges, etc. It is not always easy to distinguish
 
-phenomena, but the general results arc SL searching for town origins one may not rest
+phenomena, but the general results arc
+SL searching for town origins one may not rest
 
 ^is^ with such general explanations as these, or be content with
 
@@ -4497,11 +4542,13 @@ Jacques de Vitry, the great French preacher, about laoo, paid a re¬ markable tr
 
 782 ECONOMIC AND SOCIAL HISTORY OF THE MIDDLE ACES
 
-ous "thiTty-nme"* cammLssioners are found at Hamburg, Bremen, Magdeburg, Speyer, and Lubeck, It was this practice which in part ac¬ counts for municipal similarities or identities^
+ous "thiTty-nme"* cammLssioners are found at Hamburg, Bremen,
+Magdeburg, Speyer, and Lubeck, It was this practice which in part ac¬ counts for municipal similarities or identities^
 
 In course of time the feudality not only became tolerant of the town movement, but even grew to promote it, not from democratic or pro¬ letarian sympathies, but from interest. As commerce and trade in¬ creased the nobles discovered that it was prolitable to have a commercial •<^t£e in their lands 1 that one way to keep from losing their serfs to other places was to establish towns in which former serfs could earn a livelihood as craftsmen and tradiesmen instead of farming; that under the new money economy which was supplanting the old natural economy* it was easier to collect taxes in money than in kind, and to have the towns raise these than to raise the taxes themselves. Emancipation of communities en bloc became profitable. So the lords established viiies nciivcs —new towns, sometimes known as —^upon their estates
 
-and offered attractive inducements in the form of light and regular taxation, liberal justice, local improvements like roads and bridges ""'all in," cottage sites, gardens, and market booths. Certain of such lib¬ eral charters became so popubr that we find them widely imitated. The Laws of Beaumont and the Customs of Breteuil were so famous that more than three hundred examples of each are found. William of Champagne, archbishop of Rheims, and uncle of Philip Augustus, in I [&2 gave to the inhabitants of Beaumont a famous charter which had many imitations. The servile class in northeastern France owed much of its liberation to this famous bw, which spread, not by force of arms, but by peaceful agreement, and stimulated agriculture* industry, and commerce. '.The establishment of a “new town" was perpetuated in one of two forms—in a written instrument, or by the erection of a symbolic cross in the place. The latter way was common in northcaslcm France, where the Franche Croix was often to be seen in the little towns.
+and offered attractive inducements in the form of light and regular taxation, liberal justice, local improvements like roads and bridges ""'all in," cottage sites, gardens, and market booths. Certain of such lib¬ eral charters became so popubr that we find them widely imitated. The Laws of Beaumont and the Customs of Breteuil were so famous that more than three hundred examples of each are found. William of
+Champagne, archbishop of Rheims, and uncle of Philip Augustus, in I [&2 gave to the inhabitants of Beaumont a famous charter which had many imitations. The servile class in northeastern France owed much of its liberation to this famous bw, which spread, not by force of arms, but by peaceful agreement, and stimulated agriculture* industry, and commerce. '.The establishment of a “new town" was perpetuated in one of two forms—in a written instrument, or by the erection of a symbolic cross in the place. The latter way was common in northcaslcm France, where the Franche Croix was often to be seen in the little towns.
 It is also found in Lorraine, Luxemburg, and even in Alsace.
 
 These new towns presented a far different appearance from that of the old towns which had grown up higgledy-piggledy, by agglomeration, with crooked, narrow streets and alleys and often wretched houses wilh-" out even rudimentary sanitation. Instead they were laid out in geometric form, in squares, hexagons, octagons, with rectangular streets running across them from gate to gate. Everywhere in France we find this new^ town type, but especially in. Languedoc, where the destructive effect of the Albigensian Crusades reduced the land to a rarn and made
@@ -4798,7 +4845,8 @@ ECONOMIC MAP OF
 
 EUROPE
 
-IN THE MIDDLE AGES 1300 A.D.
+IN THE MIDDLE AGES
+1300 A.D.
 
 1
 
@@ -4928,11 +4976,13 @@ The oft alleged lateness of the appearance of a money economy in medieval Europe
 
 u thirteenth century of that specific revolution
 
-vifinch subsbtuted a money for a natural economy in the manor The nse of a money economy was apparent before the Crusades beffan Much evidence points to the early appearance of a money econo^^ in medieval Europe, although, in the words of the late Professor Vinc^ gradoff the struggle between natural husbandry and cash nexus in m^eval times cannot be circiimscrihed by exact chronological distinc-
+vifinch subsbtuted a money for a natural economy in the manor The nse of a money economy was apparent before the Crusades beffan
+Much evidence points to the early appearance of a money econo^^ in medieval Europe, although, in the words of the late Professor Vinc^ gradoff the struggle between natural husbandry and cash nexus in m^eval times cannot be circiimscrihed by exact chronological distinc-
 
 questions of medieval economic history that they do not admit of fixed dates or simple solution Furchasinu power of money, prices of staple products, amount of wages and salaries^
 
-such things ti^ay. Tlw purelmsing power of money, of course was greater in the Middle Ages than now. But how much? If. for pu^es ’™ Irt o™ represent the purchasing power of money in 1914 (before the Great War), then the purchasing power iKOy have
+such things ti^ay. Tlw purelmsing power of money, of course was greater in the Middle Ages than now. But how much? If. for pu^es ’™ Irt o™ represent the purchasing power of money in
+1914 (before the Great War), then the purchasing power iKOy have
 
 Itnr.h™'^ ^ *?'"■ 'imes as great in 1200
 
@@ -5035,7 +5085,8 @@ tfnder thr Roman Emfrire; Syria ai o Roman Proi'iitcff) \ MiLNt, [. G,, Egypt un
 
 Lives of the Emperors
 
-GAanHAUsuN, Au^iuius; TAfiVEn. Tiberius; WiLUttcn, Cafj^wfa; Hen-OEason, B. W., Nero; De La B£]ige, C, Trajan; Gbecorovius^, Hadrian; Lacouk Gayct, G.* Antonin le Rieux; Watson, P. B,, Marcus Aureiius; Platnauer, M., SepiiftnW Sexerus; Hqpkiks, R. V. N,, Alexander Severus; Ceefj, J. H. E., Pfobus; Hokio, L, AitrNien; Preuss, KaUer Diocliriian; Fcrth, J. B., Constantine; GaeoneRh B. M.* Julian, Pkihsopher and Emperor; Nicai, lutian the Apostate.
+GAanHAUsuN, Au^iuius; TAfiVEn. Tiberius; WiLUttcn, Cafj^wfa; Hen-OEason, B. W., Nero; De La B£]ige, C, Trajan; Gbecorovius^,
+Hadrian; Lacouk Gayct, G.* Antonin le Rieux; Watson, P. B,, Marcus Aureiius; Platnauer, M., SepiiftnW Sexerus; Hqpkiks, R. V. N,, Alexander Severus; Ceefj, J. H. E., Pfobus; Hokio, L, AitrNien; Preuss, KaUer Diocliriian; Fcrth, J. B., Constantine; GaeoneRh B. M.* Julian, Pkihsopher and Emperor; Nicai, lutian the Apostate.
 
 Commerce
 
@@ -5182,7 +5233,8 @@ EIBLIOCRAPniliS
 
 CHAPTER 111
 
-TH£ BAKBAItlAN WOKUl. THE GREAT MIGRATIONS Extended bibliography in
+TH£ BAKBAItlAN WOKUl. THE GREAT MIGRATIONS
+Extended bibliography in
 
 Cambridge Medieval Hiffory* I, &49-S3: LauprechTj, Devtsehe Gtsdrichtc, XU,
 
@@ -5282,7 +5334,8 @@ Bya^tine Italy. Gregory the Great and the formation of the papal patri-
 
 ;;od«,Wr^-oo hyeanrlee door I'Jorcho, TR^.^nT^k^Lt: 7
 
-Die BeivirtSHchaftung der Kirchengutcr tinter Greeor I " !« j e, J ' rwi; und wdrtsckaftsgeschkhte, I (1S93), 4 J-S 9 : * Iwald P Ansgahe des Registers Gregors L" in J! i h
+Die BeivirtSHchaftung der Kirchengutcr tinter Greeor I " !« j e, J ' rwi; und wdrtsckaftsgeschkhte, I (1S93), 4 J-S 9 : * Iwald P
+Ansgahe des Registers Gregors L" in J! i h
 
 altere deuiseke Gesdiiehtskrmde, IH (iStS) att-dac fur
 
@@ -5302,7 +5355,8 @@ CHAPTER V
 
 MONASTICISM
 
-Extensive bibliography in Cambridge Medieval History, I, 683-87.
+Extensive bibliography in
+Cambridge Medieval History, I, 683-87.
 
 Gassified bibliography in English in
 
@@ -5330,7 +5384,8 @@ S., History of the Christian Church in Gaul.
 
 Irish Monasticism:
 
-• Bury, J. B., Life of St. Patrick (supersedes all former biographies); • Zimmer, H., The Irish Element in Medieval Cutlure; • Pplugk-Harttunc, “The Old Irish on the Continent,*’ Trans. Royal Historical Societyi new ser,, V,, 75; McNeill, J. T,, The Celtic Penitentials; Meyer, Kuno, Learning tn Ireland; Wattenbach, W., "Irish Monasteries in Ger¬ many,** Ulster Journal of Archaeology, VIII, 227 ff., 295 jJ^./ Haddan, A.
+• Bury, J. B., Life of St. Patrick (supersedes all former biographies); • Zimmer, H., The Irish Element in Medieval Cutlure; • Pplugk-
+Harttunc, “The Old Irish on the Continent,*’ Trans. Royal Historical Societyi new ser,, V,, 75; McNeill, J. T,, The Celtic Penitentials; Meyer, Kuno, Learning tn Ireland; Wattenbach, W., "Irish Monasteries in Ger¬ many,** Ulster Journal of Archaeology, VIII, 227 ff., 295 jJ^./ Haddan, A.
 WI, "Irish Missions on the Continent,'* in his Remains, p. 258; Slover,
 
 8 i 8
@@ -5355,7 +5410,8 @@ Dudoen, F., Gregory the Great, I, 296-330; II, 173-201 ; Brewer T S Introduction
 
 CHAPTER VI
 
-eastern roman empire, 395-«02: Justinian Extended biblic^raphy in
+eastern roman empire, 395-«02: Justinian
+Extended biblic^raphy in
 
 Cambridge Medieval History, II, 720-27, 747-57, 766-69.
 
@@ -5450,11 +5506,13 @@ pT" 5 E.. „„/faa of
 
 Persia, Syria and Egypt: North Africa, Spain, Sicily:
 
-History 4 PsrJ. ^ Fmu,” fou„„, Royu, sdly
+History 4 PsrJ. ^
+Fmu,” fou„„, Royu, sdly
 
 quest of Egypt by the Saraceo..- Sy«mi,,£teft7j,aeAf?^,£,r’
 
-Minor," Uumat Hdknic Studiej, Xvfll ^Sa Poole, S,, Egypt tn the Middle Aoes- Caudel m f p ^
+Minor," Uumat Hdknic Studiej, Xvfll ^Sa
+Poole, S,, Egypt tn the Middle Aoes- Caudel m f p ^
 
 Anbci dani 1-Afriquc du Fou^ne^ H n rwvoJjonj
 
@@ -5480,7 +5538,8 @@ TiiL XXX, SS-71. ^T^cter, t'Srt^fM^orory XXfX, 1093^^
 
 CHAPTER VIII
 
-the FRA?jRs AKD CHAHLEMAGKE Extended bibliography in
+the FRA?jRs AKD CHAHLEMAGKE
+Extended bibliography in
 
 Cambridge Medin-al Historv T Af-. tt ^
 
@@ -5589,7 +5648,8 @@ Nouvelle Revue MisL de i?roit* 1860. p. 45.
 
 Bonifacian Monasteries and East German ColfRiiration :
 
-*SoMM^LAD, T., op. cit., I, 359-34S; Thompson. James Westfaix, "East German Colonization.” ^nfiuaf Report, American Hisioriecd Associa^ tion, 1915. pp, 135-26; Lakprecht, K., Deutsche Ceschichiet III. 311 if-;
+*SoMM^LAD, T., op. cit., I, 359-34S; Thompson. James Westfaix,
+"East German Colonization.” ^nfiuaf Report, American Hisioriecd Associa^ tion, 1915. pp, 135-26; Lakprecht, K., Deutsche Ceschichiet III. 311 if-;
 MOllxe. J,, Frankettkolonisaiwn auf dem Eichfelde, 1-13; Meitien. i^iedrfuii!^ i4Nd Agraraiesen, II, 4ni-4a6; Kylie* E., "The Condition of the German Provinces as illustrating the methods of St, Boniface*" Cambridge Journal Theol. Stud., Oct,, 1905; Thompson* James Westtall. Feudal Gcr^ many, 3S7-99,
 
 CHAPTER IX
@@ -5705,7 +5765,8 @@ Geschkhte, vols. II-III; * Geudes, H„ Gesch^chtedes detitscken Vidkes und lein
 
 '?! c economic and social hiaiory) : • TnonfsoN, Jawes West-
 
-Cermony chs. i-x^ Cambridge Medieval History, III, ehaps. ^-x«. Manitius M., Deutsche Geschkhie unter den sd^sischeu tmd Kais^n ipii^n^^y < .889) ; Hampe, K., Deutsche Ccschkhte r«i
+Cermony chs. i-x^ Cambridge Medieval History, III, ehaps. ^-x«. Manitius M., Deutsche Geschkhie unter den sd^sischeu tmd
+Kais^n ipii^n^^y < .889) ; Hampe, K., Deutsche Ccschkhte r«i
 
 fZt s ^ ^512): Helluan* S. Das MU-
 
@@ -5955,11 +6016,14 @@ Venice and the Fourth Crusade:
 
 • fovrth Crusade; The Latin Kingdom of ConsianttnapU;
 
-Miller, W., The Laiins in the Letani, chs. i-ii; Catrsbridge Medieval His¬ tory IV Ch^ XIV, xy; Brehier, L., L'Eglue ri VOrient au moyen age: Les Croisades, ch. vii, with bibliography; VtLLEHARMufN, Conquest of Constant Library); Fothesincham, }. K,, 'Genoa and the Fourth C^sade English Hutoncal Revtesv, XXV. 26; Schetill, F„ ^ir-^ry ofthe B^^n Femnsulo, ch. xi: Rood, R.. The Prinees of Acketo;
+Miller, W., The Laiins in the Letani, chs. i-ii; Catrsbridge Medieval His¬ tory IV Ch^ XIV, xy; Brehier, L., L'Eglue ri VOrient au moyen age: Les Croisades, ch. vii, with bibliography; VtLLEHARMufN, Conquest of Constant Library); Fothesincham, }. K,, 'Genoa and the
+Fourth C^sade English Hutoncal Revtesv, XXV. 26; Schetill, F„ ^ir-^ry ofthe B^^n Femnsulo, ch. xi: Rood, R.. The Prinees of Acketo;
 
-Pebponnesus,- Journal HeUenic Studies, Venetians in Euboea.” ibid, IX,
+Pebponnesus,- Journal HeUenic Studies,
+Venetians in Euboea.” ibid, IX,
 
-911 Oaadner^ A„ Theodo^^ l^isco^s cf Cyprus:
+911 Oaadner^ A„ Theodo^^ l^isco^s cf
+Cyprus:
 
 CHiei, CastUs, Antiquities, and Hi^^y of the Island (London, 190S) ; Stubbs, "The medieval kin^-
 
@@ -6012,9 +6076,11 @@ CHAPTER XVII ita:,y pURiNC the cRtrsADi:s
 
 Matty of the works pertaining to Germany under the Hohcnstaufeti also deal with Italy.
 
-Extended and excellent bibliography by Previte Orton in Cambridge Medieval History, V, 875-77,
+Extended and excellent bibliography by Previte Orton in
+Cambridge Medieval History, V, 875-77,
 
-Gasaified bibliography of literature in English in Thompson, James Westfall, Reference ^tiuJirj in. Afedier'oJ History, pt.
+Gasaified bibliography of literature in English in
+Thompson, James Westfall, Reference ^tiuJirj in. Afedier'oJ History, pt.
 
 ii, 114-16. 154-55-
 
@@ -6132,7 +6198,8 @@ Berger, E., Histoirc dc Blanche dc Casttlle; Guiliiiermoi. P„ UOrigint dc la a
 
 CHAPTER XIX
 
-HOHEMETALTFEN OERUAKY: the low countries ([[25-12^0) Excellent but brief interpretation, with full bibliography, in
+HOHEMETALTFEN OERUAKY: the low countries ([[25-12^0)
+Excellent but brief interpretation, with full bibliography, in
 
 PP’ Geuhardt.
 
@@ -6256,7 +6323,8 @@ BIBUOGKAPHIES
 
 (a serin of essays) ; the contribudons inchide; '^Cqncepdon of the World in Middle by the Editor; '"Decay of G^raphical Knowledge^*' by
 
-Prof. M. L. W.f Laistner; ‘^Chrisdan Rlgnniages," by Prof. Gaude Jen.' yj kins; Viking AgCf*’ by Prof. Alan Mawer; “Arab Tr avellers and Mer-- ^ by Prof. Sir T* W. Arnold; “Trade jn lES^rn^'Europ^ by Baron A. F. Meyendorflf; "Ijnd Rout s to Cathay" by Eil«n Power. "Tmvdlers' Talcs,** by the Editor; "PresterTobn/* by Sir R Denison Ross; “Sea- Route jo li^a /' by Prof. E. Prestage.
+Prof. M. L. W.f Laistner; ‘^Chrisdan Rlgnniages," by Prof. Gaude Jen.' yj kins; Viking AgCf*’ by Prof. Alan Mawer; “Arab Tr avellers and Mer-- ^ by Prof. Sir T* W. Arnold; “Trade jn lES^rn^'Europ^ by Baron
+A. F. Meyendorflf; "Ijnd Rout s to Cathay" by Eil«n Power. "Tmvdlers' Talcs,** by the Editor; "PresterTobn/* by Sir R Denison Ross; “Sea- Route jo li^a /' by Prof. E. Prestage.
 
 BelaileYk C. R., Dawn sf Ihfodem GtCfftaphyt 3 vols. : • Boua^jtfELQT,
 
@@ -6363,13 +6431,15 @@ TTi **^**®**^**'» James Westfall, Feudal Germany chaps. I-
 
 , Luchair^ a.. Social France at the Time of Philip Augustus, chs, i, \\r ' Munro and Sellery, Medieijal Civilisation, 18&-201;
 
-Waite, G., Deutscheierfassungsgeschichte, VII, 183-301; Garreau, L., L£/a/ social de la France au temps des croisades, 365-426; Imbart oe la Tour, Les Paroisses rurales dans I’ancienne France (1900); Imbart de la ^Ifctions ipiscopales dans Viglise de France (18^) ; Koeniger, M., Burchard von fVorms und die deutsche Kirche seiner Zeit (1905);
+Waite, G., Deutscheierfassungsgeschichte, VII, 183-301; Garreau, L., L£/a/ social de la France au temps des croisades, 365-426; Imbart oe la Tour, Les Paroisses rurales dans I’ancienne France (1900); Imbart de la ^Ifctions ipiscopales dans Viglise de France (18^) ; Koeniger,
+M., Burchard von fVorms und die deutsche Kirche seiner Zeit (1905);
 Hai^k, a., Kirchengeschichte Deutschlands, III; Stutz, U., Geschichte es ktrchlichen Beneficialwesens von seinen Anfdngen bis auf die Zeit Alex¬ anders ///, I. pt. i (1905) ; Thomas. P., U Droit de propriite des laxques ^r les iglises et le patronage laique au moyen &ge (19^) ; Schreiber, G., Kurte und Kloster im 12 Jahrhundert, 2 vols. (1910); Lea, H. C., Superstitwn and Force; Lea, H. C., Studies in Church History. 346-391, 524-74;
 Blatchford, a. N., Church Councils and their Decrees (1909); Smith, A. L, Church and State in the Middle Ages; Viollet, P., Institutions poli¬ ties de la France, II, ch. ii (valuable bibliography); Packard, S. R., Europe and the Church under Innocent III.
 
 The Church as a landlord:
 
-Many of the above works. Compare the bibliography to ch. xxviL K6tzschke, R., Studien sur Verwaltungsgeschichte der Gross-grundhe^uhaft Werden an der Ruhr (1901); • Coopland, G. W., "The Abbey • Oxford Studies in Social and Legal History, IV;
+Many of the above works. Compare the bibliography to ch. xxviL
+K6tzschke, R., Studien sur Verwaltungsgeschichte der Gross-grundhe^uhaft Werden an der Ruhr (1901); • Coopland, G. W., "The Abbey • Oxford Studies in Social and Legal History, IV;
 
 N., The Economic Conditions of Ramsey Abbey (1898); Ady, S. •» Church and Manor; Lodge, E., “The Estates of the Archbishop and ^apter of St. Andre of Bordeaux,” Oxford Studies in Social and Legal History, III; Hale, W. H., The Domesday of St. Pants, introd. (Camden ix)ciety, 1858); Jessopp, A., Studies of a Recluse, 143 ("The Land and
 
@@ -6528,7 +6598,8 @@ JVpSusv f’ and the Jewess: or
 
 Jlf ^ t,f the Jews of England in
 
-^ the Jews m Oxford," Ox-C^Zrc^ l ' CUNMNCHAH, \vjEnglish Indti^ry and
+^ the Jews m Oxford," Ox-
+C^Zrc^ l ' CUNMNCHAH, \vjEnglish Indti^ry and
 
 C^mrree, I, sec 9 Jr Powicke. F. L,. Loss of Nom^ndv pn iel-q 6 ^
 
@@ -6605,7 +6676,9 @@ Lampsecmt, K., Deutsche Wirischaftsteben im MitUlaUer, I. pL 1,
 
 8 S: 532^1 * ViNOdiADOPT, P., English Society in the Elnenth Century 275^304^ CouponD, a W., The Abbey of St. Beitin;' in Oxford Studies m Soaat and ^gal Htsiory. IV, ch. viiE' Smith, L. T.. "Medieval English Affriculhire, Quarterly Retneeu^ CLIX, 323; Smith, L. T.. The English
 
-CCVII, 129: Fowlei, "A Typical Medieval of Eexmoenics, IX. 151; Hashach, W., History (ipoS) ; Leadam. 1 . S., "Villeitiafi/S England Pobtteal Science Quarterly^ VIII, 653; Jessopp, A. "Tlie Uind and Its Owners in Pa&l Time,^' Studies of a Recluse^ 143-83 ‘ Jessopp The
+CCVII, 129: Fowlei, "A Typical Medieval of Eexmoenics, IX. 151; Hashach, W., History
+(ipoS) ; Leadam. 1 . S., "Villeitiafi/S
+England Pobtteal Science Quarterly^ VIII, 653; Jessopp, A. "Tlie Uind and Its Owners in Pa&l Time,^' Studies of a Recluse^ 143-83 ‘ Jessopp The
 
 Co«i«s of 11.0 frlor^ ii: S» 6 L^ f/j.. C.„,»U ^
 
@@ -6637,7 +6710,8 @@ Prices and Wages:
 
 KMEas, J. E. T.4 ^Ff^ory of Agnctdlure and Prices, I-IV- Avenei mL tmre fconanuqtie dc la propri^ti^ des ialmrcs dts deuJjo “ t’ i prix eit genetfA, II-IV. ' ^ denrtes, et de to»s les
 
-CHAPTER XXVIII TOWNS And Gilds
+CHAPTER XXVIII
+TOWNS And Gilds
 
 The general movement:
 
@@ -6699,8 +6773,13 @@ Mittelalier Ci 893 )j *Bo[ssonade. P., Le Trot at! dans I'Europe chritknne an Jt
 
 lory of English Indnstry and Commerec, vol. I (use Index) ; SAijJT-LtON, M. Hisloire des corporations dcs mitiers (ad ed., 1909) ; Levasseur. K,
 
-des classes auvrthes, voL I: Wautebs, A,, Lej Ciides communoles J 1874) : Giry, a.. Institutions muti id pales de Saittl-Cmer (1877) : GrosSp C, The Gild Alcrchant (2 vols.. ; Salzmann, L., English Industries in the Middle Ages (2d ed., 1923) ^^enard, Georces, Gilds in the Middle Ages;
-NfiLLETT, F, E-, Craft Gilds of the Thirteenth Century in Paris,"^ BuUetin Mist,, Pelii. Ecott,^ Quecn"s University, no. XVII (1915); Dixon, E.. '"Craftswomen in the Livre des Metiers," Ecoitomic Joumol, V (1895)/
+des classes auvrthes, voL I: Wautebs, A,, Lej Ciides communoles
+J 1874) : Giry, a.. Institutions muti id pales de Saittl-Cmer (1877) : GrosSp C,
+The Gild Alcrchant (2 vols.. ; Salzmann, L., English Industries in the
+Middle Ages (2d ed., 1923) ^^enard, Georces, Gilds in the Middle Ages;
+NfiLLETT, F, E-, Craft Gilds of the Thirteenth Century in Paris,"^ BuUetin
+Mist,, Pelii. Ecott,^ Quecn"s University, no. XVII (1915); Dixon, E..
+'"Craftswomen in the Livre des Metiers," Ecoitomic Joumol, V (1895)/
 
 INDEX
 
@@ -6714,14 +6793,23 @@ rtiidcnn of J«i TOPr«t id
 
 CirolLiwivi 3 J ■
 
-Abbe/, ibbe/v <.Stt aiu iiopiawT/. mooufterie*}: kcrxrMui ccnAon/^ of, m nortb ][^j, jz/: cunbncretkl wtivii/ of, 3^4, job; eofiHdultl 3 on O'f, friMt dcitraotioii □fi. b/ Noncmeii, jojj diutibution off lu ifui/ *1 Verdun, j 4 J 5 e«ihllsh« bx Bonifice {h fleue, 31 feiklAltutien vi, in Otb centar/, J44t uilfacrjr inCereBU of Nurmnn, job; f(ini!i>uljon> of CerfBan ibbe/*, iti m 9 eI] centuT}', abj;
+Abbe/, ibbe/v <.Stt aiu iiopiawT/. mooufterie*}: kcrxrMui ccnAon/^ of, m nortb ][^j, jz/: cunbncretkl wtivii/ of, 3^4, job; eofiHdultl 3 on O'f, friMt dcitraotioii □fi. b/ Noncmeii, jojj diutibution off lu ifui/ *1 Verdun, j 4 J 5 e«ihllsh« bx
+Bonifice {h fleue, 31 feiklAltutien vi, in Otb centar/, J44t uilfacrjr inCereBU of
+Nurmnn, job; f(ini!i>uljon> of CerfBan ibbe/*, iti m 9 eI] centuT}', abj;
 
-increoae of ludi of, Jj 9 : land ■urreva of, J47: miliUiT sctiTi^ of* joj; number pf. ■n France, bpj; pf Lower Aija9z‘asaa b 7th eenlurr, ^3; oreamlBEioa Biul ^crtOKoel of, ej 3 ; ecfuution under BeDedmEine Rule, ■43'+4: ngbi of mdVDwSM. or«, 14*«■ uiariutLon of loiuti of, hr t-hdrSer Moftd, JEj-Ed; luppreviioo of. b/ Phdi?
+increoae of ludi of, Jj 9 : land ■urreva of,
+J47: miliUiT sctiTi^ of* joj; number pf.
+■n France, bpj; pf Lower Aija9z‘asaa b 7th eenlurr, ^3; oreamlBEioa Biul ^crtOKoel of, ej 3 ; ecfuution under BeDedmEine Rule, ■43'+4: ngbi of mdVDwSM. or«, 14*«■ uiariutLon of loiuti of, hr t-hdrSer
+Moftd, JEj-Ed; luppreviioo of. b/ Phdi?
 AujfuiEiu, 643
 
-Abbor, 4 bbot«; obwpe of craESEinjtfea. bj FrariViab, 304+ ap Frcnitb fewd It oriel, 474, u titidbtilden, ijt: ti twuIi, bs.^l
+Abbor, 4 bbot«; obwpe of craESEinjtfea. bj
+FrariViab, 304+ ap Frcnitb fewd It oriel, 474, u titidbtilden, ijt: ti twuIi, bs.^l
 
-of, £41: dEi^lcd hr brigumi, aje;. dutLei pf, 6ffl; feud with fruiubt/, 331; feodat etitui of, Ln Ftankivh £ttipire. UEb; Frankiih 4» LimJed pro^rrietoe*, aoo; Oermao Oppore reform of fleor/ IV, }Di; piFti EP, from, ipnperial bie b/ Izppii the Profii, 34j; ■nitilu Carphopui proprieurr p/iEcm, 3M; in tl/eapiiue mon^ uteriei, 173; fstimkdation of pduII pw pricton In Mb oenEarp, ajj; DuUif/ ruling! gf copneil of C^ulecdon, 141; pp* ppHtion pf E/unline ip reformi of Leo III, e£o; powm of, in ncpemetiM e^ naiticifin, 14J-44; itrife with biilw^o vrt landi, 340; ui^ pi bbcilll bx Cbarlc-™«ne, jjfl
+of, £41: dEi^lcd hr brigumi, aje;. dutLei pf, 6ffl; feud with fruiubt/, 331; feodat etitui of, Ln Ftankivh £ttipire. UEb; Frankiih 4» LimJed pro^rrietoe*, aoo; Oermao Oppore reform of fleor/
+IV, }Di; piFti EP, from, ipnperial bie b/
+Izppii the Profii, 34j; ■nitilu Carphopui proprieurr p/iEcm, 3M; in tl/eapiiue mon^ uteriei, 173; fstimkdation of pduII pw pricton In Mb oenEarp, ajj; DuUif/ ruling! gf copneil of C^ulecdon, 141; pp* ppHtion pf E/unline ip reformi of Leo
+III, e£o; powm of, in ncpemetiM e^ naiticifin, 14J-44; itrife with biilw^o vrt landi, 340; ui^ pi bbcilll bx Cbarlc-™«ne, jjfl
 
 Abd-erlUlinia lilt httLIdl aqueduct, S 4 Bf govomment of, S47; Sp^ib kbaJiif, 339
 
@@ -6733,13 +6821,19 @@ i 4 ccofw,_ obicRre olui of freerDcn, 754
 
 AeePaatipg: Eferelppmenl pf, aJE
 
-Acre; atUeked by Bibirf ot £(?pt, 44^, capture pf, to iJ^B, pa;: conniet btCvccn Cenoa and Venkc and Rii* at, 4 TIi a'l; ■n IJtk eentory, 4J4‘ Ir*li 4 n fpadaeJn in, 404: raerefumti of MaririlLep and TdontpeUier ai, 434 t rHuvety of, ia third eru-■ode. 414
+Acre; atUeked by Bibirf ot £(?pt, 44^, capture pf, to iJ^B, pa;: conniet btCvccn
+Cenoa and Venkc and Rii* at, 4 TIi a'l;
+■n IJtk eentory, 4J4‘ Ir*li 4 n fpadaeJn in, 404: raerefumti of MaririlLep and TdontpeUier ai, 434 t rHuvety of, ia third eru-■ode. 414
 
-Acre <tiind tmiiVt Prijda of terui. 730 ACtok. Louoe on inniKoee of property in fordil 703
+Acre <tiind tmiiVt Prijda of terui. 730
+ACtok. Louoe on inniKoee of property in fordil 703
 
 AdalberE^ fiSiopji pf LaoaE hii of tPciErfy, pp;
 
-Amh. or Eaiwcaj Gm-Piin biitprian: on Llnniarle, 340; on Swed™, 343 Adept AraUe uaval baae. 37 e; eomroefcial impoitincc of, jsS
+Amh. or Eaiwcaj Gm-Piin biitprian: on
+Llnniarle, 340; on Swed™, 343
+Adept AraUe uaval baae. 37 e; eomroefcial
+impoitincc of, jsS
 
 .liudoLph, coupf of lloilftcm; ooWriei of aetr tkra founded fw, jPa, 311; recovery of
 
@@ -6747,10 +6841,13 @@ Amh. or Eaiwcaj Gm-Piin biitprian: on Llnniarle, 340; on Swed™, 343 Adept AraU
 
 ^dprfjib, t/po of land tenure In Spaniib ^arL, ajh
 
-Adriatic: factor lo Venetian dcvriopEnerit, jiB: origrih of nainee of porta on. 17L Venetian J^urladittiun pver, jda ^dorfioriSj Jay-book in itotnan banka, 44 AjvdcaEe tdJopfofKJ, flooa^F:, vopm Kcuiar offidai of chiirch, jjj, O35 ..
+Adriatic: factor lo Venetian dcvriopEnerit, jiB: origrih of nainee of porta on. 17L
+Venetian J^urladittiun pver, jda ^dorfioriSj Jay-book in itotnan banka, 44
+AjvdcaEe tdJopfofKJ, flooa^F:, vopm Kcuiar offidai of chiirch, jjj, O35 ..
 
 AdvQwion: CtarlernafiiB’a ppucuion of, 34|1
-invportarKe of. in rural Eooaliliea uiuler early Chmreh, Hj; in feudal age, 631:: rlgbl of, eu^ forced bj Frankiih unblee, 317 ,
+invportarKe of. in rural Eooaliliea uiuler early
+Chmreh, Hj; in feudal age, 631:: rlgbl of, eu^ forced bj Frankiih unblee, 317 ,
 
 a fotn of Kornan propnemrifaLp,
 
@@ -6768,16 +6865,26 @@ u'Qin iCofnan toJCh dq KrlKr idtujam
 
 from, iDtP Spain tin tuh 7 ^ I tab), jS'- bound lo Europe by Ueoiterraneau, j;
 UfEaniiue adminiitrahpu of, tug; CarJuge aa a IHerarr cemrr, bi; eommerce. rndui' try, agri^iurc of Roeuau. S-EJ, If, «?“:
-Encrcc of Spain wiE.b, 3S0: oommeree of Vandal Afnea, 11a, 1 J i deeUne pf, ii-ta; ppoatiit bereay im $t: 114-10: ^ ■entivEy Tnuic aature of, 11:4; tif
+Encrcc of Spain wiE.b, 3S0: oommeree of
+Vandal Afnea, 11a, 1 J i deeUne pf, ii-ta; ppoatiit bereay im $t: 114-10: ^ ■entivEy Tnuic aature of, 11:4; tif
 
-tiUvra, xo; export of vbeat from, ip Rome, 4; FaiiPiiEe eooqueet of, j**: Genoeie trode tfl, 449 : gilda IP, la; crieraiicni aciEnat Roman Einpire, ii#, batred of Byaanlrne ride In, ipo; imperial &ic in, appropriated Vandal kinai, loj: imporiMce of Tnnia in, id>a: luHuenee of, on VaaMli.
+tiUvra, xo; export of vbeat from, ip Rome, 4; FaiiPiiEe eooqueet of, j**: Genoeie trode tfl, 449 : gilda IP, la; crieraiicni aciEnat
+Roman Einpire, ii#, batred of Byaanlrne ride In, ipo; imperial &ic in, appropriated
+Vandal kinai, loj: imporiMce of
+Tnnia in, id>a: luHuenee of, on VaaMli.
 EEj; inftnenee on Rontan pglliiefl, 10; Ju^
 |inLan''B crUHiii^ 9 fi ■ ■ ^ i monofieLy
 
 in, jj-jj, 3,6; mercianw from, at fur □!
-St, tiilei, 464; loonaatieiiM in, 143: Moor-■ah raid* on. n: penirtmee of Ptmin ■peedi in, ti: I'laan trade in, -isn; P®« urbor* on cqait of, 3; pruapeniy of, ■Wed by Coprtantiue, lEt protperrly cf, under Mobammedan ruk, 193: poial iw" BTedleuie irK lO'tiJ lelaltoni of ,:Vrag« witb, 5*3; Temiaiioo of taiea by Hononua, 43 t riVa] of Einrpt ** iranarr oi koibc, 4; RomauiiatLoo of, 9: abip-^iEding m, lot alavery in, ip; aeetu eonditirn lu, 10 e S piniah Araha' re^tioaf with, 3^; ipread pf Chriattanity En, 37: Synkn loflueoiBe eh, 1 S*t trade rdatipna wrtb Arab^ tSa 1 Vatittal inraainn of+ 14 : Vandal land actttcmeol in. E04 * , ,
+St, tiilei, 464; loonaatieiiM in, 143: Moor-■ah raid* on. n: penirtmee of Ptmin ■peedi in, ti: I'laan trade in, -isn; P®« urbor* on cqait of, 3; pruapeniy of, ■Wed by Coprtantiue, lEt protperrly cf, under Mobammedan ruk, 193: poial iw"
+BTedleuie irK lO'tiJ lelaltoni of ,:Vrag« witb, 5*3; Temiaiioo of taiea by Hononua, 43 t riVa] of Einrpt ** iranarr oi koibc, 4; RomauiiatLoo of, 9: abip-^iEding m, lot alavery in, ip; aeetu eonditirn lu, 10 e
+S piniah Araha' re^tioaf with, 3^; ipread pf Chriattanity En, 37: Synkn loflueoiBe eh,
+1 S*t trade rdatipna wrtb Arab^ tSa 1
+Vatittal inraainn of+ 14 : Vandal land actttcmeol in. E04 * , ,
 
-Agobard. BLahop of Lynni: antoSnnJiiaiB of, itS; iKMiilliy lo Berubud of Seplimania, aSo; 00 "poor PEwata, * 5 S , Afririan iStt aim AgrinJlure): Hpronoa Code flf L« fll. 179: mfloenoe of bertnet nu agrarian reBoJutim, Ba, tt4'tb
+Agobard. BLahop of Lynni: antoSnnJiiaiB of, itS; iKMiilliy lo Berubud of Seplimania, aSo; 00 "poor PEwata, * 5 S ,
+Afririan iStt aim AgrinJlure): Hpronoa
+Code flf L« fll. 179: mfloenoe of bertnet nu agrarian reBoJutim, Ba, tt4'tb
 
 B53
 
@@ -6786,7 +6893,8 @@ B53
 INDEX
 
 Afi-lictJtan: uuMtf Fneki on Kbiqc. ju;
-vuoiu Slava, ^4°: vnonc Siara ia Dtuhbne £isfi 9 i^ .J?4; bactw4f'diii«4> aU Cbriaiivi Spain, badrwantixij af,
+vuoiu Slava, ^4°: vnonc Siara ia Dtuhbne £isfi 9 i^ .J?4; bactw4f'diii«4> aU
+Cbriaiivi Spain, badrwantixij af,
 
 in \'iii^fai« Spaiiij HI; CanliDfuni, ^T7'<9, -S 6 t 3331 dllff OHUpatLefl oF monuiic ktCih Aja; CiitcreUv ppddIci and,
 fiij, ^13, 6Efl| criiLi La Ktianan Elnip^rc,
@@ -6798,38 +6906,53 @@ o^iiuEiont eH; dccCtcie eh
 
 Roman EnpiK-r di of chd^
 
-pctiny with arnimeroc mnd LaJiuixy aEtor Cfotury, doai. cJIki of dfoufht aa^ ii: Ecypi, Icnurcd Antt^ 1^4;
-Canaan aKrinilEurc u factor Ln miintLgoa, AT-fl^E Grtak traatuoi on, jo; uBprav^ tx mcKiutioim, las; improvcnKiii of^ in Fttsct m :jlh flCBlLlrr, 474;—in IJth wntory, 49G: in K^alifatr,
+pctiny with arnimeroc mnd LaJiuixy aEtor
+Cfotury, doai. cJIki of dfoufht aa^ ii: Ecypi, Icnurcd Antt^ 1^4;
+Canaan aKrinilEurc u factor Ln miintLgoa,
+AT-fl^E Grtak traatuoi on, jo; uBprav^ tx mcKiutioim, las; improvcnKiii of^ in
+Fttsct m :jlh flCBlLlrr, 474;—in IJth wntory, 49G: in K^alifatr,
 
 fa. jdi; in Draantlnc lOth
 
-ftij 148’, tn Eaix Cannanv, ji^, taj; in jth tcntuiT, 35; is Friniiiih CjUJ* ailin HunfarTi 5 JJ: En Irttand, J79- 80; LQ [roland. 148, ijt; in tn Hobaffiltiedan AftiM, jSfi 371; fn Mabammcdan Sjudli, tn Rcnoan
+ftij 148’, tn Eaix Cannanv, ji^, taj; in jth tcntuiT, 35; is Friniiiih CjUJ* ailin HunfarTi 5 JJ: En Irttand, J79- 80; LQ [roland. 148, ijt; in tn Hobaffiltiedan AftiM, jSfi 371; fn
+Mabammcdan Sjudli, tn Rcnoan
 
-AfriEU, g; In Raman Emplf^ ?; fn Rdeiud Spam, ij'ijE in Savon Ccnnuy. 184; in PHnbtrn Arttiiu, iSji to
+AfriEU, g; In Raman Emplf^ ?; fn Rdeiud
+Spam, ij'ijE in Savon Ccnnuy. 184;
+in PHnbtrn Arttiiu, iSji to
 
 Swoden, S4s; iflAmengn gf raOMJttciiib On
 
 0T01 l^ing amoDf Hum, io 4 e manuai °ti. °7 C*to, JO; medieval ouuu^i of, 145;
-Uoortib, la SpflTn. $47-48, *581 of rtrfv Cer^Di 87-88, fl*: an dofoiibi fif Prunk, iHi CTnjTch. 400 : on Rtiue, 1 $; pfad le* of. la ^17 imnattErici, <40^41; p^Ofrcn of; in I»ter Middle Afot, 734-3+, 749, 804.
-M, profattnlion Eo laport preducta of, in Roman Iraly, tfi; promirtrd in Gitil bv brat moot*, itviwl of. In Ort<^
+Uoortib, la SpflTn. $47-48, *581 of rtrfv
+Cer^Di 87-88, fl*: an dofoiibi fif Prunk, iHi CTnjTch. 400 : on Rtiue, 1 $; pfad le* of. la ^17 imnattErici, <40^41; p^Ofrcn of; in I»ter Middle Afot, 734-3+, 749, 804.
+M, profattnlion Eo laport preducta of, in
+Roman Iraly, tfi; promirtrd in Gitil bv brat moot*, itviwl of. In Ort<^
 
 Halx, , El^oo; Rocre+n methyl.
-eC 7 $e; Rpoian writoi^ on. 09-30; aUtui of Roman peauntT7, jo; irmtiK On, f™ Mifo, 49
+eC 7 $e; Rpoian writoi^ on. 09-30; aUtui of
+Roman peauntT7, jo; irmtiK On, f™
+Mifo, 49
 
 Aon Of nbandotinl firma In lEoman
 
-CDfR-rtri ^1; nEoliizwl bjr Gr-cflary J. tis* DCnpied ^ Cornum, 94 , lot- SUt bcTUcd -Mj hn EC7U:M'iac
+CDfR-rtri ^1; nEoliizwl bjr Gr-cflary J. tis*
+DCnpied ^ Cornum, 94 , lot- SUt bcTUcd -Mj hn EC7U:M'iac
 
-Alario, Vcn^liiB clideftain: dtinaodi; landi for pe 99 k. E»; inflOEOto of lull io' TRHOn of Ila]/ Bn Gaul Hid Africa, U3.
+Alario, Vcn^liiB clideftain: dtinaodi; landi
+for pe 99 k. E»; inflOEOto of lull io'
+TRHOn of Ila]/ Bn Gaul Hid Africa, U3.
 It S',—on Italx, Bid
 
-AlbriTOiiiao*, Iwrfrtici of Hniihrm Francrt "MUi-t. 433: vetutvfan diet
+AlbriTOiiiao*, Iwrfrtici of Hniihrm Francrt
+"MUi-t. 433: vetutvfan diet
 
 ■ dOcuolHit on nJd cJElcaLuia 00 uCEed. 791
 
 ^Idip, clui in XjtmhaFd Hcirc^, j sj
 
-Alwpo; UiEEluirtj of, ig; capEurnf tj ilo-Auntnedan*. 188; comnwroc of, 340- mrchanti of, I94
+Alwpo; UiEEluirtj of, ig; capEurnf tj ilo-
+Auntnedan*. 188; comnwroc of, 340- mrchanti of, I94
 
 A 1 c*«ndr«. haic for tram-Alpim trade, jaa-
 
@@ -6850,14 +6973,18 @@ Alcnandria church p i e par t j in, jbj
 Htpoqncrrc and induiEi-x ot, undn Bxuoliiiei, oonnKrec undoT Arabi, 194;
 
 eommerei^ BCtirftiea af biibop Ceoriv of uppadocia, yji Commernal Importance of^ dnrifli eruiade*. 441; oontnilled wmnwreiallx by Canituuingple; tsri drriioe pf population in late Roman jirriod, sj;
-CKpotfi. train to Arabia* i4i; ftifian metnduiiti in, in inth cralurx, jjoj Jewiih RUinm bjf mania, t 4 H nurktli ol,
+CKpotfi. train to Arabia* i4i; ftifian metnduiiti in, in inth cralurx, jjoj Jewiih
+RUinm bjf mania, t 4 H nurktli ol,
 
 141; Non-Mohammediiti Enermiaigu in, 194;
-pjTtfaperitx under PatiHiitca, ifij: Spaniih wjvti Hrid irii JQii #Ue of cxrtr ^urch IB, Ms Wkk itlUULiifKtunfr in, trade with ^Iv Jn jih cetiEurx, 1J4; trade with SiciJ^, 451;—witb leutborii rran«. 453, 484, 48$: Venctiani in,
+pjTtfaperitx under PatiHiitca, ifij: Spaniih wjvti Hrid irii JQii #Ue of cxrtr ^urch
+IB, Ms Wkk itlUULiifKtunfr in, trade with ^Iv Jn jih cetiEurx, 1J4; trade with SiciJ^, 451;—witb leutborii rran«. 453, 484, 48$: Venctiani in,
 
 tg?^
 
-Alciioi, Dxiandoc empeinr; aUeacd aoEwal to ^nt of k^ndera for aTd aaitnrt Turb, jBpi, lefonns, jj]; leeka aid of JJ>: tardiTit priviltfEi graated 10 ^eucuani, 133. 33,
+Alciioi, Dxiandoc empeinr; aUeacd aoEwal to ^nt of k^ndera for aTd aaitnrt
+Turb, jBpi, lefonns, jj]; leeka aid of
+JJ>: tardiTit priviltfEi graated 10 ^eucuani, 133. 33,
 
 aii^b* III, flyainiiag emperor: laxca Vetie.
 liana, 4,9
@@ -6870,9 +6997,11 @@ AlHiua^i, German ui^: eotutuered bx r ranki fin 4pd), 199; fitnn a canfedcraer, 
 
 ooinmon tand in earijf German viUaio eommuniiy, 9a; in Lombard (talxT 3id
 
-AJW, alodii earaption from Feudal cbjigi-EiOfily ^ 1 “ 111 ^ J^rCf^iDEWk Giulp 30ST
+AJW, alodii earaption from Feudal cbjigi-
+EiOfily ^ 1 “ 111 ^ J^rCf^iDEWk Giulp 30ST
 
-waniJif wd derivation of ward, 709. iwte pf PsftimE ercCU narku ball * ai La Rocfietle and fJien. 477
+waniJif wd derivation of ward, 709. iwte pf PsftimE ercCU narku ball * ai
+La Rocfietle and fJien. 477
 
 I*™* fXer [ffi2 Brenner. Great St
 Otmard, Litile St, Bernard* Mont Ccai+
@@ -6884,18 +7013,23 @@ G*™»P trade orer, agoi. ago, road ayiiem in, »9; wiiitern bcEa by Saneena in
 
 A pi; Commerce ever, abx 48 .
 
-iUaace: part of Roman Gemuiiy. t+j ^Ule-MOhl in, Jtj pouHiiaax of St. Gall In, 03J; KOBiln roadi m. u; lOwm of. funn cHx Bcanifl (in i4j 8), jt+j trade «f, in mil eenttiry 484
+iUaace: part of Roman Gemuiiy. t+j ^Ule-
+MOhl in, Jtj pouHiiaax of St. Gall In, 03J; KOBiln roadi m. u; lOwm of. funn cHx Bcanifl (in i4j 8), jt+j trade «f, in mil eenttiry 484
 
-,*11010; oapaited frean Egypt, 16a; tn Spain, ^Jenbard trade m, +44; EBMEioned Vr 'S!' * ^paunje, aSjt rirfi drocaiu oi* m Aria Minor, ftoj trade at Glum-Flafi, jBj* trade bttWceii 'Tunti aad
+,*11010; oapaited frean Egypt, 16a; tn Spain, ^Jenbard trade m, +44; EBMEioned
+Vr 'S!' * ^paunje, aSjt rirfi drocaiu oi* m Aria Minor, ftoj trade at Glum-
+Flafi, jBj* trade bttWceii 'Tunti aad
 
 Fi** 10. 449
 
-AtMJBi coqimenrtie w[[h IdobaniEnediJi Africa, i-'Wllb Egypt, igj; effect af Amwc U'^wer on, 318: Lembardi never eapttir^, ijfi; navil strength of* 11J: ortenti 4 luauriu imported through, 3 j8.
+AtMJBi coqimenrtie w[[h IdobaniEnediJi Africa, i-'Wllb Egypt, igj; effect af
+Amwc U'^wer on, 318: Lembardi never eapttir^, ijfi; navil strength of* 11J: ortenti 4 luauriu imported through, 3 j8.
 
 JJj; pdgri™ for Holy Land at, 388:
 ifcied >7 r*iH (in I[35),
 
-E'RI of, ijd; Totiti of, 43j: trade will ByianUiin, 3*1;—wltb ConWantliuiple, 430;—trill Syria, 3^3;
+E'RI of, ijd; Totiti of, 43j: trade will
+ByianUiin, 3*1;—wltb ConWantliuiple, 430;—trill Syria, 3^3;
 
 A^utj, Klflg'of^^eraialtra fii£4-74l: dc-
 
@@ -6918,9 +7052,15 @@ in (leniiiuic TuLg^aijofti, s^; ulifiasii kadwihip vl- 71 *
 Amicoi: Kquirrvf by Frcneh i;rnwii.
 mcrChAItta ot, eont^ loreaEix cwjifeineni tn i-Jji, M-Jl. pttagM by Norttmen^ j'j ^ ^
 
-AKiiiaicitJ itAKrLUJttiJ. Roimiv but^sndeKfibea rici iinoD* Ctmtuni in KMnt Lin jfl'rS. joi Jei^piioa «t 'be Hum.
+AKiiiaicitJ itAKrLUJttiJ. Roimiv but^sndeKfibea rici iinoD* Ctmtuni in KMnt
+Lin jfl'rS. joi Jei^piioa «t 'be Hum.
 
-lOb t bit ptraaitAl rtliJKffl, 77; on sinpertrf Jutian'* relief of laxatim lb Caul. 43 : ofi tiu~nu.a duJibc- at [owni. no patn-' moBita of IIiHnui Knatarial au», 33 Amu»cta«tl* in wcdiertl nonirttneat 64* Abanchy: luiilnj: of. In (ftb cenlurT. J™i
+lOb t bit ptraaitAl rtliJKffl, 77; on sinpertrf
+Jutian'* relief of laxatim lb Caul. 43 : ofi
+tiu~nu.a duJibc- at [owni. no patn-'
+moBita of IIiHnui Knatarial au», 33
+Amu»cta«tl* in wcdiertl nonirttneat 64*
+Abanchy: luiilnj: of. In (ftb cenlurT. J™i
 
 prcv^is^iJil ftlfc fiirffl JIiOTI
 
@@ -6929,9 +7069,13 @@ ririmci ?oJ , ... . ■
 AnuLuiuii BjiibtLD*. crap*™-: abcit^n iJw ekritar^yrum, aj; increaM of «r(ffl«n under, 16^ 3 ?ot lecLilaiion rcKoratar frebmm. joj refan^i cf, i ifr. if?
 
 Anopaat »■ a port uwler EoHtMfr 4 .. 1 ;
-januae coBtroJ of, >a6i nwrtii^u of, tn CoHatantj tiiopl*, aJa. occnjiien by Eauem rtBjwror in iiGa, 4iS I ■
+januae coBtroJ of, >a6i nwrtii^u of, tn
+CoHatantj tiiopl*, aJa. occnjiien by Eauem rtBjwror in iiGa, 4iS I ■
 
-.^ndUUFiaT otLinaie of, 547 i an ye on pi., IH Romaa tiBin, ij: prodmU of,^ 4 S 9 T nob-. iK4a .af, Lnviled UnhamDcdan invaiioci ol S^ln, iflii , ^
+.^ndUUFiaT otLinaie of, 547 i an ye on pi., IH
+Romaa tiBin, ij: prodmU of,^ 4 S 9 T nob-.
+iK4a .af, Lnviled UnhamDcdan invaiioci ol
+S^ln, iflii , ^
 
 Aoiftu: Cbafka of, 4S*. 45S:
 
@@ -6941,32 +7085,50 @@ Aufuituj, 476: fat™ lb. ;W:. Ftinlu W'
 
 19 C 14 Xtd in^ und-cr RjQiBJiEL tBApifth STp 'pftM' ferity of pneinn! of, in tatb smtury, 474 7 wine Inde af. 474
 
-Anmoli o/ FifldloorO- Ciicd, JOS AbmIt df St^ flifrtjM,’ died, aij, 34 '; on ■cHHatLona of brisanda, 713 ,
+Anmoli o/ FifldloorO- Ciicd, JOS
+AbmIt df St^ flifrtjM,’ died, aij, 34 '; on ■cHHatLona of brisanda, 713 ,
 
 Aniutca; u a lOnTCB of miut revenue,
 
 aboELiliod by Heraeliui. i??: connn^ ued by popca, ij 5; !□ Aleaaadrta, 5J. '*>:
 In CornMnliboplr, iOa; inereiied ^ ay
 
-i uninlaij. Ijo: public tarseia tn MKietll Lome, je; under Oatrofalba in Itafyi I AbJlnilielt xale of, by laaCHUeiiea^ 641 AnBcliB, St, Arebblihop of CaaiefburT: *" aerfdam. ^ „
+i uninlaij. Ijo: public tarseia tn MKietll
+Lome, je; under Oatrofalba in Itafyi I
+AbJlnilielt xale of, by laaCHUeiiea^ 641
+AnBcliB, St, Arebblihop of CaaiefburT: *"
+aerfdam. ^ „
 
-Antioeb fJrr mire Syrfa): wpfurtd by "«■ atonB lb jth century. Sao; CbnutJc cmbaary lent to. uader itomani, yj, ao; iburcb In, btaUt by Comtaotint, *71 ewadl of, yfij eirtbqoaJie in, tyi; Cenoeae cnAnbcmat privilein in, 44b; imporSaiw* of. In. Romnn Empire, aa; m^bnata ot, ifu} ^lobacanedui c*p[irre of, i 8 «: pro*t*r-Ity of. 36i-iai retitrturrt by Byianiine Ejnpirt, j 4 o; relatlotii wilb Acaion. 485 * Hclcri by Riba™, 41b; ue^ of, tn First Cru««dc, 3fl*; illb prtjdvciiao in. 4*^ .
-AnUniine eftiptrOFi: inprnVMWnt tn adotmiltraiion Ot fiac under, 37 Aalcnimn Fin*. Ramin emperor: eompleiM coiKiuest of Brititb, 141 eiwourtjed ili»p-
+Antioeb fJrr mire Syrfa): wpfurtd by "«■ atonB lb jth century. Sao; CbnutJc cmbaary lent to. uader itomani, yj, ao; iburcb In, btaUt by Comtaotint, *71 ewadl of, yfij eirtbqoaJie in, tyi; Cenoeae cnAnbcmat privilein in, 44b; imporSaiw* of. In. Romnn Empire, aa; m^bnata ot, ifu} ^lobacanedui c*p[irre of, i 8 «: pro*t*r-
+Ity of. 36i-iai retitrturrt by Byianiine
+Ejnpirt, j 4 o; relatlotii wilb Acaion. 485 *
+Hclcri by Riba™, 41b; ue^ of, tn First
+Cru««dc, 3fl*; illb prtjdvciiao in. 4*^ .
+AnUniine eftiptrOFi: inprnVMWnt tn adotmiltraiion Ot fiac under, 37
+Aalcnimn Fin*. Ramin emperor: eompleiM coiKiuest of Brititb, 141 eiwourtjed ili»p-
 
-Antwerp^ burned by Nora*, ey*: olofb .ball at, 477; fnlre uf, iSI; iruwih of, m 111 * Uidrllc A(* 4 . $06 ^ - 11
+Antwerp^ burned by Nora*, ey*: olofb .ball at, 477; fnlre uf, iSI; iruwih of, m 111 *
+Uidrllc A(* 4 . $06 ^ - 11
 
 Aooti: biK for Iride ortf Moni Cntu fai*,
 
-Apprerttlecat re^nlaeloo* loeerBlnB, in Parip In ijlh oentufy, 4fij: rtlitiun with nmten. 751 ,
+Apprerttlecat re^nlaeloo* loeerBlnB, in Parip
+In ijlh oentufy, 4fij: rtlitiun with nmten. 751 ,
 
 rfpnCHfiirj, pioneer etearmKi, 73 °
 
-.\piiJi*: briiaodi^e in. 715: ByiintuM vmir trnracut of, jasi conliecllioa of, by i-eO III, 137t Sormin conquest of, 3**1 P*P" puscuioiij in, 134 . .
+.\piiJi*: briiaodi^e in. 715: ByiintuM vmir trnracut of, jasi conliecllioa of, by i-eO
+III, 137t Sormin conquest of, 3**1 P*P" puscuioiij in, 134 . .
 
-Abuedurt: at Uedlni, ipb; coniirciHed in >*ri» by Fbiiip IJh 477! deitruetioo of, in Goibk Wir4> i 3 a'J 4 ; lo C7PTO», jii m MabammcdiB Spun, 54®, in ^ poutatm j'iji'lMi, 1^37 repiired by Theodortc, 'a' AoHikia: bale of Homia comHime wnli Ccritianh a, m; TringCti from. Be* to liawne from lUTiitooi of Jib «W °u*
+Abuedurt: at Uedlni, ipb; coniirciHed in >*ri» by Fbiiip IJh 477! deitruetioo of, in
+Goibk Wir4> i 3 a'J 4 ; lo C7PTO», jii m
+MabammcdiB Spun, 54®, in ^ poutatm j'iji'lMi, 1^37 repiired by Theodortc, 'a'
+AoHikia: bale of Homia comHime wnli
+Ccritianh a, m; TringCti from. Be* to liawne from lUTiitooi of Jib «W °u*
 
 .4qgjti.Lne: > ^leipruO. of Roipan CiuJ, 1j:
-caaqncrtd by Cbarle* Martel, 113: peate of Cod in, 6*3; nlijbt Gertnao tanimflee in Bg: VLilfu'lu binsdoia In, 1I0 Anbii (the country): aodMrt econuEay of, 1*3-34: Christiana Lo, 06 : ifeoiy of 01 ■ rlnllurc in, Jt: influence of ICOfTnpby of,
+caaqncrtd by Cbarle* Martel, 113: peate of Cod in, 6*3; nlijbt Gertnao tanimflee in Bg: VLilfu'lu binsdoia In, 1I0
+Anbii (the country): aodMrt econuEay of, 1*3-34: Christiana Lo, 06 : ifeoiy of 01 ■ rlnllurc in, Jt: influence of ICOfTnpby of,
 
 on iloiiuaiBManLiiii. 183: nWe» 'fli bobulatpon. iSj: j>re«-.iTe of populitum >n,
 
@@ -6975,13 +7137,16 @@ I Bo: piodoeti oC JSS. 5 s8 , 4^4; relatwm wilb ,£[71)4, 167, Romo relaiumi wiu
 ai; siec nf, ■ 6j
 
 Aralu: urieullurwl wntam inwnt, 3 °;;
-cienl Titeraiure of, iSS; at e^Tt of Fredeficlt II, 447: oulaalic Eirt Africa, 1^21 WiQue^ &T Tl^l-—
+cienl Titeraiure of, iSS; at e^Tt of
+Fredeficlt II, 447: oulaalic Eirt Africa, 1^21 WiQue^ &T Tl^l-—
 
 1B7;—of Spain in, ?ii, jB*:—of Syrta,
 iBb: coneLueata of| jjSi oontroJ of eailejii
-trade rouEoi by ie* and Mod, i ?*■ noralii'iBff inflaeocc of Cireeft and Feruan civiliFatlub OD» 103 -^ 3 ? -ethnic nnitjf p(, iSst (corrapbert iHioni, 375 - 7 *; impor¬ tance Lb Lcvintine pomroercc, iss: 'n Efypt. ' 04 - 97 ; In Far 373; ■" Syna
+trade rouEoi by ie* and Mod, i ?*■ noralii'iBff inflaeocc of Cireeft and Feruan civiliFatlub OD» 103 -^ 3 ? -ethnic nnitjf p(, iSst (corrapbert iHioni, 375 - 7 *; impor¬ tance Lb Lcvintine pomroercc, iss: 'n
+Efypt. ' 04 - 97 ; In Far 373; ■" Syna
 
-IB Roman lifttei, tg: Infloenee of enviroament on, 163-^: inflaene* 'on nuoanll devclopmeat. 7ji; influenee on wulh ^ Italy, ja?; influean* npoo adminia^ur* ■nit;i Euiions of XeruLui Italy Bbd SLefl y, 414: mltratory Baltare of, iBj: iwnetraM b-Laierland of Africa. jtB-yt: peiwiratHm of Asia by, 371-75! rtyalry. with Iwber* in Spain, 54 X 1 Irade with Coo atan Into pi C, 337]—with Italy, too; warlike ebaracler of, 190 ,
+IB Roman lifttei, tg: Infloenee of enviroament on, 163-^: inflaene* 'on nuoanll devclopmeat. 7ji; influenee on wulh ^
+Italy, ja?; influean* npoo adminia^ur* ■nit;i Euiions of XeruLui Italy Bbd SLefl y, 414: mltratory Baltare of, iBj: iwnetraM b-Laierland of Africa. jtB-yt: peiwiratHm of Asia by, 371-75! rtyalry. with Iwber* in Spain, 54 X 1 Irade with Coo atan Into pi C, 337]—with Italy, too; warlike ebaracler of, 190 ,
 
 Araaon: ooquirei Mont pell ter, 484; nnu ^cLtiib yeapera, 419 - 1 ™^
 
@@ -6995,7 +7160,11 @@ AKDaea, LauiiaT of. ebrowelcr: oh cnild ffiortalily, 718: 00 fair at Ardrea, JM-
 
 .-free, wicchoutea eJiyor rir^ aei 4
 
-A rpentOFi'i', Sanua money cbanferK t 34 ArmrfilrFr, ailver oolu* a 19, 404 AntnLsiti, early bercay. ®t-®S+ 'j!St ''S-Ariftoeraicy fjer oTm hobility. Nobfeij: and ^Uic -office ia FraaMib 04 luI, 404! “■ eeBdaney of, in Frankfab Gaul, aojl jbaracier of feudal* 703, 707! ooBcEtatsd bf Tbeodoric* iig; detdioe of laaden, leia;
+A rpentOFi'i', Sanua money cbanferK t 34
+ArmrfilrFr, ailver oolu* a 19, 404
+AntnLsiti, early bercay. ®t-®S+ 'j!St ''S-
+Ariftoeraicy fjer oTm hobility. Nobfeij: and ^Uic -office ia FraaMib 04 luI, 404! “■ eeBdaney of, in Frankfab Gaul, aojl jbaracier of feudal* 703, 707! ooBcEtatsd bf
+Tbeodoric* iig; detdioe of laaden, leia;
 dratetim of, ■* Haly in B|b c«iTutt,
 fomented diueniiofi m OaSrwmbie TIaiy.
 jjjl formaiiiHi of urban, ySy; rranv.
@@ -7009,7 +7178,8 @@ INDEX
 
 Ariuuicxicjr new, of
 
-Grrtuny, 4jj: rcfpic Id mj llfld IIX utirfc^ M-erWlitciin*, jq};. Te£iiti4m to eirE]' ‘Thlirtb, 70; itDitiiin> lui^awDfr*. 34^
+Grrtuny, 4jj: rcfpic Id mj llfld IIX utirfc^ M-erWlitciin*, jq};. Te£iiti4m to eirE]'
+‘Thlirtb, 70; itDitiiin> lui^awDfr*. 34^
 
 4^1 ^ 9 ~S,Er J 4 i tridc forlilitden. to, at
 
@@ -7023,15 +7193,23 @@ tlim PikdiET FrAiLki, 209; HcfcH Sin-
 
 renv, jio: (tatulci regulMini rivn trif-^74; Srriinf io, 14
 
-'',n?wfui; utd BjmDTiPo Enijmre. 1601 ^ffer betw^ra fiyn.ortni' Erapi]^ HiftuJkij KbiEtfate, jjS: Calklkn intrcbunle Eb, j6i 1 rtmuuertc ind prodtKtl of, jfia;
+'',n?wfui; utd BjmDTiPo Enijmre. 1601 ^ffer betw^ra fiyn.ortni' Erapi]^
+HiftuJkij KbiEtfate, jjS: Calklkn intrcbunle
+Eb, j6i 1 rtmuuertc ind prodtKtl of, jfia;
 (^oMCJorelJ br SanKfti, l 7$; efTcvt of tbixJ Cruiade on, 417; fiU of, Gormw
 
-iToopere in ItMFiaJk J.Tni]r ip, ^ig hiopildPi □f. uDilrT SoETikp Entire. }4; port of KhiJifkt#, jjj: ParUuvi emirfil
+iToopere in ItMFiaJk J.Tni]r ip, ^ig hiopildPi □f. uDilrT SoETikp Entire. }4; port of
+KhiJifkt#, jjj: ParUuvi emirfil
 oft diAculr, pa*ffbq|{t7 of Bo4dlti«n
-jn.^ 138; ^ raviEM by Tcr^n*, lyfi; rt UhOllJ witb Kipidom of Jrrqialrni, 398;
+jn.^ 138; ^ raviEM by Tcr^n*, lyfi; rt
+UhOllJ witb Kipidom of Jrrqialrni, 398;
 Soniaptfatiofl of, ^ I: Sef/ok Turkl E^ 3J4
 
-AfiBi: export fof bidden bjr Cbarletnafne, 22j.; nj»Tuiiop of, nraliilblted bj Romao Empire, lOj manufaetnre of. o raono^r nf Bjruniinr KOTernDKiit. i€ 9 : maanfoinnro of, tn Adnapople. irr—ip Rjwbdiiiil KhaEi. >«<;. JlJ. js;;, 361,—eq Romaii Gaol, I3i of ^Koot. sSjt rtTulaiiDn of manu facta re "omar jtoreminent. ay; tr^do in, Cbirapkffifte Piirt, jSfl; Venniao tn4e with tsTpC in, 3*0
+AfiBi: export fof bidden bjr Cbarletnafne, 22j.; nj»Tuiiop of, nraliilblted bj Romao
+Empire, lOj manufaetnre of. o raono^r nf
+Bjruniinr KOTernDKiit. i€ 9 : maanfoinnro of, tn Adnapople. irr—ip Rjwbdiiiil KhaEi. >«<;. JlJ. js;;, 361,—eq Romaii Gaol, I3i of ^Koot. sSjt rtTulaiiDn of manu facta re
+"omar jtoreminent. ay; tr^do in,
+Cbirapkffifte Piirt, jSfl; Venniao tn4e with tsTpC in, 3*0
 
 Aroold of Brncia-: ■dvocitea cpnfLtoatiM □f e^nTaitiCk] properly, *89; kcUI phi^ lo^opby pf, 78r
 
@@ -7044,7 +7222,8 @@ wi ehuteb decHkrailjon, Oyt; in taedTcraJ nMoaHerief, <J37t in Sima, 471; of .^r
 
 Arti, name for pM* }p Florenet, 487, ygi,
 
-ArtiiwBi f^er afw Coiledi. Craftimcp, Cllda, Indurityl; and ibe Cburcb, atj; apatfiy of, 39; Cbriitiio under MntjmmrAan rn1> l>94i Ci^ajnQTi ofp in R^tnaiv EEILpirE. 54" diuppearanu of f™, in Rooicq Enupire 3 j: German, 389-90; Til Ttt]y in jtb wnlur^ iio-jt; ip Parit in pit omiury, aOi: in F«r^jq tSt*
+ArtiiwBi f^er afw Coiledi. Craftimcp, Cllda,
+Indurityl; and ibe Cburcb, atj; apatfiy of, 39; Cbriitiio under MntjmmrAan rn1> l>94i Ci^ajnQTi ofp in R^tnaiv EEILpirE. 54" diuppearanu of f™, in Rooicq Enupire 3 j: German, 389-90; Til Ttt]y in jtb wnlur^ iio-jt; ip Parit in pit omiury, aOi: in F«r^jq tSt*
 
 AocoticiiHB: tri^b of, 76; io early ChrfiliamTy, Ar
 
@@ -7063,40 +7242,62 @@ taxa l lOo IP, iSfl; eoflimeice nf, in ,itt||
 cmrtPTT, jAo; ennuTwroiaf operatSoo^ of SJat eana Irmbera in, 4jo: early ChriitLajiity in Aa; reAnomy of, iq Roman lEmf*, to' mdutlrMf in citioa of. jy; patnmarc in. 46;
 Rgotaq roadi in, ai; SelioL Turki Sq. 3541 ■prCM of monaitin^ in, Ijo; the '^leren ciliea pf, 58; iradc of loqtbtrn Italy with,
 
-Attrrt^tt, rural oonatabulary rrtibliafaed br Tbeodoaioa I, 48
+Attrrt^tt, rural oonatabulary rrtibliafaed br
+Tbeodoaioa I, 48
 
 Ai^utiMa aXm Coliefia, Gildoli:
 
-fpfinaiitrti of, in Hidiile A^e*, sysi of German niocra, sn; of iporkoaqo in Ana Minor in HOOIUI HOira, ig Amooan; apuibem liqirt of, Roman calenlion IB Efjrpi, 28; trading port at, i6j Artrubaji, important cAmn^rciil dty at head of Cardan Sex, 338, 139 Atoanmna. bithop of Alcxamlna: ebarefa So AleaiBdria tmd^t deplomd eompelitiDn for cburth edkea. hj
+fpfinaiitrti of, in Hidiile A^e*, sysi of
+German niocra, sn; of iporkoaqo in Ana
+Minor in HOOIUI HOira, ig
+Amooan; apuibem liqirt of, Roman calen-
+lion IB Efjrpi, 28; trading port at, i6j
+Artrubaji, important cAmn^rciil dty at
+head of Cardan Sex, 338, 139
+Atoanmna. bithop of Alcxamlna: ebarefa So
+AleaiBdria tmd^t deplomd eompelitiDn
+for cburth edkea. hj
 
-AR^ ibe Hon: death, 109; rftqUiibop flpn-□ lab "'Mirk,” io9> enctioiia from eonqoertd IHOpfn, ipy; {pvaiion of Italy by, ro^; leflmaJ al. loA; mode of ] bring, 10O; lendi amhaHador to TbeodoilH* II, ij Ao^rr {Sff afju Adauafa Vmdelietirum} r billiOp of, aa typtul AthTinf bfahap, At A; ■defeat of Maajrara near ,(in 933), 321; hb' pOrtaqcc of,, ip Tlth OCntpry. 499: Tinea lit 3*1: riraJry arith Monicb, 313: Roman oriitp of, tA; town lovern-.pf, j8i: \ mrtiae trade with, rsA;
+AR^ ibe Hon: death, 109; rftqUiibop flpn-□ lab "'Mirk,” io9> enctioiia from eonqoertd IHOpfn, ipy; {pvaiion of Italy by, ro^; leflmaJ al. loA; mode of ] bring, 10O; lendi amhaHador to TbeodoilH* II, ij
+Ao^rr {Sff afju Adauafa Vmdelietirum} r billiOp of, aa typtul AthTinf bfahap, At A; ■defeat of Maajrara near ,(in 933), 321; hb' pOrtaqcc of,, ip Tlth OCntpry. 499: Tinea lit 3*1: riraJry arith Monicb, 313: Roman oriitp of, tA; town lovern-.pf, j8i: \ mrtiae trade with, rsA;
 walled 8|pinrt HangD.rHri«, jSj
 Auni^ 1 mdelaoprum fAp|;ibnre)t Roman
-^ndaliOD of, 16 ; Roman trade eentre in I 4 apbe Talley. 93
+^ndaliOD of, 16 ; Roman trade eentre in
+I 4 apbe Talley. 93
 
 Augortioe, St.: attitude toward! aeeotar palrmua, 83; characterization of, 7'^79E commzibii of abnae of derical privilevB, A5; hii iJ/ mnrdfe Def, yp; fnflBence on raonaatirm, 14a; ■pHtuaJ enqnumto of, jt; urtaa that yifia b* legacy ip ebuntb arc pleiaiof to Cod, A8
 
-Aucuttna. Romio tmperoT* 6: aod Armonia, 24: and Indian trade, at: fiaeal adminia-InbiHI o-f, fmntErf fl#p I^4
+Aucuttna. Romio tmperoT* 6: aod Armonia, 24: and Indian trade, at: fiaeal adminia-
+InbiHI o-f, fmntErf fl#p I^4
 
 Spib uii 4 lcr 4 13
 
-Alirrltin^ HeouTi jCmiWTOf: nulc nnKbpcaifu.1 atK^pfa et idmio iairatiye reform, 30 i rmdtred Da^ia to Goeb^ 10; eOllie pf nwney in time of. ZJ ,^arcM2, Roman gold eoEo. 01, '09 Mwram foroirarijiaiifefmtd, 30 Aurmm ! dehred. yij
+Alirrltin^ HeouTi jCmiWTOf: nulc nnKbpcaifu.1 atK^pfa et idmio iairatiye reform, 30 i rmdtred Da^ia to Goeb^ 10; eOllie pf nwney in time of. ZJ ,^arcM2, Roman gold eoEo. 01, '09
+Mwram foroirarijiaiifefmtd, 30
+Aurmm ! dehred. yij
 
-Aultraaia: influence of propn.rta'ry elaaa in, zoA, 114; powaiioni of St, GatT in. Aij Auaitatia fduke of); betociwa Ung of the rranka, 2ij; yait domabna ■of, sit Atkina fJcr afro E«ai Market faminea Ea, V?”‘° origin of lowni In, ly; trade w fUi H jgpgary, 331
+Aultraaia: influence of propn.rta'ry elaaa in, zoA, 114; powaiioni of St, GatT in. Aij
+Auaitatia fduke of); betociwa Ung of the rranka, 2ij; yait domabna ■of, sit
+Atkina fJcr afro E«ai Market faminea Ea,
+V?”‘° origin of lowni In, ly; trade w fUi H jgpgary, 331
 
 Auter^; peannin of, flji; Roman wRery ■work! oeatroyed by Allemuml in 14'' atone pnarrm In. fiyi
 
-Aimri: and I-ombarda, loa; Cliar}emigiie"a mount of. azt-iA; drive T.qmTijiirdl ilKn IT'Tf eH^tel gf raide by, 109; inri^ ■HHI of EatOfie by, ro 4 , note; pncaauze of, ™ BulgariiBi, 174; ikrcalco Byrinlirte nmfhrr. tya
+Aimri: and I-ombarda, loa; Cliar}emigiie"a mount of. azt-iA; drive T.qmTijiirdl ilKn
+IT'Tf eH^tel gf raide by, 109; inri^ ■HHI of EatOfie by, ro 4 , note; pncaauze of, ™ BulgariiBi, 174; ikrcalco Byrinlirte nmfhrr. tya
 
-Angi^: oggrtr^i;Dn pf firidi# aver Rom* JA ”? Tiy-6a). syn: eonagla pf, y(i4: rlec-
+Angi^: oggrtr^i;Dn pf firidi# aver Rom*
+JA ”? Tiy-6a). syn: eonagla pf, y(i4: rlec-
 riege of (in 73y>, aij; iic|o
 of {in. Tzrfy, *00
 
 Avila fSpiihlit bnro walla of, 3«o
 
-^ewv, ^er: eortupIlBB of FrapotaCa'oa, S4A *)*“^*ca fSpaaq); Tiobilily of, tiodrr Vtaa^lhl, I to; glrrc gfowipf in, 13; Roman mmcf in, T3
+^ewv, ^er: eortupIlBB of FrapotaCa'oa, S4A *)*“^*ca fSpaaq); Tiobilily of, tiodrr Vtaa^lhl,
+I to; glrrc gfowipf in, 13; Roman mmcf in, T3
 
-foTaadir: rebel]^ of, fq Reman tlanl, ta, 48 Baghdad: fewnded, 192; {ndiBilTy of, 33,t:
+foTaadir: rebel]^ of, fq Reman tlanl, ta, 48
+Baghdad: fewnded, 192; {ndiBilTy of, 33,t:
 
 pTrih"
 
@@ -7110,19 +7311,24 @@ Bailiff; in inv 4 urral Eifficiat of
 
 Rodmh tudhl fn^daf, 40: on cburcU □;! Fr^atiifa manorf,
 
-An p«pt 1 t 3 «nnini, ija BoilHii oHk»Ip at Cfanmciagnr Fwin,
+An p«pt 1 t 3 «nnini, ija
+BoilHii oHk»Ip at Cfanmciagnr Fwin,
 
-BalilvriB r, Ki-rag- af JcniKl]cntI Cmntnrf^] ImtV wrib (^cDjtidH 4-I1&: c^Tarlt te rriHq^ date Kljiadfim of Jmv™Srrai, irtity
+BalilvriB r, Ki-rag- af JcniKl]cntI Cmntnrf^]
+ImtV wrib (^cDjtidH 4-I1&: c^Tarlt te rriHq^ date Kljiadfim of Jmv™Srrai, irtity
 
 KlCh CdHu for Bid BJIBL^U TitW (LD, tTOt),
 
-Dildwin lit Ki 4 E Af Jeruultm,: craDta qnartrr iif Jerti'^rnv I& mepsbanu of iijr-MkltH t hi t^l I , ^Ol
+Dildwin lit Ki 4 E Af Jeruultm,: craDta qnartrr iif Jerti'^rnv I& mepsbanu of iijr-
+MkltH t hi t^l I , ^Ol
 
-Baldwin [El, Kinf of Jcntulemr CKtensHHi of CnAitnerclal pni’ilegri to merdiaEit* Mar* <ciEE«, 4«3
+Baldwin [El, Kinf of Jcntulemr CKtensHHi of
+CnAitnerclal pni’ilegri to merdiaEit* Mar* <ciEE«, 4«3
 
 BlIeiME liland*. captttpedi bj Sar»«)t, jaC;
 
-CXpullMHI of MobdnIrirdlJil frofOi Dalun pedn>u)a ^Sef afw Byiartine
+CXpullMHI of MobdnIrirdlJil frofOi
+Dalun pedn>u)a ^Sef afw Byiartine
 
 'P'TfC, ConABDti tjOfM; Bnlflui-Lajt irvuiotl
 
@@ -7143,13 +7349,16 @@ Baiiai\Ift: otnanaitiioii of pcnngatiTc, 71 ^^
 
 manoTMl impoBitioni, 314, 7^4: orifin of.
 
-DanbruptoT; of FlonnlF^c banbhnr 'houKO (in of 'Cran. Tavda la Siena,
+DanbruptoT; of FlonnlF^c banbhnr 'houKO
+(in of 'Cran. Tavda la Siena,
 
 ■
 
-Uankt^ hankom at Slei^ 47a; ocudetB of, Iiahan bot^a, 575; fild of, in Flofonco, 70 >i in FEareii;Co, 4^Ji 4 ^) 3 ^, ■■) Italy in t^th oentwrr, 4fS] in Na]iile4, in
+Uankt^ hankom at Slei^ 47a; ocudetB of,
+Iiahan bot^a, 575; fild of, in Flofonco, 70 >i in FEareii;Co, 4^Ji 4 ^) 3 ^, ■■) Italy in t^th oentwrr, 4fS] in Na]iile4, in
 
-Pudreont JlaJr. 44.J * in Rnijun Empire, 434 ItatuQ, at Acre, 4741 monailmiH a« biinitinr eorperationi. fijS, Ajp; papaL. 4^5,
+Pudreont JlaJr. 44.J * in Rnijun Empire,
+434 ItatuQ, at Acre, 4741 monailmiH a« biinitinr eorperationi. fijS, Ajp; papaL. 4^5,
 
 491
 
@@ -7193,27 +7402,34 @@ njail T, Bruntine empetvr; reUtitma viib ia L't. 3 tp ; nndool lome of 1-^ 11 f'
 
 Baeil If, Bysaodne emperorj ai>d Cbnrvb, 35a:
 grapta IrjtdtPf privilrfoi Id VeOetiBnl, jao;
-rnbiiigBCet Bulpariatii flo lotSl, jao Battlian Riik, 140, 14J
+rnbiiigBCet Bulpariatii flo lotSl, jao
+Battlian Riik, 140, 14J
 
 Bavqneof ebDracter of, $JJt fabuJIjTy TO ^nii.
 gntfat, 1 TO; inten Be indrwndeiKe of, 5 5 7;
-Te[a.tboii mitb Moara in Spain, jfO Bafca, iraponant port on Fcraiin Cu]f„ 183,
+Te[a.tboii mitb Moara in Spain, jfO
+Bafca, iraponant port on Fcraiin Cu]f„ 183,
 
 BartiJert e«Ub1iilKd by fenddity,
 
 founded in ■autbem FrOitCe after Albigeil* aian Cruude, 491
 
-Baihi: in CoTbie Iidy, i 3 ii in Middle .Xsea, _ 4 li. 7 Ji:, Roman, 3?, 44f 45 D 4 ttle: trtd. bi-, J07
+Baihi: in CoTbie Iidy, i 3 ii in Middle .Xsea, _ 4 li. 7 Ji:, Roman, 3?, 44f 45
+D 4 ttle: trtd. bi-, J07
 
-Bavarti t Caraltriian Rk in, 74 ^; emigration from, into Auitria, Jrr,; fanuneo in, 793 , 7641 GenrianiG oecupaiiDn of, 103. I^im dis* iribution in, 534; laid meaiuremcint in, 7jdj rebcLi agalncl Olto f, Roman
+Bavarti t Caraltriian Rk in, 74 ^; emigration from, into Auitria, Jrr,; fanuneo in, 793 ,
+7641 GenrianiG oecupaiiDn of, 103. I^im dis* iribution in, 534; laid meaiuremcint in, 7jdj rebcLi agalncl Olto f, Roman
 
 rple in, id; under Kenry ibr Prnnd, Jll^ %LDe in, ate
 
-Bajnmne; elTcrt of AnglmFreneb nar fifJa* ^7! upon trade of, aSei fair at, loyally to Eneliib erovn, 4A3: f^rt Of erttry fOT SpaniM imKlueti boJer FranVa^ y,;:j IkaiKJLre; fair of, 47 'f 4 ®^: SLemie moif.
+Bajnmne; elTcrt of AnglmFreneb nar fifJa* ^7! upon trade of, aSei fair at, loyally to Eneliib erovn, 4A3: f^rt Of erttry fOT
+SpaniM imKlueti boJer FranVa^ y,;:j
+IkaiKJLre; fair of, 47 'f 4 ®^: SLemie moif.
 
 cbunle at. 471
 
-Beauvatej Blibon of, eiTabEilholi Feacc of God {Fn loa^K fair of, jBS; mpol*
+Beauvatej Blibon of, eiTabEilholi Feacc of
+God {Fn loa^K fair of, jBS; mpol*
 
 gnmiqg arupild, <94
 
@@ -7223,24 +7439,35 @@ JSrde, tovrn tU, ?S 4
 
 Beer: at CliatnpBtne raira, 59^; epnrgmpiioo
 
-□n medieval manor, 'jraj^ In RHAUAerier, Tjd: RTiJtFns of, by Ciatefciana, dib; trnde of uretivetL, j,o{.t nje be Franka, an; need in parment of feudal oblLraliona, 743 Boea:. in. MobaurWodan Spam, jlS;—EjCepinf amobg Slava, eidt-^keepibf on nicdtevaJ tnanura, ^'477 Kumau Treatise on, 29 Beoftrrg Pnatf, jce Franeiieant Sfffuinjtpr: merttrvd bpme for old aud imfAven^ed ^oiben in Flandera^
+□n medieval manor, 'jraj^ In RHAUAerier,
+Tjd: RTiJtFns of, by Ciatefciana, dib; trnde of uretivetL, j,o{.t nje be Franka, an; need in parment of feudal oblLraliona, 743
+Boea:. in. MobaurWodan Spam, jlS;—EjCepinf amobg Slava, eidt-^keepibf on nicdtevaJ tnanura, ^'477 Kumau Treatise on, 29
+Beoftrrg Pnatf, jce Franeiieant
+Sfffuinjtpr: merttrvd bpme for old aud imfAven^ed ^oiben in Flandera^
 
 Betrut: fi^adiirAi of merebanU uf MarSeiBcl and Moni^llier at, 484: GcitoeK at, arii 4^6; ailk iinfeilry in,
 
 Bcliuriui, Byaantinc ■eneru, loa, it;* na-
 33, 166
 
-Benedict V[ 1 II, Pope: on fendeney toomidi brreditabiEily nf dsureb officn, 6tiO’ BenetlidbeurenF Bavarian monaUery: weallb of. fioa
+Benedict V[ 1 II, Pope: on fendeney toomidi brreditabiEily nf dsureb officn, 6tiO’
+BenetlidbeurenF Bavarian monaUery: weallb of. fioa
 
-BenedktEiie monatterieiT aa ooJnnucre. aa^t ocDtiamie decline of, AaiT indoitriei m early, 944-47^ jealouar of Frnrikiii biebupo, 8^4^ roLBTattee _ lo tefoTio, daj: aoppEaut Iriili monaileriri, tja Benebn fJe# etto Feudaliim>; induam be ginnLngs uf, aojt inBuebce bf Cbarlea Mar¬ ie] on, Ji 5 *ifpj pevereFon of, 441 Benjamin of TudeEat OA MontpcllicrF 4S4; traveFi of, 4 tt
+BenedktEiie monatterieiT aa ooJnnucre. aa^t ocDtiamie decline of, AaiT indoitriei m early, 944-47^ jealouar of Frnrikiii biebupo, 8^4^ roLBTattee _ lo tefoTio, daj: aoppEaut
+Iriili monaileriri, tja
+Benebn fJe# etto Feudaliim>; induam be ginnLngs uf, aojt inBuebce bf Cbarlea Mar¬ ie] on, Ji 5 *ifpj pevereFon of, 441
+Benjamin of TudeEat OA MontpcllicrF 4S4;
+traveFi of, 4 tt
 
 Berberat cctnmcret of,, 367; in ^piln, ^47* 551'r tqvaiioo of Spain by, IpO-Ot; ipvLled to invade SjuIti by Spanirli Jeeri ttj; never Rpmanized. i 1; ueh Lepila Magua iin 364 1 , 9
 
-fterEEP: epmenereLid gruwtb of, 343: dea-CTiptian uf, in^ n9'i 544= eap^i of, S44F fioundtog of !■■■ 10751, $43; lienbau merehanli in, 545
+fterEEP: epmenereLid gruwtb of, 343: dea-
+CTiptian uf, in^ n9'i 544= eap^i of, S44F fioundtog of !■■■ 10751, $43; lienbau merehanli in, 545
 
 Kerlin: develOjtrOiehl umter Albert tbe Hear, 516; St 3 v«>tC Hrrtgtq of. jej
 Bernard. St± eomplaim nf eaioitipna of | 4 ,pa[
-legatee, 3,:!; on Frrneb dialects, 304 Deriiari], Sl, fasa, a(i>j, jaa
+legatee, 3,:!; on Frrneb dialects, 304
+Deriiari], Sl, fasa, a(i>j, jaa
 
 INDEX
 
@@ -7270,7 +7497,8 @@ BifleiT Swcditli pwt. aS^: trade of Firi«i»Ri wilb, U4
 
 BirlfkiB, port in Finlatul,
 
-Birthrate tSit alta pofnilacign)± anofix arir Chriatiani, Gj
+Birthrate tSit alta pofnilacign)± anofix arir
+Chriatiani, Gj
 
 Bbcar, Bay ai-. trade ■□. S9?: wnxlErri alone egaat n't. fSl
 
@@ -7285,7 +7513,9 @@ imrurri. CflrrtlpljQD cf, £oj^4; deriintiiru uE w Ofd . 6s; dCKriptioP oE, by A
 
 Marcdlinu^ 77: tiomaniiJ uianaaemeoT hy,
 
-jy 6 : dnmis.ina in Rwuan Africa. t9'„ CCO* uomic raodvea ofn in war of inrearlturei swi egoDomle power of, aM -01 ^ ertaTIl'pilca of lenile birtb of, byB: CKlraviSHWe oft under Roman Eri^tCf 66 ; feud witb RHt feudaiity, aji; fendaUracinu of. in France, jia^ 474: iinorance of. ijn; im'
+jy 6 : dnmis.ina in Rwuan Africa. t9'„ CCO* uomic raodvea ofn in war of inrearlturei swi egoDomle power of, aM -01 ^ ertaTIl'pilca of lenile birtb of, byB: CKlraviSHWe oft under Roman Eri^tCf 66 ; feud witb
+RHt feudaiity, aji; fendaUracinu of. in
+France, jia^ 474: iinorance of. ijn; im'
 munitFn of, jn|.; In early eborcb. eg; m-
 creaiEof feodaltzaliofi of, atft' iatimidalion of f^uia (be Finm by, aij: low of prieilege* under Julian, jai aetlyiliei
 
@@ -7294,25 +7524,40 @@ or. It> feudal epoeb. 30J.; opposillrm tu re, fenna qE Henry TV. iot; gpprero (n
 recruited ffopi feudal ariitocney, »t;
 relation to early monaiCrries, 140-4 I : reve¬ nue of Rbeniib, ;oo; Kculnr aetlwltin in. 4th Century, Ot; tecolar occupailooK of, yS: tcirc abb^tisl liuds. simony of,
 
-70; tdl risfati of, on Po river, jt 7 Biiliopru:: Alpine, and commerce, aQit Charleoiamc'a fcudali ration of, 14J; dietriliDtioa at maty of Verdun, 047; forlibcalion of Savon, 186.; Frencfa, JO4; fruvcL of, jjS; In sib ccnlury, mi Roman im. perial estates. Ba; lecol aid ration of, by Frank Iffnis. aia-r 4
+70; tdl risfati of, on Po river, jt 7
+Biiliopru:: Alpine, and commerce, aQit Charleoiamc'a fcudali ration of, 14J; dietriliDtioa at maty of Verdun, 047; forlibcalion of Savon, 186.; Frencfa, JO4; fruvcL of, jjS; In sib ccnlury, mi Roman im. perial estates. Ba; lecol aid ration of, by
+Frank Iffnis. aia-r 4
 
-Bjeeberden, Swedish port frequented by Friilina. art
+Bjeeberden, Swedish port frequented by
+Friilina. art
 
-Biurko fBIrkat, Soandinivian pari. aa 4 Black Death fij+pli Europe, yp*
+Biurko fBIrkat, Soandinivian pari. aa 4
+Black Death fij+pli Europe, yp*
 
 Black Fra: eommerec of Consianbhoplr witb.
-Tt7i early Certnan trade or, q_i;; feod. of V'enicc and Ceinii iu+ 4^^; nnwe* eolo' nies on COUt of, 4401 fFCanese trade in. 4la; fireelr colonies on, iS-t Npr^e fiiders in, 181; rclal ion to Roman orieulal tr&dr+ 34;
-V'ructian trade in. 4<0 Blancbe of C4stile: attitude toward RaatoreatlX, 6B7: ryusoOti French Cmsaderi, eJO Btockhnuie (St* aite Runsrirde. Caatklr itwd by elrly Cejrma.1if, pi Rnbblo. Italian uum 4 rtery: indnStry of, jal-aa Bdbeioia: eeUtnee of Roman Irade Ip, pa; minea in, 7QJ. tr^de retOIiona will] Pranks, 713 nol]rDH;i^ ion of Robert fiulieard. .i]a; ac-Otlim .\ntirch !n 'firaC CTitiade, 446; effort tD capture Duraw, 4T7
+Tt7i early Certnan trade or, q_i;; feod. of
+V'enicc and Ceinii iu+ 4^^; nnwe* eolo' nies on COUt of, 4401 fFCanese trade in. 4la; fireelr colonies on, iS-t Npr^e fiiders in, 181; rclal ion to Roman orieulal tr&dr+ 34;
+V'ructian trade in. 4<0
+Blancbe of C4stile: attitude toward RaatoreatlX, 6B7: ryusoOti French Cmsaderi, eJO
+Btockhnuie (St* aite Runsrirde. Caatklr itwd by elrly Cejrma.1if, pi
+Rnbblo. Italian uum 4 rtery: indnStry of, jal-aa
+Bdbeioia: eeUtnee of Roman Irade Ip, pa; minea in, 7QJ. tr^de retOIiona will] Pranks, 713 nol]rDH;i^ ion of Robert fiulieard. .i]a; ac-
+Otlim .\ntirch !n 'firaC CTitiade, 446; effort tD capture Duraw, 4T7
 
 Bologiu; befinmUf of town life 10, ^.44;
-cvnaunetMfl of canal at, 44j; furbidi acw icttleT'a in town (tn 1^7), jlrG; nrercbante qf, ar Niraca, 491 ^ ^nt of Edorard I of EnglBiid to,
+cvnaunetMfl of canal at, 44j; furbidi acw icttleT'a in town (tn 1^7), jlrG; nrercbante qf, ar Niraca, 491 ^ ^nt of Edorard I of
+EnglBiid to,
 
 Rgna: eoCDioefce of, under Arabs, i^o. y6b,
 4 M
 
-JSnf krmhitt" efcctcd panib rcpreaeniabvca, Jt*: Ic^ cai^ly of ??* ^
+JSnf krmhitt" efcctcd panib rcpreaeniabvca,
+Jt*: Ic^ cai^ly of ??* ^
 
-Bgoiface, St', En^itb HiaaioqiyT m Gcr^ many, atj; foouda bis^os-k of Wunburf, aya: mooaiAHiea fouiHcd by, raO; moiivca in COflTlTsion of Frisia, 444 BoniEace VI IT, Popc: calkd “infsTniMia by ETantc, 1^4: E4.ll of. in tyoj, 410^ Book-ke^iicr by Ciiterciani, in Roman bAVlfcVw 44
+Bgoiface, St', En^itb HiaaioqiyT m Gcr^ many, atj; foouda bis^os-k of Wunburf, aya: mooaiAHiea fouiHcd by, raO; moiivca in COflTlTsion of Frisia, 444
+BoniEace VI IT, Popc: calkd “infsTniMia by
+ETantc, 1^4: E4.ll of. in tyoj, 410^
+Book-ke^iicr by Ciiterciani, in Roman bAVlfcVw 44
 
 Bonk at Loadi, Arabic leognplikal work, i43
 
@@ -7320,26 +7565,46 @@ Book of Paradlic, early hiitoiy vf monaaxiciam, 140
 
 Boot of iki Prrfe^t^ ByiapCUiC treatise on 40 - mi niatratiMi. ^ j6
 
-Bondirrii, a apccica of poor tenantry. 74B Bordeaux: commeroc With Ernland, JHi Cum-r mereial ImMctanoe of, in Roman (janT. ij; f»ir of, 588; FranVivb port of entry tar Sptniih p^ucta, Jij; jorati of, 784; pillaged by Xorsemen, 774; reasons for rammcrriif protwriir of, aTP- trade dttriitg AugfuTreneb war Cin 1344 ,j: 7 >, 481- 84: wiTW trade of, iu 71b century, T47 Bomboved; battle of Tin rrzy}, ^41 Rougia; at ceoTre of Arabic eominem in AfriCjL, Cesiaese inde witb, 750; Pitan trade with, 440
+Bondirrii, a apccica of poor tenantry. 74B
+Bordeaux: commeroc With Ernland, JHi Cum-r mereial ImMctanoe of, in Roman (janT. ij; f»ir of, 588; FranVivb port of entry tar Sptniih p^ucta, Jij; jorati of, 784; pillaged by Xorsemen, 774; reasons for rammcrriif protwriir of, aTP- trade dttriitg AugfuTreneb war Cin 1344 ,j: 7 >, 481- 84: wiTW trade of, iu 71b century, T47
+Bomboved; battle of Tin rrzy}, ^41
+Rougia; at ceoTre of Arabic eominem in
+AfriCjL, Cesiaese inde witb, 750; Pitan trade with, 440
 
 BontiQM, ETtiaae uc; on Albiientiin Cmtade, _ 44 S
 
-Bourgeois. RourreotBc fF<r oIh Bur^liert, iown]>T and the Franciscana, 644: cbanctcr of, in Italian tovruB. 47-1 i oonccrsious pf feudality to. 78)!t djeTriopmcui of. after FirM Crusade 40B; in Kormap SioRy. aSat in Normandy in itth ceatuiy, 707; in Sorih 484; in lULitbem Fnure, 48s; i>i Spain, ssp; poiilical drmandi of, 776, 771 Dqarffm; biloOprk of, 304; county of, bought by rbilijr I fin ip«J, 1941 fair of, iron work of, in Ronuii tunes, ly; synod uf fin 107S), interdicts private war, Brabaot: nttle trade of, at CThiniptgne Fair*, Duke of, builds harbor worki at Cuail (iO Iipu], 47St-. indDftries and fmHl-DCiB of. 5 p 6: rtmaini of pa^aniam in, stji trade- relalirmi with frermany, sojt wool trade with Englapi], 464 , note Brabaniine*, name for mcreenary aoTdirra. .^ 490 f 715
+Bourgeois. RourreotBc fF<r oIh Bur^liert, iown]>T and the Franciscana, 644: cbanctcr of, in Italian tovruB. 47-1 i oonccrsious pf feudality to. 78)!t djeTriopmcui of. after
+FirM Crusade 40B; in Kormap SioRy. aSat in Normandy in itth ceatuiy, 707; in Sorih 484; in lULitbem Fnure, 48s; i>i
+Spain, ssp; poiilical drmandi of, 776, 771
+Dqarffm; biloOprk of, 304; county of, bought by rbilijr I fin ip«J, 1941 fair of, iron work of, in Ronuii tunes, ly; synod uf fin 107S), interdicts private war,
+Brabaot: nttle trade of, at CThiniptgne Fair*,
+Duke of, builds harbor worki at
+Cuail (iO Iipu], 47St-. indDftries and fmHl-
+DCiB of. 5 p 6: rtmaini of pa^aniam in, stji trade- relalirmi with frermany, sojt wool trade with Englapi], 464 , note
+Brabaniine*, name for mcreenary aoTdirra.
+.^ 490 f 715
 
 Brandenbqrw; bPftrnTnn of, Jtp; establish, ™nt of bilhopric uf, 5 to 3 Qa't-fmwi hg in,
 6tS; grape |T0*Hng in, jaG. 615^ ksa of,
-to Slavp fin 108G), Jin; margrave of, alarmed, by rapansion eif Hanseatic I.ESgue, Sjo; reconety and. •etllement of, jii Bremeri: Archbiibirn nf, tPlrO<IUces 'Ftemlsh setllera m Tnarshts arVnuiHl, 5.4 berr-
+to Slavp fin 108G), Jin; margrave of, alarmed, by rapansion eif Hanseatic I.ESgue,
+Sjo; reconety and. •etllement of, jii
+Bremeri: Archbiibirn nf, tPlrO<IUces 'Ftemlsh setllera m Tnarshts arVnuiHl, 5.4 berr-
 (Ttaijug at jaj; CoJr of. 4jj|; etuurtb of
-wm PicreiaE utipartsjiEe of, 487; in Sofian ttme^ 498: markets in, rgj; prosper-Itnder Saxon lungs. 487-68; trade with England. 58:--witb Swerk-n, S4dt walled, cB6
+wm PicreiaE utipartsjiEe of, 487; in Sofian ttme^ 498: markets in, rgj; prosper-
+Itnder Saxon lungs. 487-68; trade with
+England. 58:--witb Swerk-n, S4dt walled, cB6
 
 Brenner Pau; oom-meTcisLl Importanoe trl.
-3 t 4 ’ 4 s. S“li St'S; Tutportanee of. 44 trade rOnEc in Rentian timei, 16; in Saxon epodb. 790; Venetian rnerehanii 0.-H- of, 446 Breaela: cathedral ti-wd foe public meetinga-*74; eneloiore movement amond, 8073 war with CwmouB fin titol, 41P Brealaq: development of, j4G; ptan of, 54*
+3 t 4 ’ 4 s. S“li St'S; Tutportanee of. 44 trade rOnEc in Rentian timei, 16; in Saxon epodb. 790; Venetian rnerehanii 0.-H- of, 446
+Breaela: cathedral ti-wd foe public meetinga-*74; eneloiore movement amond, 8073 war with CwmouB fin titol, 41P
+Brealaq: development of, j4G; ptan of, 54*
 
 INDKS
 
 859
 
-Viiifsthic wdc 4I livi„ Cmlinciin ibtiirticA] lof
+Viiifsthic wdc 4I livi„
+Cmlinciin ibtiirticA] lof
 
 Brrvioriitwi Ai^riti,
 
@@ -7358,14 +7623,18 @@ brklp«; *t Avi^nnit, «r]jf
 
 cIciYT tvEd far mtiDiciuncc of, 6 %: (ea-«iidilian to Middk in
 
-Cwt^intua era. aja; tn Lwh^rni^n 444* meiileifil regard for, jja; Order of Bnd« Rrathcr^ arer EaDhratca mentLanpd
+Cwt^intua era. aja; tn Lwh^rni^n 444* meiileifil regard for, jja; Order of Bnd«
+Rrathcr^ arer EaDhratca mentLanpd
 
-ia diSarH- muDala, ?&; Ramna aefulwiil ariitecrv? mujicLFed la beef un- -4^ Brifafidue* hr Rornaa rural a 9 :
+ia diSarH- muDala, ?&; Ramna aefulwiil ariitecrv? mujicLFed la beef un- -4^
+Brifafidue* hr Rornaa rural a 9 :
 
 HOK* af, in Middle 5 Ji; an
 
-maulatiMi in Banan ^iuihtt. ja; b Alia Minor under Rocnani laj Sn gth ceptorr, a^Oi a?It iDataasr ar, dormi wir af in-;
-ToAilurCr 301; puni fcsuiian ef deotipo pf Ranan Empire, jS; on readi in Merarinfian Gaul, /'o; reletiuu la pfival'e war, fiai retirained in Gethic Italf, lUff-
+maulatiMi in Banan ^iuihtt. ja; b Alia
+Minor under Rocnani laj Sn gth ceptorr, a^Oi a?It iDataasr ar, dormi wir af in-;
+ToAilurCr 301; puni fcsuiian ef deotipo pf
+Ranan Empire, jS; on readi in Merarinfian Gaul, /'o; reletiuu la pfival'e war, fiai retirained in Gethic Italf, lUff-
 
 nrrvttd hy Gemian kinji^ 3 »
 
@@ -7373,11 +7642,15 @@ Brifaitala: aucdaiiana oi. bdahopi dc-
 
 [iioird at, 15a; catlle" af. 15* ^
 
-Itrindlii: ei part of Becnan Empire. S; fair pf. sSPi Crtrt euityrf in, lag, JiB ^ ^ BriTaLti. Knmazi. 1 4.. IJ, afi, j 1 , n^; Pnaian
+Itrindlii: ei part of Becnan Empire. S; fair pf. sSPi Crtrt euityrf in, lag, JiB ^ ^
+BriTaLti. Knmazi. 1 4.. IJ, afi, j 1 , n^; Pnaian
 
 Irirdc wilh, aaa
 
-Brittany^ hriiruidaxe Sr. nj: cpmracrte ITl oth eentury, atii; Hnuroefoiai relatie4n witk Ireland, aaj; faira of, {SS: IP lolb Cea-Iwry, 303, JOS, 3 to; moprtery Jn,
+Brittany^ hriiruidaxe Sr. nj: cpmracrte ITl
+oth eentury, atii; Hnuroefoiai relatie4n witk
+Ireland, aaj; faira of, {SS: IP lolb Cea-
+Iwry, 303, JOS, 3 to; moprtery Jn,
 
 Norte Lovaaian in, ti 6 i ractaS comTosiiian of, Romati trade in. jj: wtot-irow-
 
@@ -7385,16 +7658,22 @@ Norte Lovaaian in, ti 6 i ractaS comTosiiian of, Romati trade in. jj: wtot-irow-
 
 BroliCTiiT naanha a^ Rotfia.n monnse.
 
-Brnyeai clech haJI at, 477; rammeree of. in i^b ceniutry, 505; trifnrttctela] jmciortafiee af, iSt. faira aF, iS 8 ; ^iennete falScy* ti, aGi; TfaiiKatbc Leap^ne af, jjp; bw af fin iJail, 7 gJ: munietpai trthSictturie sn. 477: oritin of, Tfi 4 , 77^‘ '^ 9 l of worknTfmea !n {Lr Ita&j, 7ga: wool, trade of, 5 fl 4 Bronitriek; fain of, 5 ^^ 7 t fprripi nmnrhaoti io* fait; biph eullure af, _ ^ 11: _*■ nia of, j« Olfo of OriLptwicic; ooilet wilh Siailc fin i 34 B)i to pratKt coenoienie, JEa Ravea, JaMd, biatorLan: iippted, jjt, rtj Bubonic plifnec deciioatian of fwy by, in Afh century, 134-^S
+Brnyeai clech haJI at, 477; rammeree of. in i^b ceniutry, 505; trifnrttctela] jmciortafiee af, iSt. faira aF, iS 8 ; ^iennete falScy* ti, aGi; TfaiiKatbc Leap^ne af, jjp; bw af fin iJail, 7 gJ: munietpai trthSictturie sn. 477: oritin of, Tfi 4 , 77^‘ '^ 9 l of worknTfmea !n {Lr Ita&j, 7ga: wool, trade of, 5 fl 4
+Bronitriek; fain of, 5 ^^ 7 t fprripi nmnrhaoti io* fait; biph eullure af, _ ^ 11: _*■ nia of, j« Olfo of OriLptwicic; ooilet wilh Siailc fin i 34 B)i to pratKt coenoienie, JEa
+Ravea, JaMd, biatorLan: iippted, jjt, rtj
+Bubonic plifnec deciioatian of fwy by, in
+Afh century, 134-^S
 
-BOcku. Oerman reaoatlli ft E ripoled, ytt, 74 ^ Buildipia: heijht of, in racdieral lowut. 7B6:
+BOcku. Oerman reaoatlli ft E ripoled, ytt, 74 ^
+Buildipia: heijht of, in racdieral lowut. 7B6:
 
 an raaoi^ JJi, 7W ^
 
 BqJcanan Ki-nsdeip: oomiaeroe tritb Conttan' riaaple. lyit mcpaniSoa af, io Hih ceatury, 176; in rotb eenlun, jj* , .
 BulcatSimat eoAotv af, En Sovtb fufy], 130T eomener7il.i pririleit^ in Coflllnslinople, lj7t ewtqoered by niiH U, j:rtt enipJM of, 935: ppvariiHi of Baikap petvinauta by, 100; nidt by, tag; trade af. is;
 
-Butnra: ChrlatitipjaaEsim, 176; fooion mtb Sian, ijsE vru with Byaaotloc Empire,
+Butnra: ChrlatitipjaaEsim, 176; fooion mtb
+Sian, ijsE vru with Byaaotloc Empire,
 
 ifio, ■ 74 ' 7 &
 
@@ -7408,11 +7687,14 @@ Hobeoitiufen eppoiitiop to, ito; in Italy, 46J: of Loenbardy dcOTlpd fpecdon of 
 
 Henry IV, Jpp
 
-Burgoo; utbednl of. 3$<i. note, oliortcr of (■O SpoJ, }j4i chlrler of fin lOJjI, JJp, fair of, sSS
+Burgoo; utbednl of. 3$<i. note, oliortcr of
+(■O SpoJ, }j4i chlrler of fin lOJjI, JJp, fair of, sSS
 
-BurgUPdiapat ArianiBU O'f, 84; defeated by FraaliJ, 84: ffuDniih pretntre at;^ g^: In^ vavoiT of, wdognLed by popplatiaa iB Boaoe valley, loo; latid low of, loj 1: land ■cttle' ment of, ipi, 104
+BurgUPdiapat ArianiBU O'f, 84; defeated by
+FraaliJ, 84: ffuDniih pretntre at;^ g^: In^ vavoiT of, wdognLed by popplatiaa iB Boaoe valley, loo; latid low of, loj 1: land ■cttle' ment of, ipi, 104
 
-Bafgundy fDtwby af>; develoimeitf of, in lath conlnry, 4747 I>uke af, war with Martiuia af Montferraf, otjl eoa(»niie coo' diliorr of, in rpth oentuiy. jof; effort bo toppreu private war in, 663; ( j e n o e ie mereuntt in, 44?: linen produetsaa in. 5P4T trOELialpine trade af, 44J7 wioe IfadC' of,
+Bafgundy fDtwby af>; develoimeitf of, in lath conlnry, 4747 I>uke af, war with
+Martiuia af Montferraf, otjl eoa(»niie coo' diliorr of, in rpth oentuiy. jof; effort bo toppreu private war in, 663; ( j e n o e ie mereuntt in, 44?: linen produetsaa in. 5P4T trOELialpine trade af, 44J7 wioe IfadC' of,
 
 But^ndy (in Bbanc talLey) t Efonk domCnO'' tioo in, LB ptb century, 3 t>; wine of. >iL
 
@@ -7422,10 +7704,16 @@ Boar, I’eor. J, B,; opLainn po. Slavonic mi'
 
 gratiana inEO- BklllUl, T74;73
 
-Bauneu method ^Stt olm BaokiDg, Boob'' beeping, Brol^; devdapmeet oE, oJa:
-Geaoeae iuflaenee on, goUv of Cbampagne Fiiirf, 6aa - , , -
+Bauneu method ^Stt olm BaokiDg, Boob''
+beeping, Brol^; devdapmeet oE, oJa:
+Geaoeae iuflaenee on, goUv of Cbampagne
+Fiiirf, 6aa - , , -
 
-ByzaAEine, Byuntine Emptre fjcr nua Ant Mirar, fbillcvit, Baad II. CooiiBcnoa, (Coh' 4tantine, CannancaiHfllc, Cruudea. Egypi, Faurih Cruiadc, rconoclajm, Joatiulan, Lea [fl, Idturioe, blabainiQedaniim, Niec' pfaoeua Phpbai, Pnaiaai, Ruaaii, Syria, liwppfiilut): ehartetcriitioa of, 55! CbaHci □f Anjaa and, 4fraj commerce and lerritory of, threatened by Normaitt, eommerre with Arlbl, 3J7'jSj Commercial law af, 4ya: eowineft ;□ Spain, ilj; eori' quMt of. in fcmrib. cmiadc, 4i4‘'7: r^niir qpesd af fialy, 177-:$, lap; dehatemtml af Coinage of, aE].; decline pf. ai end of dth cetiiury, pyr-yz; dp*itfi af Hrarjr V4 againu, 4S7: ecaoptnic policy of, befirre criu^Ei, 540-5Tt cmbuirr to Otto I, igo; fetr of Normani^ 43*, oSaJ CkiI policy ■n, I7p-Jp; dual ly^tem af, 169-70; O^IeP' iralipn gf luly, 1^; indottrial adminiitcttraO af, 167-71; inffueivce PP weitrra focma
+ByzaAEine, Byuntine Emptre fjcr nua Ant
+Mirar, fbillcvit, Baad II. CooiiBcnoa, (Coh' 4tantine, CannancaiHfllc, Cruudea. Egypi,
+Faurih Cruiadc, rconoclajm, Joatiulan,
+Lea [fl, Idturioe, blabainiQedaniim, Niec' pfaoeua Phpbai, Pnaiaai, Ruaaii, Syria, liwppfiilut): ehartetcriitioa of, 55! CbaHci □f Anjaa and, 4fraj commerce and lerritory of, threatened by Normaitt, eommerre with Arlbl, 3J7'jSj Commercial law af, 4ya: eowineft ;□ Spain, ilj; eori' quMt of. in fcmrib. cmiadc, 4i4‘'7: r^niir qpesd af fialy, 177-:$, lap; dehatemtml af
+Coinage of, aE].; decline pf. ai end of dth cetiiury, pyr-yz; dp*itfi af Hrarjr V4 againu, 4S7: ecaoptnic policy of, befirre criu^Ei, 540-5Tt cmbuirr to Otto I, igo; fetr of Normani^ 43*, oSaJ CkiI policy ■n, I7p-Jp; dual ly^tem af, 169-70; O^IeP' iralipn gf luly, 1^; indottrial adminiitcttraO af, 167-71; inffueivce PP weitrra focma
 
 gl ttaaliorp, s6g; in ytl" “tE Stb eenturje*r
 
@@ -7441,7 +7729,9 @@ Cu^^rtl aurvejfn, Roman: uS*d by Franltt,
 
 Cadit, MpaLera judge*!. 4 i 3 . ^ ^
 
-Cadir: birtb]rfaCe of Roman wnur, Cwa-DteUa. 3*i capture af lEn 11621, 444 '- iJj'L eaptkirtd by Juilioian, iTi; eoitiRver^m, in R^ui timei. ijl «■! of etrly Cbnw tiaoiry, s?: trade wiih Stdly, 45 p C hen; cammercc in huildLPg etanc, joy; fair of, sBS; finaocial cebaniiiorr lh smm, aS®; fij^ing industry It, 47S
+Cadir: birtb]rfaCe of Roman wnur, Cwa-
+DteUa. 3*i capture af lEn 11621, 444 '- iJj'L eaptkirtd by Juilioian, iTi; eoitiRver^m, in R^ui timei. ijl «■! of etrly Cbnw tiaoiry, s?: trade wiih Stdly, 45 p
+C hen; cammercc in huildLPg etanc, joy; fair of, sBS; finaocial cebaniiiorr lh smm, aS®; fij^ing industry It, 47S
 
 T^TDl^X
 
@@ -7449,13 +7739,16 @@ S6o
 
 Cnu-+ Jtiljui: nnqufit I^ritafn, i^;
 
-■tont of Cmii, deacnb^* Urnnani 4* noDLid^ SSl ciittbtiilifil devriidml king in Anqroii, 441 faniq- oF G^rnnaniq
+■tont of Cmii, deacnb^* Urnnani 4* noDLid^ SSl ciittbtiilifil devriidml king in
+Anqroii, 441 faniq- oF G^rnnaniq
 
 mimiiMii, 971 mordi ('-crnun rummenfr witb C^ntr 9 J
 
-CiCiM cw llfifTnucm: on »rfuption of Clalcrciani. 072 ^ qn W'e’illli of inon^ftcrKfi 61J
+CiCiM cw llfifTnucm: on »rfuption of
+Clalcrciani. 072 ^ qn W'e’illli of inon^ftcrKfi 61J
 
-Cj»«Alti 4 0 * Pinw- DQ forwi; onaaniuiioD, JSfl
+Cj»«Alti 4 0 * Pinw- DQ forwi; onaaniuiioD,
+JSfl
 
 C>lion! bridfc al, 571; c1*|i nuPpos ■!, 494 ;
 fmin It, in Hctoviniiin ic«, lot-; Frinkiyi cenier nf ImEn wclTinj, 499; tc-ifilof ofj fD Roman linKL
@@ -7474,7 +7767,10 @@ Ilily, 3^9; cxcriiivq tim in.
 
 3jo; F 9 P^ lifniuininf oopliKitod, 137;
 |iT0pcrI7 in, ;nt raitnrj, Jij,’; mining in^ 4ll
-Cilais; lutfboT irorlei of, 479 Caliinaijs. wOolen gild in iNOmieo, 4ij, 7p» C^Lfli: burdiqf ItlMUnenT in. ^Sq; oloth iodiutry It. Jos, S 94 : flit It, jflAt fortifi^
+Cilais; lutfboT irorlei of, 479
+Caliinaijs. wOolen gild in iNOmieo, 4ij, 7p»
+C^Lfli: burdiqf ItlMUnenT in. ^Sq; oloth
+iodiutry It. Jos, S 94 : flit It, jflAt fortifi^
 
 CfifCDlHl cl ly, ara; growlE] qif, apR; indostrj in ulb ecntnry, 309; ili^oqglhjEl agiinit Magyiri, lAj
 
@@ -7483,7 +7779,8 @@ Cimcti^ BTeragt li^ m carivini, iM: milk of[ a- ili^t food of Arabian tritionnen
 Campagna^ ^eqfiXO mo<rua when aqqediJCti wore cut in Ath nntury, 944; docmH in jiopiLlailon of. in Roman tiEn», ja;
 ■Haled by Saficmi. j|jo
 C urpiQia^ fqri/afldw in, Ronin iLuies, jj.
-jS; numaiterki In* I4J: papai boldinii m, in 7ia cotilun, tia CanJU frooi Kile lO Rni Soa Opmrd by Arabc* *97
+jS; numaiterki In* I4J: papai boldinii m, in 7ia cotilun, tia
+CanJU frooi Kile lO Rni Soa Opmrd by Arabc* *97
 
 CanaLl of fanffibardy* 44 J
 
@@ -7491,13 +7788,27 @@ Canon Law; fnelndo CKYffy To engage lei eommoreo, 761 ■‘taefiiq.ti of, on nu
 
 Canterbory. Tooniatcry of: !u weiEtb md loxopy, iSt
 
-Canton; Arab trado «lony It, J.73 Cavtup, Pm I. faiHorLad; on njad! policy of elinrea,
+Canton; Arab trado «lony It, J.73
+Cavtup, Pm I. faiHorLad; on njad! policy of elinrea,
 
-Canine tbe ureai; made enmEnEmla] irealiei, J74; lenurei ^emption fron ,\lpino intli for EngUhll piEgriins, 44 a; auppreim pi¬ racy, jSj
+Canine tbe ureai; made enmEnEmla] irealiei,
+J74; lenurei ^emption fron ,\lpino intli for EngUhll piEgriins, 44 a; auppreim pi¬ racy, jSj
 
-Canva*; made at Caboti, 494: made in Ger¬ many, AiS; Tarna a manufaeturing eenler of, iEi Ronwt tiion, iy CijielLan^ dyuaiyi eKpaniion of Par-li under, jy 6 ; imporuiLee of flc^e-rruiree !o. J04 Cij> 4 Talt Roman compuki allied m Seoainri. 4 i Roman iompanJei import eereati, 4: hncnaji rompaniei impofttng J^sin, 4^3; •brinking of, in later Roman EmpiTO. cn; llavea an investment dnrlng Aqman. bTl-' pine, ja; itunrira] in medieval Italy, 317 Capitaliim: abience of, in feudal age. yoa; ■od Cmiadiei. 449; fprina of nWflWttC, 039 ; mid c»iErnl nf, 7p«- inercave of, 4ji; in^ mieaec of* on riao of ciiici, yAj: little used in Egyptian indnalriEi in Reman ErriliifO, at; riae in Italy, 471; rtrufflc with Lilwr In later Middle Aiei; ttrupgle wiib lalior In Jfortb Italy, 4*3, voTi tbrory of CfatLrrb iji ee^Td to. tpS
+Canva*; made at Caboti, 494: made in Ger¬ many, AiS; Tarna a manufaeturing eenler of, iEi Ronwt tiion, iy
+CijielLan^ dyuaiyi eKpaniion of Par-li under, jy 6 ; imporuiLee of flc^e-rruiree !o. J04
+Cij> 4 Talt Roman compuki allied m Seoainri.
+4 i Roman iompanJei import eereati, 4:
+hncnaji rompaniei impofttng J^sin, 4^3;
+•brinking of, in later Roman EmpiTO. cn;
+llavea an investment dnrlng Aqman. bTl-' pine, ja; itunrira] in medieval Italy, 317
+Capitaliim: abience of, in feudal age. yoa;
+■od Cmiadiei. 449; fprina of nWflWttC, 039 ;
+mid c»iErnl nf, 7p«- inercave of, 4ji; in^ mieaec of* on riao of ciiici, yAj: little used in Egyptian indnalriEi in Reman ErriliifO, at; riae in Italy, 471; rtrufflc with Lilwr
+In later Middle Aiei; ttrupgle wiib lalior
+In Jfortb Italy, 4*3, voTi tbrory of CfatLrrb iji ee^Td to. tpS
 
-Ciptlathos taa; IihI by BysantJue Empire e« Italy, tjO; im lover clBsaei in RoMn Empire, tp
+Ciptlathos taa; IihI by BysantJue Empire e« Italy, tjO; im lover clBsaei in RoMn
+Empire, tp
 
 Crpiijfal^re le r-rfriUiartf^ rrereiVe'fi fin 9 i 11':
 reOflcda altusei nf official power, ajj
@@ -7532,22 +7843,27 @@ CiriyanseraLa (toU boiimlT mitnlenanee of, urged by Koran, iSb
 
 Carcuaoune: dedruction of, 49t; rebuilding of. 491
 
-Cargo: ejectl™ of, at pea in case of danger, (Ito- Uw rcgardini, «So
+Cargo: ejectl™ of, at pea in case of danger,
+(Ito- Uw rcgardini, «So
 
-Carolingiao: econodfiy orteqrEnLqed by xpre-ad nf Irlem, at 7; ralltifc in totb etmiury Franee* jiOj'jHiw; tbeony qf tnvn origins.
+Carolingiao: econodfiy orteqrEnLqed by xpre-ad nf Irlem, at 7; ralltifc in totb etmiury
+Franee* jiOj'jHiw; tbeony qf tnvn origins.
 
 CoT^ingian^: extent of royal dnouLm, aay;
 extrervagant policy of, 348 ' 49 ; auftiiocd by leudalispn, 700
 
 Carpets iSer obo Tcatllet}: Lemibard trade in, witb Levant in 13 th century, 444; minufaeturF of, in bloorlih Spain, $49
 
-Caribage ISer alia Africa); Byaantitve stroevgbold againil Moileou, iw; cajituro of, by VanpLaJs. 113; cipture of, by Saraerna fin 097}, ars; ehttrtb at, bulft by Couiiatttine, fry; OMiqnered by Ariba tyS; defeat and desEruethon of, by Rupno, 8; mercroary
+Caribage ISer alia Africa); Byaantitve stroevgbold againil Moileou, iw; cajituro of, by
+VanpLaJs. 113; cipture of, by Saraerna fin 097}, ars; ehttrtb at, bulft by Couiiatttine, fry; OMiqnered by Ariba tyS; defeat and desEruethon of, by Rupno, 8; mercroary
 
 trac^DCj of tftaon^ -ef,, nuTfi-^fi nf
 
 C^niiiana in fjo* a. tj; iicrmMenee
 
-of her influeoeo m Afrka, 114; rivaled by Hu^d, -port of ^Hadrumeuturn, to; teat of early ^rittiaaity, j?; temfrarary reoapture of. by Conttans. ijo; [radr with African binicriand jM
+of her influeoeo m Afrka, 114; rivaled by
+Hu^d, -port of ^Hadrumeuturn, to; teat of early ^rittiaaity, j?; temfrarary reoapture of. by Conttans. ijo; [radr with
+African binicriand jM
 
 Cartilage, Council of Ijjft); Iqrbadc a.Ikttaliop of chnrcn lands, anq
 
@@ -7556,7 +7872,8 @@ Scryita Origin of, fiyi
 
 CirjtStTi nbureh warebouica (gib eeuiury),
 
-Casfianui: Induenetd spread of nsDoastidisrn, 14 j; Inati tiittaoi of, a basii of [lencdiclinc Rule. 143
+Casfianui: Induenetd spread of nsDoastidisrn, 14 j; Inati tiittaoi of, a basii of [lencdiclinc
+Rule. 143
 
 Cajanodotus, ji8j istribea Venetians of bib ceninry, Eog; I’tinnetiee cm western rtwnas^ iieltm, tjj; llwnan miniator nf Tbeudoric*
 
@@ -7586,18 +7903,22 @@ iisl weal triJe wi<hf tlftFciKe, 465
 
 Cutk tii(t lh fcudjU 4^1 yift .... .
 
-Culftftl bwtunc rftyiT rtr«?thoJd 4 Lft 3JUI CCRtklTT, 4 S*i tuilt ift Sjutgnj f" . ai 3 jQi' 4 », J65, dMCfiptiftTl ftt, « 91 “
+Culftftl bwtunc rftyiT rtr«?thoJd 4 Lft 3JUI
+CCRtklTT, 4 S*i tuilt ift Sjutgnj f" .
+ai 3 jQi' 4 », J65, dMCfiptiftTl ftt, « 91 “
 
 nntgTTiF *J 4 » dcvcwpinen [ of, “*
 
-auE, 7 ] S' MBlilic . ■“» ftf &: J \ fflUIIlbir* incfC 4 icd nluriiif «*>■ of InW«titiiFE, J*!*- joj: qa bridltri, i70l prK-rlOtl Oj, .m Iu]y> ti8: Ecaircitjf of., ii5 central Spiiul,
+auE, 7 ] S' MBlilic . ■“» ftf &: J \ fflUIIlbir* incfC 4 icd nluriiif «*>■ of InW«titiiFE, J*!*- joj: qa bridltri, i70l prK-rlOtl Oj, .m
+Iu]y> ti8: Ecaircitjf of., ii5 central Spiiul,
 555 i ipriid «ld ia|tuiitan« Oi, JJJ-JSS
 
 CdJtton, in ibeorf 01 K»«™ orifin*. 774 .
 
 - bonln of|. 3 n pillage 4 if H‘^Lpig?niiAEV
 
-in I3II1 crnTUrj-, 400; Jiipfl of, io Ij[h attiton, spB
+in I3II1 crnTUrj-, 400; Jiipfl of, io
+Ij[h attiton, spB
 
 Calllonii; conooErrisl OBtlnicli of i.EtH iteO‘- lurj. 4 llt COOlHwrial LmpomnM Ift Arain IJti oontarj, 361; ComuJalt at ipo
 
@@ -7611,18 +7932,26 @@ dieral dn, S73 .
 
 Cato the Eldefi ajrkullural
 
-mctUeVil iDonaitErai^ 145: quih buar In Fotum, enrtnrAj^ Rou^ lanum(. 19; tjrpiSn Rwiian itlitude [Dwaro
+mctUeVil iDonaitErai^ 145: quih buar
+In Fotum, enrtnrAj^ Rou^ lanum(. 19; tjrpiSn Rwiian itlitude [Dwaro
 
 riavefl, j4i uFurinii pfaetLcof oi, 4 J: WTn[e ajri-ctdttLru tTE 4 iEse, 4 g
 
 Caltk; E^nsliih exportation oC fo Cfinjaan?
-iijtli ccBtur7>, 5^; exported ojf !« t-nnkeo lo Ron'<e, J9' bwM eoTrniod^^ oi Slkuiv Germany, aS?: imoorted to Ro^o flalyT ps: imported iolo Rbino eilie* eenmryj, 517: jndviii-jr in (tjili cftcitury}. 4 B 3 : indnrtrjT. !■“ horwar Cirth-]jth emlwriej), tndortrT of
+iijtli ccBtur7>, 5^; exported ojf !« t-nnkeo lo Ron'<e, J9' bwM eoTrniod^^ oi
+Slkuiv Germany, aS?: imoorted to Ro^o flalyT ps: imported iolo Rbino eilie* eenmryj, 517: jndviii-jr in
+(tjili cftcitury}. 4 B 3 : indnrtrjT. !■“ horwar
+Cirth-]jth emlwriej), tndortrT of
 
 Looilrndy* 444; induiln of Low CcUflt™*
 
-{ I Jtll cemory) F S'*/' tn 4 nOri“l of, I4P1 maitwEx for Mk of, m Axea,. jij; ncuabcr reouiral bj eirly Qqf-_ man fapnily, 67: rtumbera of, a caw blodc^ itiwiaii of Spain. iS': Product*™ of, in Denmark fiJils ctnlpr^), 54 o: vy<>‘ durtmti ftf, in Gotlik Italy, ijo^ prodneiion of. in Ht-dftFmnee (tilb ctntu^), 47 S: niied for uerrififtep IB RoiBBB tiip^a. 5 “- riiaed in ifii! taiaed in /,ITPt "7
+{ I Jtll cemory) F S'*/' tn 4 nOri“l of, I4P1 maitwEx for Mk of, m
+Axea,. jij; ncuabcr reouiral bj eirly Qqf-_ man fapnily, 67: rtumbera of, a caw blodc^ itiwiaii of Spain. iS': Product*™ of, in Denmark fiJils ctnlpr^), 54 o: vy<>‘ durtmti ftf, in Gotlik Italy, ijo^ prodneiion of. in Ht-dftFmnee (tilb ctntu^), 47 S: niied for uerrififtep IB RoiBBB tiip^a. 5 “- riiaed in ifii! taiaed in /,ITPt "7
 
-exrlj monki, T4tt r^ied in leelaiid (Pt^ and fftth eeninryl. ajo; rai»M tn Italy o' Rftfnaii Emmre, Bt raiwnjr of. by 0™^ jriftTirerj in rut f Ifttli reiltHry), of. in Germanic expamion. .S'"- fair of Ri. Cyprian in OotliK Italy, U’ Fold to Roman Empire by barbanan^ 94x crndfi in, at Ronlnax:. 4J93 trade In, at FrETich faSr^ 5 '^Sp UkJ ** paynaCT
+exrlj monki, T4tt r^ied in leelaiid (Pt^ and fftth eeninryl. ajo; rai»M tn Italy o'
+Rftfnaii Emmre, Bt raiwnjr of. by 0™^ jriftTirerj in rut f Ifttli reiltHry), of. in Germanic expamion. .S'"- fair of Ri. Cyprian in OotliK Italy, U’
+Fold to Roman Empire by barbanan^ 94x crndfi in, at Ronlnax:. 4J93 trade In, at
+FrETich faSr^ 5 '^Sp UkJ ** paynaCT
 
 □f feudal duet. 743 .. „ ,,.
 
@@ -7648,7 +7977,8 @@ in Gaul, iraflt miib Getnana, oj; infltunice of on Oerman i^rieollure. «; tnnue
 
 fedupted bj ^tcroviBillfl-iB alb; lorvjxai of., in B-Tiitauy, 304: tribn of, coJonijed in Thraet in R0ma.1i
 
-aa feudal due, 7y: ftblijilion ftf fteeman lo pay, yjJt ^dii rent of mlJeiu, rab; ipoeka oi rent, 734 Ceiix /eiifTpr. t4Jt on pfftfHcrly of « trnufc conneotiun*, yj 5 ... .
+aa feudal due, 7y: ftblijilion ftf fteeman lo pay, yjJt ^dii rent of mlJeiu, rab; ipoeka oi rent, 734
+Ceiix /eiifTpr. t4Jt on pfftfHcrly of « trnufc conneotiun*, yj 5 ... .
 
 Cms jrt«fanflr. sofvile HjiiiT feat, 77 *
 
@@ -7658,11 +7988,14 @@ m'ivDil in Briaoime fcmpire oy Mo 111, iftoi iorenraf of, in Frankidi fcinBoora,
 
 Ceuta: b-erttne* Aratiio comnwrieEa] Miiei'.
 
-I go; commercial CCOler of AflbrO Africa, J 60 -: commereial rcliiioB* with ^
+I go; commercial CCOler of AflbrO Africa,
+J 60 -: commereial rcliiioB* with ^
 
-Htk century, jia; trade Wjik Genoa LD IJth eenlnfj, 550 . . n *
+Htk century, jia; trade Wjik Genoa LD
+IJth eenlnfj, 550 . . n *
 
-Cbaioctioii. Conodl of? attacked abutea of ehurck adminiitralion, yfi; iltcmpied teiHlition of rnonaitcrieii, t4i: probibiiedi clerEy ftoto einflfins in IrliJe, 761 ■djkltmwMU-Marnc; date for fim fair of iftlB eentirnf, 19 G r"lx ^"7. try of, 3941 , otibi °4 sf fa:ra aw JoS. *1*1 ecnier in Widiile Aie*, ji 4 Chatnpasne; afrmilture of, in t*tn century, 105; conupencial aclivttica of, in pth lury, J6&69T eotomercial idraataset dae to loeation of, s**. d4vetapTfttnt of.
+Cbaioctioii. Conodl of? attacked abutea of ehurck adminiitralion, yfi; iltcmpied teiHlition of rnonaitcrieii, t4i: probibiiedi clerEy ftoto einflfins in IrliJe, 761 ■djkltmwMU-Marnc; date for fim fair of iftlB eentirnf, 19 G r"lx ^"7. try of, 3941 , otibi °4 sf fa:ra aw JoS. *1*1 ecnier in Widiile Aie*, ji 4
+Chatnpasne; afrmilture of, in t*tn century, 105; conupencial aclivttica of, in pth lury, J6&69T eotomercial idraataset dae to loeation of, s**. d4vetapTfttnt of.
 
 in I Jib century, 47 *: Genocae mtrehaiu* iu. in IJtb cenlurj, importaBM ,ftE
 
@@ -7670,13 +8003,16 @@ nnrimercE of, 50g; peewk* m. ,^rmi£ fair, 6ft01 pfoduee of. w: fmotpeniy ot, in
 
 ChainpaEiie, Fain of. 43*1 antceedeula ol, 4to- ^nkera al, lO ulli century, 4 -i 3 . eauie 0 f decline *f.. ; eourti of, 59?;
 
-date for f-outtJins of, Sfll, decline ot. tB Iltb Hj^uturj, a^'t- SOi: Gruftew ohSTCfiami at fin 11931, 44«E GeriOtW
+date for f-outtJins of, Sfll, decline ot. tB
+Iltb Hj^uturj, a^'t- SOi: Gruftew ohSTCfiami at fin 11931, 44«E GeriOtW
 
 In ijib century, * 59 ? imporianl fiit^, 5P9,
 
-map of. 590; iiaiure and nuoiber of, JOJ, Ftfljp Aufuiru* prot^t* BKHianta td.
+map of. 590; iiaiure and nuoiber of, JOJ,
+Ftfljp Aufuiru* prot^t* BKHianta td.
 
-riie 01 Count* lo deveioinHcnl of, J 97 , SLcmse merebant* iN 471: woolen indntfry aiimnlated by, jgj _ ^r ...,h
+riie 01 Count* lo deveioinHcnl of, J 97 ,
+SLcmse merebant* iN 471: woolen indntfry aiimnlated by, jgj _ ^r ...,h
 
 Cbanpei: eoninierciit importanw * 1 , ift 9 “ cen^ry. rS*, 1691 aacked by Noraetncfi
 
@@ -7691,7 +8027,10 @@ dSlioo* ftt 9 ^..Eb lion ftf FVankixb ebuteb, »bi: to town* of Ibe Roman Empire
 
 Emperor*, 6 ; nnetiOe .of,
 
-466; practice oL by Ss; preacrib^ by 144; preblcrti of Mb eeuturr. i 3 Si
+466; practice oL by
+Ss; preacrib^ by
+144; preblcrti of
+Mb eeuturr. i 3 Si
 
 hiibop*, »o; Mpportfd taitem roonat*.
 
@@ -7713,7 +8052,10 @@ SjSt failed lA aMliah abnK □{ patrODage.
 atyi futeral Tiii« irvmini, jji; five to Chureb, £0; Cifu to chorcb. a^:
 ■oititiiErd eqau SO-|It 4 a^ilcip, leial-
 
-iicd tbc ttibc, ay?; tefuJatioo ea trade, ajo; madE SpaoiA Marob a buffer afalntt Hofkfnis ajfr; Eitora] and rojlitatr motivn CO lE^alatieni, lootivei in ODoqueiti,
+iicd tbc ttibc, ay?; tefuJatioo ea trade,
+ajo; madE SpaoiA Marob a buffer afalntt
+Hofkfnis ajfr; Eitora] and rojlitatr motivn
+CO lE^alatieni, lootivei in ODoqueiti,
 
 3ji; orientali eomnwreial reiiiiooi, policy toward royal dao, Mir; rKCivtd atn> bauadAf and £lria f-rMO Iiarur'-ar-itaK'bid,
 ||?S; lEgnlatioD of trade with Sian, aaj;
@@ -7739,7 +8081,8 @@ Italy, *07, jm; uae of mereliaiit abin ja canpaigni.
 
 CbiMen: roraerMH of, by Clonia», Oast ■ale of. lofdii ta gel carb for Cmiadci, jpa; of Spani^b eofflmniiti. 515
 
-Cbartre*, J04; efaUrCh boJlding at ( I ith reO" tury>. _Or 3 ; candittOFT of, in Otb and 50lh centonea, aOjj Fairs of, jcb; pillaged by Ner*e, 374
+Cbartre*, J04; efaUrCh boJlding at ( I ith reO" tury>. _Or 3 ; candittOFT of, in Otb and 50lh centonea, aOjj Fairs of, jcb; pillaged by
+Ner*e, 374
 
 Cbene: bame conffiodily in Sasoo Germany, aPy:^ pE^nCed in Ootbic Italy, uo; prodifCLum of, in He-de^France tcilh etnlurr), ars; prodl^on of, on mnnor, 7j t; an rent on EnonaMie land, dja; trade in, at Freoeb fain, sgj I
 
@@ -7749,38 +8092,59 @@ Arab trade celonlc* in.
 
 3 J commeree
 
-*nh Arabia, 183; drew ipeOie froin Rome^ ea; Iliinian knOwlFdge of, iilk Inda*- ity in, ; ■[*e«l of (rare! ■n, daring Middle Agra, 575; Erade rotlie* lo. In Rnman Nnief, .'j, Middle Ag»
+*nh Arabia, 183; drew ipeOie froin Rome^ ea; Iliinian knOwlFdge of, iilk Inda*- ity in, ; ■[*e«l of (rare! ■n, daring
+Middle Agra, 575; Erade rotlie* lo. In
+Rnman Nnief, .'j, Middle Ag»
 
 J J^i- i 7
 
-Cbineae Empire-; netent of. In Roman timn, as: reluiaaa with Arab^ J7r-7Ji l^iy*lr 3 rj a* iniemaiioiu I eaaie. So-r; a* eial life of Middle Agei, y^i; decline of, ■rJe; inEemaliribal ebarncter of, J-JJ t-botfoei 1 , King of Feriti, ambitioor of, idfi; carwt of, jfi'Sj CbrUlianiEy (iry afro Cnvrcb): appeal to imletariai m Homan timM, 57, applied tn Byiaatine la# by Lea til, lyp; altcmpii af Htoarmiona of \Veada lo, led In ran qtKU by Pmnki, ays; borrowed Idea of pilrfinufei from pagiin*, 141: itapitalirrd by George of Cappadocia, bllboo of Alc\. aodna, 77; eauK* for espnnuioo ef, (iju
+Cbineae Empire-; netent of. In Roman timn, as: reluiaaa with Arab^ J7r-7Ji l^iy*lr 3 rj a* iniemaiioiu I eaaie. So-r; a* eial life of Middle Agei, y^i; decline of, ■rJe; inEemaliribal ebarncter of, J-JJ t-botfoei 1 , King of Feriti, ambitioor of, idfi; carwt of, jfi'Sj
+CbrUlianiEy (iry afro Cnvrcb): appeal to imletariai m Homan timM, 57, applied tn
+Byiaatine la# by Lea til, lyp; altcmpii af Htoarmiona of \Veada lo, led In ran qtKU by Pmnki, ays; borrowed Idea of pilrfinufei from pagiin*, 141: itapitalirrd by George of Cappadocia, bllboo of Alc\. aodna, 77; eauK* for espnnuioo ef, (iju
 
-Cbriifianily fcmiDt obaage in aiptet of. in 4 th oeniury, 47: SHvariiaa of Avira, ajijet OOnVeruOn of Bulgiei, lyfit COnvrrwu of ffkuigariidii, api; movtriiofi of Han' (ity, conaerim .pf Magyari, jiSi
+Cbriifianily fcmiDt obaage in aiptet of. in 4 th oeniury, 47: SHvariiaa of Avira, ajijet OOnVeruOn of Bulgiei, lyfit COnvrrwu of ffkuigariidii, api; movtriiofi of Han'
+(ity, conaerim .pf Magyari, jiSi
 
-cooeeriion of Nemaiii, jo 4 ; {oneoriibei of rotBeraoiaoi n? (rath oniiury). early ir^vidop of, jfi; eHeel m comiiHrce and induatry of RonaD. Empire, jS; effect on decay of Raman arti, jSi enabliilied in Icel 4 *K], ayy; eattmtlcd to Frliia by Franti. *34; oelended to Ireland, 149: bindei^ In
+cooeeriion of Nemaiii, jo 4 ; {oneoriibei of rotBeraoiaoi n? (rath oniiury). early ir^vidop of, jfi; eHeel m comiiHrce and induatry of RonaD. Empire, jS; effect on decay of Raman arti, jSi enabliilied in
+Icel 4 *K], ayy; eattmtlcd to Frliia by Franti.
+*34; oelended to Ireland, 149: bindei^ In
 
 RofYIln Afrini ||; Iffl-portMiaoc &f| lO ISj-
-online Eunjere, ^15^3 ittroductlon of, lO Siaony, 384; 1101114(1004 of reform p of. ba; made olB*^ religion m Africa and effecia, 'JL* ‘ P','?" *1 religion oL barred f rtitl
+online Eunjere, ^15^3 ittroductlon of, lO
+Siaony, 384; 1101114(1004 of reform p of. ba;
+made olB*^ religion m Africa and effecia,
+'JL* ‘ P','?" *1 religion oL barred f rtitl
 
 ow** bolding in Roman Empire, j 8 : modi¬ fication of. by pagua mJu. sc: oriental inflnrniTei on, tJS; peiKtratliM af. tp Cbing in Jib cEnlury, yji; root* of doCfrine* af. f?; ipread of, ta Roman proriaciil ciiiea
 
 in W«|, jiji
 
-Cbrisldanity. Early r becooie* itaEr rellgian a£ Hamin Empire, 7a; eannep of itrengih of, sit rbaractniitica of, in bu, jj; elaib aE doctFin«_of. iii'iib rfurax oam, Po3 eotnpartd to Slolcinn, tl; effect of, aa ineEllza.- iFon, y4t fietara In ipread of, u; importance of town* iDv sd; bw tide oE yj. ^ 4 ; mo™ _74: rtapotia for
+Cbrisldanity. Early r becooie* itaEr rellgian a£
+Hamin Empire, 7a; eannep of itrengih of, sit rbaractniitica of, in bu, jj; elaib aE doctFin«_of. iii'iib rfurax oam, Po3 eotnpartd to Slolcinn, tl; effect of, aa ineEllza.- iFon, y4t fietara In ipread of, u; importance of town* iDv sd; bw tide oE yj. ^ 4 ; mo™ _74: rtapotia for
 
-aprtad of, jdi refiecicd Creeb 4iid Roman ^ibsHpby, £i-ea; aepOTatimi of tlitory anil priciiee, -So; Ebeoriei of, di.Gz; triumpb Oirr pagan I m, JJJ Urban nalute o f, j?
+aprtad of, jdi refiecicd Creeb 4iid Roman ^ibsHpby, £i-ea; aepOTatimi of tlitory anil priciiee, -So; Ebeoriei of, di.Gz; triumpb
+Oirr pagan I m, JJJ Urban nalute o f, j?
 
-aid A^bt io conqneii of Fertia, i8y; ebarged ariEb injury lo eiimmeoce in Roman iimei, jS; conEcnt tonler Modem rule, ifi; in Spain. 45oHitinnilmr^ In f'^Pl by Maatcini, fpij preponderanee in MobamnneiiUn Empire of, lort. rpn irealment of, at time of capture af /erualcm, 411; Trial of, JP Bitbynia fin Itjl, jft Cbri-itraii*. Early: eivie dutin of, enfoeecrl by Julian, yjs fallaciEi H;aneefning life of. 50- ^-c ' fcicial atandmg of, 10
+aid A^bt io conqneii of Fertia, i8y; ebarged ariEb injury lo eiimmeoce in
+Roman iimei, jS; conEcnt tonler Modem rule, ifi; in Spain. 45oHitinnilmr^ In f'^Pl by Maatcini, fpij preponderanee in
+MobamnneiiUn Empire of, lort. rpn irealment of, at time of capture af /erualcm, 411; Trial of, JP Bitbynia fin Itjl, jft
+Cbri-itraii*. Early: eivie dutin of, enfoeecrl by
+Julian, yjs fallaciEi H;aneefning life of. 50- ^-c ' fcicial atandmg of, 10
 
 Chr}riar{tyf±m; alnilipbed in ByaantiTie Kin.
 mre,^ chief indirect tia of R.ftman
 
 Empire, yd' re^iealed liy AnaPIiHa*. lya;
-rreiwcd by .Inutinun* Ifto; ta* on gildl of Roman ffiaiHrc, aj; nied ai tan by (Jiim-UOEbp m I Elly, Iia
+rreiwcd by .Inutinun* Ifto; ta* on gildl of
+Roman ffiaiHrc, aj; nied ai tan by (Jiim-
+UOEbp m I Elly, Iia
 
 Gtryioilaffl, H|. Ji-ho; fanaliciira of, 7JL are-
 * 1 ( 1 ** nrer cwtncil at 4I]« 4 , Di, 70
-(^Ureb. iS'er' uij.t Chrl^ianity)! abuiet of, in PTtb and ivlh cniiuriea^ 6743 ■amlnwr. tratron of tilbe, Cfjj adufUj luetbadi of rnaro, ooi: and ibe Cniudoa, 4’a; and Italcau e^muiiep in latb ocotury, 468; and HHtbrt* _ of Uiddle Afrt. 585; and *wii[ lefi^iiiOD, OySi u agency 01 oeacc Eti 04 b and totb cetiEurie*, military
+(^Ureb. iS'er' uij.t Chrl^ianity)! abuiet of, in PTtb and ivlh cniiuriea^ 6743 ■amlnwr. tratron of tilbe, Cfjj adufUj luetbadi of rnaro, ooi: and ibe Cniudoa, 4’a; and
+Italcau e^muiiep in latb ocotury, 468;
+and HHtbrt* _ of Uiddle Afrt. 585; and *wii[ lefi^iiiOD, OySi u agency 01 oeacc
+Eti 04 b and totb cetiEurie*, military
 
 faeior, fifTt aa ptniiblt sonree of gild, ySo;
 ai refuge OJ traveleife af Middle Age*, 173;
@@ -7816,20 +8180,28 @@ Tiwut of Tolli in GprniM7 fiJlb wpturj-P,
 
 t tj; fiDitieisiii of. *J.iV Itudfllifalioti of.
 
-54 f fiJ 7 ; forbide nunitirrec with Md*- IcTfiJi, t-sfiT froariog: buidtd: wc-alib. of (ijEH «nlw/T, flTj: humanitairiar. aitiiiidc of, in MiddtE Afti, Sas; liiMOf7 of, jlmilfr Id icTular biiiory.^ 5*; imuomooe of Edirt of !slilah to. rfl: inognii»lciicieii .*5^77'.“j ' ftiSuenco of, on flJivalTy,. 7 -:j; Mimic Afic*. fi j 7 ; “iurt price ■ Ibtwy of. *97:
+54 f fiJ 7 ; forbide nunitirrec with Md*-
+IcTfiJi, t-sfiT froariog: buidtd: wc-alib. of (ijEH «nlw/T, flTj: humanitairiar. aitiiiidc of, in
+MiddtE Afti, Sas; liiMOf7 of, jlmilfr Id icTular biiiory.^ 5*; imuomooe of Edirt of !slilah to. rfl: inognii»lciicieii .*5^77'.“j ' ftiSuenco of, on flJivalTy,. 7 -:j; Mimic
+Afic*. fi j 7 ; “iurt price ■ Ibtwy of. *97:
 IDBnuflU'tVfOO by, rutnod mdiialry lO Ko-■nan Erapirr, 471 rn»niTei of, to proptfli ■ood madf in Middle Agn, sjo; nic«i_«ai
 
 favpra and. priviltUfl of, 649; liKdirci-l
 
-id»i regarding li«c of. 674: irvnJwval, «n-(raated wilb fflodern, 0*7; new Trtlljoent ■a ioiltot of foonffinio ftoliCT of. 09b E ikoblo blood in service of, Of,s)E co donuina in Romio Empire, 49E on emancipation of Krfa> Wo^ Boo; on marriage of ma^ potLa] serfa, 745; operation *f aoeiJ fortea oro, 5^1; oppoaitkm lu eTden^on of potiCC iw>i*er of (tDtli-iitb wniurfrsj, Ojo; or. ganrialioa of, m feudal agr, ‘ 6 JOE pilgrim' agea denunded 1 j7+ jPj; jToliiical_ role n(, lO feudal an. 70 $ E pTOMiei war m Rpain, 5 sS 7 pfieatBfflW in, giTm tix eaemirtwai nnder Conslantiue, aa. pmpcrtX rigbti m, frSJ; proieeiitm of Crusadcris. 4^; *f’?K7' fl[iit7 of. bpj; temporaLil^ of, in Itliddje Agei, £4^; KtiLoeti of. in Jeruaal^. 4077 wealth of, in JerusoLetu, 4w; unaiiK to adapt iuelf la mrct new wDnomic ^- diiionis npif7 of uelrly in bioloing
+id»i regarding li«c of. 674: irvnJwval, «n-
+(raated wilb fflodern, 0*7; new Trtlljoent ■a ioiltot of foonffinio ftoliCT of. 09b E ikoblo blood in service of, Of,s)E co donuina in Romio Empire, 49E on emancipation of Krfa> Wo^ Boo; on marriage of ma^ potLa] serfa, 745; operation *f aoeiJ fortea oro, 5^1; oppoaitkm lu eTden^on of potiCC iw>i*er of (tDtli-iitb wniurfrsj, Ojo; or. ganrialioa of, m feudal agr, ‘ 6 JOE pilgrim' agea denunded 1 j7+ jPj; jToliiical_ role n(, lO feudal an. 70 $ E pTOMiei war m Rpain, 5 sS 7 pfieatBfflW in, giTm tix eaemirtwai nnder Conslantiue, aa. pmpcrtX rigbti m, frSJ; proieeiitm of Crusadcris. 4^; *f’?K7' fl[iit7 of. bpj; temporaLil^ of, in Itliddje
+Agei, £4^; KtiLoeti of. in Jeruaal^.
+4077 wealth of, in JerusoLetu, 4w; unaiiK to adapt iuelf la mrct new wDnomic ^- diiionis npif7 of uelrly in bioloing
 
 nciw fiQibniiEb eetiitirkat, 67^; uie of mDT»7 lo alone for ain*-, M?
 
 OlurCli, CtyTantioet eenEraliratioo of, ts7r eoncenlraiion of land in t^ bind* of, 349 ; lent Eleracliui mopev for CondtieSiti, ijJE reloTPis of Leo HE, T^p-So;
 
-reionnrd he I.eo Ilf, IJO, l-Bi; frf'Orm Ot monaillc abmei in fitb centuryK i7J , ’Choieb, Carolingian: lamia of, pilHaged by ILrigandf^ J;49
+reionnrd he I.eo Ilf, IJO, l-Bi; frf'Orm Ot monaillc abmei in fitb centuryK i7J , ’Choieb, Carolingian: lamia of, pilHaged by
+ILrigandf^ J;49
 
-C~hurefa, Early; abuses in, 7^. 77 ; abojea of, eanae for riae of mmastitlitn, 79 ! adoiio-Isiraiion of properly of^ ji, Sa-'SSE admrnirtralion in titral reinon* eoniiolled by laodowno-rs, Bj; affected by Germpnic lOtaaUma, inji aa Land DUf'eT, sj.>: atlempttd rcgbl^i-Qrr of monaaleriei by fjib century r, i+iE all I tilde in ward alflvrry, 61; altilude toward alat'c trade, Bh; eaofea of iroTriiih tiiMi jm 7JE ebaracteriralion of, before and after Conplaptloe, filS; CoLleetcd _tidl taxea, ^lOE eothlitiona of, cause mcutaacEdaiii i^tt* j'OE corruntion in, 7ti: UHitrOl nf, by V ist. gothic King:^ 1 14 ; defrtsJl urfdom atad slarery, fij; dcvelepment of clergy of. drrriopmenl of landed eaUte^ of, Bl-^E d'attibtilion of membeTS of, in Ifomin KOipire, ba: domainal policT of io Italy fytb coptiirjf). iji; (tnna lions to, by rrmpermi, reohomy of, 7 $ 7 ( 5 ; effect of .\naniwn on, St; eflnret of FdicI of Milan on, tiiE effect of persecaEloh of Dioelelian oil, Ojte effect of weaUb on, W, d?. eff'«t on, of giving biabops secular powoTt bji mdDWnHnla ol, 67: eslabl i sbntell c of, causes, of ‘OOPaerrati SOI, 79 L CspiOFioo of.
+C~hurefa, Early; abuses in, 7^. 77 ; abojea of, eanae for riae of mmastitlitn, 79 ! adoiio-
+Isiraiion of properly of^ ji, Sa-'SSE admrnirtralion in titral reinon* eoniiolled by laodowno-rs, Bj; affected by Germpnic lOtaaUma, inji aa Land DUf'eT, sj.>: atlempttd rcgbl^i-Qrr of monaaleriei by fjib century r, i+iE all I tilde in ward alflvrry, 61; altilude toward alat'c trade, Bh; eaofea of iroTriiih tiiMi jm 7JE ebaracteriralion of, before and after Conplaptloe, filS; CoLleetcd _tidl taxea, ^lOE eothlitiona of, cause mcutaacEdaiii i^tt* j'OE corruntion in, 7ti: UHitrOl nf, by V ist. gothic King:^ 1 14 ; defrtsJl urfdom atad slarery, fij; dcvelepment of clergy of. drrriopmenl of landed eaUte^ of, Bl-^E d'attibtilion of membeTS of, in Ifomin KOipire, ba: domainal policT of io Italy fytb coptiirjf). iji; (tnna lions to, by rrmpermi, reohomy of, 7 $ 7 ( 5 ; effect of .\naniwn on, St; eflnret of FdicI of Milan on, tiiE effect of persecaEloh of Dioelelian oil, Ojte effect of weaUb on, W, d?. eff'«t on, of giving biabops secular powoTt bji mdDWnHnla ol, 67: eslabl i sbntell c of, causes, of ‘OOPaerrati SOI, 79 L CspiOFioo of.
 In Roftiaii aociely, Eun cepeuses of, (!dl raploilatioo of obarily of, 70: ettravagaoire in, &o; Aoaneea oif. da-oj; tinaneea a key to Jifbt on pagauitm, 70
 
 Cburrb (cDPt.>! forcr'f to secular adraiiLiatratlOCL by deeJipe of Roman ggineriuiicnt,
@@ -7838,16 +8210,27 @@ Cburrb (cDPt.>! forcr'f to secular adraiiLiatratlOCL by deeJipe of Roman ggineri
 
 f airvf fr'om Cloifts' eo!i"(oest*, I^e ■'ft* mro Memyiiigian*, A4I Itfia lo, i’*
 
-7ii government rrgulitM cJorical ptivi-Ir^ea in, £,$: grotviitig 'uoallb of, b-i: heresy ir, Ro. ft«; iucreaie in proiheiiy of,
+7ii government rrgulitM cJorical ptivi-
+Ir^ea in, £,$: grotviitig 'uoallb of, b-i:
+heresy ir, Ro. ft«; iucreaie in proiheiiy of,
 
 by, M; i ndemniAed liK loDtea io \ Liifofli* by franln^ Sj; invuion of, by rich, *9E landed iTOrcrty of, 821 kgariet to.
 
-6*1 limited spScrc of, 60; ottnuFactorrrof iniola in, jBe lOEeefiiary tcpoeonci of, 7 ^, 77 E monaalieiim in, lj8t murala of, 74 1 multiplication of ofiiwa in, biE Jiflunder of paganHin bys yas pmerved the Ho¬ man traJitloA. loj; problem of adminiftration of prOjwrly in, 76 i property in t*yr'n 3611 t«'wi'f^ 4 * iflciali agency, 6t; pplilioo under fulian, 7J; reCeis^H Tirtt to rooeivc gif la of proi^ty Cm jail, 59 E Kgulaiion of, by Itonornua, U; rclaiioo of Roman oultore to atrengib of, St: relalion to Roman state of, StE -rrliered ^gyirtlao famine [iri £1$, toil reTi Clous leaders of, 75 E renriaali aimnst African Donatiits, it5: rural move in .ub century of, Bj: ainccfc leaden of, 73 : Bs:e of membcraliip of, bjE sociil elLmb^ lUi 70 E spread CO rural region a dovelryped ripht of auVOWBOn io, Sa: sulsordinaitd lo Imslncts by Rishirp oT Alexandria. 77; aitr* plaotod Roman Emtrire aa ruling «Krial forccT 8 a; verdict of bistory on, 741 used foinda from chorcb rstacei lor building of,
+6*1 limited spScrc of, 60; ottnuFactorrrof iniola in, jBe lOEeefiiary tcpoeonci of, 7 ^, 77 E monaalieiim in, lj8t murala of, 74 1 multiplication of ofiiwa in, biE Jiflunder of paganHin bys yas pmerved the Ho¬ man traJitloA. loj; problem of adminiftration of prOjwrly in, 76 i property in t*yr'n 3611 t«'wi'f^ 4 * iflciali agency, 6t; pplilioo under fulian, 7J; reCeis^H
+Tirtt to rooeivc gif la of proi^ty Cm jail, 59 E Kgulaiion of, by Itonornua,
+U; rclaiioo of Roman oultore to atrengib of, St: relalion to Roman state of, StE -rrliered ^gyirtlao famine [iri £1$, toil reTi Clous leaders of, 75 E renriaali aimnst
+African Donatiits, it5: rural move in .ub century of, Bj: ainccfc leaden of, 73 : Bs:e of membcraliip of, bjE sociil elLmb^ lUi
+70 E spread CO rural region a dovelryped ripht of auVOWBOn io, Sa: sulsordinaitd lo Imslncts by Rishirp oT Alexandria. 77; aitr* plaotod Roman Emtrire aa ruling «Krial forccT 8 a; verdict of bistory on, 741 used foinda from chorcb rstacei lor building of,
 
 ClinTch. Frankiab: abuses in lime nf ^ar.
-lemagne of. ajfi-jci ai landed^ pcopcteior, joo; Btlem]iita at orderly ailmiiiisiruiion oE, En Cai^EinsuE] rTtg CbirErnLipit i
+lemagne of. ajfi-jci ai landed^ pcopcteior, joo; Btlem]iita at orderly ailmiiiisiruiion oE,
+En Cai^EinsuE] rTtg CbirErnLipit i
 
-gifts to. j.ni eiviliation factor, aoiE dijcributien of Llliboii''s income by law of, aop; exeoiinien from laKaliou of. »k feu-Haliaacion under Cirobngiaiia. .'jS-jg: foa-(ered industry in Carol ingian era, .aJ'; growing wealth uf, 199-joo; interdieteJ alienatimi of cbuceb lands, you; lands ex-' propTiartd by Cbarlea HbhcL riS’sb; shared in secular affairs in tnoe of Cbarlemagoe, »j*; source* of gffla to, xoo; tilbe Jegalired by ChatEemigne. 237 Cburch. flEFiiiaii; eetate* in Saxony tt“ib cetduryl, 4*4 e ■nHosirliit aelwi^ of (lelfa'
+gifts to. j.ni eiviliation factor, aoiE dijcributien of Llliboii''s income by law of, aop; exeoiinien from laKaliou of. »k feu-
+Haliaacion under Cirobngiaiia. .'jS-jg: foa-
+(ered industry in Carol ingian era, .aJ';
+growing wealth uf, 199-joo; interdieteJ alienatimi of cbuceb lands, you; lands ex-' propTiartd by Cbarlea HbhcL riS’sb; shared in secular affairs in tnoe of Cbarlemagoe, »j*; source* of gffla to, xoo; tilbe Jegalired by ChatEemigne. 237
+Cburch. flEFiiiaii; eetate* in Saxony tt“ib cetduryl, 4*4 e ■nHosirliit aelwi^ of (lelfa'
 
 11 lb century), j¥9 e of In ifCsritprE a rffeeta on, .tot ^ ,
 
@@ -7855,7 +8238,12 @@ Churot, Greek: eauae of Ityeamane Empire a dcelinc, jjiE laxatioffl of, by stale
 
 CenEury), 554-35 . ^ r I
 
-Cblirtb, medieval 1 borrowed Imb torm ot eonfesaional and penaoce. isi-34; comraercial artivjiies of, aiaE cmUtoI of toduiUy by f9tb ceotoryl, jfis: escESilve filcJsty of, taB: feildnliaatiou of, /tlE ownrr of waves, SiSj USE nf Statfetical docnmenti by, ajO Cbiinrbes; built and mainlained by F^nmat Ricbopo. aoo; huilt by ruining Roman imildingi, uB; cbarJCtcr of ODaslrurtioo of, in Middle Ages, fiy'E dcvelofmcnt of, in Roman limei. - 67 : dcvelnnmeni of arcpi, teelure of, En Saton Germany^ jgo; m-ection of, in Ciermany li4tb'E3tb ceatuneitt, increSie of, eomporeil vHth poijiuU-1'iou ristb-l5lb CrntllriM.). Sfls: rtiaillUintd by THpaoy lU Rome fjtb eento^S, tiel nomoera builE in 4lh eeorory, »-og; ot Normandy. 4? 31 richi;' of, a eSuie Qt
+Cblirtb, medieval 1 borrowed Imb torm ot eonfesaional and penaoce. isi-34; comraercial artivjiies of, aiaE cmUtoI of toduiUy by f9tb ceotoryl, jfis: escESilve filcJsty of, taB: feildnliaatiou of, /tlE ownrr of waves,
+SiSj USE nf Statfetical docnmenti by, ajO
+Cbiinrbes; built and mainlained by F^nmat
+Ricbopo. aoo; huilt by ruining Roman imildingi, uB; cbarJCtcr of ODaslrurtioo of, in Middle Ages, fiy'E dcvelofmcnt of, in
+Roman limei. - 67 : dcvelnnmeni of arcpi, teelure of, En Saton Germany^ jgo; m-ection of, in Ciermany li4tb'E3tb ceatuneitt, increSie of, eomporeil vHth poijiuU-1'iou ristb-l5lb CrntllriM.). Sfls: rtiaillUintd by THpaoy lU Rome fjtb eento^S, tiel nomoera builE in 4lh eeorory, »-og; ot
+Normandy. 4? 31 richi;' of, a eSuie Qt
 
 inva-iLon flt SfM[dn4 191: Ronil.Ti4 tlnpciitnl hv Cpnsl-rt. ,
 
@@ -7866,38 +8254,74 @@ INDEX
 
 S64
 
-Ciiurcima Order: derclopiiient of (utk ccnturr). 603 : cooeoniic odoptability of, in litii centunr, 6 Jt; exiled from Gcrmonr (i 3 th centnnr). 614 : refueed to occept Krfi xs etMlowracnU, 681 : return to Gcnnanr of (in ii 77 )» 614
+Ciiurcima Order: derclopiiient of (utk ccnturr). 603 : cooeoniic odoptability of, in litii centunr, 6 Jt; exiled from Gcrmonr
+(i 3 th centnnr). 614 : refueed to occept Krfi xs etMlowracnU, 681 : return to Gcnnanr of (in ii 77 )» 614
 
 Ceterciuu: africtUturxl fuactioni of. 6jo;
-•nd road main t e n a n ce in Middle A«ea, S^Sl at acriculturifta, 610 ; cnrilUinf function of. in flimcar^ (leth century). $ 34 ! cot* onixing and tnoneering ciiaracter of, 611 : conatructive luactioos of. 146 : decay of (ixth century), (> 43 : devdopmcnt of wool* growing in by. 309 : diKovcry of
+•nd road main t e n a n ce in Middle A«ea, S^Sl at acriculturifta, 610 ; cnrilUinf function of. in flimcar^ (leth century). $ 34 ! cot* onixing and tnoneering ciiaracter of, 611 : conatructive luactioos of. 146 : decay of
+(ixth century), (> 43 : devdopmcnt of wool* growing in by. 309 : diKovcry of
 
-•dvcr in the ^xebuge by (ixth century), SX 5 ; foreign trade of (1318 centunr), 6 x 1 : increaaed pronerity and caaUc boildiog of, 6 x 3 : land reclamation work of. 61 s. 616 : organixation of workera on laiulf of, 619 ; pirMUCtioo of boraea by. 61 S: proapenly of, 6 xx; reforming character of. 608 ; aeroile origin of. 678 ; aettle fartbect eAtrm po«t of German colonixation in Poland (in ii 7 S)i 613 : arorfc of irrigalioa in Lombardy W. 446
+•dvcr in the ^xebuge by (ixth century),
+SX 5 ; foreign trade of (1318 centunr), 6 x 1 :
+increaaed pronerity and caaUc boildiog of, 6 x 3 : land reclamation work of. 61 s. 616 : organixation of workera on laiulf of, 619 ; pirMUCtioo of boraea by. 61 S: proapenly of, 6 xx; reforming character of. 608 ; aeroile origin of. 678 ; aettle fartbect eAtrm po«t of German colonixation in Poland (in ii 7 S)i 613 : arorfc of irrigalioa in Lombardy
+W. 446
 
-Gtiea (Set tite. Towna): biabm in Roman Empire given power in, by Juatinian, 6$: cbaractcnatica of, in Frankiab Gaul, xio*ii: decline of. 33, 44; flouriabed in aoutbem Arabia, 183: gilts to, by citixena in Ro¬ man timea, 44; importance of, to early churcb. 36; increase of (from 1100-1300). 787; origins and growth of. in Russia. 340- 411: rkbea of, a cause of Moslem inva¬ sion of Spain. 191: rise of. in Germany as comparra with the United States, free: of Germany and Italy, 784: Saltan German: development of freedim of, X97;
+Gtiea (Set tite. Towna): biabm in Roman
+Empire given power in, by Juatinian, 6$:
+cbaractcnatica of, in Frankiab Gaul, xio*ii:
+decline of. 33, 44; flouriabed in aoutbem
+Arabia, 183: gilts to, by citixena in Ro¬ man timea, 44; importance of, to early churcb. 36; increase of (from 1100-1300). 787; origins and growth of. in Russia. 340- 411: rkbea of, a cause of Moslem inva¬ sion of Spain. 191: rise of. in Germany as comparra with the United States, free: of Germany and Italy, 784: Saltan
+German: development of freedim of, X97;
 Slavic origin of numeroua frontier, 5x5;
 walling of, in Roman Empire, 46
 
-City: character and number in Ciermany in ijtb century, Sts; conflict over caaala. 446; decline of. in aoutbem France due to Albigensian crusades, 491; desire of, (or free¬ dom in Germany (ijtb century), 513: de¬ velopment of. in France (ia-t3tb century), 47^8; development of, in Lombardy, 443: eflorts of. to protect merebania, 371; free¬ dom of, in North Italy, (ixtb century). 468; Italian, in Crusading effort. 436: life in Spain. 599: modem, as doclopment of Medieval city, 783: restora¬ tion of. in southern France after Albieen-■ian Crusades, 491: strength of, in Ger¬ many (13th century), 514; taxes in Roman Emfnre. x6
+City: character and number in Ciermany in ijtb century, Sts; conflict over caaala. 446; decline of. in aoutbem France due to Albigensian crusades, 491; desire of, (or free¬ dom in Germany (ijtb century), 513: de¬ velopment of. in France (ia-t3tb century), 47^8; development of, in Lombardy, 443: eflorts of. to protect merebania, 371; free¬ dom of, in North Italy, (ixtb century). 468; Italian, in Crusading effort. 436: life in Spain. 599: modem, as doclopment of Medieval city, 783: restora¬ tion of. in southern France after Albieen-■ian Crusades, 491: strength of, in Ger¬ many (13th century), 514; taxes in Roman
+Emfnre. x6
 
 r*ity-lraguea. tee Leagues. Gty
 
-Civilixation: and Crusades, 4331 breakdown of Roman, in Lombardy (from iioo-mi>o), 444: character of feudal. 703; created by feuoalism. 703; character of, in southern France (13th century). 489: chivalry in feudal, yxi: development of Danish (ixth century). 340: east and west (lolb cen¬ tury). 380: effect of early church on, 74- 73; feodal, bed; feudal in time of war, 717; fendalism creates new (from 1130- 1x50). rot: fragile, of Moorish Spain, 380; high character of, in Spain (Sth-iilh centuries), 347; influence of Arabic and Byxantine, 433: influence of French, on Hungary (ixih century): 334: influence of Saracen, on chivalry. 7x1: Vnight in feudal, 7xa: manorial, 749: Norman, in SicUr, 4Sx: of Bohemia (ixtb-i3th centuries), 336; of Christian S^n. 333; of feudal peas¬ antry, 74x: of herdsmen in central Spain, SSb; of Sweden in tith century. $4$: on ship board diflereni than on land in Middle Ag^ 379; r6le of faira in medieval, 389;
+Civilixation: and Crusades, 4331 breakdown of Roman, in Lombardy (from iioo-mi>o), 444: character of feudal. 703; created by feuoalism. 703; character of, in southern
+France (13th century). 489: chivalry in feudal, yxi: development of Danish (ixth century). 340: east and west (lolb cen¬ tury). 380: effect of early church on, 74- 73; feodal, bed; feudal in time of war, 717; fendalism creates new (from 1130- 1x50). rot: fragile, of Moorish Spain, 380; high character of, in Spain (Sth-iilh centuries), 347; influence of Arabic and
+Byxantine, 433: influence of French, on
+Hungary (ixih century): 334: influence of
+Saracen, on chivalry. 7x1: Vnight in feudal, 7xa: manorial, 749: Norman, in SicUr, 4Sx: of Bohemia (ixtb-i3th centuries), 336; of Christian S^n. 333; of feudal peas¬ antry, 74x: of herdsmen in central Spain,
+SSb; of Sweden in tith century. $4$: on ship board diflereni than on land in Middle
+Ag^ 379; r6le of faira in medieval, 389;
 
-Civilixatioa (conf.): ruraL of Middle Ages, 7x7: Saxon, in Cermany (ixth century), 335 Gvilixation. Roman: cited by TertuUiaa, 6;
+Civilixatioa (conf.): ruraL of Middle Ages, 7x7: Saxon, in Cermany (ixth century), 335
+Gvilixation. Roman: cited by TertuUiaa, 6;
 
-relation of. to devrioproent of heresy, 81 Civilixatioas: reason (or death of, 34 Class: division of feudal age. 707, 70^ 709: dtvisiooa of feudal soci«t7, 7^: rise of. struggle in Middle Ages, 783 Clergy: and Islam. 4 m: avarice of, in 13th century, 687: henrbciarica of Charles the Bald's commercial legislation. X63; bnital treatment of slaves by. 86: Byxantine goveramcrit used Greek, in Italy, ixo; con¬ trolled Visigothic Spain, its; decline of. among Merovingian Franks, 130; feudaliration of. in Italy ^Tth cenutry), 131; fo¬ mented dissension in OKhic Itsly. ixi; hostility of. toward rise of towns, M3; in Norman Sicily. 454; land of. in 9th century, 650; numhen of. increased by eco¬ nomic conditions (ttk century). 117; of Italy supported by Papacy in 7th century, 134: tax exemptions of. in Roman Empire. 46; sveahh of, in 9th century. 6eo Clergy. Byxantine: opposed Leo Ill's land reforms, 180
+relation of. to devrioproent of heresy, 81
+Civilixatioas: reason (or death of, 34
+Class: division of feudal age. 707, 70^ 709:
+dtvisiooa of feudal soci«t7, 7^: rise of.
+struggle in Middle Ages, 783
+Clergy: and Islam. 4 m: avarice of, in 13th century, 687: henrbciarica of Charles the
+Bald's commercial legislation. X63; bnital treatment of slaves by. 86: Byxantine goveramcrit used Greek, in Italy, ixo; con¬ trolled Visigothic Spain, its; decline of. among Merovingian Franks, 130; feudaliration of. in Italy ^Tth cenutry), 131; fo¬ mented dissension in OKhic Itsly. ixi; hostility of. toward rise of towns, M3; in
+Norman Sicily. 454; land of. in 9th century, 650; numhen of. increased by eco¬ nomic conditions (ttk century). 117; of
+Italy supported by Papacy in 7th century, 134: tax exemptions of. in Roman Empire. 46; sveahh of, in 9th century. 6eo
+Clergy. Byxantine: opposed Leo Ill's land reforms, 180
 
-Clergy, early: avarice of. 73; church law (orb^e trade to, 76; effect of heresies on numbers of, 87; emoluments of, 66; ex¬ emption from tustion increased numbers of. 64financial abuses of, 76: hated by muvincial masses, 81: loss of privileges by, under Julian, yx; privileges of, erabtrrassrd Roman Empire. 65; Roman Em¬ pire regulated privileges of, 65; sslary of. came from church eststes, 83; used simony to gain office. 79
+Clergy, early: avarice of. 73; church law
+(orb^e trade to, 76; effect of heresies on numbers of, 87; emoluments of, 66; ex¬ emption from tustion increased numbers of. 64financial abuses of, 76: hated by muvincial masses, 81: loss of privileges by, under Julian, yx; privileges of, erabtrrassrd Roman Empire. 65; Roman Em¬ pire regulated privileges of, 65; sslary of. came from church eststes, 83; used simony to gain office. 79
 
-Clergy, _ Frankish: chief users of Oriental luxuries. ao9; copied Carolmcian system on domains, xx6; cultivated vine, J31; fo*- lered gmeroaity to Church, xoo; improved Wine culture, xix; jealousy of secular toward regular. a3o, 630; oppose Benedic¬ tine monasticism, 84
+Clergy, _ Frankish: chief users of Oriental luxuries. ao9; copied Carolmcian system on domains, xx6; cultivated vine, J31; fo*- lered gmeroaity to Church, xoo; improved
+Wine culture, xix; jealousy of secular toward regular. a3o, 630; oppose Benedic¬ tine monasticism, 84
 
 Clergy: rivalry between regular and secular.
 
 Ooth (See mito Textiles): English export of. to Normandy (ixth century), 514: ex¬ tent and value of, 467; Flemish: trade in, through Dapaumc. 484; importance of man¬ ufacture of. in Midi (ijth century). 483; imported Into Austria (ijlh century), 331;
-Lombard trade in, with Levant (ixth century), 4^: manufacture of, 467; man¬ ufacture of. in southern France (ixth century), 488; peasant production of. 618: sale of. at Lendit Fair. 388; trade of Bergen in (i3ih century). 343; trade nf Nxrbonne and Bou*ia in (ijth century), 486: Irate in. al Bruges (lyih century), 505: used as payment of femlal dues, 743; vfoolen: mariufacture of, in Florence, 463 Cluniscs: attitude toward serfdom (ixth century), 680; development of, (toth cen¬ tury, 6oj; economic decline of, 671; idealiicd war on IsUm, 390; in England (ixth e«*tury), 309; luxury of, 6x7; radical en¬ forcement of celibacy by, 66a; refornung aim of, (loth century), 608 Cluny, Order of; aristocratic character. 680;
+Lombard trade in, with Levant (ixth century), 4^: manufacture of, 467; man¬ ufacture of. in southern France (ixth century), 488; peasant production of. 618: sale of. at Lendit Fair. 388; trade of
+Bergen in (i3ih century). 343; trade nf
+Nxrbonne and Bou*ia in (ijth century), 486: Irate in. al Bruges (lyih century), 505: used as payment of femlal dues, 743; vfoolen: mariufacture of, in Florence, 463
+Cluniscs: attitude toward serfdom (ixth century), 680; development of, (toth cen¬ tury, 6oj; economic decline of, 671; idealiicd war on IsUm, 390; in England (ixth e«*tury), 309; luxury of, 6x7; radical en¬ forcement of celibacy by, 66a; refornung aim of, (loth century), 608
+Cluny, Order of; aristocratic character. 680;
 
-organixation as feudal knigbts. 7x3 Cobirnx, 314; commercial importance of.
-(toth centurO. 484; grosrtk of. apS; mili¬ tary pMt in Roman times, 13; tolls of, 505 Codex; of Lubeck, Bremen, and Wis^. 433 rode of Tustinian, tee Justinian Code of CotMge: Byrsntine, the ■tandard In Europe of 9 th century, yye. 415; Byxantine coins used by the Ilnlian tradm (loth-illh centunca), 330; Carolingian system, axo;
+organixation as feudal knigbts. 7x3
+Cobirnx, 314; commercial importance of.
+(toth centurO. 484; grosrtk of. apS; mili¬ tary pMt in Roman times, 13; tolls of, 505
+Codex; of Lubeck, Bremen, and Wis^. 433 rode of Tustinian, tee Justinian Code of
+CotMge: Byrsntine, the ■tandard In Europe of 9 th century, yye. 415; Byxantine coins used by the Ilnlian tradm (loth-illh centunca), 330; Carolingian system, axo;
 
 INDEX
 
@@ -7912,38 +8336,61 @@ variety of, in Jeniaaletn, 404
 Colltifio: at aourcea of giida, 788; continnalion of, in Conatantinople, 336; organjtation of, in Beaaatinc Empire. 167; univeraality of, ad _
 
 Cologne: aa Roman military poat, 15; com* mcrcial center of Saxon Cennany, 487; commercial importance in loth century, 484: due to Norae ineaaiooa. aag; derelopment of. to free cite. *971 Mrif Fntmn mcfcbanta at. aaa; fortified epiteopal city, a86; ^da of. in lath century, $01; rwa of, •Tteelmen** in. 574; growth of, * 97 - 98: in (>rnian Hanae at LoodM (in 1157).
-S08; increaaed population of in lath cen* tury, 409; paeement in (i3th century), 787; prteikgea granted to, 07 John (in S09: peonta by Franoa l‘a treat¬ ment 01 Mama (in 1163), 510; reaaon for Goelf aympathy of (latb centniy).
+S08; increaaed population of in lath cen* tury, 409; paeement in (i3th century), 787; prteikgea granted to, 07 John (in
+S09: peonta by Franoa l‘a treat¬ ment 01 Mama (in 1163), 510; reaaon for Goelf aympathy of (latb centniy).
 Sit; rival of Hanae for Ei^ith trade (ijtb century). 530; atudy of town government by, tin 1396). 781; trade with
 
-Engliah Ooth century), 306: trade with England (lath century', 508: trade with Utrecht (13th century), 506; wall of (in laSi, Sho; weavera* gild at iith century,
+Engliah Ooth century), 306: trade with
+England (lath century', 508: trade with
+Utrecht (13th century), 506; wall of (in
+laSi, Sho; weavera* gild at iith century,
 
 cXL te: diaappeared from Byxantinc Empire in 8th century, lyfi; origin, nature, and extenaioa of, in Roman Empire, 49
 
 Cotomi: aa origin of aerfa. 744; •• worker* on Roman villa, 730; became aerfa, 50; condition of, in Bvuntinc Empire of fitb century, 168; could not be enalavcd in Ro¬ man tunca, 50; German, planted on Roman deaerted l^da, forming hast* of serfdom, 96-97; Lombnrda reduced proprietor* to, 147; legal Btatua of, in Roman timet, 49 * 50; mentioned by Pliny, 36; Slav* a*, in Ryiantioe Empire, 174; social atatua of, in Roman time*, so
 
-Coloniiation: check of Germany (13th era* tury). sta; desire for Cistercian Orders to care tor, fitt; development of German fptb'ioth eenturfes), 518; early Germans in Roman Empire, 9$; forest in (lath cen¬ tury), 7 s 8; foater^ by Roman Empire, y;
-Franks in Spanish March by Charlemagne, 336: Genoese at Raffa, 444; influence of feudalism on (lath century), 543; Loula the Pious in Spanish March. 457: mon-Bsterie** roles in. 609: of Norae in Nor¬ mandy, ayfi: of East Germany by Franks, 434, 43$; of Han On 1066), cao; of Norae pcMica, aya ff.; of Provence alter Saracenic raida, 311*14; promoted by monaaterica. 146: Saxon, by Dotcb, 39a; aUrted by cfumdes. 391
+Coloniiation: check of Germany (13th era* tury). sta; desire for Cistercian Orders to care tor, fitt; development of German fptb'ioth eenturfes), 518; early Germans in
+Roman Empire, 9$; forest in (lath cen¬ tury), 7 s 8; foater^ by Roman Empire, y;
+Franks in Spanish March by Charlemagne, 336: Genoese at Raffa, 444; influence of feudalism on (lath century), 543; Loula the Pious in Spanish March. 457: mon-
+Bsterie** roles in. 609: of Norae in Nor¬ mandy, ayfi: of East Germany by Franks, 434, 43$; of Han On 1066), cao; of Norae pcMica, aya ff.; of Provence alter Saracenic raida, 311*14; promoted by monaaterica. 146: Saxon, by Dotcb, 39a; aUrted by cfumdes. 391
 
 Coloniiation. German: cbcck of. $ 34 ; devel¬ opment of. si8: in iJtb and 1310 cratniies, 499 . S>fi; beyond Elbe. $43; in Bohemia.
-S 3 S. S3fi: in the Northeast (latb century), 343; In Poland. 538. $39; in the Southwest, S<i, saa; in Sileaia. $15; on the Baltic.
+S 3 S. S3fi: in the Northeast (latb century), 343; In Poland. 538. $39; in the Southwest,
+S<i, saa; in Sileaia. $15; on the Baltic.
 Sii; aometimea preceded by pioneer, 547;
 stimoiated by war of Investiture, s**
 
 Colony: ancient Greek, in Black Sea, 447;
-character of population of. in (Cennany in 14 th and 13th centuries, 317; (Thriatian, in Syria (lath ccntuiy), 399; Cistercian, in Russia, 641; Danish merchant, in tith century, 311; first German, in Bohemia (iith century), 336; foundation of Venetian empire, 438: Graocae, in Crimea, 443: of Ancona in East. 444: of Florence, in Acre. 444: of Lucca in Acre. 444; of Siena ia Acre, 444: government of Italian. 4 i»l Hungarian, at Constantinople (iilh cen¬ tury), 333: V'enetiant at Aiof. 419: Venke in i 4 th century, 419
+character of population of. in (Cennany in 14 th and 13th centuries, 317; (Thriatian, in
+Syria (lath ccntuiy), 399; Cistercian, in
+Russia, 641; Danish merchant, in tith century, 311; first German, in Bohemia
+(iith century), 336; foundation of Venetian empire, 438: Graocae, in Crimea, 443: of
+Ancona in East. 444: of Florence, in Acre.
+444: of Lucca in Acre. 444; of Siena ia
+Acre, 444: government of Italian. 4 i»l
+Hungarian, at Constantinople (iilh cen¬ tury), 333: V'enetiant at Aiof. 419: Venke in i 4 th century, 419
 
 Columhan, St: career of. 134; on Irish com¬ merce, 148; preacriptiona of. form baaia of BeoeiUctine Role, 14^
 
 Columrlta: influence on agmultural writers of Seville. 548; life and writing* of. 30:
-Roman writer on agriculture, 19; tnflucocc m^eval monaiterie*. 145 Comacebio: overshadowed by Venice, 319;
+Roman writer on agriculture, 19; tnflucocc m^eval monaiterie*. 145
+Comacebio: overshadowed by Venice, 319;
 
 trade of, 439 - . •
 
-Commcodaiion: *0001 necessity in 9th cen¬ tury, 454; theory of, 700 Commerce fSt* alxo Trade route*): and law of wreck, 581; and rise of free cities 44 *! based on agriculture ia Italy in 7*h cratury, 134; bond between Europe and Aaia, 135; Church fails to keep pace with deyela3iment of. in ttth and I 4 th centunj^ 694; Cistercian development of, 640; Ci^ tercian regulation of, 618: condition of, in Kingdom of Jerusalem (in >im), connection of early clergy with, 76; crushed by feudal toll* in 7th cratury, 147; dcvc i oprorat of, in t4th_ and t3m centuries. 493: diftcultics of internal, in Middle Age*. 569: during Crusades. 448 ff.; economic basis of medieval, in Rhine tolls, 188: effect of Alhigenaian Crusade on. 691; effect of failure of Third Cruaadc on, 414:
+Commcodaiion: *0001 necessity in 9th cen¬ tury, 454; theory of, 700
+Commerce fSt* alxo Trade route*): and law of wreck, 581; and rise of free cities 44 *! based on agriculture ia Italy in 7*h cratury, 134; bond between Europe and Aaia, 135; Church fails to keep pace with deyela3iment of. in ttth and I 4 th centunj^ 694; Cistercian development of, 640; Ci^ tercian regulation of, 618: condition of, in Kingdom of Jerusalem (in >im), connection of early clergy with, 76; crushed by feudal toll* in 7th cratury, 147; dcvc i oprorat of, in t4th_ and t3m centuries. 493: diftcultics of internal, in
+Middle Age*. 569: during Crusades. 448 ff.;
+economic basis of medieval, in Rhine tolls, 188: effect of Alhigenaian Crusade on. 691; effect of failure of Third Cruaadc on, 414:
 I ith century expansioa of. 696; extent of.
-in 9th and loth centuries, 460*63: extent of, to Champagne fairs, 600; (airs ia Gothic luly, 14 1; fen^acki as ccntcra of. 404; growth of. and the increase of inns, 373; InmortaDee of Midi in. ^84; impor-Unce of temple of Diana to. in Epheana, 57*58; importance of valleva to. 45; imporution of metals to Italy from Spain. 140: increased capiul in ijtb century in. 793; increased participation in (i4th cra¬ tury), 386; ia early monasteries, 141: Hi* fluence of Crusades on, 448, 430: influence of failure of Crusades on, 448; influence on Third Crusade. 414; influence of, on rise of towns, 766; monetary mKhamm of, 431: Norse influence on. 484; Nocm in* vaaiMS and commerce, 470, *75; Norse¬ men as traders, 473: Norsemen in Ireland. 477: of Iceland in 91b century, 478, 480: of Montpellier to t3tb century. 445: papal participation in (7th century), i 3 -t'J 3 : P*f' tiripatra in. by monasteries (r'h century), 147; relation of irilda to. 790: restrictioaa on, by Council 01 Lyons, 443; routes of, followed by early raurcb, 76: Saracen alopped Chriftian trade on Mediterranean until nth cratury, 417: stimulating effects of, 435: trade with Noraemen. 46a-63; trade routes displaced by barbarians. 109: value of Alpine pa*ae* to, 444; via Al¬ pine passe* (in 1300). 444
+in 9th and loth centuries, 460*63: extent of, to Champagne fairs, 600; (airs ia
+Gothic luly, 14 1; fen^acki as ccntcra of.
+404; growth of. and the increase of inns, 373; InmortaDee of Midi in. ^84; impor-
+Unce of temple of Diana to. in Epheana, 57*58; importance of valleva to. 45; imporution of metals to Italy from Spain. 140: increased capiul in ijtb century in. 793; increased participation in (i4th cra¬ tury), 386; ia early monasteries, 141: Hi* fluence of Crusades on, 448, 430: influence of failure of Crusades on, 448; influence on Third Crusade. 414; influence of, on rise of towns, 766; monetary mKhamm of, 431: Norse influence on. 484; Nocm in* vaaiMS and commerce, 470, *75; Norse¬ men as traders, 473: Norsemen in Ireland. 477: of Iceland in 91b century, 478, 480: of Montpellier to t3tb century. 445: papal participation in (7th century), i 3 -t'J 3 : P*f' tiripatra in. by monasteries (r'h century), 147; relation of irilda to. 790: restrictioaa on, by Council 01 Lyons, 443; routes of, followed by early raurcb, 76: Saracen alopped Chriftian trade on Mediterranean until nth cratury, 417: stimulating effects of, 435: trade with Noraemen. 46a-63; trade routes displaced by barbarians. 109: value of Alpine pa*ae* to, 444; via Al¬ pine passe* (in 1300). 444
 
-Commerce, African: importance of Egypt to world, fbo; of Africa with Rome, 9: of Alexandria, 443; of Vandal Africa. 116-17; exporta of early German* to Vanda) Africa,
+Commerce, African: importance of Egypt to world, fbo; of Africa with Rome, 9: of
+Alexandria, 443; of Vandal Africa. 116-17;
+exporta of early German* to Vanda) Africa,
 117
 
 Commerce, Arabian, arr Commerce. Moslem
@@ -7956,49 +8403,75 @@ INDEX
 
 ComnKra, AnUxUiii: dtrvclopiDviit af, ja ijlli
 
-inBwpcr n riK of ^htfjiJIl t0WM m laill e«ltur7t IJ* CMDRwrcv, ^vlganaa: in Stb «fitujr> iTa Cwmarnit, Bjrunttne: La *th mituiTF JJSt in lotb crainrr* aaS-3sr EfTpMa mm niwrci te ConttaniiiH^td 161; kniwr^cc of, Ln faiAArj nf ConibmUapplcF i^-s-r; miriiioue ennvcnem iiYiBf futor ia BjuAiiiac Eioeiirfc (yih wntHir). of
+inBwpcr n riK of ^htfjiJIl t0WM m laill e«ltur7t IJ*
+CMDRwrcv, ^vlganaa: in Stb «fitujr> iTa
+Cwmarnit, Bjrunttne: La *th mituiTF JJSt in lotb crainrr* aaS-3sr EfTpMa mm niwrci te ConttaniiiH^td 161; kniwr^cc of, Ln faiAArj nf ConibmUapplcF i^-s-r; miriiioue ennvcnem iiYiBf futor ia BjuAiiiac Eioeiirfc (yih wntHir). of
 
 Hjnuatiae /uumaria, iSa Ja: *f EjnMnline ExrpL IfiJ.-**! of CwMOatiaOpK. IJiS reform of L« 111, iTfl-**; Rttuii *nd, 343-48; tasei trn, m^sfb a?*:
 
-Er^tv beiveeb Viranm"^' ">0 B^uatme Empire <9EJ>, witb Arab* m ^
+Er^tv beiveeb Viranm"^' ">0 B^uatme
+Empire <9EJ>, witb Arab* m ^
 
 ccfrt'iiiTF jj'"!* , . b 11 X
 
-Commerte, T1 bih* 1 i: deifeiOIKrtnt nnd hLMOfJ of, aa JJlb and EJlh ^rnEnriei, ff, Coniinerrtb EfTptiaa: Eryptiia frain eXpoKa to CcmitaatinoiiJtb t6i-: xaiportinee nt E^rpl to arorW. I*e , , * J ^ t
+Commerte, T1 bih* 1 i: deifeiOIKrtnt nnd hLMOfJ of, aa JJlb and EJlh ^rnEnriei, ff,
+Coniinerrtb EfTptiaa: Eryptiia frain eXpoKa to CcmitaatinoiiJtb t6i-: xaiportinee nt
+E^rpl to arorW. I*e , , * J ^ t
 
-ConEnem. Eadiib; dwlme qf Ai«Jo-French comoierM duHnj arara between France aEid EtiglanA, aa^-a?: lepriaala i^rina prriod of AngJo-Ftroeb fEVafrr for NoiftMEl trade fijth ecntnrT)- 481; of Fraime in Eoih and tieb eentuTiea, jo6^3&7: vith SwnitloavM in qtb cmitttrjf, j?j-?4 CMUiacfcCg EAirapdJi:
+ConEnem. Eadiib; dwlme qf Ai«Jo-French comoierM duHnj arara between France aEid
+EtiglanA, aa^-a?: lepriaala i^rina prriod of AngJo-Ftroeb fEVafrr for NoiftMEl trade fijth ecntnrT)- 481; of Fraime in
+Eoih and tieb eentuTiea, jo6^3&7: vith
+SwnitloavM in qtb cmitttrjf, j?j-?4
+CMUiacfcCg EAirapdJi:
 
 trade. >64^5 ,
 
-Commepce, ntmiBi: iTtfa CEniorr, joj Cemrcicree, FloreniJjie: lack of, hi ijti centorr, eni „ ,, . E ■
+Commepce, ntmiBi: iTtfa CEniorr, joj
+Cemrcicree, FloreniJjie: lack of, hi ijti centorr, eni „ ,, . E ■
 
-Coraucree, Franknat »3, ao^io; iDcrtaaed bx dtportarten of wineE asa^ Ca^ingun foreign cEmima, aaa-aj^ deeline of, niider CarobniUna, aio; dominated bj
+Coraucree, Franknat »3, ao^io; iDcrtaaed bx dtportarten of wineE asa^ Ca^ingun foreign cEmima, aaa-aj^ deeline of, niider
+CarobniUna, aio; dominated bj
 
-Jfwi in QeIi cfELtuiT, ajd'jp; eif'm of Sar¬ acen laJds in ProreiDCe HtaE jie; ceunalon of, into CemaEVy. asj: eeEent of, m CaroCingiio era, jJot iitni laLkmi ai motiTa^ tion of Ouflcmagive'a HnHiqpeBti, aaE; atiailiUiod bj Nprae ifivuiooB, a74'475; trade with Sli»i, lit, aas.j*t with Levant, a?o Comnieree, Frencb: awiStcninr of. in laib eeptnet, 474; benenEed br trrrLtonal anneutiona of PtiiiO AtHOetqi, jSat deciine of. dirring AnglO'frtne'fi war of uu-iaa;, a9i ff.: trilh England in toeJi arid iitb ceoturiea, JisA^joJi in *ine, Jij'if: (rowiii of. during tatb and Ejlb ceatunea, 45^; intprov^^^f cmEiirT, 414: m
+Jfwi in QeIi cfELtuiT, ajd'jp; eif'm of Sar¬ acen laJds in ProreiDCe HtaE jie; ceunalon of, into CemaEVy. asj: eeEent of, m
+CaroCingiio era, jJot iitni laLkmi ai motiTa^ tion of Ouflcmagive'a HnHiqpeBti, aaE; atiailiUiod bj Nprae ifivuiooB, a74'475; trade with Sli»i, lit, aas.j*t with Levant, a?o
+Comnieree, Frencb: awiStcninr of. in laib eeptnet, 474; benenEed br trrrLtonal anneutiona of PtiiiO AtHOetqi, jSat deciine of. dirring AnglO'frtne'fi war of uu-iaa;, a9i ff.: trilh England in toeJi arid iitb ceoturiea, JisA^joJi in *ine, Jij'if: (rowiii of. during tatb and Ejlb ceatunea, 45^; intprov^^^f cmEiirT, 414: m
 
 eut in 13EK Centory, 43); in fte-de-France in uEh etnloiT, 4?s: **. PlSiliP
 
-Auguitua. 483; profit of, nr AlbigaiiMn Cruaade, 4fi4; reprltala in, during period of Anx:1o-Froneb riwalrg for Nortnan trade of Cjtt rctItufTE 4Su tutb ceDlnrr. Jio; tjlh 47-^ . , ,
+Auguitua. 483; profit of, nr AlbigaiiMn
+Cruaade, 4fi4; reprltala in, during period of Anx:1o-Froneb riwalrg for Nortnan trade of Cjtt rctItufTE 4Su tutb ceDlnrr. Jio; tjlh 47-^ . , ,
 
-Comnierce, Friatan: imponane* of early Fritia iu eotKEnrrecE >44 Cottirwrcr. Genoese: and Egypt, 4481 em-EribuEioo of Genoa tn rupunerte. *40: irt eoat liJEh CEotofr), 44$; in Midi, ijth etntUT/, 487; in rreatrrn Europe after
+Comnierce, Friatan: imponane* of early
+Fritia iu eotKEnrrecE >44
+Cottirwrcr. Genoese: and Egypt, 4481 em-
+EribuEioo of Genoa tn rupunerte. *40: irt eoat liJEh CEotofr), 44$; in Midi, ijth etntUT/, 487; in rreatrrn Europe after
 1484, 481
 
 Commefte. Cennuit and German eapanaiqn.
 SiS'e beyond roynl eootnd in Germoy fijtb ccnlury), derelopiuenE uf, m
 
-North Cermanr Cijtli dcntoryl, earir Gertsana with Gaulr Wi early Germana with Mediterranean people*, fiJi eapanalon of, in trth and ijth eenturle*, sot, 547; ftHtered by Safiin kingi. 448 <mi: grvwth of. in 14th and lylb entork^ gio; in BnbeEnla, FoTand. and Sijeiia in lath eenlury. ilBpOTtloee of Ger¬
+North Cermanr Cijtli dcntoryl, earir
+Gertsana with Gaulr Wi early Germana with Mediterranean people*, fiJi eapanalon of, in trth and ijth eenturle*, sot, 547; ftHtered by Safiin kingi. 448 <mi: grvwth of. in 14th and lylb entork^ gio; in BnbeEnla, FoTand. and Sijeiia in lath eenlury. ilBpOTtloee of Ger¬
 
 man rilioa to, IU Ijtb EvnlurTi, JPg;
 
-CfPBicieTee. Germia fevnt.?: inereaie of. in EJtb and 13th ceuturiea, initraal, lotb eeuLurj, 487-88; Lothar III protretioEi pf, in iJi£ eofitury, 500; Encdieyal oOpiani wiih Orient. 490; nte^r^, irEtb Spain, oudieval, whh England, rpgt firoa^Hrity of. in baaon ipiroa, lath eentufj, s'tt viib Italy Is ntb ceottiry, sdj; iuib eentoxT, 084 . ,
+CfPBicieTee. Germia fevnt.?: inereaie of. in
+EJtb and 13th ceuturiea, initraal, lotb eeuLurj, 487-88; Lothar III protretioEi pf, in iJi£ eofitury, 500; Encdieyal oOpiani wiih
+Orient. 490; nte^r^, irEtb Spain, oudieval, whh England, rpgt firoa^Hrity of. in baaon ipiroa, lath eentufj, s'tt viib Italy Is ntb ceottiry, sdj; iuib eentoxT, 084 . ,
 
-Comnsoree, Creeh; eonlTolicd 3 dediierraA<an, isg; lolb eentury, 418 Codiiitrrce. Hatuoatic League; cRorCi of, to eontrol Bailie in 13th century, SJ^ Comnem. ItalLafi; 4S7t baaed on ngTkuTEure in ylb eentury, pj 4; c^uaei of activity of,
+Comnsoree, Creeh; eonlTolicd 3 dediierraA<an, isg; lolb eentury, 418
+Codiiitrrce. Hatuoatic League; cRorCi of, to eontrol Bailie in 13th century, SJ^
+Comnem. ItalLafi; 4S7t baaed on ngTkuTEure in ylb eentury, pj 4; c^uaei of activity of,
 
-loth century, JI7; dcvdopmeol of. m Nortli Italy, 468; n^ert of Iiomian control of ^outbEm Italy and Sieily on, ofrapby ai a factor in, 4*4; importaiipn of rrbeji ED, teo- ill CaEL-E Italy, fain in, toe; inland irade, 437: Itaiion tmde in Olieolal luiuriei fylb cenrUTyl, 134 , Hpal eimuaal of deveiopTnent of, in North Italy. 4^; TeljtiDn of fialy to development of eoniEnmc in soiEilieni France of r.tih cen¬ tury, ataTCry prevtoied development,
+loth century, JI7; dcvdopmeol of. m
+Nortli Italy, 468; n^ert of Iiomian control of ^outbEm Italy and Sieily on, ofrapby ai a factor in, 4*4; importaiipn of rrbeji ED, teo- ill CaEL-E Italy, fain in, toe; inland irade, 437: Itaiion tmde in
+Olieolal luiuriei fylb cenrUTyl, 134 , Hpal eimuaal of deveiopTnent of, in North Italy. 4^; TeljtiDn of fialy to development of eoniEnmc in soiEilieni France of r.tih cen¬ tury, ataTCry prevtoied development,
 
 ipp: town! freed by, from feudal coninil.
 
-Commerce, Lombardi >*8; ItaliJn contoi-ETte in Lombardy, 344.46; of Lombard ciiies, JSO Comoieree, Low Countrleir Flcpniih in tath emtorlei, 303; latb and ijtb eenlurie^, S06, 507
+Commerce, Lombardi >*8; ItaliJn contoi-ETte in Lombardy, 344.46; of Lombard ciiies, JSO
+Comoieree, Low Countrleir Flcpniih in tath emtorlei, 303; latb and ijtb eenlurie^,
+S06, 507
 
 Cemmrcce, Mongol: inflocneo of, in ftllHPO, jjtb eentury+ sjS
 
@@ -8008,16 +8481,34 @@ Coffiffinee. Moileia: Arabian, aeeou Egym.
 tween EoTope and Uobaminedan Enpire.
 ipy.Dl; by eiravan in Arabia. 186; rFm on Moliiimine^li,Ti. extent of, 378'
 
-79; foatered by Araba, 194; blnilrm IrwiE PH itavei, ppp; blotlem^a,. of Spain wiib Fruika of Clurlctnagnc'a lime, 337: pf AtexiTidria oodrr Arab*. IpC-'l of Arabic Afrka, 368^67, 3^0^ t; of flaglidad Kbal-Jfale. 333-641 of Meeea, t86t of Moolecn Empire, 19*1 relaiion to lefnin, 186-87;
-Sariccn, ilopr^ CbriMian trade on ^ledlliiTTaoEan until 11 lb centUpy, ap^; witb China, jyj-ys: with China, Syru. and Africa, tftj-a; with Italy, igo; with NubLani, bani* nf proiprrity of FatinliEe FtJPt, jSj-bS
+79; foatered by Araba, 194; blnilrm IrwiE
+PH itavei, ppp; blotlem^a,. of Spain wiib
+Fruika of Clurlctnagnc'a lime, 337: pf
+AtexiTidria oodrr Arab*. IpC-'l of Arabic
+Afrka, 368^67, 3^0^ t; of flaglidad Kbal-
+Jfale. 333-641 of Meeea, t86t of Moolecn
+Empire, 19*1 relaiion to lefnin, 186-87;
+Sariccn, ilopr^ CbriMian trade on ^led-
+lliiTTaoEan until 11 lb centUpy, ap^; witb
+China, jyj-ys: with China, Syru. and
+Africa, tftj-a; with Italy, igo; with Nu-
+bLani, bani* nf proiprrity of FatinliEe
+FtJPt, jSj-bS
 
-Cotnmeree. neapdlita'D E of Maplei and Sicily (i^ib centnryi, 4;^
+Cotnmeree. neapdlita'D E of Maplei and Sicily
+(i^ib centnryi, 4;^
 
-Corntneree, Norman i effect of Korman ronfrol im E^ommrrce of molheftl July and Sidiy. 31a; rcprifala in ooEftmEToe doitog petiM of Aojpj^Frenct rivilry for Korman iTude (i3tb e«ittity>t 481; i3tb cen¬ tury, J<Tfl
+Corntneree, Norman i effect of Korman ronfrol im E^ommrrce of molheftl July and
+Sidiy. 31a; rcprifala in ooEftmEToe doitog petiM of Aojpj^Frenct rivilry for Korman iTude (i3tb e«ittity>t 481; i3tb cen¬ tury, J<Tfl
 
-CoEnmerce, Norwegiaii; deelteie of. In ijtb cenEurj, ^5; dilrelepfDcDt of, in titb and ijtb eentuiy, $ 4 ^: '^b cenlury, 543 Commerce, Ponvemnian; i4± century, jaS Cvnqieree, ProvcAfol: eSiret of Saracen raldi In ProTence 00 eommcrM, jti; 91b een. tuiy, gyo
+CoEnmerce, Norwegiaii; deelteie of. In ijtb cenEurj, ^5; dilrelepfDcDt of, in titb and ijtb eentuiy, $ 4 ^: '^b cenlury, 543
+Commerce, Ponvemnian; i4± century, jaS
+Cvnqieree, ProvcAfol: eSiret of Saracen raldi
+In ProTence 00 eommcrM, jti; 91b een.
+tuiy, gyo
 
-Cocnmrrce, Roman Imtarial: 3-,26: adniiviatrative leatraioM of, vrith wrnan*, fre-0$: Adriiuople an early ccotrr of, 17; adverce baJancr of trade to OricnE. aa: apHtode of early Germaoi ill, 16; Apuplra a Croler of, wEln GETmany, oS: Augibufg 4 cmEer of, 16; balance ol Oriental trade adverrt to Rome, 40 ; beuriln to. fptun par romcifo,. c; beEeeen Bordeaux aod Syria, ] 3 ’i 4 : Cadia a renter of, it; CailUfc oenler nf African. 01 cauied prttfteriiy, 5 - 6 ; cautea Of deitructioB of, iSl
+Cocnmrrce, Roman Imtarial: 3-,26: adniiviatrative leatraioM of, vrith wrnan*, fre-0$: Adriiuople an early ccotrr of, 17; adverce baJancr of trade to OricnE. aa: apHtode of early Germaoi ill, 16; Apuplra a Croler of, wEln GETmany, oS: Augibufg 4 cmEer of, 16; balance ol Oriental trade adverrt to Rome, 40 ; beuriln to. fptun par romcifo,. c; beEeeen Bordeaux aod
+Syria, ] 3 ’i 4 : Cadia a renter of, it; CailUfc oenler nf African. 01 cauied prttfteriiy, 5 - 6 ; cautea Of deitructioB of, iSl
 
 TKDEX
 
@@ -8025,59 +8516,106 @@ TKDEX
 
 IniHTiKi : «hi'
 
-llnujtUiii pf. under- Germing ta^; Esn-IrolietJ triKKTJKTT Creeet tn HonsKia limit, iS-; ci.rl^ Gteirmn-ii tml, ?*: tSrCt duirtiluillf «1, sB; rn-
+llnujtUiii pf. under- Germing ta^; Esn-
+IrolietJ triKKTJKTT
+Creeet tn HonsKia limit, iS-; ci.rl^ Gteirmn-ii tml, ?*: tSrCt duirtiluillf «1, sB; rn-
 cauiafltd fay Auumiti ut Piut, 4|: pitifit
-pffecl nf. in Cermtqy, 94: inMcjtd tj _K^ tnaa roadt, 15; G»3 Jbc cinlert 9I, iJE fildi -vjleriDcti ind, SIT-at Hafitl in, IEpfuc tnd niny oii. j; hottMity of trader ipcn Id CfariitiM, dattrinc*, Afrw».
+pffecl nf. in Cermtqy, 94: inMcjtd tj _K^ tnaa roadt, 15; G»3 Jbc cinlert 9I, iJE fildi -vjleriDcti ind, SIT-at Hafitl in,
+IEpfuc tnd niny oii. j; hottMity of trader ipcn Id CfariitiM, dattrinc*, Afrw».
 
 Qi ffl central Africa, jjt lit Cyre^ idi' paired fay foUDeLIni ef Conttaitnaapie, ra; rtiTMted in ty Senttem, ^ IrriiM andi 149: Icaliiu conuncfcc in Enpirc,
 
-Bj uariLime aupmcfice, Enccuraied by An' tminui Fiat 4:—br Ctiudia*, 3; fneit pra£is Eq, 4: iparhcti in Koiiiet 4^ of Alia Miner, ip: af Cliiii*,_J5: of ErypE witli Orient tn Roca^n amet, an; nn Red Set, 71T '5! arMniep-
+Bj uariLime aupmcfice, Enccuraied by An' tminui Fiat 4:—br Ctiudia*, 3; fneit pra£is Eq, 4: iparhcti in Koiiiet 4^ of
+Alia Miner, ip: af Cliiii*,_J5: of ErypE witli Orient tn Roca^n amet, an; nn
+Red Set, 71T '5! arMniep-
 
 uan af, j; enintal Irtdc reulet faf Setae, jj; peurtratien nf, into ■Germany, 94:
-Peira a center of, an; prc'Ciainrace of Syria la, iq, zo; r^fnlated Vy Donilian, 4 1 rqnlatlnaa aa Romn frontier*. 11- ■ fa: rextriotHiaa qq, aB; Rlii'ne'Oanabe^ 94; river aad eoait imde af Roman (IjnipLre, j; road irKrm arHl *04 rnuipi, v R^an friia irapor^ 4; Rome and rtr F-iet. 74'^; ftabilired, s; ttorehimse* mt taali of Tiber, 4; tnide' rmiTrl, Tadia, to; Ofi' entaJ., re-ett up ibe Monva, 17; lue af IfltcrirprteTt is, 74; »ilb CmMuy, ts CoraiBnce, SaxHai Ceri&any: fareisn, jSS-I^p;
-PPOfperity of Stxon Gennaa Cawnl, I alb CEn-Iary, J11
+Peira a center of, an; prc'Ciainrace of
+Syria la, iq, zo; r^fnlated Vy Donilian, 4 1 rqnlatlnaa aa Romn frontier*. 11- ■ fa: rextriotHiaa qq, aB; Rlii'ne'Oanabe^ 94; river aad eoait imde af Roman (IjnipLre, j; road irKrm arHl *04 rnuipi, v R^an friia irapor^ 4; Rome and rtr F-iet. 74'^; ftabilired, s; ttorehimse* mt taali of Tiber, 4; tnide' rmiTrl, Tadia, to; Ofi' entaJ., re-ett up ibe Monva, 17; lue af
+IfltcrirprteTt is, 74; »ilb CmMuy, ts
+CoraiBnce, SaxHai Ceri&any: fareisn, jSS-I^p;
+PPOfperity of Stxon Gennaa Cawnl, I alb
+CEn-Iary, J11
 
-Commerce, Sicttian; 45t. 4SV CommeTee, SoanSifa: artklei of, in rotfa^ to itib ecniuriet, ^^o; erutlied by Jatciruan, lit; (kveEapnent of. sjS! SfMteiai, of ^ata in epOtmerDC -wLcb FranVi En. time of Curkmunc, ary; of Cbrittiaa Spain, Sjai: of viti^Dibic Spain, tia; irth oea^ tory, 557
+Commerce, Sicttian; 45t. 4SV
+CommeTee, SoanSifa: artklei of, in rotfa^ to itib ecniuriet, ^^o; erutlied by Jatciruan, lit; (kveEapnent of. sjS! SfMteiai, of ^ata in epOtmerDC -wLcb FranVi En. time of
+Curkmunc, ary; of Cbrittiaa Spain,
+Sjai: of viti^Dibic Spain, tia; irth oea^ tory, 557
 
-Cotliitacrte. Syr-lan and Holy Land, 4J4 Cnmrpcrec, Venetian? dncEojied after Lnm. bard Snvairoia, ild; diinefopfnEBr, -fioo-ITOO, rite of Venice, 100: tpafc Levani' line (Oodi tg -weitem Europe in 9lh cen-' lury, 138; treaty of Venice wlib E-oinbanii, laB
+Cotliitacrte. Syr-lan and Holy Land, 4J4
+Cnmrpcrec, Venetian? dncEojied after Lnm.
+bard Snvairoia, ild; diinefopfnEBr, -fioo-ITOO, rite of Venice, 100: tpafc Levani' line (Oodi tg -weitem Europe in 9lh cen-' lury, 138; treaty of Venice wlib E-oinbanii, laB
 
 Cnrinmerciti r ambiliona of Karmanr in SErily, 4;y; eotporatkma, 449: afganitTticni, formailon nl, 449
 
-Commodut. RWian Enpeeor; Ttld, lariff an Roman impprtatioai from Oriebt, id; uvairtefuEniaa 37 Cnnnmqrti Lav, icf Law Communiira: evEdeneet of, in Early Cermau land tenure, 91
+Commodut. RWian Enpeeor; Ttld, lariff an
+Roman impprtatioai from Oriebt, id;
+uvairtefuEniaa 37
+Cnnnmqrti Lav, icf Law
+Communiira: evEdeneet of, in Early Cermau
+land tenure, 91
 
-Comneni dynatty: attempt* at nfaurab relom oL ys [; -w-eokncaa of later euter# of, 4 s r Como, 3 24; deitfuction of fin 11 ay) , 441 i GcmLa oirrcbanu En ,(.in TidBlI, jca: pfta lo^ by Fiiny, 44? {adcnuifici German mcreuntl rabbed ih (En IJTO), 50>
+Comneni dynatty: attempt* at nfaurab relom oL ys [; -w-eokncaa of later euter# of, 4 s r
+Como, 3 24; deitfuction of fin 11 ay) , 441 i
+GcmLa oirrcbanu En ,(.in TidBlI, jca: pfta lo^ by Fiiny, 44? {adcnuifici German mcreuntl rabbed ih (En IJTO), 50>
 
 Compata: powibly uted fay Aribi, 377: uto □{, in ■41b ccnL'urr nav ifalloo, Syd
 
-Competilinfli ? lild nonimJ of* 79t ComponteJEa: piEgrin and trade raatea to fjjtfa nentnry). 309. jfli CompurgatJant proeeai of. in Salic Eaw, aoy Goacubinc*: cnate luofeoae of Mobatntnedan
+Competilinfli ? lild nonimJ of* 79t
+ComponteJEa: piEgrin and trade raatea to
+fjjtfa nentnry). 309. jfli
+CompurgatJant proeeai of. in Salic Eaw, aoy
+Goacubinc*: cnate luofeoae of Mobatntnedan
 
 populatiM, 194
 
 CamJKfinr: admiiditralar of early cfaurcfai ntalci, manager nf imptrld eatatca^ 5?
 Conrad IJ Ccrtnati Emporot, yiy:, ademniatratirn inllitT- gf, 300; and lolEi in Alpine puwi (in 10J7), 447
 
-Conrad III, Oennaa Emperor,, and gife in mniuaurtea (Eu ju?), dio; atruiglc Tfcitb lE™ry Ibe Lian fictb centnry). S^t Coniai^alnity: oorndetOiilTlDl] of, by Cbu-fcb (in lo&fal, <77
+Conrad III, Oennaa Emperor,, and gife in mniuaurtea (Eu ju?), dio; atruiglc
+Tfcitb lE™ry Ibe Lian fictb centnry). S^t
+Coniai^alnity: oorndetOiilTlDl] of, by Cbu-fcb
+(in lo&fal, <77
 
-CarLseieueei delrelopmmE of ntw iceLiJ, in -oib and lolb eentarka, 6^7 CoumuCE, Fraer of (So ii.8j>t ceaiaenian of Roiitan Law, 445; term* of,
+CarLseieueei delrelopmmE of ntw iceLiJ, in -oib and lolb eentarka, 6^7
+CoumuCE, Fraer of (So ii.8j>t ceaiaenian of Roiitan Law, 445; term* of,
 
 CgnitaniinE, R«naii Eiaprrarj Afrka re^ atared by, ii-i?; attitadc toward pigariam of. 71: cnuira] Lcaiiaa of, in Earteru Em-
 
-§ Er«, ]i 8 t conferred. knigbUy rtmk on mem' era of watermera'a gilu. e; eifECl of, on aociery of early Cbureh, 07; ^rat Ic ave word egfojiL, 40; ya-rr prap^y of mariym la Cburdi, 68; gift* tei Cfaurcb, 67; imiei Edkt of Miun. 64; trgalLzed Cburell armertbip of Batidk 59; mon^ry referma of, 41: refarma of, 47; rrniittea. aiul rrdaoed ujtea of Aeduane, 43; taxei of, 4j; tax. refomn of, 4a: wraagbt revalalLon in Cbatri, JS
+§ Er«, ]i 8 t conferred. knigbUy rtmk on mem' era of watermera'a gilu. e; eifECl of, on aociery of early Cbureh, 07; ^rat Ic ave word egfojiL, 40; ya-rr prap^y of mariym la Cburdi, 68; gift* tei Cfaurcb, 67; imiei
+Edkt of Miun. 64; trgalLzed Cburell armertbip of Batidk 59; mon^ry referma of, 41: refarma of, 47; rrniittea. aiul rrdaoed ujtea of Aeduane, 43; taxei of, 4j; tax. refomn of, 4a: wraagbt revalalLon in
+Cbatri, JS
 
 Coniiantinc Forptyrofealto*. Byiantiim Empergr; iteaia-lbe 4 RnuLui eomDcrec of lolh eeniufTt m*p omde by, JJ*; rc-
 
 cordi Slavanizaidnn of Greece, lys; tent ejnbauy to S!nir^ jjp
 
-Contt*ntino^cT and trade with Egym, 41 if aciacked by Nortemen, 281; actaclied br Varangiani, Jtj'ij; hattfe at, in tiS 5 , 4 i>? besir£M by Nofummedana (tn 717), 179; bulwark of Werinm eiviliaation, 15b;
-Cuialan metebanlf at, in i^cb eeuturr, 363; cotKeAr-um of. to V'etieiian trader*. 43BI: ecMDOpolilan ebaro'Cter^ of. 4i9i lure of, 417: cEiJtare oL in Hunga-ry in ■ alb and ijib centuriet, ^33; dependenit on Fertia for tilk, ifaj; -drtipDi of dur-le* of Anjga an, 4JiS; d^gni of Henry VI on. 457: EgypiEan grain import aerTioe Ig, un^ proved. 164.: -eaemjrtiaa. af, from ta-tn aboliifaed by Juitiiuan, 47; fall of, 1° Fatrrfli Cruudc, 417; fear pf NormaiLi in, 4131 /ondarAi of Maejeiite* and Montprilirr m (iJth reniary). 434: fornpr inerebanE* in, 337: Gettoene dominants m. jjr; GcBoeie trade wiib, duri^ Sceoed Criaiade, 448: impoTiioce of mariPjne mmtipn of, fin port! of Jraill irotn
+Contt*ntino^cT and trade with Egym, 41 if aciacked by Nortemen, 281; actaclied br
+Varangiani, Jtj'ij; hattfe at, in tiS 5 , 4 i>?
+besir£M by Nofummedana (tn 717), 179;
+bulwark of Werinm eiviliaation, 15b;
+Cuialan metebanlf at, in i^cb eeuturr, 363; cotKeAr-um of. to V'etieiian trader*. 43BI: ecMDOpolilan ebaro'Cter^ of. 4i9i lure of, 417: cEiJtare oL in Hunga-ry in ■ alb and ijib centuriet, ^33; dependenit on
+Fertia for tilk, ifaj; -drtipDi of dur-le* of
+Anjga an, 4JiS; d^gni of Henry VI on.
+457: EgypiEan grain import aerTioe Ig, un^ proved. 164.: -eaemjrtiaa. af, from ta-tn aboliifaed by Juitiiuan, 47; fall of, 1°
+Fatrrfli Cruudc, 417; fear pf NormaiLi in, 4131 /ondarAi of Maejeiite* and Montprilirr m (iJth reniary). 434: fornpr inerebanE* in, 337: Gettoene dominants m. jjr; GcBoeie trade wiib, duri^ Sceoed
+Criaiade, 448: impoTiioce of mariPjne mmtipn of, fin port! of Jraill irotn
 
 Egypt, innuencE of.^ on Cbureh.. 434 [
 
-tuUni] mermant colony in (latb eenturj-), Jjo; Long \Vi]]a of, 139: lo«i mflimeree aflrr FirJt Cruwde, 4 t 4 ; paid Inbule Ea Attila, T07: plaEa far SkUian \eiper^ 460; population of, t 37 ; poviiion of, in Rynnr ■jine Epmire, ijit profit* of^ m fadure of Tfafltd Crnaidc. 4 T 7 : rdalitm* of. wub Moor lab Spain ( lolb emiur3^>, 340 ; rtla^ tiaO* nf, WIitfa Venice, 31 9 - 10 , 4iS;^riceti altoeki. ■on, t-po; "applied Suon Germany vritb Orleatai producla 7'po; threaicntd by SuuLj.ni (icth-iiih ecfitutEei), trade
+tuUni] mermant colony in (latb eenturj-),
+Jjo; Long \Vi]]a of, 139: lo«i mflimeree aflrr FirJt Cruwde, 4 t 4 ; paid Inbule Ea
+Attila, T07: plaEa far SkUian \eiper^ 460;
+population of, t 37 ; poviiion of, in Rynnr ■jine Epmire, ijit profit* of^ m fadure of
+Tfafltd Crnaidc. 4 T 7 : rdalitm* of. wub
+Moor lab Spain ( lolb emiur3^>, 340 ; rtla^ tiaO* nf, WIitfa Venice, 31 9 - 10 , 4iS;^riceti altoeki. ■on, t-po; "applied Suon Germany vritb Orleatai producla 7'po; threaicntd by
+SuuLj.ni (icth-iiih ecfitutEei), trade
 
-and rilgtiija rnuten (n (map), .tij; trade af Cyrene impaired by fgundiag nl. Ill Rwnan timer, u; trade nf, in Oriental luxuriei with IiaJy l 7 tfa ',“1
+and rilgtiija rnuten (n (map), .tij; trade af Cyrene impaired by fgundiag nl. Ill
+Rwnan timer, u; trade nf, in Oriental luxuriei with IiaJy l 7 tfa ',“1
 
-trade nf, laxed bv MaiiaiiLiiiedan Kfajijif'i, aa: trade wlib Ro«.i*rn ttoib renlur^l, 346: with Sason Germany, aSS; witfa Sicily. aJi; with Souibent Italy l^jib pcntcLryl, 459; with Venige and Ban,
+trade nf, laxed bv MaiiaiiLiiiedan Kfajijif'i, aa: trade wlib Ro«.i*rn ttoib renlur^l, 346: with Sason Germany, aSS; witfa
+Sicily. aJi; with Souibent Italy l^jib pcntcLryl, 459; with Venige and Ban,
 
 Cot^tt eariy appeaeanie af. 4}'i IukH™ of ftaiian, 432 _
 
@@ -8091,15 +8629,21 @@ R68
 
 INDEX
 
-CoDtfKcli (eoDL^: tbctin in Middle 6 ^-. UK in Middle AiMk 'l 7 oilt''tat 1 U 1 Tcfn^E far wamei] pf fmdiJ »S*r 71^
+CoDtfKcli (eoDL^: tbctin in Middle 6 ^-. UK in Middle AiMk
+'l 7 oilt''tat 1 U 1 Tcfn^E far wamei] pf fmdiJ »S*r 71^
 
 Cimtrti: pf mooiiterin wbp werk,
 
 . *iJ
 
-Copeuhifen/ fpiimlibf pf {.in ii4iJ. 540 Coaper: prtinJc of trade HiUu Arabt^ iBa;
-EDgliilit exerted ti> Nprwndr {ulh «a-S44i Cereub, cxporcrd ui Eorlmd fiitli Miurr!lt JifS; tome conunpdily of SuUMI Gcnnio^, 387^ io Itninaii S[uji]. i?;
-Dlinrd ia ttvedicral Gennoojf, Jpji Rlibfa pf Hoix, ptoduetion ID Sfdib. S4P;
+Copeuhifen/ fpiimlibf pf {.in ii4iJ. 540
+Coaper: prtinJc of trade HiUu Arabt^ iBa;
+EDgliilit exerted ti> Nprwndr {ulh «a-
+S44i Cereub, cxporcrd ui Eorlmd
+fiitli Miurr!lt JifS; tome conunpdily of
+SuUMI Gcnnio^, 387^ io Itninaii S[uji]. i?;
+Dlinrd ia ttvedicral Gennoojf, Jpji Rlibfa
+pf Hoix, ptoduetion ID Sfdib. S4P;
 
 mdr TIP Snnthpni Krwiec Hath eeaiuirJ,
 
@@ -8107,33 +8651,46 @@ mdr TIP Snnthpni Krwiec Hath eeaiuirJ,
 
 Comtpva: aquEdpet bailt la llPtb craidry), »S; ca-pitu of Rpoun prinriDee cf tfiifttnb. ulteriai-r Id: diiHlutiaa of Khali fate of, tiiili centurr], (jc; Cnweie refaiinna witli. 44^; Tumlr ambbtaddDfa. in (is 949>> sso: KWifart pf <iee]i eerlDrrI, fif. Dianafarture of ahiElili m. mp-
 
-derniEr of fiaili nntitrrh 449: oil of^ ia Rdtnza llaMo, Ij; irit of fE^iaptinE %a\T frntrienl in Spain, iia; idt ol ViiiEDihie kinx^ t [ t
+derniEr of fiaili nntitrrh 449: oil of^ ia
+Rdtnza llaMo, Ij; irit of fE^iaptinE %a\T frntrienl in Spain, iia; idt ol ViiiEDihie kinx^ t [ t
 
 Cordovan leather: bLinafartnre' of. 540
 
 Cofddba. Jrr Cord'ori
 
-j: dntrajrHl ^7 ftome, lit Rpser Ti I CMqumt -pf,
+j: dntrajrHl ^7 ftome, lit Rpser
+Ti I CMqumt -pf,
 
-Carperalion: arjtniienE lliat mpfLuiirTj' irai 1 enrparalipn aiirt not indiTiduil. fijji. fijfij tarniaEion of ppniTBereijI, 44O; pilded a* a, 'o BrEintEor Empire, 167: ia Fraalt' ■'■v Kingdom, up; ef town* oF Scniliern Franc* fcjth eentor^). 468; niEaod hr privileiTd raanufppturcn !□ RpmaB Emrii*H 47
+Carperalion: arjtniienE lliat mpfLuiirTj' irai 1 enrparalipn aiirt not indiTiduil. fijji. fijfij tarniaEion of ppniTBereijI, 44O; pilded a* a,
+'o BrEintEor Empire, 167: ia Fraalt' ■'■v Kingdom, up; ef town* oF Scniliern
+Franc* fcjth eentor^). 468; niEaod hr privileiTd raanufppturcn !□ RpmaB Emrii*H 47
 
 CorrnrJorrr. audiipra of banltrupn Roman
 
 rnDtupTidlifieh, 4*
 
 Cprwea: elainiEd by Frodericlc t, 456; eoitqufic gf, by f^oa and Piii <11 th cenr htryl, . 33 *: eofitrglEed by Afriran Arabi. j 66 '—by Sarapcjn. jjA; importanee of.
-Ip Home, o: MoiItoii eep^lleii from (ia 1117I, 4401 Saraeen iltacki op, 417; Saraej^ arltBrnietitt ia, jig; trade of. durins Cruiadcp, 43a
+Ip Home, o: MoiItoii eep^lleii from (ia 1117I, 4401 Saraeen iltacki op, 417; Saraej^ arltBrnietitt ia, jig; trade of. durins
+Cruiadcp, 43a
 
-CofTvVr appearifice gf. in GErgunk Codei, 7 j3; ai culu pf rrunarial tax. 753; ebar-' acter- pf ap feoital lax; 755; eniaoaiinii of lioiMioal fPifatp, 75a; fargiuhe* labor for eatbEitrzl bpiUiny, 474 : lociiT labor Ibji in vi^atda in fetixtal Fnne#. ju: mpiii' UinBd in Enypt by Arabi, 1^; uk of, in Carolipftian aytlm. sur Cost of livifii: effeet of rW of, gn mridet, floi, 803; inereasc In (ittb^uth eeflturka>, *40, ogj
+CofTvVr appearifice gf. in GErgunk Codei, 7 j3; ai culu pf rrunarial tax. 753; ebar-' acter- pf ap feoital lax; 755; eniaoaiinii of lioiMioal fPifatp, 75a; fargiuhe* labor for eatbEitrzl bpiUiny, 474 : lociiT labor Ibji in vi^atda in fetixtal Fnne#. ju: mpiii'
+UinBd in Enypt by Arabi, 1^; uk of, in
+Carolipftian aytlm. sur
+Cost of livifii: effeet of rW of, gn mridet, floi, 803; inereasc In (ittb^uth eeflturka>, *40, ogj
 
-Coitgnt at fairp. efe; it Frrgefi fain. S 44 ‘ in Raifadad Kbatirite. jjj, jjS; in Eunw fijih eentoiy}, 430; m Seiitan, j7s: In >>^ny, 45 ': in Sjrfa, 463; inErvdu^ into Europe by Mporp fleh centbryj'. 547;
-LevaniiOE irade in, 314: prodoced in Arilnp Africa. jWt taipod by Arab«, ili; trade m ladtiti EfTpt fi3Eb petiiurrl, 4^3; bj* nf, aftET Craudei, yai; rii Sktiy {iaib eenturyJ. 431
+Coitgnt at fairp. efe; it Frrgefi fain. S 44 ‘ in Raifadad Kbatirite. jjj, jjS; in Eunw fijih eentoiy}, 430; m Seiitan, j7s: In >>^ny, 45 ': in Sjrfa, 463; inErvdu^ into
+Europe by Mporp fleh centbryj'. 547;
+LevaniiOE irade in, 314: prodoced in Arilnp
+Africa. jWt taipod by Arab«, ili; trade m ladtiti EfTpt fi3Eb petiiurrl, 4^3; bj* nf, aftET Craudei, yai; rii Sktiy {iaib eenturyJ. 431
 
 Cotloa eomp: nmrlwt m, at Kaffi (itili csntniy}, eaa; Roinin tariff laid ou Tmportalion of, \6
 
-CotrlAKO^ French biltorian; intCrOrOLitiOn pf decliite ol Rgme. 44 CouDcili eFaum in, pf ruedieral town, 784:
+CotrlAKO^ French biltorian; intCrOrOLitiOn pf decliite ol Rgme. 44
+CouDcili eFaum in, pf ruedieral town, 784:
 
-cpnipaatipg pf., of modimJ lown, 784 Couiied, I^nleran (in niS): longmit II on ceeirnasl pcal dijtnitiePi, 874 Council pf Aniioch: aitpgfud ahuiea of ebureb nduii niiiraiioD, 7 *
+cpnipaatipg pf., of modimJ lown, 784
+Couiied, I^nleran (in niS): longmit II on ceeirnasl pcal dijtnitiePi, 874
+Council pf Aniioch: aitpgfud ahuiea of ebureb nduii niiiraiioD, 7 *
 
 CduikiI of Carthan (m jgS); forbade alina^ 14P11 of ebureh larirda. aan: merceoary tcudency of canoDi pf, 770
 
@@ -8146,7 +8703,8 @@ CpnBdl of Mifng (in jta): nctlgn on trilhe.
 
 .., 417 .
 
-CpuBcil nl Meanx (In &4*): petition of, ta Charka the Bald. 247
+CpuBcil nl Meanx (In &4*): petition of, ta
+Charka the Bald. 247
 
 Ceuacil nf Kigaea: itiaekrd tirnoBy, 79
 
@@ -8160,7 +8718,8 @@ Conoflp, Franlhicb: diatribuled hy Tnealy of
 Serdgn, ^47; feudalited after death of
 Cha rlemaitie, J44
 
-CtwBfp, CaroHiiBiaB: abuteo of pdieial ppwEr by. Jis: clutie* of, a* royal ollietali, aayt Idle conferred U bEneCoe by Cbarlenwi-iEie,
+CtwBfp, CaroHiiBiaB: abuteo of pdieial ppwEr by. Jis: clutie* of, a* royal ollietali, aayt
+Idle conferred U bEneCoe by Cbarlenwi-iEie,
 
 j-w
 
@@ -8170,11 +8729,15 @@ Courier: pyxtem nod tpeed of, in Middle
 
 Asea, 573
 
-Courl*: at preneb falra, <98: '^arly bamniaf, Jli; riio of cwauereial, 4jr toarfiinier, near term fOr pOUlotry pf I3tb ecDinry. jw
+Courl*: at preneb falra, <98: '^arly bamniaf,
+Jli; riio of cwauereial, 4jr toarfiinier, near term fOr pOUlotry pf I3tb ecDinry. jw
 
-Credit, Intera pf: development of. 436 Credit pytEcBi, of Uyzanlinc Empire, defee ijve, Lfi'o
+Credit, Intera pf: development of. 436
+Credit pytEcBi, of Uyzanlinc Empire, defee ijve, Lfi'o
 
-CrcD^a, 174 j eeuiei □( rise pf, 4391 deva*- lation ol, caused by irpr* between PbfK and ^Eniperor, 4 58: retained by Hyrantioe Empire from Lombardi^ walt^ 1171 wan of (tJib centuryl, 440 Crete: caiHured by nyrantine Empire (roth
+CrcD^a, 174 j eeuiei □( rise pf, 4391 deva*- lation ol, caused by irpr* between PbfK and ^Eniperor, 4 58: retained by Hyrantioe
+Empire from Lombardi^ walt^ 1171 wan of (tJib centuryl, 440
+Crete: caiHured by nyrantine Empire (roth
 
 e™tofy I, yfi J; Genoew lalna in, +Jt;
 t rntlian trade ig, 4i|t
@@ -8185,7 +8748,10 @@ Crtuailes^ (TilIdrm•'a, 4J4
 Cruudr. Eirat: ,^dbElI^|^ of f^, 45*; c^ect
 ef, on Eueepc, 408: varied umtive* In,
 
-i-niaade, Egurth: eomiuc tcuI power pf Ven," ■«, 4 S 7 : d'venagg of, by Venke, 41*, Jopei liOi lO,^ 4 'S, i:cvi>l«Ei(Mi in. Levaa-- Imc irade, 419
+i-niaade, Egurth: eomiuc tcuI power pf Ven,"
+■«, 4 S 7 : d'venagg of, by Venke, 41*,
+Jopei liOi lO,^ 4 'S, i:cvi>l«Ei(Mi in. Levaa--
+Imc irade, 419
 
 CruHile of Salul Uuii, 434, 4^,; Etknne
 Etpilclu W| im 13481, 403
@@ -8196,7 +8762,10 @@ OiMBinfTCC of .p.|id lie
 imj Ijnd. 414^ Atiil Itiifcu.q. 47 ii
 
 tauKi pihI resnilti pf, 433; catm of, 3S9;
-eom.plexilT' gf oauiei gf* jBd; pomceraiipn of war by, ,1.90; Hjjt oF, 4129! cfeate dcmagq foe mOiiey, bgfi; deeline gf ebiviJry pf European fervor in, 429: ehect on city life, 431 j—tk-rBiuir, 499 , jjjj—miTlict* of Eorope. 400:—-gigriiaie OUtinevi of monarterLe*. 130;-—sea IraTel, iySf—Godard ol Hvin*, 430:—Wertem eocnigeree, afiat rnErnoeted baEr«l of Araba, I pa; expcnsioti pF Europe, jdjt njHVubos of eottroliye ooniciotiuieu of Middle Agei, yBa; faitore of, 437; im-* prored wettem euliure, 431 : ioHurnec of. On nrfllRiereE, 4J0;—On Ffarruee,
+eom.plexilT' gf oauiei gf* jBd; pomceraiipn of war by, ,1.90; Hjjt oF, 4129! cfeate dcmagq foe mOiiey, bgfi; deeline gf ebiviJry pf European fervor in, 429: ehect on city life, 431 j—tk-rBiuir, 499 , jjjj—miTlict* of Eorope. 400:—-gigriiaie
+OUtinevi of monarterLe*. 130;-—sea IraTel, iySf—Godard ol Hvin*, 430:—Wertem eocnigeree, afiat rnErnoeted baEr«l of
+Araba, I pa; expcnsioti pF Europe, jdjt njHVubos of eottroliye ooniciotiuieu of
+Middle Agei, yBa; faitore of, 437; im-* prored wettem euliure, 431 : ioHurnec of. On nrfllRiereE, 4J0;—On Ffarruee,
 +t 5 :-^B. Loaibard eiiiei, 4j9;.^if|
 toaritlme citici of aautbern Eranoe, 484;
 —OB ri*e pf Modern Europe, nUd building lo JdldiUe A(H;
@@ -8211,22 +8780,30 @@ Cntasdn (coat.): MartrilW* «nd M<y»- pcUicf bcf>«6t by, 4bj; moocy-makCT lor 
 
 796; result of Vcnettaa-(Wnoeae war on.
 
-4ai; reaulu of. for Jews, 394; settlers brouaht to Hunpary by, 334 Crusad^ Albitensian: cause, character and results of (13th century), 480 ff.; caused famine, yda; degeneration ot, ab^r nontic motives in. 689; econom i c evils of.
+4ai; reaulu of. for Jews, 394; settlers brouaht to Hunpary by, 334
+Crusad^ Albitensian: cause, character and results of (13th century), 480 ff.; caused famine, yda; degeneration ot, ab^r nontic motives in. 689; econom i c evils of.
 
-6m: effect of. on cooimene of aoutheim France and Aragon, 561; influence of. in Spain, ss8; new towns and, 78a; result of. for freemen, yio; unity of France and. 49>
+6m: effect of. on cooimene of aoutheim
+France and Aragon, 561; influence of. in
+Spain, ss8; new towns and, 78a; result of.
+for freemen, yio; unity of France and. 49>
 
 Crumde. Second: causes for failure of. 410:
 causes of, 411: conditions in France dur¬ ing. 393: Roger II's use of, 4S3: Ber-
 
-OM as rea^ of. 7^3; trade gains of Q^fioft its* 448
+OM as rea^ of. 7^3; trade gains of
+Q^fioft its* 448
 
-Cruai^. Spanish, 357: rdle of Cluny in. jii Crusade. Third: bisbops in. 637; cause of.
+Cruai^. Spanish, 357: rdle of Cluny in. jii
+Crusade. Third: bisbops in. 637; cause of.
 
 41 1 ; oommercial character of. 41a: effects of, on domain of Richard Coeur de Lion,
 
 479; famine in, 41a; recovery of ,\crc in,
 
-41a; recovery in part of Saladin’s Vic¬ toria of tath century in, 448 Crusade. Wendish: immigration of German population to frontier (in ii4j^. Sa3 Culture: decline of Spanish, after expulsioa of Moors (in 149a), j6o; Hungarian (latht3th century), 333! improvement of west- S'
+41a; recovery in part of Saladin’s Vic¬ toria of tath century in, 448
+Crusade. Wendish: immigration of German population to frontier (in ii4j^. Sa3
+Culture: decline of Spanish, after expulsioa of Moors (in 149a), j6o; Hungarian (latht3th century), 333! improvement of west- S'
 
 era, 435; in urnaswick (lath eratury), 54
 
@@ -8243,7 +8820,8 @@ Curial system: ab^isbed in Byaantine Em¬ pire by Leo HI. 181
 
 Cnstom: as to manorial labor, 740: manoriU taxes, 733; medieval, 7x1; protected serf.
 
-750: sen. in Mii^e Ages. 579 Customs: fusion of German and Roman, to make manor, 730
+750: sen. in Mii^e Ages. 579
+Customs: fusion of German and Roman, to make manor, 730
 
 Cnjrmnt.* of narcetona. 361; of Montpellier and Marseilles. fJ3
 
@@ -8251,30 +8829,51 @@ Cnstoms of Brrtenil; example of liberal char¬ ter, 78a
 
 Cyprus; capture of, by Byuntine Empire,
 
-36a; by locbard I. 413: Catalan inerduints at (ijth century), 583; colonixation of, by Guy de Losignan. 414; commercial treaty of, with Montpellier (in i*)8), 48s; con¬ quered by Moslems, 190; faU of. 4*8: anmbers of early bishops in, 66: secular activities of bishop of, 78; Nenetian trade in. 438 . . . » -
+36a; by locbard I. 413: Catalan inerduints at (ijth century), 583; colonixation of, by
+Guy de Losignan. 414; commercial treaty of, with Montpellier (in i*)8), 48s; con¬ quered by Moslems, 190; faU of. 4*8: anmbers of early bishops in, 66: secular activities of bishop of, 78; Nenetian trade in. 438 . . . » -
 
-Cyrenc: founding of. ta: popnlation of. in Roman times, is; Romans obuin, is
+Cyrenc: founding of. ta: popnlation of. in
+Roman times, is; Romans obuin, is
 
 Dacia: annexation of. by Trajan, 13; comrocToe of, with Italy, centered at Aquileia. 93; conquest and ofganiraiioo of, by Rome, 17; Roman natermen's gildt in. 5
 
-Dalmatia: entrance of Croats into, 174:—of Slavs, 173; Gothic mining in, im; pirates of. destro7cd by Venice (loth century), s8j D amascus: ancient origin of, 19: captured by Moslems, 188; commerce and industry of. 360: conflict of. with Egypt, 4x6; mer¬ chants of, kept content by Moalmns. 194:
+Dalmatia: entrance of Croats into, 174:—of
+Slavs, 173; Gothic mining in, im; pirates of. destro7cd by Venice (loth century), s8j
+D amascus: ancient origin of, 19: captured by Moslems, 188; commerce and industry of. 360: conflict of. with Egypt, 4x6; mer¬ chants of, kept content by Moalmns. 194:
 Moslem market for Spanish slaves, 191:
 rebeUioa of Suhan of. against Egypt.
 
-Dandetta: center of Egyptian trade under Byzantine Empire, 163: importance comraerciany of. 411; indnatry of, 10 9th cen¬ tury. 363; icxiilm of (toth-tzth century),
+Dandetta: center of Egyptian trade under
+Byzantine Empire, 163: importance comraerciany of. 411; indnatry of, 10 9th cen¬ tury. 363; icxiilm of (toth-tzth century),
 
 3^3 . .
 
-Doue$ttd: illttstratiye of French commercial actiyity (9th century), s66; restored money to circulation by, Z76 Danes: discovered England and France in
+Doue$ttd: illttstratiye of French commercial actiyity (9th century), s66; restored money to circulation by, Z76
+Danes: discovered England and France in
 
-f ib century, a73:,rarly trade of. with ‘risia, Z74: expansion and cotooiialioo of, ayj If.; monopuly of Bahic by (loth-iith centuries), 311: primitive file of. ays; traders on ualtK in 9th century, zs6 Dante: and Sienese rrfuacet, 471; on papal cormption, 694; scorn lor ttomvfoor ncktt, 47a
+f ib century, a73:,rarly trade of. with
+‘risia, Z74: expansion and cotooiialioo of, ayj If.; monopuly of Bahic by (loth-iith centuries), 311: primitive file of. ays; traders on ualtK in 9th century, zs6
+Dante: and Sienese rrfuacet, 471; on papal cormption, 694; scorn lor ttomvfoor ncktt, 47a
 
 Danube: artery of loth century commerce.
-a88; Charlemagne’s plan to connect, with Rhine, aaa: closed as trade route bar¬ barians. 109; importance of. as Roman frontier, 15; opened to commerce. 1000 A. n., apt: Roman posaesaiotu on. 16, 17: southern frontier of barbsrisiw in 4th cen¬ tury. 87
+a88; Charlemagne’s plan to connect, with
+Rhine, aaa: closed as trade route bar¬ barians. 109; importance of. as Roman frontier, 15; opened to commerce. 1000
+A. n., apt: Roman posaesaiotu on. 16, 17:
+southern frontier of barbsrisiw in 4th cen¬ tury. 87
 
-Danuhe Valley: route of trade, 513; vestiges of Roman ctvilizaiion in, 493 Danzig: Danish colony of (nth century). 311: Danish roerebants in (lath century).
+Danuhe Valley: route of trade, 513; vestiges of Roman ctvilizaiion in, 493
+Danzig: Danish colony of (nth century).
+311: Danish roerebants in (lath century).
 |i; development of commerce of, aHa;
-avic origin of, sas Darid Pass: imjiodancc of. 139 Dates: importatioa of, into Frankish Ganl. ao9; introduced to Europe bv Moors in 8:b century, 547; product of Moslem MesopMamia. 333; raised by early monks of Egypt, 141; staple food of Arabian tribes, 184; Syrian production of. 403: trade in, at French fairs. 393: Venetian trade in, nitb Egypt (ijtb century), 443 Daviosohn. historian: cited. 467, 469 Debt: basis of serfdr^ 34: cause of for¬ mation of colonl in Roman tunes, 49: means of oollechan of. st French fairs, S99: of cities in Roman Empire, ta Do Crntate Dot, The City of Cod, by St.
+avic origin of, sas
+Darid Pass: imjiodancc of. 139
+Dates: importatioa of, into Frankish Ganl.
+ao9; introduced to Europe bv Moors in 8:b century, 547; product of Moslem MesopMamia. 333; raised by early monks of
+Egypt, 141; staple food of Arabian tribes, 184; Syrian production of. 403: trade in, at French fairs. 393: Venetian trade in, nitb Egypt (ijtb century), 443
+Daviosohn. historian: cited. 467, 469
+Debt: basis of serfdr^ 34: cause of for¬ mation of colonl in Roman tunes, 49: means of oollechan of. st French fairs,
+S99: of cities in Roman Empire, ta
+Do Crntate Dot, The City of Cod, by St.
 
 Augustine: teachings of, 78
 Do fo rmiiita. by CoTnnsdta. jo
@@ -8286,17 +8885,24 @@ Dofomoor: Roman official to check tax col¬ lectors, ity
 
 Demesne: area of manor, 738: labor on. 74a.
 
-74a: location of, on manor, 73a Droocncy: development of spirit of, during War of Investilnre^ 684; Hildehrandinc reforms and, 678; in practice of Roman Catholic Church. 673; of Roman Repub-
+74a: location of, on manor, 73a
+Droocncy: development of spirit of, during
+War of Investilnre^ 684; Hildehrandinc
+reforms and, 678; in practice of Roman
+Catholic Church. 673; of Roman Repub-
 
 IlC, 49 - „ r
 
-Donarios: coinage of, by Roman Empire, 41: Frankish coin, value of, 419: Nero’s rMuetion of weight of, 16 Denmark: alarmed by expansion of Han seatK Leagnc (in 1463). 330; extent of. in iith century, 340; geography of, aya; trade of. at Luheck (lath century), sap: trade of. with Norway (lath century), 543; Villen merchants in nth century, 34a: wealth of. in lath century. 340 Derb^. Pass of: importance of. 139
+Donarios: coinage of, by Roman Empire, 41: Frankish coin, value of, 419: Nero’s rMuetion of weight of, 16
+Denmark: alarmed by expansion of Han seatK Leagnc (in 1463). 330; extent of. in iith century, 340; geography of, aya; trade of. at Luheck (lath century), sap: trade of. with Norway (lath century), 543; Villen merchants in nth century, 34a: wealth of. in lath century. 340
+Derb^. Pass of: importance of. 139
 
 Sya
 
 INDEX
 
-tXkn iSrr FWmi'sn:) liuth ttMoJa^ f4fi: nijifluilied tjr Aiit™ in Eet^p \ 9 ^ □mkIcIua: {rntnlizAtim of R«iwi Vmpirt und^* S; cburet wflpcHy c*niieKfd \<f, reitorc^, £7; cruiDed revall pnwiijL 4 $; ^AnMtaic iffirs^rtB P^, 41' tSfittitJ' Of nfamo of, A^'r £*^*1 d-Ucri of aT2.4Z!tine Empire mfrMund by. moikitarT re-
+tXkn iSrr FWmi'sn:) liuth ttMoJa^ f4fi: nijifluilied tjr Aiit™ in Eet^p \ 9 ^ □mkIcIua: {rntnlizAtim of R«iwi Vmpirt und^* S; cburet wflpcHy c*niieKfd \<f, reitorc^, £7; cruiDed revall pnwiijL 4 $; ^AnMtaic iffirs^rtB P^, 41' tSfittitJ' Of nfamo of, A^'r £*^*1 d-Ucri of aT2.4Z!tine
+Empire mfrMund by. moikitarT re-
 
 fonol of, 41: pcneclitioo of CfariottABI by, 6j; rrqnir^ n^ointEOD of vtinnK, yjtu of, 40
 
@@ -8308,13 +8914,21 @@ Dii£DT«y^ Aft of.
 
 I>tap«iHtioTioT hIc of,
 
-DilinarKbi lit* t^uonii iD„ yjr Hilertf: on mtokril to«'P oDoocit, 784 Dnieper Rircr: p«rt of Eu'ty Geniua inde TUDie Id ftlook Sea. qj; part of Varvpfito
+DilinarKbi lit* t^uonii iD„ yjr
+Hilertf: on mtokril to«'P oDoocit, 784
+Dnieper Rircr: p«rt of Eu'ty Geniua inde
+TUDie Id ftlook Sea. qj; part of Varvpfito
 mule, -zbr, jQj; Aouun |r*i!e on. 1 - 9 ^
 WWliupo Calrh migraiiqf lOO
 
 DnieArr Htetr; part of e^riy Cejraan trade roole Tp niack Se*.
 
-D«nain: deAnltloa of. ijyi nurketa on, in Bomao time*. 4?; noble. drJiped. yjp Oomaio, Ffarklsb: cLutell, JOa^ deiffflttion of tpyal, 301; nttoicemeal of. in Caroliorian era. jat; sounpe of rcvemjB of FranJuib hiagi. jbj
+D«nain: deAnltloa of. ijyi nurketa on, in
+Bomao time*. 4?; noble. drJiped. yjp
+Oomaio, Ffarklsb: cLutell, JOa^ deiffflttion
+of tpyal, 301; nttoicemeal of. in Caro-
+liorian era. jat; sounpe of rcvemjB of
+FranJuib hiagi. jbj
 
 Dotrain, nobk; drereued in tite in C-arotmtian neHod, ^44
 
@@ -8324,25 +8938,39 @@ DomaioT Kooian ImperUJ. jji donated to eOrlr fburcli. Be; (□TETumeiiE of. jp-
 
 47: ■elf^ufftefency of. 49.
 
-DoMttJaj hartley: dp ilarery fin poBfil, 744 Dominkan Ptiaro. doj; deeay of. £44: fanilieiaiH of. 43S: babitt and mtibadi of, 6411 leroiTe orvtint of, SyA DtmiliDo, Boman E^nperorr exIrataEance of, J.7! formed ibr IXrruniap fielda. rpiin' lained food [Dvemnienl in tbe prorinm.
+DoMttJaj hartley: dp ilarery fin poBfil, 744
+Dominkan Ptiaro. doj; deeay of. £44:
+fanilieiaiH of. 43S: babitt and mtibadi of, 6411 leroiTe orvtint of, SyA
+DtmiliDo, Boman E^nperorr exIrataEance of,
+J.7! formed ibr IXrruniap fielda. rpiin' lained food [Dvemnienl in tbe prorinm.
 G; prflblbilied frape euliurc in CteKe, if;
-mulaird Roman oomEnceeo, 4 Don Rt^'er: Cneek colottlei OcL, iS; of
+mulaird Roman oomEnceeo, 4
+Don Rt^'er: Cneek colottlei OcL, iS; of
 
 orirDtaJ trade route. jjB
 Donafift benmj- msOp far devel^EDeot ol,
 Id Afriu, 41 , Si; drcnEtb af. in Roman
 Africa, ii4‘iA
 
-I>(»atiM4; iueited VandaJa to coaqueit ni Africa, Its; led by Cilde in African reaDle from Rome, m; reprioala aialuct. by Cbureh and Rome, 11«
+I>(»atiM4; iueited VandaJa to coaqueit ni
+Africa, Its; led by Cilde in African reaDle
+from Rome, m; reprioala aialuct. by
+Cbureh and Rome, 11«
 
 Diff: difeiptbe fn. 91; Geeman utd Slavic, defcribcd. $44: laiuia pertoinipi to,
 
-DpeP villa^i of early CermaDl, BB, ■Hopltd b_^ tiiifree men. oj; pmenoe due to aeo^apbiC eandiiKma, 85; rewll of early Geman affienlturol ayttetn, 90; ayateot planled hy {>rmana in Roman Empire. 9b Donaif faiea of, j8£; t>m of warldufioen of, fin TJ 44 h 79 it wool nanufKttife In. ^94 Donaiica: CuiUrDa cJreles in RpntaD Pmpire, id; tariff of Middle Area at end of latfa een^ry.
+DpeP villa^i of early CermaDl, BB, ■Hopltd b_^ tiiifree men. oj; pmenoe due to aeo^apbiC eandiiKma, 85; rewll of early
+Geman affienlturol ayttetn, 90; ayateot planled hy {>rmana in Roman Empire. 9b
+Donaif faiea of, j8£; t>m of warldufioen of, fin TJ 44 h 79 it wool nanufKttife In. ^94
+Donaiica: CuiUrDa cJreles in RpntaD Pmpire, id; tariff of Middle Area at end of latfa een^ry.
 
-Dowriea; diflirnlty of maintainipa, by landed ndfalea It^lb century), Soi Dralnare; of land, um by Ronuii, ao; of medirval town, 78?: laiiiitaTT, in Middle A*«, jrai
+Dowriea; diflirnlty of maintainipa, by landed ndfalea It^lb century), Soi
+Dralnare; of land, um by Ronuii, ao; of medirval town, 78?: laiiiitaTT, in Middle
+A*«, jrai
 
 Drama: m [ilili. C-td; in rngnaitmea. SaS;
-obacenttiea of Roman, eriticired by jnlun, yi, mriliofi on. by v'lrro. jp DTHdenr developmeol of. in iith and tjtk eeniuriea, srf
+obacenttiea of Roman, eriticired by jnlun, yi, mriliofi on. by v'lrro. jp
+DTHdenr developmeol of. in iith and tjtk eeniuriea, srf
 
 DruraL imiMrudon of, ta^ed fay Rome, id;
 impi.inrti fay Pome from Dnmt, Lfvantine trade in. 40!: trade in, at Fr«flcb fan ra. Jp J
@@ -8353,11 +8981,17 @@ DnbljO
 
 _iio: anelent Idoij^iD of, aad fforrnan
 
-trade, 480; (forae Jdnidiao of, r7^; trade with Iceiaod Id pib eentitry, tya: trade with Norauady in iJib centory, joy Ducal: brsi cwnoie of, in ti40, 80$,
+trade, 480; (forae Jdnidiao of, r7^; trade with Iceiaod Id pib eentitry, tya: trade with Norauady in iJib centory, joy
+Ducal: brsi cwnoie of, in ti40, 80$,
 
 note; in tbc Levant of I Jib centUfy.
 
-DuCHUUe, FrOnCb biiloriall- luj reaaOfl fOT rite ol tflonanidjim, 79; « numbera of rariy cburebca built, 69 Dtuai ^dyamiit of, on feudal manor, ya 3 Daaotfii.' Great landowDara of By rand nc Empire, rfre, J 49
+DuCHUUe, FrOnCb biiloriall- luj reaaOfl fOT
+rite ol tflonanidjim, 79; « numbera of
+rariy cburebca built, 69
+Dtuai ^dyamiit of, on feudal manor, ya 3
+Daaotfii.' Great landowDara of By rand nc
+Empire, rfre, J 49
 
 Duractoi Italian oiErcbant colomiata in fiotb cttfoeyl, Roman oriv'n of. ty; b^
 
@@ -8367,9 +9001,12 @@ Rfaiue in utfa eentury, soj; eoloukicd in
 
 Saaonlr in tjlb crDinry, JoJ
 
-Duuroteoe. jod; buned by^ None (in Bjs], jyai cenier of early Kririan eommrrce, aja' 4 j; coinaae of. ,: 4 ]; Franblih ena^ toma tolla at. aij; aurnyal of Indtutry in, (9tb centidxy). afej trade with Swede*. aSo
+Duuroteoe. jod; buned by^ None (in Bjs], jyai cenier of early Kririan eommrrce, aja' 4 j; coinaae of. ,: 4 ]; Franblih ena^ toma tolla at. aij; aurnyal of Indtutry in,
+(9tb centidxy). afej trade with Swede*.
+aSo
 
-D^e^t induitry of ■outhern Fraoee in i^tb ecKiify, 4BS; pruccH of, in Floteoee, 467 I^retDG industry: n>e of alEun m. 430
+D^e^t induitry of ■outhern Fraoee in i^tb ecKiify, 4BS; pruccH of, in Floteoee, 467
+I^retDG industry: n>e of alEun m. 430
 
 Catalan trade in, in tith ceoinry. jbj.;
 tmpoelnd by RoDie from Oricnl, ab; im-
@@ -8388,21 +9025,30 @@ Eebet-iric de la marobaadire: officiaJi. nf Faria i^emment (riih century), a/d
 Ecbrpa* reform of law cwin fay Len III,
 179
 
-Ecotiomk oondltioni: cauae foe eaiaUisluiient of Tcliiiona, jb; canje of developmerit of Serf dam Id Herovimlan epodv *0^) eaoae of nodus of Iri*4i inmba in ytb ceotury, rji: eanae of cxpaoiioit of early Chriitianiiy, Aj,; cauie of Franldab mcpanuDD Germaoie mi^aliona, 97:—of Mcraletn cmrqueat of SmIh, Norae
+Ecotiomk oondltioni: cauae foe eaiaUisluiient of Tcliiiona, jb; canje of developmerit of
+Serf dam Id Herovimlan epodv *0^) eaoae of nodus of Iri*4i inmba in ytb ceotury, rji: eanae of cxpaoiioit of early Chriitianiiy, Aj,; cauie of Franldab mcpanuDD
+Germaoie mi^aliona, 97:—of
+Mcraletn cmrqueat of SmIh, Norae
 
-eapanaion, jyji cauaeu iocretae of ierfa ld C aroliniian timeo. ajj; in Dyeantine Em¬ pire of «tb cenlury, 176; of loib century,
+eapanaion, jyji cauaeu iocretae of ierfa ld
+C aroliniian timeo. ajj; in Dyeantine Em¬ pire of «tb cenlury, 176; of loib century,
 
 _
 
 ncODOHtlC COfidilmni. FfSDkitfa: aa callle of euaard exi^nfion. in feudallaa-
 
-nmi of ^^-jare, ft4l inbUenCed. Treaty of Verdun (in iS4}>. 447; uoder Ca^nnsna. ary'tS
+nmi of ^^-jare, ft4l inbUenCed. Treaty of
+Verdun (in iS4}>. 447; uoder Ca^nnsna.
+ary'tS
 
 Eemieme ecmditimii, Gentwm: edert of Invfllilnre SiTuicBle OQ. 499. joE'oa; in loth eentury. 399
 
-Eccftonie coeditiona, ftgmam 4A, 33; aL fecUd fa^ oolooLcation cf Gernmoa; caum Tor decline of RomBn Empire, isi ebanoe m, eauBod fay iiieorperttion ni monaeteriea, IJ 9 - 4 ti: due lO patrDDace. 4S; in Jth ceti, lury, 117: in Greece uader Rome, rb; of rura) peannlry, 49*11
+Eccftonie coeditiona, ftgmam 4A, 33; aL fecUd fa^ oolooLcation cf Gernmoa; caum
+Tor decline of RomBn Empire, isi ebanoe m, eauBod fay iiieorperttion ni monaeteriea,
+IJ 9 - 4 ti: due lO patrDDace. 4S; in Jth ceti, lury, 117: in Greece uader Rome, rb; of rura) peannlry, 49*11
 
-^cjm'^iuJe ilieofief: oa tanGlil by early CbuTcb, 57
+^cjm'^iuJe ilieofief: oa tanGlil by early
+CbuTcb, 57
 
 Econofnle anrect: io Ronuo Tmpire, 41-41
 
@@ -8456,22 +9102,34 @@ cLcia ill IlyjJiBtinc lOj: commerce
 
 UlH ioJjUfT o(. under SyliBtllK;
 
-™rc, 161-65; mmraerct of. '“'S' 1™“ Hoflian ILOVEB. ji: □ommCTCe of, with IlaJJ bj .\rkb)S P97; commerce of, run 5'3i;<4 fioth-FTtb cenluriea). jSo: coninicrcF^ ropneciioo of, «iih. Mkca; ^oor flK I. ’"'“*■ D^ifw-kciv 4 ^6; eoiwuered. by 5Ic>*leou, iJU^ 89 : cwiq.iefcd bjr S4f«fP*i um tpnqti«»t and »dmiiHktra.tH>n of. Tir Ar^™, 190,
+™rc, 161-65; mmraerct of. '“'S' 1™“
+Hoflian ILOVEB. ji: □ommCTCe of, with IlaJJ bj .\rkb)S P97; commerce of, run 5'3i;<4 fioth-FTtb cenluriea). jSo: coninicrcF^ ropneciioo of, «iih. Mkca; ^oor flK I. ’"'“*■
+D^ifw-kciv 4 ^6; eoiwuered. by 5Ic>*leou, iJU^ 89 : cwiq.iefcd bjr S4f«fP*i um tpnqti«»t and »dmiiHktra.tH>n of. Tir Ar^™, 190,
 
 conquest by l'Cr#i 4 . <SS; eonirt* of «m.
-mcfte by CoT'rtanEiiiojilc, .'itf Coirt* uii i&j: cfmft oTBkiutatwrp in. m Ronun S 9 i i$ecTTiMi in (mtinliEion pf, lO l4tC Rff
+mcfte by CoT'rtanEiiiojilc, .'itf Coirt* uii i&j: cfmft oTBkiutatwrp in. m Ronun
+S 9 i i$ecTTiMi in (mtinliEion pf, lO l4tC Rff
 
 oun Flrapire. jJi diffcjert ErtkiteTi of, ibo;
-ecCHinmy (if, En Roman Kmr<rCi aoj ixporteo whrai lO Honm. 43 CrpPTFi of ITWO tO IlyuTitinx Eim^re, 16.7; pHnwny Ot Orlcotnli commerce, I*4'0i5 GcnOeae [realy wrtb fSn iij7>. 4fS: »Fim Ed CMllElFilinop)*< ^*<3 granary of l!yjanffne EmjwTe of dlh centm-r, 1 * 9 ; fF''; rmfUeUl of, by Rnme, JO I ImporUinCe of iPMfra^lea^ fmiition to, I So; im'pot'Li, iSj' **i ii3iiiit(ric» of. iqi-oF-—Borne, Je; tnnucseo of Emir Naceddin in, 410; liraur>ot nEiricffd Mo*»niraPiii,n tribe*, I By; minefiln, eGj; moruideiMn in, ijBt pArt bl D4,Vlad KMUfjte. Jjj; T*rt of Ryinniitio Empire, 3 <i *3 patronifle in RomM, 4«: imoiciii* iQ3-*j; pFodue* of. *t
+ecCHinmy (if, En Roman Kmr<rCi aoj ixporteo whrai lO Honm. 43 CrpPTFi of ITWO tO
+IlyuTitinx Eim^re, 16.7; pHnwny Ot
+Orlcotnli commerce, I*4'0i5 GcnOeae
+[realy wrtb fSn iij7>. 4fS: »Fim
+Ed CMllElFilinop)*< ^*<3 granary of l!yjanffne EmjwTe of dlh centm-r, 1 * 9 ; fF''; rmfUeUl of, by Rnme, JO I ImporUinCe of iPMfra^lea^ fmiition to, I So; im'pot'Li, iSj' **i ii3iiiit(ric» of. iqi-oF-—Borne, Je; tnnucseo of Emir Naceddin in, 410; liraur>ot nEiricffd Mo*»niraPiii,n tribe*, I By; minefiln, eGj; moruideiMn in, ijBt pArt bl D4,Vlad KMUfjte. Jjj; T*rt of Ryinniitio Empire, 3 <i *3 patronifle in RomM, 4«: imoiciii* iQ3-*j; pFodue* of. *t
 
-CKimpafOe FrirtL 40JE pforperity cinder Arrib corrro). t9S: racial fomucion. 364; rnatona for rSne of Arinbiam to. 8 t*, r^ vival of EaMem civiliiatkn in. rS*; ricb' nM.-} inractc^ Motlemv Roman
+CKimpafOe FrirtL 40JE pforperity cinder
+Arrib corrro). t9S: racial fomucion. 364;
+rnatona for rSne of Arinbiam to. 8 t*, r^ vival of EaMem civiliiatkn in. rS*; ricb' nM.-} inractc^ Motlemv Roman
 
 imperial land* in, 3*; Homaii rnarti in, Pt: BonucL luei 10, J 93 at, L^iai cruMtic to, 4 J4: Struert uied to
 
 Botnaii lr,ion 4 In, li?,: nncial and cooofltnie effettr of mcoepotsdior nf momltleric*, <40; PDC-letjr of, nnnrr Romo, jq‘ 7 i:
-Sparilb commerce -wtEh. fiotJi_ CCOlurrl, ssoj apretil SJoltiminedaniibi to Rudan, l 9 »: "tratetk tocUmn nf, loi
+Sparilb commerce -wtEh. fiotJi_ CCOlurrl, ssoj apretil SJoltiminedaniibi to
+Rudan, l 9 »: "tratetk tocUmn nf, loi
 
-Efyol frrttl,); iDrciifil of eoanpemc *iili Italy fioth pemuryj, 4.*?; “«]< by Pern* l(am Byj»nuiie Empire tm 6191. lyifr; town* of raoido, 1403 tcinJo >nfl w«oiHcrce of. 4Jj: witb Fruilmb G»uS, iriib Nartarnr tiJth ceoiuryl, *®4; with muiliern Italy JSl'
+Efyol frrttl,); iDrciifil of eoanpemc *iili Italy fioth pemuryj, 4.*?; “«]< by
+Pern* l(am Byj»nuiie Empire tm 6191.
+lyifr; town* of raoido, 1403 tcinJo >nfl w«oiHcrce of. 4Jj: witb Fruilmb G»uS, iriib Nartarnr tiJth ceoiuryl, *®4; with muiliern Italy JSl'
 
 with Venice, ii*; irraiy *fi w'A
 4^4; trihnte lo Sicily |jth eentoir),
@@ -8480,7 +9138,8 @@ Eij^. Falinbtei conpol of Afrka, 3*6^3 devctopiuent of, uudcT Fanoutei (lotn-Tst
 
 F|ypr, ^ohiniEKdaii: reUtiooa with V tnioe,
 
-Ee^Tiam 3 elu rwter of^ nnilef R^e. 3 1 j Crrenc iolM.'bnted hr, m Roman icmc*, tJ + relicwr of. under Rewne, ji; trcatmeoi of.
+Ee^Tiam 3 elu rwter of^ nnilef R^e. 3 1 j
+Crrenc iolM.'bnted hr, m Roman icmc*, tJ + relicwr of. under Rewne, ji; trcatmeoi of.
 
 by fttohammedab I, i9i , ,
 
@@ -8492,11 +9151,13 @@ Elb^^;''dc«l^^"t ofi iJtb,ij,tb ceniuriev 5?*; Hawie mercliant* at, 531 .
 
 EJeonof of AquHiioc; ^poomic etico* of burriaM to Hrory H. lo?; wmeht for by rrc luito™ after her dieortc.
 
-caoK of, Italy and
+caoK of,
+Italy and
 
 CiiE.CfCEari*
 
-Lotnbardjf ( EIth-1Jlh
+Lotnbardjf
+( EIth-1Jlh
 
 Elictiooc model of, in medimJ 7*J ,
 
@@ -8507,7 +9168,8 @@ Emperor, Hedy Ronuo: atiitude of,
 TtaJipit oommooe, 4*7; pontiooi of, in ■nany (rCEh-TJtb ceTilcify), SoO; miKDl pewe of Comtaoce, 44i , - j- j >
 
 Emperor, Roman iSet afro uwfBidnaf ■t4.nicF>t aESiantc wiEh ieEtaioriil ctai^ 4b. aitempta ta reitrain paifonaire, 47 J niMd German* 00 a&andobed arcai, ii:
-(xmbKated patan PEoperty, 71; conEcol of coinicr, sa; landowner, j6-j7; made doba* liob* to early Chu^h. 8J Enpiret irnJislc with Papacy*
+(xmbKated patan PEoperty, 71; conEcol of coinicr, sa; landowner, j6-j7; made doba* liob* to early Chu^h. 8J
+Enpiret irnJislc with Papacy*
 
 4^4; eerau* papacy, etieci or
 
@@ -8525,7 +9187,9 @@ Enaland; adetat of Bcordielroiwn to, 144, attcoipt lo eoimol Alpine psaaei tin t
 
 UbEiiM InfloenCe OD, J^Oi ttOlCFI 01 i^n
 
-in, ^3 church owned alaTM m, Ci»- ICFciUil io, J09: commerce With br^K Cioih^iJtb ccfltorieil, 3o**oy 3—wlln ver^ many, j9j;^nTih Ireland, J*ot—wjfb Nor¬ mandy (lalh ceiutiry>, 309wi'b dinavU {9tb cenlvrylt ayi Mt ®l
+in, ^3 church owned alaTM m, Ci»-
+ICFciUil io, J09: commerce With br^K
+Cioih^iJtb ccfltorieil, 3o**oy 3—wlln ver^ many, j9j;^nTih Ireland, J*ot—wjfb Nor¬ mandy (lalh ceiutiry>, 309wi'b dinavU {9tb cenlvrylt ayi Mt ®l
 
 Germanic mirralibrti on. lo.t; nnancMit admirniftratmn of indebred lo SmEtlt 454: forced to mate op Nomian itefieU, 480.
 French mirahi taported wine to, 14.77 J^erman commerce 'u firth,ij:ih emtnrie*^ jot: hoped to TCcmret N Drpvandy (T.jlh century), 4*1; Sm muratuFtt of FlemsHi weaver* to ftilh ceoturrJ, iofi3 impan* of French wmt to. 3147 ancrcaae ol ehumbn Ed (isth-iith cenTnry). O^aijnflDciKcd by Geftoioic ktcat otnaiHiaEim. 801 Inltiiencc of, on early French trade. 476: Italian hanberi iiK 4*8; lulun Baut era and woo) trade of Cm 4**
@@ -8541,7 +9205,8 @@ Englvtd None in.
 
 mioai far Fnneh cuK^uciti o[» 4^9; vivury of ntookc wd biiboti* 64^; l&rc onton of iDcictT Id acdiem], ttaij^ hIalujiu with Fludcn «ati 3 ft»>, ^09;—
 
-inth lUponA:^ (ijiii ontorr]'* 98a;—Wllb (fcriMBT <iwth ecnlurr^t —wnth Kijt-
+inth lUponA:^ (ijiii ontorr]'* 98a;—Wllb
+(fcriMBT <iwth ecnlurr^t —wnth Kijt-
 
 niADdjr (iJti ttntnrrJ, 5 U;—*iT^ ’I'i-keu
 
@@ -8562,11 +9227,16 @@ J$St of, 587; Fru^b-Sla^ Erading
 
 Hjwn, 785
 
-"Ekiim t fli, in feudal Hdrty, 7D7 Erferita; vci^t aira tratoa gf fin ii«h)k 8 ej Etif«iie TII, iVjw; pcqgired TiucutgRi, jaS; ordered abeUttag^ of Sotaaqat#, 48 ^; protcat. to Hca/t II agaimat iBcrtaae at rowa mar' ketf, 984
+"Ekiim t fli, in feudal Hdrty, 7D7
+Erferita; vci^t aira tratoa gf fin ii«h)k 8 ej
+Etif«iie TII, iVjw; pcqgired TiucutgRi, jaS;
+ordered abeUttag^ of Sotaaqat#, 48 ^; protcat.
+to Hca/t II agaimat iBcrtaae at rowa mar' ketf, 984
 
 Ettfoce: effect pf fegdahin oo, jeij tgwn and gpeniiTT eomiHfed Ln ijpo,
 
-Earhaage, lettera gf: riao of, 431 Exchpqgcr: Normin-SicitiaD, 4S4
+Earhaage, lettera gf: riao of, 431
+Exchpqgcr: Normin-SicitiaD, 4S4
 
 Fair^ St. Deilia,, sat; lemiMtrd hr DaEoberl, sag; iDagaitcTT wiaca a^ at, Ig jtb erarurj
 
@@ -8575,10 +9245,13 @@ Flirt: appearuice vf Spulalit ig ipih nn, tary, 5.^7 ‘ c^acjtef of. cfaurch tk
 ooscemoDJ m oth centurr. afij; dit' tingoiibnl from market. $88; duratian nf.
 ID ChainpagtLe. jfla; e«:TeiU.HiEsl RHitrol f>fj cttablithnefti b? Fmda I in
 
-”Imw Cottgtriea'' fia rijj), JpSi fr«* doiB of, ander FbiUa Auputut It Ngf' matar, jBo; "great aiy" of. jSi; in Baheraia of irtb «ntufT. Jj8; in Cartlingiag era. aai; Ifl GErnUinr of laih agd I Jtb Rnluriei. 499; in GMhiq Italx, lat: in MenmngitD age, a*9+ in legtheTn fraly, m rath eeotnrr. 4^9; iocreage of, in irtL and I Jill Kntuiin, 587+ increiie of doring r«ra of Loewa IX In Prince, 498:
+”Imw Cottgtriea'' fia rijj), JpSi fr«* doiB of, ander FbiUa Auputut It Ngf' matar, jBo; "great aiy" of. jSi; in Baheraia of irtb «ntufT. Jj8; in Cartlingiag era. aai; Ifl GErnUinr of laih agd I Jtb
+Rnluriei. 499; in GMhiq Italx, lat: in
+MenmngitD age, a*9+ in legtheTn fraly, m rath eeotnrr. 4^9; iocreage of, in irtL and I Jill Kntuiin, 587+ increiie of doring r«ra of Loewa IX In Prince, 498:
 June, of Pint m iiih ccnlurv,
 
-^e^rlmt^ 41$; October, ia Thessalontci, 419 i penodwitj of, mahn mo of eiraTani IwipWc, ;74; produce hM at French, egf-L fegtilaiion gf, tH Cbanpacor. 305; rite of la ^ cenhiry, 3.B4J r*le of. In modjevii ejirillxalioa, 598; adnm of PrcDch mer. cbintt It Enftieh (in t» 7 >, 4S1
+^e^rlmt^ 41$; October, ia Thessalontci, 419 i penodwitj of, mahn mo of eiraTani
+IwipWc, ;74; produce hM at French, egf-L fegtilaiion gf, tH Cbanpacor. 305; rite of la ^ cenhiry, 3.B4J r*le of. In modjevii ejirillxalioa, 598; adnm of PrcDch mer. cbintt It Enftieh (in t» 7 >, 4S1
 
 Fain. Cbtnvogoe, 436? antceedcatt of, 1*9;
 bukera m. 443; dKline of, adi, $03;
@@ -8586,13 +9259,16 @@ oma nKrcbinrtt at (in itojJ, 44l;^relatigt* with, 4*gj iigpOrtaiMv of cioth Irtd
 cfajDla at, I17 Philip Ati|rtiiti^ 483; Sicn»e
 trade at (in laid), 470; lix famoui eeun ttfi of, jpa
 
-Famaguita: oauaicTteT laB^ merckania pf MoRtfvlher gnnltd riffau ip (in lajd), 485: trade with lOgthcrD Italy lo iMb ecflEury, 450
+Famaguita: oauaicTteT laB^ merckania pf
+MoRtfvlher gnnltd riffau ip (in lajd), 485: trade with lOgthcrD Italy lo iMb ecflEury, 450
 
 FanlEy; eiforta of church ip iinprovc eondi' iipni in, 6j8j life uf manorial terf, fAtt of feudal afr, 718
 
-Famine: giutcd hr Byiintinr-Ggibe mn in Ililj, IJ 4 : Itii^ far of, jfia: in France created hj Cruwte, 391;^ iu ‘Cerminy in jil' auffciiiig dor'
+Famine: giutcd hr Byiintinr-Ggibe mn in
+Ililj, IJ 4 : Itii^ far of, jfia: in France created hj Cruwte, 391;^ iu ‘Cerminy in jil' auffciiiig dor'
 
-Famzerr origifl of term, 749 Firmer, Sooinn: a^ithy Of, j 9 ; defeated in ewnpctiEiofl arilh church landv 83; di^of
+Famzerr origifl of term, 749
+Firmer, Sooinn: a^ithy Of, j 9 ; defeated in ewnpctiEiofl arilh church landv 83; di^of
 a»]gg of, 34. jj; ccoBOfnic eam|tciLlion ol,
 with mottatirriri. 141; (ric, form Eooiiji cplcHLite, 49; partial ditippe^once of, 34; ihS; 34
 
@@ -8601,22 +9277,40 @@ Firmiag: Roman methods of, yjt; trearitea on, 19
 Farm: ihandgocd hj fore** iquottirt, 758;
 admin iitired. bf CtLarlenugne. 3AT-At-
 
-clattlfiiaiioo. pf Rgnun, 3d: ileroted to atpcb ratting _ for tacrit'ice Ln Bocnan limet, 38: ecnnoEple leEf-iiiificieneT of earl^ chureb, prahlenj gf ahindofied, in- late Rmoan Egipcrr, ji; epfe of H.iingTi. 33, FiaKnffV.^ houMs pf, 78B: ofifin of town, "Ti: xubnrht of ttinlin-ai tong, 783 Frvdtrw.' meaning gf. 709. ngie Fena.- ofminf day of fair, JM Fctih: luymeiit of, ai reol, 739 Fertilire™: marl fir<t uaed ^ mcmnsierJe* aa* 1 4 ?; ute pf by Hgqcgnt, 49; in ijih cmtury,^ 808
+clattlfiiaiioo. pf Rgnun, 3d: ileroted to atpcb ratting _ for tacrit'ice Ln Bocnan limet, 38: ecnnoEple leEf-iiiificieneT of earl^ chureb, prahlenj gf ahindofied, in- late
+Rmoan Egipcrr, ji; epfe of H.iingTi. 33,
+FiaKnffV.^ houMs pf, 78B: ofifin of town,
+"Ti: xubnrht of ttinlin-ai tong, 783
+Frvdtrw.' meaning gf. 709. ngie
+Fena.- ofminf day of fair, JM
+Fctih: luymeiit of, ai reol, 739
+Fertilire™: marl fir<t uaed ^ mcmnsierJe* aa* 1 4 ?; ute pf by Hgqcgnt, 49; in ijih cmtury,^ 808
 
-F^daliini: ihuiet of Oerman, atlaeVid hr Henry IV,. joi; anareby in French, of loifi tentuiTi jio; liesinning of. 3J-J4: break down gf,, IB Patt, 433; Camliiigiani p[ipmatch to, a 11; cause of dtunlulion of Franlgib Empire, ajpt eauK of German endoniuuon gf ijth cenlury^ 523; charactre of lewbingi of, yg*: EbiractefiM k of medieva] ehnieb. 875; CTeriCa] particLpalion in, ^4; eompiretl wiih riavtoefney of Homan
+F^daliini: ihuiet of Oerman, atlaeVid hr
+Henry IV,. joi; anareby in French, of loifi tentuiTi jio; liesinning of. 3J-J4: break down gf,, IB Patt, 433; Camliiigiani p[ipmatch to, a 11; cause of dtunlulion of
+Franlgib Empire, ajpt eauK of German endoniuuon gf ijth cenlury^ 523; charactre of lewbingi of, yg*: EbiractefiM k of medieva] ehnieb. 875; CTeriCa] particLpalion in, ^4; eompiretl wiih riavtoefney of Homan
 Em|iire, 701 j dtditie of French in ijth een'
-l«ry, 4rti—in touflicrB France, 4^;—tH LimJwrdy, 444-45 j JeeJine gf monasterirt
+l«ry, 4rti—in touflicrB France, 4^;—tH
+LimJwrdy, 444-45 j JeeJine gf monasterirt
 
 fRiL q^DnitlDll afg fljOh []c^nicai<Bi □!.
 
-■n Italy of ijih cmhiiTr, 4741 deyilopmint by Fraoki, a 1 S' 17: dn^gptOrnl pf girilea, ?^J^7^f rightt. 4 S 3 's 6 ; ditiniegTiTire foice IB CandinfiiD kingdnena, 449: domtnaii(« gf Saiiony hy, 30j; effect of declirte of, on jnopiaiterir», 84at estah 1 i 4 kd hy Cri'-Kideri
+■n Italy of ijih cmhiiTr, 4741 deyilopmint by Fraoki, a 1 S' 17: dn^gptOrnl pf girilea, ?^J^7^f rightt. 4 S 3 's 6 ; ditiniegTiTire foice
+IB CandinfiiD kingdnena, 449: domtnaii(« gf Saiiony hy, 30j; effect of declirte of, on jnopiaiterir», 84at estah 1 i 4 kd hy Cri'-Kideri
 
-in the TEoty tnnd. i97t CriJenCB nf COOitfuncve nature of, 687 i expcetHil in Icuif' Mmcfit liaih.ijth ccBtariet^, 498; eacrnded inig ■‘rnernee, 311; fnrmali'rr aide of. asi*, jSI'JJ: Frmth, gf ijlli arid t ItH -crnlTarir*. 42 a* ifirth^fH hy Irraly of CueErt-Ffhibbctinc Itniggle and, 483; in Cauile., . 359 : Lu Fmree of loih wnTtiiTi 3*3’a4; in Crnnany of toth centurr. aM;-” ?,■ ceuiurie*. 518: In Noeman
+in the TEoty tnnd. i97t CriJenCB nf COOitfuncve nature of, 687 i expcetHil in Icuif'
+Mmcfit liaih.ijth ccBtariet^, 498; eacrnded inig ■‘rnernee, 311; fnrmali'rr aide of. asi*, jSI'JJ: Frmth, gf ijlli arid t ItH -crnlTarir*. 42 a* ifirth^fH hy Irraly of
+CueErt-Ffhibbctinc Itniggle and, 483; in
+Cauile., . 359 : Lu Fmree of loih wnTtiiTi 3*3’a4; in Crnnany of toth centurr. aM;-” ?,■ ceuiurie*. 518: In Noeman
 
 ^‘■‘^ll'i 433 - 4 |J; in Salian Saagny, Jpg,
 iMdei.—ai idrtl frmi nf sovccnnieBt, joa;
 tni|>gied on Prlgpgniietiii fiJgj}, 418; in-
-ereircd with rise of new haronage, astj Htaoorial ayslem in, jj8; tnilinry tide of, 7ij; DMniaiicfMt incglTed ia, Cay; ckcE-Irowib of, in GcmaDy nf c^th and ijlh centuriei, Jpo; peraggal form nf. 705; phenomenoo of aoeial pcngceiav 701; j*rte*tr DCHHI and. in gth pentBry, 6554 rraun fur poor development of, in Spain, sifti rc-J**! rettrirtioti on, in Peace of CoBttauee fm 4437 Rhine toLE
+ereircd with rise of new haronage, astj
+Htaoorial ayslem in, jj8; tnilinry tide of, 7ij; DMniaiicfMt incglTed ia, Cay; ckcE-
+Irowib of, in GcmaDy nf c^th and ijlh centuriei, Jpo; peraggal form nf. 705; phenomenoo of aoeial pcngceiav 701; j*rte*tr
+DCHHI and. in gth pentBry, 6554 rraun fur poor development of, in Spain, sifti rc-
+J**! rettrirtioti on, in Peace of CoBttauee fm 4437 Rhine toLE
 
 pnwleget brcoCTVe Cefi, aMT rise gf, figg;
 road eopirtiMiion in, 5877 wia of. in G«-
@@ -8625,7 +9319,9 @@ Ip ffiyi Hft
 
 *^P**''. ,‘■ifllftii by Crwiailci, 393;
 
-Mow to E^clo]} in Tnicanr, ta8: anicil of iTnhrtlainf infliKncc of, in Muid^ yoai irndencr of, ip mlliiarice ehuich. 838; (cagHtgry age gf, gth and loth Centunti, _ 7 g I; use of yieirt, 445; yariai™ Og. in Italy, lit; varialioni on, in ftamanily, yn*; viirnti u rircjuct nf. yaS i'jtfffkfir: gipral Side of eommcndalkn, yw
+Mow to E^clo]} in Tnicanr, ta8: anicil of iTnhrtlainf infliKncc of, in
+Muid^ yoai irndencr of, ip mlliiarice ehuich. 838; (cagHtgry age gf, gth and loth
+Centunti, _ 7 g I; use of yieirt, 445; yariai™ Og. in Italy, lit; varialioni on, in ftamanily, yn*; viirnti u rircjuct nf. yaS i'jtfffkfir: gipral Side of eommcndalkn, yw
 
 INDEX
 
@@ -8635,79 +9331,157 @@ Ficfi rreatien of, ty
 
 fiiwii, jdSi umc; hnmtiiii twiuGce cmri^w eft J 14 ;. nwdi^^'al nmc^pt «f, 148; pcUtLol uid iOrfiMiiie niHnins 7*9
 
-c«uiiLLtimi frft in ijib i:«itarT- 7 fA Fitfs if Aaii^t; isdiniiMAT °^f 'd E«hu -u-^i 7 ’ 4
+c«uiiLLtimi frft in ijib i:«itarT- 7 fA
+Fitfs if Aaii^t; isdiniiMAT °^f 'd E«hu -u-^i 7 ’ 4
 
 S7'ii«n>h Three: «uk ^pr dcrtlopamC ef, 7jni; in iniddle kfctt 7J1E profit of, 7 J 47
 
 iiiinM nfi ;j3
 
-Firld Sjit«ra. T»io- Remun, 731 Firld-Hrau lyslcni: rotitkm uKd br euljr
+Firld Sjit«ra. T»io- Remun, 731
+Firld-Hrau lyslcni: rotitkm uKd br euljr
 
-Figi: Culluff of, in Sjrii nf ijtn celllitfir, 424.: intrf^velinn i;tf, incfi Ecinijpc in Sch cm* Inru'j ;i?: 1>r«dueil47ts of, in L^hh (tJEh effnnrrJ, 415: SjfTLui ii<p<litcti«n nL Financer jdjuiniittf JtHm of, in Norimn 45j: Ansririe). failurr of, in Niptn and ^Kilr, «ntro 1 IH b? landwiKn^ in
+Figi: Culluff of, in Sjrii nf ijtn celllitfir, 424.: intrf^velinn i;tf, incfi Ecinijpc in Sch cm*
+Inru'j ;i?: 1>r«dueil47ts of, in L^hh (tJEh effnnrrJ, 415: SjfTLui ii<p<litcti«n nL
+Financer jdjuiniittf JtHm of, in Norimn 45j: Ansririe). failurr of, in Niptn and ^Kilr, «ntro 1 IH b? landwiKn^ in
 
-rural rtuton*, bji mon^ie, undtf^ Bmcdiriine Ku(e, 144^ munkipaf, sj: nornun uliniaiilratKH) of. In Sirilr* 4 54^ af firiU' (inr KiDpIpt rcuuired emtniizabonn ijB: of eitin conlrolfrd br biihtFp*, if(ef Juitimui^ 6 }.: of eirlv eliiireb, ba-Aj;—ahpM by clncy, 7 fri of McbainiQHlan Empire, ipjt of KOftUB Empire, 40^4*: OatropAhic.
+rural rtuton*, bji mon^ie, undtf^ Bmcdiriine Ku(e, 144^ munkipaf, sj: nornun uliniaiilratKH) of. In Sirilr* 4 54^ af firiU'
+(inr KiDpIpt rcuuired emtniizabonn ijB:
+of eitin conlrolfrd br biihtFp*, if(ef Juitimui^ 6 }.: of eirlv eliiireb, ba-Aj;—ahpM by clncy, 7 fri of McbainiQHlan Empire, ipjt of KOftUB Empire, 40^4*: OatropAhic.
 
 on Romaon 119: ^pil proiblema of, in yth oroiury, 13^;—in i^th efflliiry,. 4^0, relation of, to Roman pglltiea. louree
 
 and d^ribnEiDn of icteone, 85
 Fimiroj: wa!|I lair of tnodieval town. yM
-File; tkiifDitlon oE. 37: beaTy eiaeliana of papal, in Ttb <Ebt 0 .ry, ru File, {^olinsian: cauae ot portlrioa of een^ Iral Europe in pcb centnn, 1^1 : dwtnnon of, J4o; eittent and ueoinLairatioa of, Lmpartaoee of, to Franlndi Empifti inteiritj, locaiion *f+ aoj
+File; tkiifDitlon oE. 37: beaTy eiaeliana of
+papal, in Ttb <Ebt 0 .ry, ru
+File, {^olinsian: cauae ot portlrioa of een^
+Iral Europe in pcb centnn, 1^1 : dwtn-
+non of, J4o; eittent and ueoinLairatioa of,
+Lmpartaoee of, to Franlndi Em-
+pifti inteiritj, locaiion *f+ aoj
 
-Fi-'c, Ikrman iTfiperial: ■'mfLudicited" by Henry IX', JnlO
+Fi-'c, Ikrman iTfiperial: ■'mfLudicited" by
+Henry IX', JnlO
 
-Fife, Roman itnrerial iSrf olw Domaini): appTopriUnl by Gciiliuie Kinfa. loj; de-•poiled. by Cennar, igldiers, itS; cxactuwu of, 48; encitieilimil from ennetiona nf, 471 Oernuna Kttled on, 97: cttaBaicriKiH of, 4 : 7 ' parEa of. ffiyEn lb cfauroh b 7 CnnllUl' tine, i7f Bciieo by OatroBotlia in Italy, 104 FLuial -paliey of dtutefa, GSj Filh: at Frenclh faiTT, Sps: at Utt«ht tin ■ jonj, jo7: EnfLiib ex^ft of, tp Germany in lath eentur^-, spSt eil’ort of ByraniieK EaypE, 164;—of Roman Cirdia, ij; boeue cwmiTK^ity of Saxon Cermaivy, aoy, pr^ docEmn of. in Pofiieeania in latb oentiiry, 4 jS;^— in ]4vrr Coontrica rhf latb asd rjtn ^lurlea, 3Dd:^aiMi trade in, at Berfec In iJlh cciilnr7, Bapaiarae in ijtb
+Fife, Roman itnrerial iSrf olw Domaini): appTopriUnl by Gciiliuie Kinfa. loj; de-•poiled. by Cennar, igldiers, itS; cxactuwu of, 48; encitieilimil from ennetiona nf, 471
+Oernuna Kttled on, 97: cttaBaicriKiH of, 4 : 7 ' parEa of. ffiyEn lb cfauroh b 7 CnnllUl' tine, i7f Bciieo by OatroBotlia in Italy, 104
+FLuial -paliey of dtutefa, GSj
+Filh: at Frenclh faiTT, Sps: at Utt«ht tin ■ jonj, jo7: EnfLiib ex^ft of, tp Germany in lath eentur^-, spSt eil’ort of ByraniieK
+EaypE, 164;—of Roman Cirdia, ij; boeue cwmiTK^ity of Saxon Cermaivy, aoy, pr^ docEmn of. in Pofiieeania in latb oentiiry, 4 jS;^— in ]4vrr Coontrica rhf latb asd rjtn ^lurlea, 3Dd:^aiMi trade in, at Berfec
+In iJlh cciilnr7, Bapaiarae in ijtb
 
-OenEury. 4JIJ;—in Swetlfn in ilEh cetiltiry, 345: m liie Wan1 ti4ih and ntb ocn* to riea). joS; use of, in earl? ropnanerlei, t j6 FithericK; HreEnn of Qih eentuiTi, obi; cbiof ioafuMry of enrly Eiaraemra. aya; lufEuMied foEsd for flothU: Italy, trot impirrEanev of. to ^'oTInI,od}‘ ill mil cfnfnry, 408^ ol Iceland in olb and mtli eenlurk''.^ =^9 FilbinEf r.lrlv oreiipaliDn of ^ ■ Indny
+OenEury. 4JIJ;—in Swetlfn in ilEh cetiltiry, 345: m liie Wan1 ti4ih and ntb ocn* to riea). joS; use of, in earl? ropnanerlei, t j6
+FithericK; HreEnn of Qih eentuiTi, obi; cbiof ioafuMry of enrly Eiaraemra. aya; lufEuMied foEsd for flothU: Italy, trot impirrEanev of. to ^'oTInI,od}‘ ill mil cfnfnry, 408^ ol Iceland in olb and mtli eenlurk''.^ =^9
+FilbinEf r.lrlv oreiipaliDn of ^ ■ Indny
 
 try of early Slav*, aaj.'-jd: of Caen m ijtn eenTniy, 47?: of PeninBrV (in i SJO-
 
-of Norway in ratb and I Jib eenrurie*. $ 4 > FlanilfTi: cattle Ira-le of, at Frtneh fairs, eenten nf fain in, 58?; eoloniats nf, in Syrii, jent wmninnra nf. compared to ilwe of Spain, S^b: eantrol of free imde of, af Freoeb fiirn, 399: dreelopmenl of, in laih cofitory. *r4;^f new towni •m oth eenlnry. afla: eaodui nf people ir otb eerturr ftrini, a 175 CIeT™n eommetce in, ft alb and rjlb oenlqrica), 301:
+of Norway in ratb and I Jib eenrurie*. $ 4 >
+FlanilfTi: cattle Ira-le of, at Frtneh fairs, eenten nf fain in, 58?; eoloniats nf, in Syrii, jent wmninnra nf. compared to ilwe of Spain, S^b: eantrol of free imde of, af Freoeb fiirn, 399: dreelopmenl of, in laih cofitory. *r4;^f new towni •m oth eenlnry. afla: eaodui nf people ir otb eerturr ftrini, a 175 CIeT™n eommetce in, ft alb and rjlb oenlqrica), 301:
 
 Flanden (eotaf,}; German nladoni with, in iJtb ceutury, 50J: arowlh of tex¬ tile' indsaary pn iiiib and mb -cen-- tnciH>» 109; industry of. in latb ceniury, 49^To; rtalran Bonlirfi in ftjib oeotiiryji, abd; luliu meecbanti in (nay!', fria; mereha^a of, at French faJra, 3-94: inerelsauta of, at £l GitlM Fair, in iJiib centr^y. 4 lS 4 : raeiehanta siwi *»fe Hxjndnei by Pbili-p Aunitpa fin 483; Rfortc vine wd in,
 
-otot fwpulaliou of, in laib eEDiury, 797: ra¬ cial oompoaitirBi of, 304i fcciamalion of marobn in, ysS; reiatwn of. m Da)dut&e, 461; renviiu of pafaniaiB to, 233; ftrikea in, 79 a 1 ay Item of toim oneanifaEion to, 784; trade of, wub Eniflaad, 3Hi—with Genoa, 461:—with Uocm, 55o;-:=via Hapanrae in 13th century, Viken mer-
+otot fwpulaliou of, in laib eEDiury, 797: ra¬ cial oompoaitirBi of, 304i fcciamalion of marobn in, ysS; reiatwn of. m Da)dut&e, 461; renviiu of pafaniaiB to, 233; ftrikea in, 79 a 1 ay Item of toim oneanifaEion to, 784; trade of, wub Eniflaad, 3Hi—with
+Genoa, 461:—with Uocm, 55o;-:=via Hapanrae in 13th century, Viken mer-
 
-cbaniti iu ftttb eeaEuryh $44: wine ooruF tneree af, is Jitb century, JI4: wool manu¬ facture in, 394't 'wOdI trlidc nf, with Ea(:laBd, 466 notci'^witb Flnfenee, 4^7
+cbaniti iu ftttb eeaEuryh $44: wine ooruF tneree af, is Jitb century, JI4: wool manu¬ facture in, 394't 'wOdI trlidc nf, with
+Ea(:laBd, 466 notci'^witb Flnfenee, 4^7
 
 Flax: oulbviijan nf, in early Lombardy, 444:
-manorial prodocUon of, 74'i trad^ by Slavs In Franka, uSeq aj -paytneat of fetsElal duct, 743
+manorial prodocUon of, 74'i trad^ by
+Slavs In Franka, uSeq aj -paytneat of fetsElal duct, 743
 
-Flenun^ J^F e«uniteil in Sanoay iii tJtb century, 34u; bwdea of, in pillace durii^ AlbMCniun CruBodra, 49a-: lUerebanla in EneLabd in utb eenlury, jog
+Flenun^ J^F e«uniteil in Sanoay iii tJtb
+century, 34u; bwdea of, in pillace durii^
+AlbMCniun CruBodra, 49a-: lUerebanla in
+EneLabd in utb eenlury, jog
 
-FlootUT in PlafldcTa tin drol, 4,47: nf Low Caimtriea (mb and rjtn ceoturiea), sod
+FlootUT in PlafldcTa tin drol, 4,47: nf Low
+Caimtriea (mb and rjtn ceoturiea), sod
 
 Florenoe, 344; aibauire nf. nitb Piaa tiu ityiK 4b4: aaeerulmy of, tn wookn riidu' failure, 4^7 r binfnnar buute of. m Trauli, 4$*: eaEnpariiou of, and Siena, 471 : dr¬ ee winent pf, becun by bEatitda. de-
 
-vetontneut of, UP ] 4 tb oetitury. 4 ^ 4 : faini of, irofn wan between Pica and Luc^, 45^: fild di-nwon pf, 79a; (old Aiinafc of, in ijth rentury, toj; crowinf indEiwntkivce of, fnnn teedaliam, jat; IniKtrtaiKC of, 47^: ioveatment of, in Enaliib w<^ trai^ flP 147]), 466 ntrtr: iitritEO IfuRliliali (in H39li 4 ^ 7 : losa of banhera of, due !□ Skilian. \eipen, 469: ntaurtary commerec nf, 431: Ponte ve^ie of, syr ; rapid rice of, after 1171, 4bj; rrlutiana nf, -With papa^i 46S; ftprtnented at Kimes in rjth eentunr, 493: Hcpubbc of. in Middle A*e*, revali in fin iaSj>, 4^: ri«e nf. w bankins center, 4(15:—af hantins bnumi in (ijtb ccbturyli, 4w; rivalry nf, with Milan.
+vetontneut of, UP ] 4 tb oetitury. 4 ^ 4 : faini of, irofn wan between Pica and Luc^, 45^: fild di-nwon pf, 79a; (old Aiinafc of, in ijth rentury, toj; crowinf indEiwntkivce of, fnnn teedaliam, jat; IniKtrtaiKC of, 47^: ioveatment of, in Enaliib w<^ trai^ flP 147]), 466 ntrtr: iitritEO IfuRliliali (in
+H39li 4 ^ 7 : losa of banhera of, due !□
+Skilian. \eipen, 469: ntaurtary commerec nf, 431: Ponte ve^ie of, syr ; rapid rice of, after 1171, 4bj; rrlutiana nf, -With papa^i 46S; ftprtnented at Kimes in rjth eentunr, 493: Hcpubbc of. in Middle A*e*, revali in fin iaSj>, 4^: ri«e nf. w bankins center, 4(15:—af hantins bnumi in
+(ijtb ccbturyli, 4w; rivalry nf, with Milan.
 
 with SLcns, azn; lecoud wall of.
-from pi7a-74], 7661 silk induvtry in <in 1314 ), 4fi7i typical inland citT nf i3lb century. 4G4; 'Tiadt Oif Edward I In. 344 Florentine Imheri: in Kinsdain of IfipM in iJth rmitury, 4 J 9
+from pi7a-74], 7661 silk induvtry in <in 1314 ), 4fi7i typical inland citT nf i3lb century. 4G4; 'Tiadt Oif Edward I In. 344
+Florentine Imheri: in Kinsdain of IfipM in iJth rmitury, 4 J 9
 
 FfcriiM? in l-evant in iJEb eeninry, 405; riae pf (in ia, 469
 
-Fvdt*a$i~ Genuan ixibee nettled in boedcr prenriuna by Rone. 96 F^^\Ti da prifin. bf term, sSA note
+Fvdt*a$i~ Genuan ixibee nettled in boedcr prenriuna by Rone. 96
+F^^\Ti da prifin. bf term, sSA note
 
-Fpnddrkv; campariKn of, with Sieelyaril of Loudon, ipB: Cenoefe. in Greece, 4351 in CjppniS, aat: in Egrpt. 4 ti^t tteraan aniv cedents of, 4{ \'enetaan, at Crmstantfrople, hp: Gecoeae, at Antioch, 44 ^^; Cerruau, pt Venice iu laib cetiiury, jne; Italian, in eltLea of Holy Land. 40^! Vruetisn. al SiloniJta fin layyj. ad*
+Fpnddrkv; campariKn of, with Sieelyaril of
+Loudon, ipB: Cenoefe. in Greece, 4351 in
+CjppniS, aat: in Egrpt. 4 ti^t tteraan aniv cedents of, 4{ \'enetaan, at Crmstantfrople, hp: Gecoeae, at Antioch, 44 ^^; Cerruau, pt
+Venice iu laib cetiiury, jne; Italian, in eltLea of Holy Land. 40^! Vruetisn. al
+SiloniJta fin layyj. ad*
 
 Furewti: Afekan, resource pf Rotim. io;
-early Rorran. X?: vEorti of Cistereiani to ODnserre. iij: osleut and imponsuce of, in Saxon Geriuany. zpJ'OG: nertlri for -surfllitl pdpblitiau, yjST nart of. in feudal life. 7**; iwrt of Raman iiuperul bvf:, 37; resE-fainta □{ (Tharlenuim on elearinti in, 757 Fotveriest Ciunksc, la aetjuirr land, diy
+early Rorran. X?: vEorti of Cistereiani to
+ODnserre. iij: osleut and imponsuce of, in
+Saxon Geriuany. zpJ'OG: nertlri for -surfllitl pdpblitiau, yjST nart of. in feudal life. 7**; iwrt of Raman iiuperul bvf:, 37; resE-fainta □{ (Tharlenuim on elearinti in, 757
+Fotveriest Ciunksc, la aetjuirr land, diy
 
 874
 
 INDEX
 
-Forum: ecatcr of Romaa oocamcre^ 4: nKaii* tag of. and rdaHoo to otira of town, 774 Faua Caroftna; u* KurUffrooem Franca (Stt mlto Franlri«b Empire. Gaal):
-Aragooeae cotamerca in •ontharn (iitli centnry), 561; beginning of pohtical intamt of, in Italy tijtb cantnry), apt; Byxanttne mfincnce on. JJ9: ccaian M faira in. sW: chao* of. in lotk century, 307-04; duuMcr of, in i3tb century, 4^. 497: church own^ ilavrt in, $6; citiet of, in irth ocotary, 47S; colooial rrgnlatioa of, 4ja: colonista of, in Syria. 399: com merce of, with Englani]. mlh century. 306-07;—in tjth oentury. 307:*—with Ireland in 9ta cen¬ tury, 177;—with Let ant in pth century, ayo; —ntth Spaniah Moora, 530:—•» wine, 3t4: coanercial relatione of. with Cenoa, 448; coot of Sc. Louie’ Cmoade to, 419; deciiae in population of, in pth century. as7: deeeloptnent of, during lath century, 474; dual cultural devetopmeoi. 304; eRcet of Ger¬ manic invaaiono on, 103; effret of Knroemen on internal oaminercc of. j6j; famine in. in Middle Agee, 763; feudal caetleo bunt in. 053; feudal rank* of. 708; feudalietic dieinlegratioa of CarolinKiaa. J49; finan¬ cial adatinieCration of. indeed to Sicily. 4S4: free peaaaniry in. 7^1; Genoeoe oommerce with. 449; gold cotn^ of. in 13th century, 805: importa of Oriental commerce doth century), 303: influenced by Germanic local organicatioa. So; influence of, in Huafary (tjth century), 334: Italian bankere in. 468: kinge of. intereeteil in dredoMneot of Ile-de-France. 475; managetnent of tithe in. 631; merchantf of. at Prague fain filth witury), 536; monetary relationo of, with Italy, 431; Korae influence on, aSa; Nor«e iovaiMMit of. atimnlated commerce, aya. *7$: Norte eettlcinenti in, aya, ayfi; net a political entity in tJth and itth cmtnnr«, 474; pea«antry of, on Crueacka. 39a; political relatiooa of. with Italy of 9th centt'.ry, afiy, i68: poeition of Jew* in pth century commerce. 438-39; racial compo-■ition of the dochy of, 104: reaaon for coo-^ueele of, againet England, 479; reclama¬ tion of marshes in. 738: reconstruction in southern, after Alhigensian Crusade. 491: relatiotu of, srith Lucca and Pisa in latk century, 430; Saracen raids on coast, aiy; ■oulheTn, compared with northern in 13th century. 489: speed of travd in medirral.
-S7S: stabslics on number of monasteries in mraeeal. 603; system of town goremment in. 784: territorial aetjataitioas of, in 13th century, aSa: townsmen as merensuts in. 771: trade of. during Crusades, 436; war of. with England (laaa-ay). 481; with Lombard cities. 419; with Nortray in lath century, 543; with southern Italy of lath century, 419; srod trade of. with Eng¬ land Ciayy), 466 note Franciscans. Ordn of: as inedietal Salvation Army. 643: decay of, 644: decline of, 643; in 13th century, 603; missionary activity of. in Africa. 434: servile origins of. 678; aim. ilarity of. to Humiliati of lath eentury, 466 Frankfort: city league of laafi. 314; commer¬ cial development of, 497; protest against tolls in (in 1153), 510 Frankfort, Council of: on posse ssi on of churches (in 794), 653
+Forum: ecatcr of Romaa oocamcre^ 4: nKaii* tag of. and rdaHoo to otira of town, 774
+Faua Caroftna; u* KurUffrooem
+Franca (Stt mlto Franlri«b Empire. Gaal):
+Aragooeae cotamerca in •ontharn (iitli centnry), 561; beginning of pohtical intamt of, in Italy tijtb cantnry), apt; Byxanttne mfincnce on. JJ9: ccaian M faira in. sW: chao* of. in lotk century, 307-04; duuMcr of, in i3tb century, 4^. 497: church own^ ilavrt in, $6; citiet of, in irth ocotary, 47S; colooial rrgnlatioa of, 4ja: colonista of, in Syria. 399: com merce of, with Englani]. mlh century. 306-07;—in tjth oentury. 307:*—with Ireland in 9ta cen¬ tury, 177;—with Let ant in pth century, ayo; —ntth Spaniah Moora, 530:—•» wine, 3t4: coanercial relatione of. with Cenoa, 448; coot of Sc. Louie’ Cmoade to, 419; deciiae in population of, in pth century. as7: deeeloptnent of, during lath century, 474; dual cultural devetopmeoi. 304; eRcet of Ger¬ manic invaaiono on, 103; effret of Knroemen on internal oaminercc of. j6j; famine in. in Middle Agee, 763; feudal caetleo bunt in. 053; feudal rank* of. 708; feudalietic dieinlegratioa of CarolinKiaa. J49; finan¬ cial adatinieCration of. indeed to Sicily. 4S4: free peaaaniry in. 7^1; Genoeoe oommerce with. 449; gold cotn^ of. in 13th century, 805: importa of Oriental commerce doth century), 303: influenced by Germanic local organicatioa. So; influence of, in Huafary (tjth century), 334: Italian bankere in. 468: kinge of. intereeteil in dredoMneot of Ile-de-France. 475; managetnent of tithe in. 631; merchantf of. at Prague fain filth witury), 536; monetary relationo of, with
+Italy, 431; Korae influence on, aSa; Nor«e iovaiMMit of. atimnlated commerce, aya. *7$: Norte eettlcinenti in, aya, ayfi; net a political entity in tJth and itth cmtnnr«, 474; pea«antry of, on Crueacka. 39a; political relatiooa of. with Italy of 9th centt'.ry, afiy, i68: poeition of Jew* in pth century commerce. 438-39; racial compo-■ition of the dochy of, 104: reaaon for coo-^ueele of, againet England, 479; reclama¬ tion of marshes in. 738: reconstruction in southern, after Alhigensian Crusade. 491: relatiotu of, srith Lucca and Pisa in latk century, 430; Saracen raids on coast, aiy; ■oulheTn, compared with northern in 13th century. 489: speed of travd in medirral.
+S7S: stabslics on number of monasteries in mraeeal. 603; system of town goremment in. 784: territorial aetjataitioas of, in 13th century, aSa: townsmen as merensuts in. 771: trade of. during Crusades, 436; war of. with England (laaa-ay). 481; with
+Lombard cities. 419; with Nortray in lath century, 543; with southern Italy of lath century, 419; srod trade of. with Eng¬ land Ciayy), 466 note
+Franciscans. Ordn of: as inedietal Salvation
+Army. 643: decay of, 644: decline of, 643;
+in 13th century, 603; missionary activity of.
+in Africa. 434: servile origins of. 678; aim.
+ilarity of. to Humiliati of lath eentury, 466
+Frankfort: city league of laafi. 314; commer¬ cial development of, 497; protest against tolls in (in 1153), 510
+Frankfort, Council of: on posse ssi on of churches (in 794), 653
 
-Frankfort, Diet of; aiM tolls on the Rhine (in lajo). 307
+Frankfort, Diet of; aiM tolls on the Rhine
+(in lajo). 307
 
-Frankfort. Synod of: measures passed cencemiag srine (in 794). 431 Frsnkfort-on-ibr-Main: fairs of, t88 Fmnkfort-oti-the-Oder: fairs of, 388
+Frankfort. Synod of: measures passed cen-
+cemiag srine (in 794). 431
+Frsnkfort-on-ibr-Main: fairs of, t88
+Fmnkfort-oti-the-Oder: fairs of, 388
 
 Fraaktah Empire (are alas France. Gaul):
-adauaistrabon of, m 3-04; agriealtare of, aii-ia; attempts at order in administrs lion of. by Cbarlemagoc, 446; bases of Carolingian prosperity, aafi; baacs of Mrcngtk. 199. 401; Carehagiaa tax ays-Icm. 440; caase of dissolution, 440; canaes of eastward expannoa, J14: ce n ter of gravity of, in north, 413; Charlemagne made au monasteries Benedictiac. 144: cooimercc of. 409-10: condition of, in 9lh century. 433: conquest of Frisia. 444; control of. by Boblea. J03j disaoioiion inevitable, 430: exempbon of church from taxation in, 401: expanstoa ia cast Germany. 413: extent of commerce in Carolingian era, aao; ex ternal commerce in Ca^ingian era, 444- 4t; feudal character of, 699: feodaltaalion of. 413-17. 443-43; governmental power of. based on land. 404; importance of conquest of Frisia to, 444: industry in. 410, 441: influence of spread of Islam 00 ccoooniy of. 417; integnty of, rested on solidity of fi,ac. »4J; monetary ayslems of. at8; mo¬ tives in Camlingian conqiie*ts, aai; Norse invasions, 474: reforms of Charles Martel, 413-16; rise in prices caused by captnrv of Avar treasure. aj6; Sabc Law the code of, ao7-o8; aignificaocc of deposition of Merovingians, 414-15; aodal conditions in Merovin^n epoch. 403 08; Spanish March colonlred as gover n ment policy, 436: tax system of Merortnfiatu, 408 Frimks (5ee a/ss France, Frankisk Empire, Caul): absorbed Roman cimlixatiaa. 97; civilitation of. 401; Clovis hecomes Chrisbaa, 84: colonitation and conquest of, 199; coloniied by Rome in Anjon and Poitiers, GauL 96; co mm erce with Germaav, 414; commerciil conncetions srith Enghsa, 445; conver si on to Catholic Christisoity, 84; cnemv of Lombardy 148; expansion poshed \lsigoths out of Gaol, ito; exports of wine ia Caridingian era. 431: form confederacy to nreserve idenbty. 99: gener¬ osity of. to caorcb, aoe; ignorance and paganism of. 150; importance of conversion to Catbolicisni. 199. 401; iavnsian of Gaul by, 34: Irish missionanes to. ito; lenient in land settlements in new kiagdM, 104: orgamc nature of society of. aoi; permitted coottouABce of Gollo-Komofi antlocraryo mi; populsbon movement into Spanish MaKbj 436: ^igion of, 105: settled vacant lands in Gaiu^ tot; social life of, 114-13: —in Carotinguin era, 148: strength of. as nation. 401 .—of society of. 404; territorial expansion oL 98: trade of. in r,ermany. **.i>“*'*" . SUvs, 413; trade regulations jidvs la Caroltngian era. 443-46: ira^ With Spanish Arabs in bme of Charlemsgoe, wine, aii-ij; used hsrter in Carolinmsa era. 419: victory of. over Mo hammedina at Tours, 191 Fredrrick 1 (Barbarosaa), Hole Roman Em¬ peror: age of. 718;. and TWrd Crnsade. 414; appealed to by Lodi. 441; eomtnerctal corre tp o^tiee of. with Henry II of Fngla^ 308: death ^ (in 1190). 437; effect German commerre. 504; established fairs at .When and Ouishng (in 503; exiles Cistercians, 614:
+adauaistrabon of, m 3-04; agriealtare of, aii-ia; attempts at order in administrs lion of. by Cbarlemagoc, 446; bases of
+Carolingian prosperity, aafi; baacs of
+Mrcngtk. 199. 401; Carehagiaa tax ays-
+Icm. 440; caase of dissolution, 440; canaes of eastward expannoa, J14: ce n ter of gravity of, in north, 413; Charlemagne made au monasteries Benedictiac. 144: cooimercc of. 409-10: condition of, in 9lh century. 433: conquest of Frisia. 444; control of. by
+Boblea. J03j disaoioiion inevitable, 430:
+exempbon of church from taxation in, 401:
+expanstoa ia cast Germany. 413: extent of commerce in Carolingian era, aao; ex ternal commerce in Ca^ingian era, 444- 4t; feudal character of, 699: feodaltaalion of. 413-17. 443-43; governmental power of. based on land. 404; importance of conquest of Frisia to, 444: industry in. 410, 441: influence of spread of Islam 00 ccoooniy of. 417; integnty of, rested on solidity of fi,ac. »4J; monetary ayslems of. at8; mo¬ tives in Camlingian conqiie*ts, aai; Norse invasions, 474: reforms of Charles Martel, 413-16; rise in prices caused by captnrv of Avar treasure. aj6; Sabc Law the code of, ao7-o8; aignificaocc of deposition of
+Merovingians, 414-15; aodal conditions in
+Merovin^n epoch. 403 08; Spanish March colonlred as gover n ment policy, 436: tax system of Merortnfiatu, 408
+Frimks (5ee a/ss France, Frankisk Empire,
+Caul): absorbed Roman cimlixatiaa. 97;
+civilitation of. 401; Clovis hecomes Chrisbaa, 84: colonitation and conquest of, 199; coloniied by Rome in Anjon and Poitiers,
+GauL 96; co mm erce with Germaav, 414; commerciil conncetions srith Enghsa, 445; conver si on to Catholic Christisoity, 84; cnemv of Lombardy 148; expansion poshed \lsigoths out of Gaol, ito; exports of wine ia Caridingian era. 431: form confederacy to nreserve idenbty. 99: gener¬ osity of. to caorcb, aoe; ignorance and paganism of. 150; importance of conversion to Catbolicisni. 199. 401; iavnsian of Gaul by, 34: Irish missionanes to. ito; lenient in land settlements in new kiagdM, 104: orgamc nature of society of. aoi; permitted coottouABce of Gollo-Komofi antlocraryo mi; populsbon movement into Spanish
+MaKbj 436: ^igion of, 105: settled vacant lands in Gaiu^ tot; social life of, 114-13: —in Carotinguin era, 148: strength of. as nation. 401 .—of society of. 404; territorial expansion oL 98: trade of. in r,ermany. **.i>“*'*" . SUvs, 413; trade regulations jidvs la Caroltngian era. 443-46: ira^
+With Spanish Arabs in bme of Charlemsgoe, wine, aii-ij; used hsrter in
+Carolinmsa era. 419: victory of. over Mo hammedina at Tours, 191
+Fredrrick 1 (Barbarosaa), Hole Roman Em¬ peror: age of. 718;. and TWrd Crnsade. 414; appealed to by Lodi. 441; eomtnerctal corre tp o^tiee of. with Henry II of Fngla^ 308: death ^ (in 1190). 437; effect
+German commerre. 504;
+established fairs at .When and Ouishng
+(in 503; exiles Cistercians, 614:
 
-•***®‘** Genoa great cocnmcrcial power in Italy. 487: fear of Norman-SicUun power. 443; in affairs of South Italy, 456; indiffrrent to German enm-*****^^1 , laws pmtreting merchants
+•***®‘** Genoa great cocnmcrcial power in
+Italy. 487: fear of Norman-
+SicUun power. 443; in affairs of South
+Italy, 456; indiffrrent to German enm-
+*****^^1 , laws pmtreting merchants
 
 M^d by (in 1156). 374; new regard for 616; fettim of, to GcfvmiT. 4S7; visit ofa to Lorebsrd/. 44J
 
@@ -8719,13 +9493,15 @@ Fmdirkk II4 HcJr R«nan jfc
 
 of, 7 iSt i,t|Jtudo oi. Ea^a.rcl ItabA-D eDtp-^
 fflELtter 4 ^7i ciiy-loxciic foment ag^inft (in oontlict of, wiifa PAfdey, 465; rtnLTl of, It l'A[rni1«> Jij: lktr« 4 > txoni !»(, Lohm' CruHdc, 4w; effect of af.
-Da norttirra Ital^, 4HI; rtLatiani of, with (^ofl, 4J5; rok of, in loiitliem 4ji9
+Da norttirra Ital^, 4HI; rtLatiani of, with
+(^ofl, 4J5; rok of, in loiitliem 4ji9
 
 FmeoFo: -deciLiio of, ill Franlcifh kingdom,.
 »S, ™6^ 757 ! dcfUTTWion pf, lo lErfHfaifl on Aianoc. 74ii military icrvicc of,
 
 ?4S; of towD4 in ij|h isetitijix. j 9 i- an
-XpoiOD villa, 7^,0 £ Dptioill of, dtlrilik ?i 0 CK InvuiiAi, 70 E ;pilj« of, in Frtni^^ locicty, jpl; j^ositkin in IraLy UOdxr Tlload.T one, 119 i rise of, in Italy, 441: fociil frulalJooa o(,
+XpoiOD villa, 7^,0 £ Dptioill of, dtlrilik ?i 0 CK
+InvuiiAi, 70 E ;pilj« of, in Frtni^^ locicty, jpl; j^ositkin in IraLy UOdxr Tlload.T one, 119 i rise of, in Italy, 441: fociil frulalJooa o(,
 
 Fniri (Jec IkeriinicoilfL Franpi*ean»,
 
@@ -8745,22 +9521,31 @@ Friaii; CMtimcm and indu*try, in 9th tuxy, aAO'di: early pooimenzial iifipOriaoO
 
 of, Jifi French mooLt CKported vine to, io 7II1 cePtpry, M7i imiipriaiiCe gf Fraukiib eoaqaeai, m- Xoth ittxka on, 47 Ji penaanE revolt pf 94 E, yAiE reeiiJnaEHnI 01
 iw3ni|H in, 74fi£ feliaiaua tnd eommereiai
-■ubjir^tioq hj FrAiika, a 44 : rOailJlit of paBanlitii in, jji: Eradc with Sw^ef, 4^; woqThi trade of. dectroyrd by Norie, J09 Fbcra/; af Spaoiidi eamcRtiiieL. 44a Fulda: abbey eetabliibed by Roniface, aEi; » piliTima' Inn, 1^4; fronEkr eondufona in InEn genlnry, 394 f □UHia.'.tic marliei of, All i ult W'arka of, 4S91 weilib af nunpery or, A04
+■ubjir^tioq hj FrAiika, a 44 : rOailJlit of paBanlitii in, jji: Eradc with Sw^ef, 4^; woqThi trade of. dectroyrd by Norie, J09
+Fbcra/; af Spaoiidi eamcRtiiieL. 44a
+Fulda: abbey eetabliibed by Roniface, aEi;
+» piliTima' Inn, 1^4; fronEkr eondufona in InEn genlnry, 394 f □UHia.'.tic marliei of,
+All i ult W'arka of, 4S91 weilib af nunpery or, A04
 
 FmjjuT debailMHi of, iii irowini indepepd' enre of. &j' pnit of Rpman tand teuiUrr,
 
-Fur: exoba. p<ed_ by 5 eaPiliiia.vEani for wior, J14: ulwrtcd by i>an» lo FriHP, 374;
+Fur: exoba. p<ed_ by 5 eaPiliiia.vEani for wior,
+J14: ulwrtcd by i>an» lo FriHP, 374;
 
 -''Oy Krtriand. aSg;—fay Riiuian £tavr, ^40, — by Scandinatia ed Fnyland of Ebc ^k
 centPiT, 37 j: Oennati, IoIhI in. Roman Ar|uj'
 leia, 9 : iEH^r-Erd by Caroliniian Franli*.
 jjl; iraiports of. Eased by Rome, lA;. lock of ntarltk fat manotial prodoetion of, 747;
 tiurkrt a| Kaffa in itEh cenEury, aJZf JVrO-
-duellon af, in norin f^ennany in r^tfa proEory, Jid; ule of aE l.ruilit fair, SMt laid kw remunf to Romani, gj: SwediKt Erule in Filth omtory), trade in, il
+duellon af, in norin f^ennany in r^tfa proEory, Jid; ule of aE l.ruilit fair, SMt laid kw remunf to Romani, gj: SwediKt
+Erule in Filth omtory), trade in, il
 
 CbetSer in ulb ce-PtuiTT 544;—at Freorb fairs, 49 $-!- trade Of romorania In BJth eenlury. swi^xrf RMuia nod Iforway in iitb oentpryh —wil Midi in flJllh Ofll-
 
-tury, 4Sa; Iraikd by fintnam to Sian, 9j;^b7 $lava to FtaukK Jtj, aaii uk af, 10 Fnnldili matwr'baoiea, azB Furrow: ■■ ilandard af HimutC, 7jd
+tury, 4Sa; Iraikd by fintnam to Sian,
+9j;^b7 $lava to FtaukK Jtj, aaii uk af,
+10 Fnnldili matwr'baoiea, azB
+Furrow: ■■ ilandard af HimutC, 7jd
 
 c
 
@@ -8774,22 +9559,36 @@ Gl!l», 484: racial camgafilion in. 304^
 CaacMiy (caHtj.lr irade of, in izth aentuTy, 47ft; trade wilb IkrtUny ia gib oenmry, 36 b; nool trade af, 491 epui {.FrankUbl; .Depediebpe manaatidaoi in,
 B 4 a' 44 : tonirwtct with S|mui, effect
 
-on kaoun inalitntiDEML Z 9 J: eipoiaipn of V'tiniPEhi fram, t tot FraiilE conriiHala of, 08; indurnoe of Certain rfaif-ijratMn on, ig: la^ oeCufiaEinn of, lOBE UofLamBCdui raUi in, 191; popnUlion of, 1P4: ravaied by Vaniinl]., 11J, Icy: aeiaace nf imperial ue in, Be>; Syrkni in, ts^: Irade witb freiud, 143.50; % Lilgioefaa id. BO4 Gaul t Raman 1 : appeatazKe af itiHHiHrjeiun id, 84 f beorfits of Rppud rule. Ai elmrrh laudii id, 94; camtiince with Cnmsnw 9 j; romracroial importance of ftTerl Di, J.; decline of. t4; tcoiMimlc candiliant of. ij-14; Frank raid of^ ]4t Germani latdieca in, aO: laddboldiiijf Ed, 31; Utlifitn 4 it in. j6;
+on kaoun inalitntiDEML Z 9 J: eipoiaipn of
+V'tiniPEhi fram, t tot FraiilE conriiHala of, 08; indurnoe of Certain rfaif-ijratMn on, ig: la^ oeCufiaEinn of, lOBE UofLamBCdui raUi in, 191; popnUlion of, 1P4: ravaied by Vaniinl]., 11J, Icy: aeiaace nf imperial ue in, Be>; Syrkni in, ts^: Irade witb freiud, 143.50; % Lilgioefaa id. BO4
+Gaul t Raman 1 : appeatazKe af itiHHiHrjeiun id, 84 f beorfits of Rppud rule. Ai elmrrh laudii id, 94; camtiince with Cnmsnw 9 j; romracroial importance of ftTerl Di, J.; decline of. t4; tcoiMimlc candiliant of. ij-14; Frank raid of^ ]4t Germani latdieca in, aO: laddboldiiijf Ed, 31; Utlifitn 4 it in. j6;
 PTaidiEoiian at: ij; pa.tTona(e id, 48- redpctioti af tun m, by emperof Julian, ^1;
-Kceiaion of, 4b: ipretd of Cbrivtimiiy m, $7: Lu diitricti of, aO; tall HitioBi in. lAi winc-yrowinr arobi tiled in. B (tefdn.'irfri.'Aafr. Err Capital iitn, Maoey Econ'
+Kceiaion of, 4b: ipretd of Cbrivtimiiy m, $7: Lu diitricti of, aO; tall HitioBi in. lAi winc-yrowinr arobi tiled in. B
+(tefdn.'irfri.'Aafr. Err Capital iitn, Maoey Econ'
 
 omy
 
-Genoa: and AnRcvln Italy, 439-6a; and Frcdcfiak Barb;iEW4a, 4Sb: b^mning af ifevelofidteni. t>b; odpitajiam in. 431; commerce with Mobimmedan Afrieo, ipp; eooimendal privilrBEi in NoiiTiad Sicily. ^435: eommetcial cctalioni with Hniibern Fnnee 448, 4^, 4871—with Lncea. 4j.a; cavera Blvh Sea trade, an: defeated at .Vre liri 1358), 441; effect of Arabic dea-gower an, 3S3, 314, 317, Jib; edtet of Cmudei on. 400. 43 °' 3 y. -l-<b, 449; effect of Moflcat invA' iiaa on, 13S; fair* af, 5^7: feud with Ebu
+Genoa: and AnRcvln Italy, 439-6a; and Frcdcfiak Barb;iEW4a, 4Sb: b^mning af ifevelofidteni. t>b; odpitajiam in. 431; commerce with Mobimmedan Afrieo, ipp; eooimendal privilrBEi in NoiiTiad Sicily. ^435: eommetcial cctalioni with Hniibern Fnnee 448, 4^, 4871—with Lncea. 4j.a; cavera Blvh
+Sea trade, an: defeated at .Vre liri 1358), 441; effect of Arabic dea-gower an, 3S3, 314, 317, Jib; edtet of Cmudei on. 400. 43 °' 3 y. -l-<b, 449; effect of Moflcat invA' iiaa on, 13S; fair* af, 5^7: feud with Ebu
 (in [aSjI. aOt; |£ald caio ofj Sa|; in
-Coriica and ^CHlinia, 4 ^ 7 ; Crimen. 43j.f ■n yth cmEury. i8<i( niEreliute la Dafcelatia, 583j not part of Lombard Linpdom. ti*; polibedl wcAkdeji of, 46J1. quarter in Gilala. 413, 439, 4J3; qnirEer in fjesbos. 43c; latjons with Ctyfr. 430-48; reveauo of, in ijtb century. 787; rivalry with Ffim, 337. 4ET, 450, 40i; rETnlry wiib Venice, toll reea^e of (in luSl, sp*: trade wiib MooTLih Spain, J5n: war wilt Mahammcdanfi, j 3 d
+Coriica and ^CHlinia, 4 ^ 7 ; Crimen. 43j.f ■n yth cmEury. i8<i( niEreliute la Dafcelatia, 583j not part of Lombard Linpdom. ti*; polibedl wcAkdeji of, 46J1. quarter in Gilala. 413, 439, 4J3; qnirEer in fjesbos. 43c; latjons with Ctyfr. 430-48; reveauo of, in ijtb century. 787; rivalry with Ffim, 337. 4ET, 450, 40i; rETnlry wiib Venice, toll reea^e of (in luSl, sp*: trade wiib
+MooTLih Spain, J5n: war wilt Mahammcdanfi, j 3 d
 
 Ceo^j|.by. I'eo^raiiifatcal fiwtara: Arabia. i8j-
 SO; Arabic trc^ti^c an, by Jdrisi, 4^|S|;
-Asia MidDr, Eg; Epypt, 3^ iinpartancc of Mcditerrancjn in Epman CmpirE, 3-41 In-Agence of Arahal ntl geograpbieal di4CO*ery. 5 fij. *Vi -yit;—on Grrinan Edipraliofta, 8a; -"On Xarre iiiiOjdPna. 37j:^^n trade ranter in Gerinany, jr;: of Ital^ 4371 of I'f?"*; bardy, JJiE Of Marlbcm Spam. 5ir; Red Sea, ra; Romnn Gaul, IJ-14; Raman Spain. 13; Seimlinav iz. jyj; viewated by treaty sf Verdpn lin 843 ], 3J7
+Asia MidDr, Eg; Epypt, 3^ iinpartancc of
+Mcditerrancjn in Epman CmpirE, 3-41 In-
+Agence of Arahal ntl geograpbieal di4CO*ery.
+5 fij. *Vi -yit;—on Grrinan Edipraliofta, 8a;
+-"On Xarre iiiiOjdPna. 37j:^^n trade ranter in Gerinany, jr;: of Ital^ 4371 of I'f?"*; bardy, JJiE Of Marlbcm Spam. 5ir; Red
+Sea, ra; Romnn Gaul, IJ-14; Raman Spain.
+13; Seimlinav iz. jyj; viewated by treaty sf Verdpn lin 843 ], 3J7
 
 German, Get man* in Ifiddle Age*; coDtribtitiQP En palliLcal tbrery, yoc; diavnlty of.
-In rjtb eentnry. s'-*; ca»twafd exganuan of. eaj: eKporta td England. joS'Pg; fear of Narman power in Tialy, 453; in Hiin-*3^7’ ^JS- ^ Pblapd. S3 7*3? I mcrchadt* ai ciiampJtne FairA, JOj :—ie fair pf GHIrr. 484:—m Fneland, j^:^n JeaLt-Sor:“-in Kiev. 3 40;— Lit Fragne, ^ si*’. produce sold in .Slexindria. 4^4: riralty wilb Hane*. j;i: ioiiihweMwatid caj^ uOn of. $ 31 ; tbeory of gild prigim. y&i;: —town arigini. x* 7 ; imde mirtet fwiib iP4pl. 44n; Trade Ibrougb Rapanme. 48.1: trade willl Irfunbzrdy. 439:—wilb Nomay nod Sweden. ><43-41! wara wilb Skva. j(3a; wool trade wilb FngUod, 4M, natc
+In rjtb eentnry. s'-*; ca»twafd exganuan of. eaj: eKporta td England. joS'Pg; fear of Narman power in Tialy, 453; in Hiin-*3^7’ ^JS- ^ Pblapd. S3 7*3? I mcrchadt* ai ciiampJtne FairA, JOj :—ie fair pf
+GHIrr. 484:—m Fneland, j^:^n JeaLt-
+Sor:“-in Kiev. 3 40;— Lit Fragne, ^ si*’.
+produce sold in .Slexindria. 4^4: riralty wilb Hane*. j;i: ioiiihweMwatid caj^ uOn of. $ 31 ; tbeory of gild prigim. y&i;: —town arigini. x* 7 ; imde mirtet fwiib iP4pl. 44n; Trade Ibrougb Rapanme. 48.1: trade willl Irfunbzrdy. 439:—wilb Nomay nod Sweden. ><43-41! wara wilb Skva. j(3a; wool trade wilb FngUod, 4M, natc
 
 876
 
@@ -8797,56 +9596,89 @@ INDEX
 
 Gcrm&ot. Earir: Acricnhrira of. 87-M: Arias* im asMsg. 84; as 9s > » aoldtrrs
 
-in Romas anny, 96; colosixc abandoned arras, s>. oosuserce of, 9J'4S: effects of. 103; catrst of serfdom atnasf, 9x; im* prrsusracc of first tdntdoais, 110: inroads mio Cant, 14; hnrasioBO by, ^4: land sys* tern of. 90-91: Latin words in early Gcr* sun speccb, S13; migrations of. 97-99: nature of so<al!ed invasion of, 99-ios: sot cause of decline of Roman Empire, ss: partition of conquered lands by, 104-05; primitive institutions of, 87-^: resent Roman fronSer tolls, 16: .social texture, 88*89: trade of, 8, 16; tribes in Roman Empire. aS
+in Romas anny, 96; colosixc abandoned arras, s>. oosuserce of, 9J'4S: effects of. 103; catrst of serfdom atnasf, 9x; im* prrsusracc of first tdntdoais, 110: inroads mio Cant, 14; hnrasioBO by, ^4: land sys* tern of. 90-91: Latin words in early Gcr* sun speccb, S13; migrations of. 97-99: nature of so<al!ed invasion of, 99-ios: sot cause of decline of Roman Empire, ss: partition of conquered lands by, 104-05; primitive institutions of, 87-^: resent
+Roman fronSer tolls, 16: .social texture, 88*89: trade of, 8, 16; tribes in Roman
+Empire. aS
 
 Gensani d’Auxerre, Sc, abbey in Paris, a&4
 
 Germsny: agriculture, a93*9s: Byuntine infloence in, 3x9: oominerce in loth century.
-S84: commercial relation with Italy arid Onent, apo, 497; decline of population in 9th century, 457; effects of war of in¬ vestiture upon, 3oi-oa: expansion of, sty f: fairs fa. 587: famines in, ybj: forests of, aos-^; in ptn century, 449: increase of population in, 397: Irish monasteries in, 15s; merchant travel in, 571; military sys¬ tem, 186-87: mining in, 193: rise of towns io, 775. 784: siic of, in stb century, 98; so^l structure. 708-09; tithe in. 651; traces of Roman imperial government IHt in, 103: trade srith England. 193 Ghent: cloth ball of, 477: fair at. lai. 588; industry in iith century, 309; markrts at, 477: not of workingmen (in 1148). 791: town government of. 781, 784; woolen tndostt7 of. 505. 594
+S84: commercial relation with Italy arid
+Onent, apo, 497; decline of population in 9th century, 457; effects of war of in¬ vestiture upon, 3oi-oa: expansion of, sty f: fairs fa. 587: famines in, ybj: forests of, aos-^; in ptn century, 449: increase of population in, 397: Irish monasteries in, 15s; merchant travel in, 571; military sys¬ tem, 186-87: mining in, 193: rise of towns io, 775. 784: siic of, in stb century, 98; so^l structure. 708-09; tithe in. 651; traces of Roman imperial government IHt in, 103: trade srith England. 193
+Ghent: cloth ball of, 477: fair at. lai. 588;
+industry in iith century, 309; markrts at, 477: not of workingmen (in 1148). 791: town government of. 781, 784; woolen tndostt7 of. 505. 594
 
-Gbibelline: economic and social factora in party strife of, 463, 510 Giaaox..E pwaso. historian: quoted on Arabic administration of Enpt. 196:—causes of German migrations, esticicte of number of early Christians 63; on awrals of early Christians 74
+Gbibelline: economic and social factora in party strife of, 463, 510
+Giaaox..E pwaso. historian: quoted on Arabic administration of Enpt. 196:—causes of
+German migrations, esticicte of number of early Christians 63; on awrals of early
+Christians 74
 
 Gild, gilds: Mtnienct of, in early Spun, 558;
-among Lombards ti8; antidericaliara of industrial, 6^7, 681; at St. Omer, 778; complex origin of. 788; in Baghdad Ko^ifate. 354: in Florence. 465. ^7. 469: in France. 475-76, 478, 488. 493-9S: io Ger¬ many, 49^501, 510; in Cotbie Italy, 110; in It^y in 9tb and tolb centuries, sai¬ ls: in southern Italy in 7th century, 130; inftneiice of »erfdom on. 134; mystery plays in. 646; of bridge-builders, $70; of river-■'ten, 57s: of nail builders 189: relation to tosm ortgins 461, 769, 790: Roman {eol-Irgim), 4-5, j6-i 8, ^9, 'fia; state cutitrol of, in Bgiantine Empire, 336 Glass: imporird by Romans from Orient, 16; industry in Alexsnd-ia, 161: made in Sicily. 4Si: Mohammedan manufacture of, 5SJ: Payment of taxes in, 39; slave workers in, 31
+among Lombards ti8; antidericaliara of industrial, 6^7, 681; at St. Omer, 778; complex origin of. 788; in Baghdad Ko^ifate. 354: in Florence. 465. ^7. 469: in
+France. 475-76, 478, 488. 493-9S: io Ger¬ many, 49^501, 510; in Cotbie Italy, 110; in It^y in 9tb and tolb centuries, sai¬ ls: in southern Italy in 7th century, 130; inftneiice of »erfdom on. 134; mystery plays in. 646; of bridge-builders, $70; of river-■'ten, 57s: of nail builders 189: relation to tosm ortgins 461, 769, 790: Roman {eol-
+Irgim), 4-5, j6-i 8, ^9, 'fia; state cutitrol of, in Bgiantine Empire, 336
+Glass: imporird by Romans from Orient, 16;
+industry in Alexsnd-ia, 161: made in
+Sicily. 4Si: Mohammedan manufacture of, 5SJ: Payment of taxes in, 39; slave workers in, 31
 
 Gold: At Champagne Fairs 596: circulation of. in feudal age. 119: exported by Arabs
 184. 186: from Afrira in Roman Empire,
-o; from Central .\frica. 360. 371: hoir<M by monaateti^ 191:. in Mo^sn Spain, M9: mined in Bruttinm, no: mined in Harr. 514-15: mines in Spain, ii; ratio to silver in lytb century, 805, note.—In yth rentnry, iiS; Roman comige, 41; standard in Levant, 804-05; Venetian Irailc in. 410
+o; from Central .\frica. 360. 371: hoir<M by monaateti^ 191:. in Mo^sn Spain,
+M9: mined in Bruttinm, no: mined in
+Harr. 514-15: mines in Spain, ii; ratio to silver in lytb century, 805, note.—In yth rentnry, iiS; Roman comige, 41; standard in Levant, 804-05; Venetian Irailc in. 410
 
 Gotlar: economic importance of, apy, 198, 501, 51a. 514
 
-Gothic architecture, 308, 671-7.1 Gothland: German mcrchania in. 517. 54.1
+Gothic architecture, 308, 671-7.1
+Gothland: German mcrchania in. 517. 54.1
 
-Goths: Arianiara of. 84: attacked by Huns 106: colonised by Mocsia. 51; influence vf Roman civiliiatiun on, 97; Jordanes* i/ii-(«ry «/. too; overrun DacU, iS; Slav presacre npofs 9S
+Goths: Arianiara of. 84: attacked by Huns 106: colonised by Mocsia. 51; influence vf
+Roman civiliiatiun on, 97; Jordanes* i/ii-
+(«ry «/. too; overrun DacU, iS; Slav presacre npofs 9S
 
-Goths East (5c« also Thcodoric): eooquered bv Justinian, 101 Goths West, ire Spain
+Goths East (5c« also Thcodoric): eooquered bv Justinian, 101
+Goths West, ire Spain
 
-Government, ire Carolingian, Feudalism, France. Pranks Genoa. Gennany, Italy, Ringdora of Jerusalem, Mcrovtngmn.^ Nor¬ man, Roman Empire, Sicily, Towns Venice Grain {Srt mtm Barley, (Hts Rye, Wheat):
-Byzantine goveminent regulation of *ra^ in. 167; tovcmmeni control of sale of, in Roman Empire, 4-5: in Egypt. 141. 161: in Italy in 6th century, 110, iij; price regulation of, 41; Roman aources of supply, ^8-9. »6
+Government, ire Carolingian, Feudalism,
+France. Pranks Genoa. Gennany, Italy,
+Ringdora of Jerusalem, Mcrovtngmn.^ Nor¬ man, Roman Empire, Sicily, Towns Venice
+Grain {Srt mtm Barley, (Hts Rye, Wheat):
+Byzantine goveminent regulation of *ra^ in. 167; tovcmmeni control of sale of, in
+Roman Empire, 4-5: in Egypt. 141. 161:
+in Italy in 6th century, 110, iij; price regulation of, 41; Roman aources of supply, ^8-9. »6
 
 Granada: coq^eK of. 56s: Jews in. 551;
 
 trade with Fisa. 550: wo^cn industry In.
 ^ 549
 
-Greece (are a/ia Bslksn Peninsula. Byzantine Empire, Fourth Crusade): design of Hcnrg yi on, 457: moMsieries in, 140: opposi¬ tion to early Christianity hi, 61: silk cul¬ ture in, ,167: Slaroniration of, 175-78:
+Greece (are a/ia Bslksn Peninsula. Byzantine
+Empire, Fourth Crusade): design of Hcnrg yi on, 457: moMsieries in, 140: opposi¬ tion to early Christianity hi, 61: silk cul¬ ture in, ,167: Slaroniration of, 175-78:
 Slovenes in, 173; under Romans r8,
 
 Greek. Greeks (Set afza Byzsntine Empire):
-and Red Sea commerce, 11; Bbck Sea commerce of. 93: drmoraliration of Arabs by. 103: in Egypt. 11; in Jrnisalem. 308; in I cvanlinc trade. 155; in Roman Syria. 19: in South France. 489: influence in south¬ ern Italy, 319: language in Egynt under Arabs >96, merebant colonies in Italy. 134: merefaanta in Frankish Gaul, no;—- at Kiev. 348 Greenland. 54a
+and Red Sea commerce, 11; Bbck Sea commerce of. 93: drmoraliration of Arabs by. 103: in Egypt. 11; in Jrnisalem. 308; in I cvanlinc trade. 155; in Roman Syria. 19: in South France. 489: influence in south¬ ern Italy, 319: language in Egynt under
+Arabs >96, merebant colonies in Italy.
+134: merefaanta in Frankish Gaul, no;—- at Kiev. 348
+Greenland. 54a
 
-Grrgofy I. the Great Pope (Set also Lom¬ bards. Papal patrimemy): attitude towards Benedictimsm, 144; enmity In Emperor Maurice, 173: extent of patrimony in time of. 131; forbids ftrmariage, 745: bis admin-■nitratioa of papal patrimony. 67 L: inflnence of* 78, 131-33: philanthropy of, 85-86; reforma of, i»
+Grrgofy I. the Great Pope (Set also Lom¬ bards. Papal patrimemy): attitude towards
+Benedictimsm, 144; enmity In Emperor
+Maurice, 173: extent of patrimony in time of. 131; forbids ftrmariage, 745: bis admin-■nitratioa of papal patrimony. 67 L: inflnence of* 78, 131-33: philanthropy of, 85-86; reforma of, i»
 
 Gregory VII. Pope, 199, 301, 591. 617, 655.
 _ 695
 
 Gregory of Nyasa: amusingly describes popu¬ lar fondness for theories] iliscuaakin in the East, 80; religious leadership of, ^75
 
-Cucoar op Tovis, historian: his Hittary, 101; his picture of Merov i ngian aocictr, 150: informatm on Frankish co m merce, sio; on Franldah bishops. 100 Guelf, German and Italian political party! factions in North Italy. 463; in Ger^ny, 5'o;—League, 4^: party in Florence. 463. 489; policy of Charles of Anjou, 459:— of Genoa and Venice, 457;—of Gerrnnn
+Cucoar op Tovis, historian: his Hittary, 101; his picture of Merov i ngian aocictr, 150: informatm on Frankish co m merce, sio; on Franldah bishops. 100
+Guelf, German and Italian political party!
+factions in North Italy. 463; in Ger^ny, 5'o;—League, 4^: party in Florence. 463. 489; policy of Charles of Anjou, 459:— of Genoa and Venice, 457;—of Gerrnnn
 
 cities 550 „
 
-Cviirar m Noosut, historian: his account of Rrst Crusade, 391, 305; on changes in iHh century, 807; on clumi of monastic ufe, 606; on debasement of cninage, 805: on decline of monastic life, 630; on fiacat corruption of papacy, 685; on markets of La on. 585; on monastic revival in iith century, 608; on reouisHies of a good abbot, 618; on treason of bishop Aacelin of Laon.
+Cviirar m Noosut, historian: his account of Rrst Crusade, 391, 305; on changes in iHh century, 807; on clumi of monastic ufe, 606; on debasement of cninage, 805: on decline of monastic life, 630; on fiacat corruption of papacy, 685; on markets of
+La on. 585; on monastic revival in iith century, 608; on reouisHies of a good abbot, 618; on treason of bishop Aacelin of Laon.
 
 Gi-iennc: barbarous condition in io«b cen-*oty, 310; Engliih government of, 483; prosperity in iitb century. 474
 
@@ -8858,34 +9690,65 @@ INDEX
 
 877
 
-lladrUn, RomAa rmperor: coloaim ■ b andooed UoJ* Willi German •cttlrr*. sC cooqueU of Ontain by. 14; fucal reform* of, 44* 4}: fleet retnUtioo* of. 47; frontier policy oil 15: pcoeincial lovemmeal of, 6 ; ro> mantic intere»t in Greece. 18 Hainaot: produce of. 503, $06. $95 Halle: cobbler* fild ai. $01; commercial in»> portaacc of, *87-88, $19; origin of, *8$; *alt work* at, >88
+lladrUn, RomAa rmperor: coloaim ■ b andooed
+UoJ* Willi German •cttlrr*. sC cooqueU of Ontain by. 14; fucal reform* of, 44* 4}: fleet retnUtioo* of. 47; frontier policy oil 15: pcoeincial lovemmeal of, 6 ; ro> mantic intere»t in Greece. 18
+Hainaot: produce of. 503, $06. $95
+Halle: cobbler* fild ai. $01; commercial in»> portaacc of, *87-88, $19; origin of, *8$; *alt work* at, >88
 
-Haltff, French covered market* (Ste a/io Alphonae Poitier*. Philip Aac*»*i**>i 477 . $87
+Haltff, French covered market* (Ste a/io
+Alphonae Poitier*. Philip Aac*»*i**>i 477 . $87
 
 Hamb arc: Datuth envy of, $41; fair* of.
-$87; form* league «itb Lube^ ^39; growth of, jSj; trade with Sweden, >80. $46 liang-Cbow-Fo, >ce Kbaa-Fu Hantc of Pan*: chartered by Loiii* VI, 47$;
+$87; form* league «itb Lube^ ^39; growth of, jSj; trade with Sweden, >80. $46 liang-Cbow-Fo, >ce Kbaa-Fu
+Hantc of Pan*: chartered by Loiii* VI, 47$;
 
-tbeorie* of origin, abb Hanseatic League: Danish oppoaitioo to, $41; efforts to suppress wrecking and piracy. $1I>-83: formation of, $>7-3o; Norse com¬ mercial tradition in, *83 Hansers, German merchant* abroad. $08 HiaxscK, Pnor. Adolph: on degeneracy of Christianity, 73; on nnmber of early Chris¬ tians, 63
+tbeorie* of origin, abb
+Hanseatic League: Danish oppoaitioo to, $41;
+efforts to suppress wrecking and piracy.
+$1I>-83: formation of, $>7-3o; Norse com¬ mercial tradition in, *83
+Hansers, German merchant* abroad. $08
+HiaxscK, Pnor. Adolph: on degeneracy of
+Christianity, 73; on nnmber of early Chris¬ tians, 63
 
-Haskins, Psop. Cmabu:* H.: quoted, 4$i Havciberg: fotinding of, 519 Henry 1 of England: effort to suppress wreck¬ ing, t8j; road-building by, $71 Henry il of England: economic effects of bis marrisM with Eieauor of Aquitaine. 307; rsublithc* a kaUt at Sauraur, 477; ex¬ tend* privileges of Hanse in England, $08; on luxury of monk* of Canterbury, 67$; relatioiu with hi* tenantry, 753; trade con¬ cession* to foreigners, 314; war with Stephen of Bloi^ 310
+Haskins, Psop. Cmabu:* H.: quoted, 4$i
+Havciberg: fotinding of, 519
+Henry 1 of England: effort to suppress wreck¬ ing, t8j; road-building by, $71
+Henry il of England: economic effects of bis marrisM with Eieauor of Aquitaine. 307; rsublithc* a kaUt at Sauraur, 477; ex¬ tend* privileges of Hanse in England, $08; on luxury of monk* of Canterbury, 67$; relatioiu with hi* tenantry, 753; trade con¬ cession* to foreigners, 314; war with
+Stephen of Bloi^ 310
 
-Henry III of Enguiid: charter to Lubecker nmckant*, $09; coramcrela] treaty with Norway, $44; commercial treaty with Otto IV, $09; eonbim* privilege* of Hansers in London. 508: effoet to suppress wreckine.
-S8>; grant* letter* of mar«i:e to En-rli n corsair* in Channel, $8>; hopes to regain NormawK, 481
+Henry III of Enguiid: charter to Lubecker
+nmckant*, $09; coramcrela] treaty with
+Norway, $44; commercial treaty with Otto
+IV, $09; eonbim* privilege* of Hansers in
+London. 508: effoet to suppress wreckine.
+S8>; grant* letter* of mar«i:e to En-rli n
+corsair* in Channel, $8>; hopes to regain
+NormawK, 481
 
 Henry VIII of England; abolition of monastcrie* by, 604, 64*
 
-Henry I, the Fowler, of Germany: Durgwardc established by, >86-87; eastward expan¬ sion of Germany under, <18 Henry II, Emperor: use of church hy, 604,
+Henry I, the Fowler, of Germany: Durgwardc established by, >86-87; eastward expan¬ sion of Germany under, <18
+Henry II, Emperor: use of church hy, 604,
 
 Henry IV. Emperor: •dminittratiye and fiscal ability of. 300-01, $»; famine* during reign of. 763: promation of commerre by, >U,
 
 498-99, „
 
 Henry V, Emperor: and Lombard dties, 439;
-grants town charter to Speyer, 780; peoteetfam of trade by, $07 Henry \*I, Emperor: ^icy of. 457, 48s, 487 Henry I. Count of Champagne: his intelli¬ gent pron^ion of Champagne Fairs, S9>. 997 Henry 1 , King of Cyprus: grants commercial privilc^ to Marseilles and Montpellier,
+grants town charter to Speyer, 780; peoteetfam of trade by, $07
+Henry \*I, Emperor: ^icy of. 457, 48s, 487
+Henry I. Count of Champagne: his intelli¬ gent pron^ion of Champagne Fairs, S9>. 997
+Henry 1 , King of Cyprus: grants commercial privilc^ to Marseilles and Montpellier,
 485
 
-Henry the Lioa, Duke of Saxony: colooiies Flraings in Germany, 304; effect of fall of, on Germany, 441; privilege to Lfibcck, $47: promotion of commerce by, $09-14 Heraelius, Byuntinc emperor: overthrows Phoka*. 173; wars with Persians and Mo¬ hammedans. i7$-77. *88 Heraldry: its uses in Middle Ages. 7a4-a$ Heresy: Albkensian, 489: Ariaa, 81^ 84. 10$;
-Donatift. 81, 84, ii4'tfi: econonuc factors in early, 80-84; heresy and confiscation. 6U: Iconoclastic Controversy, i3$-97; •** Crusades, 435 f-. 619: in Egypt. 81. 189:
+Henry the Lioa, Duke of Saxony: colooiies
+Flraings in Germany, 304; effect of fall of, on Germany, 441; privilege to Lfibcck, $47: promotion of commerce by, $09-14
+Heraelius, Byuntinc emperor: overthrows
+Phoka*. 173; wars with Persians and Mo¬ hammedans. i7$-77. *88
+Heraldry: its uses in Middle Ages. 7a4-a$
+Heresy: Albkensian, 489: Ariaa, 81^ 84. 10$;
+Donatift. 81, 84, ii4'tfi: econonuc factors in early, 80-84; heresy and confiscation. 6U: Iconoclastic Controversy, i3$-97; •**
+Crusades, 435 f-. 619: in Egypt. 81. 189:
 
 Heresy (comt.)t Monophyaitc, 81; Montanist.
 81: Paurian in Lombardy. 466; Priadllianism, 81
@@ -8897,7 +9760,9 @@ liemnf, $47, S 4 J -44
 Hide, H^t iSee alto Manor): land unit of early Germana, 90
 
 Hides: at Champagne Fairs, $9$: from Crimea.
-19: from Germany. 94: tmporied from Roman Africa, 9; imported into France from England, in Austria, $31; in Saxon
+19: from Germany. 94: tmporied from
+Roman Africa, 9; imported into France from
+England, in Austria, $31; in Saxon
 
 Germany, 487; V'andal trade in. 117
 
@@ -8910,26 +9775,49 @@ llincmar. Archbishop of Rbeims: dcscriptiao of brigandage in 9th century, 449; l
 
 Ilofs, Hew-raising: Monasteries, 634; in
 
-(iOtbic Italy, iso: in Roman Italy, 48; in Roman Spain. 13; in South Franc*. 488: on manors, 741
+(iOtbic Italy, iso: in Roman Italy, 48; in
+Roman Spain. 13; in South Franc*. 488:
+on manors, 741
 
-Hobenstaufen: attitude towards commerce, $09; breakdown of power in Germany in i3ih centu^, 499; dream of empire, 437; failure in Italy, 471; fiscal policy of, 313; in Sicily, sis; rctation srith^ Araipm, 3^
+Hobenstaufen: attitude towards commerce, $09; breakdown of power in Germany in i3ih centu^, 499; dream of empire, 437; failure in Italy, 471; fiscal policy of, 313; in
+Sicily, sis; rctation srith^ Araipm, 3^
 
-Holland (^ee aha Dutch, Nyrawegen, Thiel, ytrecht. Zutphen): part of Roman lower Germany, 14; reclamation of marches in, 738; rcfaiions with medieval Germany, 303
+Holland (^ee aha Dutch, Nyrawegen, Thiel, ytrecht. Zutphen): part of Roman lower
+Germany, 14; reclamation of marches in, 738; rcfaiions with medieval Germany, 303
 
 HolttHn iSee aUa HelmkaU): Danish mer¬ chants in. 341; cmigratioa from, (in 1066),
 
 Holy Land {See alsa Crusades. Kingdom of
 
-{ erusalem, Pilgrimages, Saladin): N'orman talian indifference to, 434; pilgrimafcs to, 377; Saladin’s eor^uest of, 448: western European coatributioas for. 384 Hooey: from Crimes in Roman times. 19; from England, 473; from Russia, 340; im-Mrted at Dcrgcn, 343; in Austria, 331; in Pofnerania, 548; on nserfacval manors. 741; payment of due* in, 743: Slav trade in. 44$: sold at Champagne Fairs, 745; sold by Arabs, 184
+{ erusalem, Pilgrimages, Saladin): N'orman talian indifference to, 434; pilgrimafcs to, 377; Saladin’s eor^uest of, 448: western
+European coatributioas for. 384
+Hooey: from Crimes in Roman times. 19;
+from England, 473; from Russia, 340; im-
+Mrted at Dcrgcn, 343; in Austria, 331; in
+Pofnerania, 548; on nserfacval manors. 741;
+payment of due* in, 743: Slav trade in.
+44$: sold at Champagne Fairs, 745; sold by Arabs, 184
 
-Honor: feudal klea of, 704. 744 Honorii.-*, Roman emperor: and Alaric. 113; and Church, 66: opposition to German man¬ ners, 93; remits taxes in Africa. 43: rescript of, 31
+Honor: feudal klea of, 704. 744
+Honorii.-*, Roman emperor: and Alaric. 113;
+and Church, 66: opposition to German man¬ ners, 93; remits taxes in Africa. 43: rescript of, 31
 
-Horses. Horse-raising: at Champagne Fairs, 396; Gallic trade with Germans in, 93; general sale of, ^8$; impoetcd from Crimea by Romans, 19: in England. 4741 in Gothic Italy, i4o: in Libya, t6i; in Iceland, 479: in Saxony, 483: in Sweden, 743; of Cappadocia. 19: raised by Gstcroaiis, 618: raised by monks in EfTP*. *41;
-Roman tax on. 16; sold to Nubians by Arab*. 197: trade of Bordeaux in. 479 Ha$fe$, H^tiftitet, Hasfiiaiitat: class of vil¬ la^ peasantry so railed, 7St. 738; term usM to describe Roman hiileted soldiers, 104: usaK a* precedent foe German occu¬ pation of provincial lands in Rotnan Em¬ pire, 147
+Horses. Horse-raising: at Champagne Fairs, 396; Gallic trade with Germans in, 93; general sale of, ^8$; impoetcd from Crimea by Romans, 19: in England. 4741 in Gothic
+Italy, i4o: in Libya, t6i; in Iceland, 479: in Saxony, 483: in Sweden, 743; of Cappadocia. 19: raised by Gstcroaiis, 618: raised by monks in EfTP*. *41;
+Roman tax on. 16; sold to Nubians by
+Arab*. 197: trade of Bordeaux in. 479
+Ha$fe$, H^tiftitet, Hasfiiaiitat: class of vil¬ la^ peasantry so railed, 7St. 738; term usM to describe Roman hiileted soldiers, 104: usaK a* precedent foe German occu¬ pation of provincial lands in Rotnan Em¬ pire, 147
 
-Hospice^ Hospitals: in Alpine passes, 373: in Frankish Gaul, aoi; hi Rome, t^; 01 monks in Egypt, 141; suoported by Church. 8$ Hospital, Knirht* of, 388. 6^, 743 Hotishig: problem of, in medieval tosms, 793 Hugo of St Victor: hi* view of progresa, 807 Hnmiliati, aemi-monastic order: origin of.
+Hospice^ Hospitals: in Alpine passes, 373: in
+Frankish Gaul, aoi; hi Rome, t^; 01 monks
+in Egypt, 141; suoported by Church. 8$
+Hospital, Knirht* of, 388. 6^, 743
+Hotishig: problem of, in medieval tosms, 793
+Hugo of St Victor: hi* view of progresa, 807
+Hnmiliati, aemi-monastic order: origin of.
 
-466; spread of. in Italy, 467 Hundred: invatioiia of. >74; origin and na¬ ture of. aa local •daiioa«i>wttv« area. 84
+466; spread of. in Italy, 467
+Hundred: invatioiia of. >74; origin and na¬ ture of. aa local •daiioa«i>wttv« area. 84
 
 878
 
@@ -8945,35 +9833,56 @@ Hma; ud trad^. 91; fusitivc Rofnanf ^mgipr, idvuiani of, iP^og
 
 1
 
-IcelandT urlcMilorc in Qlb aad loEb cen-' luelu, ih; cocnTracen: and indiutn oU rr^ So; comiDErec TOj. 4J.4E COOlTol • 17 ' aDO unicfn ■with Nonfajf^ jRo; land irttleinEpi, 378: TforK KUl««nla in, t^T-Soj
+IcelandT urlcMilorc in Qlb aad loEb cen-' luelu, ih; cocnTracen: and indiutn oU rr^
+So; comiDErec TOj. 4J.4E COOlTol • 17 ' aDO unicfn ■with Nonfajf^ jRo; land irttleinEpi, 378: TforK KUl««nla in, t^T-Soj
 
 titfrwrfivi cDatrol (rfi in I Jib and ijiCn eeniurm, 34^: Irado with Eailaod in gdb crntiir^, trade wLih Trclind in ?in
 
 ecDtarr, Jir
 
-IconcicfaatK cDiiirotEnjr: cautn of, >13-3.4, it^ur^ Sr run trade wiib l■"nlKO, ? 4 g Uo 4 ^FraDKi ifffkultore of (lath exotury}, 305: iibaracter of, in iJtfa coDtaejr, 406: dem^ment of, 475ii ornmoniJc itoti'' ditioa of, in ijih ce&lury, 474 ,: f«n of, 5^; boDOICDcily of, J04; I'lO ^n, in lOtB HxntoTT, jS 6 : product! of, 47$: rivcri of, 47 s; itrtivjth oft J 04-01 Immi^atian: German loduceniniti, for acttlcnieni in Poland fijih eentarr), Sjo: into iqultiErn France after AifnceniiU cfuaade, 401; of Gorman, and Hanaeatie l^cagnoa, i3>i pf Huaiarr in ntb eontnrr, 311; Roman, intn Spain,, u '*fmmanitMa*: iaercue in Uororikipan
+IconcicfaatK cDiiirotEnjr: cautn of, >13-3.4, it^ur^ Sr run trade wiib l■"nlKO, ? 4 g
+Uo 4 ^FraDKi ifffkultore of (lath exotury}, 305: iibaracter of, in iJtfa coDtaejr, 406: dem^ment of, 475ii ornmoniJc itoti'' ditioa of, in ijih ce&lury, 474 ,: f«n of, 5^; boDOICDcily of, J04; I'lO ^n, in lOtB
+HxntoTT, jS 6 : product! of, 47$: rivcri of, 47 s; itrtivjth oft J 04-01
+Immi^atian: German loduceniniti, for acttlcnieni in Poland fijih eentarr), Sjo: into iqultiErn France after AifnceniiU cfuaade, 401; of Gorman, and Hanaeatie l^cagnoa, i3>i pf Huaiarr in ntb eontnrr, 311; Roman, intn Spain,, u
+'*fmmanitMa*: iaercue in Uororikipan
 
 CPCChp Jff4
 
 InunUDLtr tneor? aa Ic town oripna.
-Irnpr or g m E TJ H: inCmUo oE Mbtie, a mini* fealation cf irowini popuUtioD, 7fRi Indiat Budxlhlft monika io, ijS, coinmerco ElOlb-irtli ooDlnrioa]. 360; COinEKTre wich Byxantlae £r>Mro, 3^8: eoEuacrefali con^ oedrion of, wilU Mocoa, iM: drain of nMxti^ 10, from Roman Empim, sj: drew ipcolo from Romo, 40i iron from, iG: pecelrittdi br Arab*, 37i: produna of, ■old at maraot in Kana, 4JJ; P otd >.□ E^ptian pofta (ijtli eEninir], 4 ^ 31 . Ro^ ■nan trade routea to, as; Roman trafBc robtEo to, aj: aeot embaur tb Gbina, 377; abip* of, on Red Sea In R^an period, acL Texiilen from, in Roman tLinea, t 4 Indulpnoea: and Cmavlca; aa uniroe
+Irnpr or g m E TJ H: inCmUo oE Mbtie, a mini* fealation cf irowini popuUtioD, 7fRi
+Indiat Budxlhlft monika io, ijS, coinmerco
+ElOlb-irtli ooDlnrioa]. 360; COinEKTre wich
+Byxantlae £r>Mro, 3^8: eoEuacrefali con^ oedrion of, wilU Mocoa, iM: drain of nMxti^ 10, from Roman Empim, sj: drew ipcolo from Romo, 40i iron from, iG: pecelrittdi br Arab*, 37i: produna of, ■old at maraot in Kana, 4JJ; P otd >.□
+E^ptian pofta (ijtli eEninir], 4 ^ 31 . Ro^ ■nan trade routea to, as; Roman trafBc robtEo to, aj: aeot embaur tb Gbina, 377; abip* of, on Red Sea In R^an period, acL
+Texiilen from, in Roman tLinea, t 4
+Indulpnoea: and Cmavlca; aa uniroe
 
 of efaurdi revenue, figi; u ayaCcm of ebureb revrtiite, 6S7; Mcia) Eaciv in mOr
 
 dieviil aoeirtT, ^7
 
-IbdlUiryT alicraEWn of, by barbarian fb-TBiibna, 103: Arabic Africa, 34447 :
+IbdlUiryT alicraEWn of, by barbarian fb-
+TBiibna, 103: Arabic Africa, 34447 :
 Baghdad Rbuifate, 33|’3d, jGt, baaod oo
 ainooltoro in flair, of Ttb oentury, 134;
-B^zantibo Atezabdria. lb > 41 ; Ayianline Empire of Gtb cenloTy, ; 4748 ; Bmntinc Empire removed Eu on, 150^ Catotinfian emt ajtj eban^or of, fn Faria of ijti i;cninpr, ^94; eruibrd far taxca Id Btzulibo Emparo, 17O; drtJibeiji under Carlin, ifiaiu in Franki^ Caul, iig: devdoped ivew wealth in Franee of 13th eentury, 403! development of, !□ Floroirce of t3ffa eirtitury, 4 oTKlb.jHncnt prevented b^
+B^zantibo Atezabdria. lb > 41 ; Ayianline
+Empire of Gtb cenloTy, ; 4748 ; Bmntinc
+Empire removed Eu on, 150^ Catotinfian emt ajtj eban^or of, fn Faria of ijti i;cninpr, ^94; eruibrd far taxca Id Btzulibo Emparo, 17O; drtJibeiji under Carlin, ifiaiu in Franki^ Caul, iig: devdoped ivew wealth in Franee of 13th eentury, 403! development of, !□ Floroirce of t3ffa eirtitury, 4 oTKlb.jHncnt prevented b^
 
-alavory m polbie Italy, 114; eeelniaatieaf COnErol in g 4 b eentuiy, abj; PatlmltE Efypt (loth't^fa eobtuTKal, 3^3■^Ss^ in culv TDOna*ieriri, 140-47; In culr BcbodJctibc monvleriea, 14^47: ceeMLutieal KOi^rnmienl control in Fyiintise Empire, 3jo; imporlanco at, ,□ hulory of Dylan' line Eibfare, 137; impfovemoot of Spanlih, m isib ecfliory, 3^: in France of laib ™lwy;, 474: tn Frankiah binidonrl, aio: in Fritil of bth century, iSo; in Oaut, 14;
+alavory m polbie Italy, 114; eeelniaatieaf COnErol in g 4 b eentuiy, abj; PatlmltE
+Efypt (loth't^fa eobtuTKal, 3^3■^Ss^ in culv TDOna*ieriri, 140-47; In culr BcbodJctibc monvleriea, 14^47: ceeMLutieal
+KOi^rnmienl control in Fyiintise Empire, 3jo; imporlanco at, ,□ hulory of Dylan' line Eibfare, 137; impfovemoot of Spanlih, m isib ecfliory, 3^: in France of laib ™lwy;, 474: tn Frankiah binidonrl, aio: in Fritil of bth century, iSo; in Oaut, 14;
 
-loduatry front. lit in Germany of iith and utli eenturiea, 400, ^10; in ledand of gth tnry, a7$-w: in early Ireland, I48E in Itafjr, 4J7: in Italy ol pib ami rott etm^ turnw, indueuce of. an liae of
+loduatry front. lit in Germany of iith and utli eenturiea, 400, ^10; in ledand of gth tnry, a7$-w: in early Ireland, I48E in
+Itafjr, 4J7: in Italy ol pib ami rott etm^ turnw, indueuce of. an liae of
 
-lowD' ytid; IntrodBclioa aalk woma into Edrope (in 33 ,>!l, rd 7 : lack of, in Sjent, 47,0: manafaetcuea of Alcundria ^ raatP^ tained b* Araba:^ ipd: meaninf of riae of, in □ortnem [talr^ 4A1T occupationj nE earlr Slavp, arj; of feoda] maaor. 74J: of Gothic Hair, lao-ai: of Lomurda. 118; of medieval moaOKErT, b]?! of me¬ dieval towDij ybd; of MoB^medan Itinpice, tpt: 01 Normandy af tjtk cxniury, 478; bf ftoTfau (id jjmJj 394; of Shoo and SillatL Gertnaiiy, of ^uiben.
+lowD' ytid; IntrodBclioa aalk woma into
+Edrope (in 33 ,>!l, rd 7 : lack of, in Sjent, 47,0: manafaetcuea of Alcundria ^ raatP^ tained b* Araba:^ ipd: meaninf of riae of, in □ortnem [talr^ 4A1T occupationj nE earlr Slavp, arj; of feoda] maaor. 74J: of Gothic Hair, lao-ai: of Lomurda. 118; of medieval moaOKErT, b]?! of me¬ dieval towDij ybd; of MoB^medan Itinpice, tpt: 01 Normandy af tjtk cxniury, 478; bf ftoTfau (id jjmJj 394; of Shoo and SillatL Gertnaiiy, of ^uiben.
 
-FraneE in i^ib century, tfld; of ^'iiiEotbk Spain, Tii; on domaim nf Fruilciifa eburefa, aoa; orsnniaalroa of, in Faria (in ^^38), 493 : pfcmoled by mouateriea, tab: re^ationi oq,. Inirdnaomc in Catbie Italy, m ; relaGon of, m 1 4^47^1 ^Sb; relatioD of. 10 pa<an wonhip io Roman t^et, s8; aaviof fantoe in Ryuntioc sure of ytb erntury, tyy: ^i-ytLSicitniiy of Gandinxian anoori, *79: afik maDofae* turn lb Leviob ifi; amothcred by alllt tfcntf jn ByiabGhe Einpire’, i£b; aurvival of, hi Italy of TOth CeatbTy, 1175 am of
+FraneE in i^ib century, tfld; of ^'iiiEotbk
+Spain, Tii; on domaim nf Fruilciifa eburefa, aoa; orsnniaalroa of, in Faria (in ^^38), 493 : pfcmoled by mouateriea, tab: re^ationi oq,. Inirdnaomc in Catbie
+Italy, m ; relaGon of, m 1 4^47^1 ^Sb; relatioD of. 10 pa<an wonhip io Roman t^et, s8; aaviof fantoe in Ryuntioc sure of ytb erntury, tyy: ^i-ytLSicitniiy of
+Gandinxian anoori, *79: afik maDofae* turn lb Leviob ifi; amothcred by alllt tfcntf jn ByiabGhe Einpire’, i£b; aurvival of, hi Italy of TOth CeatbTy, 1175 am of
 ^rfi In, by ehurrfa, S?|j; Vandala in
 Afrirb made pwofdt, try; wnruEu ob (eu-
 
@@ -8981,11 +9890,16 @@ OMJ m^nofi 74 |.
 
 Induitry in Ronun Empire, a^iS: attitude □t lovemmcoi toward^ m-ifta made
 
-ImedHary. j$; dcaertion of, iS; deitriK-‘''f, S 3 ! eFect of ChHatfanlEy on, 38; in Greece. [$; manufacturea Id, no markrta for, in Aaia. 40: of A>ia blLbor, ] 9 : of EjtypL, at; pre-cminerKe of Syria to, cp, 7b; ihipbuudibg in Africa. 10; tHalioo BofRan roirtromeBt. 17: uac of ^vei To, ab. jE. ia In feudatibn: ■■ eburclii pnetiee^ b.ty ; ib' ervaaed by aoeiil nceeuiiiet of giit cenlury, j(4
+ImedHary. j$; dcaertion of, iS; deitriK-
+‘''f, S 3 ! eFect of ChHatfanlEy on, 38;
+in Greece. [$; manufacturea Id, no markrta for, in Aaia. 40: of A>ia blLbor, ] 9 : of EjtypL, at; pre-cminerKe of Syria to, cp, 7b; ihipbuudibg in Africa. 10; tHalioo BofRan roirtromeBt. 17: uac of ^vei To, ab. jE. ia
+In feudatibn: ■■ eburclii pnetiee^ b.ty ; ib' ervaaed by aoeiil nceeuiiiet of giit cenlury, j(4
 
-innoecDt tl, Pope: efforlt of. to form Icifue a^aeiut Sicily, 4 5^; on eceleaiaatical diEniiKB (1139), Sji', ordered abolition of Rhefma, Ali3
+innoecDt tl, Pope: efforlt of. to form Icifue a^aeiut Sicily, 4 5^; on eceleaiaatical diEniiKB (1139), Sji', ordered abolition of
+Rhefma, Ali3
 
-Innoeebt Iff. Pope: critieiam of Stmoo de UbDtfbit, 490; galni aupport ol impoverubed iBotiaaierie*, Sat; iiberaliob of Italy from German dominiEiOD, 4 ^ 7 : proleeta drtilbr cmaaderi, 4O0; reco^ition of IIumiliaG (caTol. abb
+Innoeebt Iff. Pope: critieiam of Stmoo de
+UbDtfbit, 490; galni aupport ol impoverubed iBotiaaierie*, Sat; iiberaliob of Italy from German dominiEiOD, 4 ^ 7 : proleeta drtilbr cmaaderi, 4O0; reco^ition of IIumiliaG (caTol. abb
 
 I°?wnt ly. Pope; eruude afaioal Conrad
 
@@ -8997,11 +9911,13 @@ niAb lo feim ^jTi 9S
 
 ZniErd^ct; Af^pi 4ja4 u puaiili-
 
-ownt m fFTtvmtt wu-i^ £69 IsterMt: liifli rate of, in Roinan Empire, 4j, 44 : rale lowered by CbUiiantiiir, 41 ; nae of, in bankibi ibadtotiona, 431 iDl erna Gboal law: niedieriT, 434
+ownt m fFTtvmtt wu-i^ £69
+IsterMt: liifli rate of, in Roinan Empire, 4j, 44 : rale lowered by CbUiiantiiir, 41 ; nae of, in bankibi ibadtotiona, 431 iDl erna Gboal law: niedieriT, 434
 
 fnveHitnri^ War of; eeoflomLc aapectaL 799- 307; on COffiUem, 7 oS; iBDda-'
 
-DMial iaaiH of. M3; crovrib of eomiounal Mn:rt IQ, M4: iivie of properly in, SSjt land nuuiiini in, bb4: wiinulttion of Ger¬ man coJoniiaElon, %ii
+DMial iaaiH of. M3; crovrib of eomiounal
+Mn:rt IQ, M4: iivie of properly in, SSjt land nuuiiini in, bb4: wiinulttion of Ger¬ man coJoniiaElon, %ii
 
 iTeEajdt adrainliiration oHUTncree' of,
 
@@ -9023,18 +9939,22 @@ kricJcmcsCf in, 3?Bi Nor*E itiiBulited iBCf^ 3 fjl tior*^»je. wntfTjt ifl UM an
 
 nltarc in. i45-5o: nfiriimfcri** Ip
 
-frin^i, 150; undt willl Erittau)' IB Slti ettniarr^ aii: trad* with Narwiy in tJih wniurv, i*jj tmiin rtOitiwii yrtA CwoJuitiaa FriBka, aJj: ti»dt relaLioiti of Bom* witb, 14; work of St- Pitrkk in. 14S Itot; Encliih cipnrtj. 30?; “POJ!:l of. pro. hibiitd or HemiiB, Empirt, 16; GtniLifl «- port of. to EnstaBd ID tflh MXVtn,
+frin^i, 150; undt willl Erittau)' IB Slti ettniarr^ aii: trad* with Narwiy in tJih wniurv, i*jj tmiin rtOitiwii yrtA CwoJuitiaa FriBka, aJj: ti»dt relaLioiti of Bom* witb, 14; work of St- Pitrkk in. 14S
+Itot; Encliih cipnrtj. 30?; “POJ!:l of. pro.
+hibiitd or HemiiB, Empirt, 16; GtniLifl «- port of. to EnstaBd ID tflh MXVtn,
 
 GcriRW pfodudion of. iB ijtt ccQtarr.
 
 SDpprtiCioD -ofi ffUoAl Bun^ir, imnoriod tt Dtnof ftoni ay I iji*'
 
-uoru-d bT fcKTpi, i 4 jl i” Bomb Bnivd (4: in Ronin Sp»l^ u; indiiH,
+uoru-d bT fcKTpi, i 4 jl i” Bomb Bnivd
+(4: in Ronin Sp»l^ u; indiiH,
 
 Wben imported by Komn. 10. I-oniDitil trode in with (lalh cpntnry). ^H 4 j
 
 ruined in Ddiiutu br Coiki. 1^0: miHcd ■n tMdknl CfrtBMV/. Jl>j'—iB SkiIj, 451;—ip Spaifl, J4P,; of Bounti lG*ptK t 3 i prmflKll of Kori'cntB Ld Rflimaia dPW»» r6: SwodUh trade in (iirt ctotoryj.
-S4S: (rule in at Frcaeb filtw, jy-pp/ traded in by Arab*. ifl4';---^ia, Uidi, 484; iiMd aa payrnenE. of feudal ncma, 74 ) i Vfwtian trade lo, with Efjyt In ijti enitury, 414
+S4S: (rule in at Frcaeb filtw, jy-pp/ traded in by Arab*. ifl4';---^ia, Uidi, 484; iiMd aa payrnenE. of feudal ncma, 74 ) i
+Vfwtian trade lo, with Efjyt In ijti enitury, 414
 
 Itticalhxa: fortertd by Amb* in Em". "Sb;
 in Africa, by RnnlaH*, o: pnBin Of ItJWi-■em, 44b; iiae of, in fr^unnaidy of ijtn ctn - tury. 444E uae of, by Moon in cjtb cen.
@@ -9052,7 +9972,8 @@ luilaaa: domiBated iiflwr j-
 CanJifliian kin(fdom, rit i b"“ riebta in CoB*tanutiti(iIc in Aliadic A(Ci,
 1171—-in |.fT>nt-Eumpnan eommcree, tSSt
 mrrcluinu in ETance m otb rtntwry, aby.
-relatiopa of, with Manner 1 Co*nen^ 4J* Italy: aniount of Chriadanity in. m jrn cen¬ tury, fiJ; BMKdiCtifiJain io. i 44 i of. 3fi icndai a(c, yiji; burden of &y**ntine laxfa in, iS^-JOl Bytafltine a.^jniw t ration of, i«: oiuae* of com Him ac¬
+relatiopa of, with Manner 1 Co*nen^ 4J*
+Italy: aniount of Chriadanity in. m jrn cen¬ tury, fiJ; BMKdiCtifiJain io. i 44 i of. 3fi icndai a(c, yiji; burden of &y**ntine laxfa in, iS^-JOl Bytafltine a.^jniw t ration of, i«: oiuae* of com Him ac¬
 
 tivity in aootbem. in mu* eontnry, ji?;
 fbaoa in, hsb-ijw, 4+*; cbnieb ownM
@@ -9062,7 +9983,8 @@ aMrnicrcc of, in Cmaadta. 4 J* 1 .— aoalbern Ittly in 13 th cMiury. 4 ^— wit
 
 many and Dacia, ns;—with Mobammedanv 190: eommercLu aclivity ol, in ucrniiny of I Jib ecpmry. joi; comraercim tresa bf. in entudei, ajb; eornmeiciat cbuneetion of. wUh Suton. tombiereul: importuiee qfj, m Middle joij conoeaiioBi to eipc* of. in iioly
 
-Ijuid, 400: oomdillon of. in jlh eentury, lib; eanqneat and eocilrol of, by .Mnn. barda, loe-^^o: COftqoe*l of by JuntiniM, laj; decline of. in Jib tcnttlry* ItT’, lieeline in popnlatlon or. in bib ocnlpry. 3 J 7 ; dcorcaae of popUlatiOB in, durlnf later Roman Empire. 51: dert 1 *nmml of com-
+Ijuid, 400: oomdillon of. in jlh eentury, lib; eanqneat and eocilrol of, by .Mnn. barda, loe-^^o: COftqoe*l of by JuntiniM, laj; decline of. in Jib tcnttlry* ItT’, lieeline in popnlatlon or. in bib ocnlpry. 3 J 7 ; dcorcaae of popUlatiOB in, durlnf later
+Roman Empire. 51: dert 1 *nmml of com-
 
 iTicirial tiw diwniti' idt OHPtnj
 
@@ -9076,30 +9998,43 @@ Italy {cun/-); exported wine tn Gan], at^;
 lip|wi, a4p- Frankiah cnuq,Ucat OpCAX trade
 with Francr, aao; Franlciih ioterventton in,
 
-147: free dtica of, 784; leocTXphieai ipfluCAce Lo. 4)7; Genoa and Aratfloeie rtvalry in 13th ecuturT, jfrj; German condoltiefi ia, Cjtb H!™inry4, 1 [8; C^raLqn merclianta in. irstb century), joa^ Gcmanlc invaaiouf of (in Hoj), Ob; Obtha imported wbwt into, ao; Kovemment of, under RyuBtine Empire, laj; Iczmoctnatie ooplrOVeray and, imperial bac taken by Cer.-
+147: free dtica of, 784; leocTXphieai ipfluCAce Lo. 4)7; Genoa and Aratfloeie rtvalry in 13th ecuturT, jfrj; German condoltiefi ia,
+Cjtb H!™inry4, 1 [8; C^raLqn merclianta in.
+irstb century), joa^ Gcmanlc invaaiouf of (in Hoj), Ob; Obtha imported wbwt into, ao; Kovemment of, under RyuBtine Empire, laj; Iczmoctnatie ooplrOVeray and, imperial bac taken by Cer.-
 
-manic un^, 10 J; imparted Orteplu lUKuric* for CaroEiniLan h'ranha, ar-r-oj; indpcnne of FimSerick li in aortbem. ajS; itifluencie of Gcinran iarf in. Sg; infloeuoe on arobLceotxijie' of EarOpe, 0717 indileilceJ by Germanic local orfanixatioii, Sq: in-Vaded by Syrian cidtare in jlh and. Atb centuriei, ijG; inveilmenta of banker* of, la EaxLiih wOOlea trade (La. i-lyj). 4^^, note: flalo-Byrantinc awidy of,
+manic un^, 10 J; imparted Orteplu lUKuric* for CaroEiniLan h'ranha, ar-r-oj; indpcnne of FimSerick li in aortbem. ajS; itifluencie of Gcinran iarf in. Sg; infloeuoe on arobLceotxijie' of EarOpe, 0717 indileilceJ by Germanic local orfanixatioii, Sq: in-
+Vaded by Syrian cidtare in jlh and. Atb centuriei, ijG; inveilmenta of banker* of, la EaxLiih wOOlea trade (La. i-lyj). 4^^, note: flalo-Byrantinc awidy of,
 
 Jein driven out of, by Lotbar I, j|e, -^by:
 latMr ebortaic ib. (stb eentoryj, iiq:
-land lettjEmCDU of OatrA^atlu Ja, lOal land tenure in, in ^b eeatury, 417; m-LCrialJaiB of. in Ijlh cealuTy, 474' flier. ebanta of, at Frenu falra (in —in aotltbern Fraan after Alh^lt*ixn emaade, aP'ii^wt Frarve faira In tith ecalury. jjdt UilanEM' trade of norlb, 448, nitunl eeooomy fa (ytb oentnryjl. 44 ; None raidi la. -^741 0*lTOEOlb>e eommeice wiih Viiifotbic Spain, 11 a; patlially COAqueted fay p9; penetra¬
+land lettjEmCDU of OatrA^atlu Ja, lOal land tenure in, in ^b eeatury, 417; m-
+LCrialJaiB of. in Ijlh cealuTy, 474' flier.
+ebanta of, at Frenu falra (in —in aotltbern Fraan after Alh^lt*ixn emaade, aP'ii^wt Frarve faira In tith ecalury. jjdt UilanEM' trade of norlb, 448, nitunl eeooomy fa (ytb oentnryjl. 44 ; None raidi la. -^741 0*lTOEOlb>e eommeice wiih Viiifotbic Spain, 11 a; patlially COAqueted fay p9; penetra¬
 
 tion of, by Ryxantine civiliiaticm, lap: Fo valley abkudotied after Golbicr wpri. ioj^: poU-cy of Byzantine Emperor Maurice, 174; political and KOnDuiic itrife in i.'tli
 
 and i^tb eonluri^ 447: paluical relaSoni of, with France iq 9th cenlury, j 4 ?. 368: popnlalion of. at cMe of Raimn Empire, 104: ptKaCMiani of monailcry of St, Gal 1 in, b 44 j proapcrity of. under GnTtfaf, leo; puhUo improvernent* in medieval towna of. 787; revolt from Byaanti^ Empire led by papacy, tj$; road CDBditiopa in, 571;
 
-HIXB imperial rffime aboliabed by Ger-- maaa, inj; Raman villa in, 7J07 rule of Saxon luniac, agfi; Saracea raids on, aiy, 1^39; lilk culture Ib, T 6 y; iblp lawa m Republics of, jSo; ipeod af travel in Mlddlo Aoca, jys; taae* lowered by Gotba. lip; Ibmat of Alaric cauaed Roman abandoPPienL of Gadl, 114; trade of, via ^pauHK in 13th century, 483; trade wilh Frankish Ganl. aop: —w-fEo SaJiaa CcT< many, jgyf Ifide routes (map), 440:—
+HIXB imperial rffime aboliabed by Ger-- maaa, inj; Raman villa in, 7J07 rule of
+Saxon luniac, agfi; Saracea raids on, aiy, 1^39; lilk culture Ib, T 6 y; iblp lawa m
+Republics of, jSo; ipeod af travel in Mlddlo Aoca, jys; taae* lowered by Gotba. lip; Ibmat of Alaric cauaed Roman abandoPPienL of Gadl, 114; trade of, via ^pauHK in 13th century, 483; trade wilh
+Frankish Ganl. aop: —w-fEo SaJiaa CcT< many, jgyf Ifide routes (map), 440:—
 
 compared with CreComoT qf Ijlh Oentury.
 St St Vandal ninlet pilrafe erviata of. ni;
-wsra in nOrtVi (from liJO'iaoo). 44J Italy, Raman: eommereia] ewitrol of nvere.
+wsra in nOrtVi (from liJO'iaoo). 44J
+Italy, Raman: eommereia] ewitrol of nvere.
 J; raibeeplvalioD of land. ho. 41: tut eir-- clea of, ad; town record* of blnhi and dratbs, fi
 
-Italy, Sautbernr Bjtaniine cantTol of. in Sth century, 178; comm erce and induaiTy af, ID 7lh eentuir, tjo; conqueit of, by Nofipaos. 44 ■: oevelopinnat of, in loth and iilh eenturfes. 3x9-447 dlvtrac populailun of. in 7th eenlury, tjo ItiE: Swcdirii IradinB ™ Oriental
+Italy, Sautbernr Bjtaniine cantTol of. in
+Sth century, 178; comm erce and induaiTy af, ID 7lh eentuir, tjo; conqueit of, by
+Nofipaos. 44 ■: oevelopinnat of, in loth and iilh eenturfes. 3x9-447 dlvtrac populailun of. in 7th eenlury, tjo
+ItiE: Swcdirii IradinB ™ Oriental
 
 trade lOUte. 448, 330
 
-Ivory: AfTican. 10- Rome. 0: article of trade ID Mecca. 1S6; troa^hl by Arab*, t84; eximM of ceotTwl Afnca, 369 :—qI «>* Af¬ rica. 371 :^f Vandil Africa. Iiy;
+Ivory: AfTican. 10- Rome. 0: article of trade
+ID Mecca. 1S6; troa^hl by Arab*, t84; eximM of ceotTwl Afnca, 369 :—qI «>* Af¬ rica. 371 :^f Vandil Africa. Iiy;
 
 88o
 
@@ -9129,7 +10064,8 @@ Him on buLopi, yj
 Jcriuifimi rraplnre of fin io«y. 106:
 oburcb al, built try Cooiinlint, 6yi &.ir *'* qtianfr tn (in iiiyl,
 
-401: MobaffiiDHlAn mercbjiiu in, 4J4- pih BrimMPt ro. j8j. JM. jay: rwont Tof fill of (iq i[8yj, 41!: rolf of Gciioch in □ryt capture of, 446
+401: MobaffiiDHlAn mercbjiiu in, 4J4- pih
+BrimMPt ro. j8j. JM. jay: rwont Tof fill of (iq i[8yj, 41!: rolf of Gciioch in □ryt capture of, 446
 
 Itmulcro, Kingdom of fJrv ol/o Criinule^y;
 ^tfr 4jy; after unipn of Arabian
@@ -9138,9 +10074,12 @@ Syria and E^pt, apq; dcpcndcocE on ica poncr, 411; fall of 4^1 foondEni of (Eo j
 
 aod
 
-Jewels: Catalan trade in ftjth. century}, S*j: boarded bjr Tranlriah monaito-ica, in trade via Sieily fiaih century}, 4S1 1 Levantine in, 40j; LryiobaiM
+Jewels: Catalan trade in ftjth. century},
+S*j: boarded bjr Tranlriah monaito-ica, in trade via Sieily fiaih century}, 4S1 1 Levantine in, 40j; LryiobaiM
 
-trade in, with Levant, 444^ af King of England, 47^; plundered; in Spain by Ajab«, igi; orodirct of Bag^bdad KbaJifatc, J5+ J5?i J6oj trgdf to, at FieMb fiira, 59 *
+trade in, with Levant, 444^ af King of
+England, 47^; plundered; in Spain by Ajab«, igi; orodirct of Bag^bdad KbaJifatc,
+J5+ J5?i J6oj trgdf to, at FieMb fiira, 59 *
 
 Jerti aj capitaliita 43 tj aa traden in
 Sniup, ss8; wetieim amonr, ijB- bwotne
@@ -9150,11 +10089,14 @@ W Conqu^it Sp?Er^ COnEr^l d£
 
 rruy during Fini xTrui^idc, JiSiS
 
-MniTOlted early Ilave trade, SAt driven from Akaandria by monltt (jeh eeniorr}, <41; dnvea from Italy by Lothar 1, rfsi driven put of Gotbic Spain, iij; e*tab-]i*lied eitiH iti Syria, joj feudal tautioo of, y J J: GermaUj, in. Upravia (tub tenlt*rrJ, 515; hatred pf Rome pf, anU Hoakm*, tSS: nrred by monaeterie* to cornet finance*, 6 jp: hold mortf^fed monaat*c landi, Aar; ia Arab trade with Cbiria, ajy: in Egypt, under Raqve, jj in Cerntan CDHimcrce {lotb etnhtW), jSj- Ea ^aotine eommcKe, ijst m toutlirm France of ijth rentary. 48A: in Spain, SAi: Ilaliah boftilily toerarda, legia-
+MniTOlted early Ilave trade, SAt driven from Akaandria by monltt (jeh eeniorr}, <41; dnvea from Italy by Lothar 1, rfsi driven put of Gotbic Spain, iij; e*tab-]i*lied eitiH iti Syria, joj feudal tautioo of, y J J: GermaUj, in. Upravia (tub tenlt*rrJ, 515; hatred pf Rome pf, anU Hoakm*, tSS: nrred by monaeterie* to cornet finance*, 6 jp: hold mortf^fed monaat*c landi, Aar; ia Arab trade with Cbiria, ajy: in Egypt, under Raqve, jj in Cerntan CDHimcrce {lotb etnhtW), jSj- Ea ^aotine eommcKe, ijst m toutlirm
+France of ijth rentary. 48A: in Spain,
+SAi: Ilaliah boftilily toerarda, legia-
 
 lation againat, to piotect debtor Cruiadera, 400; nierehanti in France pth ccnlurv, fficrebaeti in Frankiil, Caul, no; middlemen betweeo Venke and CeiWoyT ja I; on papat dpEnalnii of ytb rentury,
 
-■ i4; pertMuted by HcrarlLoa, jjj; perHrnttpni of, helped Hoslem conriaeat in pcmtlpn pf, Jrt Carolingian Empm. profeutonaJ: nwrebiirila of
+■ i4; pertMuted by HcrarlLoa, jjj; perHrnttpni of, helped Hoslem conriaeat in pcmtlpn pf, Jrt Carolingian
+Empm. profeutonaJ: nwrebiirila of
 
 rraokiib l□n■dpln. sm; proaiitient fn wmmeree of FrankUb Ciul, dOp: Jirpiuvr^ iiy wea from alnlcm conqoeai pf Spain, lOr 1; RnniM Cyrone inbabilN by. 1 a; *et, tlcin^t nf. in Falermn, 45 j; abarrd trade jo TTine wiEh Fratikiih monasterien in Cqrolinpan erin jjt; *Uve tradtra in France ^fli-9J: [roUnwnt bf. by Moalcmi, ipj'
 
@@ -9162,10 +10104,15 @@ Jewa tolefiiioq of. En Golbio Italy,
 
 i4tl tr^c at Kiev fiiib ceojoryl, nb;
 tre,^ vta fijkpaume (ijtb century}, 48^;
-ttader* in Syriiu. ig; wealth of, io Spain, 558^, wtue middiemcn tn. apertlicm France in umc^ of Cbarlemagqe, ijt JbhuH King: of England; cgoGnoi 11m*e pneiCcge* in London [In tJii}, jc$; (uv^ of, En Kornuady, 400: pedvlte^ U {^ogne (in .tJoj}, fop; protector pf NikoUia Uarindlva (tn um}, 541 Jpbn of Sa4*biuT: u critie of lu^ policy of eburefa, (SSj-Bfi; medieval aociety, yo?
+ttader* in Syriiu. ig; wealth of, io Spain, 558^, wtue middiemcn tn. apertlicm France in umc^ of Cbarlemagqe, ijt
+JbhuH King: of England; cgoGnoi 11m*e pneiCcge* in London [In tJii}, jc$; (uv^ of, En Kornuady, 400: pedvlte^
+U {^ogne (in .tJoj}, fop; protector pf
+NikoUia Uarindlva (tn um}, 541
+Jpbn of Sa4*biuT: u critie of lu^ policy of eburefa, (SSj-Bfi; medieval aociety, yo?
 Join! nwb ctHupany; earjy fomi of, 44#:
 
-formed in Byrantioc Empire, I Go JoiBTitle, 47a; Ufe trf St, toafj, 40} yvperiin^- unrt pf land amevament in Ro¬ man Empire, rcvaliutcd, 4Ji nnit of tind laaifwD, 40
+formed in Byrantioc Empire, I Go
+JoiBTitle, 47a; Ufe trf St, toafj, 40} yvperiin^- unrt pf land amevament in Ro¬ man Empire, rcvaliutcd, 4Ji nnit of tind laaifwD, 40
 
 Julias, Rpnuu Erapergr; attihide toward rc’ ^formed by
 
@@ -9173,7 +10120,8 @@ mosju, tey; reoiiEtcd of Gilitc taae* tin J5fi}, 43: reatored conCiacaied Imidi 
 
 “iotematiiraal trade'" law of Middle Age*,, 573
 
-IrtiFnian, RyxasTiue Emperor: abaliibcd abuve of ^ tax exemptiona in CooitaBtiiumkH 47,: ad^niatra.tion of Italy, tag; alliance With Abyuinia, i6d; brongfat OrJennl luannen m tbrongh ^pi, 164: cmiirali^ sattoq of Byzantine EmpiTc under* icS;
+IrtiFnian, RyxasTiue Emperor: abaliibcd abuve of ^ tax exemptiona in CooitaBtiiumkH 47,: ad^niatra.tion of Italy, tag; alliance
+With Abyuinia, i6d; brongfat OrJennl luannen m tbrongh ^pi, 164: cmiirali^ sattoq of Byzantine EmpiTc under* icS;
 CiTcuravertted Portuu epstrol of nlh Ira^.
 toy; conquered Medlterrarvean aeaf^rd, ira: epngucet of Vandal Afriea, iiy:
 
@@ -9199,7 +10147,8 @@ during wan of Alb under,
 
 ■- ^"**^ned IfyianCirre Empfre, I yi compared Tiitf
 
-acKkd an Roman military bounty landa. tSe J«« price: Ib^ 01“^? ^
+acKkd an Roman military bounty landa. tSe
+J«« price: Ib^ 01“^? ^
 
 important city in MpEamraedan
 
@@ -9208,13 +10157,15 @@ MrSi™ indepcbdcut
 |UMem Itate rq Pth i;e:ntury, jSy; foDCd^
 iRi of, Ipo- mjtrket of, ipt; trade relar iJuna With feninl Africa,
 
-. Chartmagne"! uncompleted Danube, lyJ
+. Chartmagne"! uncompleted
+Danube, lyJ
 
 n°’"- °°
 
 KbaliL qf Baghdad, laamipe, 338:
 
-pf Egypt. iqS; Dsuneyad ozdezed Uehim-■cAfrica, iPi Knabfate, Baghdad: admloEitiaiivc lyatem 01 . J59T attaclted by Byzantine Eipire.
+pf Egypt. iqS; Dsuneyad ozdezed Uehim-■cAfrica, iPi
+Knabfate, Baghdad: admloEitiaiivc lyatem 01 . J59T attaclted by Byzantine Eipire.
 Commerce pf. jja-Aa; extent, aaa;
 vrJ'r**?^ of, brbl55l, lp 4
 
@@ -9225,12 +10176,14 @@ INDEX
 
 88l
 
-Rhaxara: coauaercc of. 139*40! o tot come by Pecbrnrgs, 341 . .0
+Rhaxara: coauaercc of. 139*40! o tot come by
+Pecbrnrgs, 341 . .0
 
 K»ct: ratpomac* to ionutioa of Kiimuui • tstr, 340*41; merciunu froa Pricuc ol. 536: Swedn in. 281: trade of. 3 ii, 341, 34 ^
 
 Kinc*. eorly Gemon; feudal character of.
-496: Frankitb. fifu to Church, roo: lon¬ gevity of, yi8; aeixe mperial crown lands, loc: nse of statistical documents by, in M^lc Ages. X46 ...
+496: Frankitb. fifu to Church, roo: lon¬ gevity of, yi8; aeixe mperial crown lands, loc: nse of statistical documents by, in
+M^lc Ages. X46 ...
 
 Knight: degeneration of, in later Middle .Nges, 7x4; e^uipiacnt of. yrs; social status of. yta
 
@@ -9239,12 +10192,17 @@ Knighthood: in England. 801: in Germany, ^708
 Koran: compared with Roman Law, 193;
 enioias hospitality, 186; injunction about incustry. 333; on rclaliotu between Arabia and Egj^t. 189: social teachings of, 193: uugbt in schools in Kingdom of Jerusa* l<tn, 434
 
-Labor: demand for, in Germany, divi¬ sion of. in medieval monaMertes. 637: —in Paris (in usS), 493! ftee villeina and, 748: gild regulation of. 790; in¬ creased demand for, owing to rise of towns, 781: mobility of rural. 806; manors, 3 U0i scarcity of, on manors in later MidiBc Ages, 798; strugflc with capi¬ tal in Italy, 46a;—m later Middle Ages, 791; unorganined nature of raw, 791 Lairfi, class of German settlers colonired by Rome in waste lands, 9^7 „
+Labor: demand for, in Germany, divi¬ sion of. in medieval monaMertes. 637: —in Paris (in usS), 493! ftee villeina and, 748: gild regulation of. 790; in¬ creased demand for, owing to rise of towns, 781: mobility of rural. 806; manors, 3 U0i scarcity of, on manors in later MidiBc Ages, 798; strugflc with capi¬ tal in Italy, 46a;—m later Middle Ages, 791; unorganined nature of raw, 791
+Lairfi, class of German settlers colonired by
+Rome in waste lands, 9^7 „
 
-Laity, are Church, Feudal Clas^ Nobles LaisraecBT. Ptor. Kaat, historian: on .P<^; lation in Middle Ages, 798; on sUUUical documents, 146 _ . „ ,
+Laity, are Church, Feudal Clas^ Nobles
+LaisraecBT. Ptor. Kaat, historian: on .P<^;
+lation in Middle Ages, 798; on sUUUical documents, 146 _ . „ ,
 
 Land {.Sc* aUo Benefice. Church. Feudalism.
-Fief. Gifts. Migration. Patrimow. Prsnrwtorship): as capital in feudal age, joj; as cause of feudal warfare, 7 t 3 ! •• factor in war of investiture, 66$; becomes basis of wealth in cth century, 35 ! desire for free land as motive of enjigratioo, 518; distributed by lot in German kingdoms. 103: effect of changes in value of. on feudal class, 8oj-o6: effect of nsc of commerce and industry on vMue of, 495 ! efficient management of ecdesiastKal, 679; excessive ownership of, embarrassment to Church in later Middle Ages, ^ 3 ^ extent of ceclesiastkal, 648; feudal^tioa of, 700, 703: increased value of. ra Ger¬ many, 499! price of, during Crus ade^ 393: recua^wn, 613; relation to posrer of medieval church, 660, 661; relation to serfdom. 743; Roman proprieury control over, 31-33; St. Thomas .\quinas on land as source of production of sresltb, 697-98: scattered nature of monastic. 640; survival of Roman system of survey, ic6: value in 91b century. 6^
+Fief. Gifts. Migration. Patrimow. Prsnrwtorship): as capital in feudal age, joj; as cause of feudal warfare, 7 t 3 ! •• factor in war of investiture, 66$; becomes basis of wealth in cth century, 35 ! desire for free land as motive of enjigratioo, 518; distributed by lot in German kingdoms. 103: effect of changes in value of. on feudal class, 8oj-o6: effect of nsc of commerce and industry on vMue of, 495 ! efficient management of ecdesiastKal, 679; excessive ownership of, embarrassment to
+Church in later Middle Ages, ^ 3 ^ extent of ceclesiastkal, 648; feudal^tioa of, 700, 703: increased value of. ra Ger¬ many, 499! price of, during Crus ade^ 393: recua^wn, 613; relation to posrer of medieval church, 660, 661; relation to serfdom. 743; Roman proprieury control over, 31-33; St. Thomas .\quinas on land as source of production of sresltb, 697-98: scattered nature of monastic. 640; survival of Roman system of survey, ic6: value in 91b century. 6^
 
 Land. Crown, see Fik
 
@@ -9252,7 +10210,8 @@ Landfrieden: protection of commerce hy.
 ^98
 
 Land Tenure (See aim Benefice, Church.
-Dunatoi, Fief, Feudal System, Nobles, Serfdom. Villeta): antecedents of modern, s8: changes in forms of, 797! early GetmaiK 91: forms of, in typical manor, 738; in (Castile, 3«6: in early Ireland, 146;
+Dunatoi, Fief, Feudal System, Nobles,
+Serfdom. Villeta): antecedents of modern, s8: changes in forms of, 797! early GetmaiK 91: forms of, in typical manor, 738; in (Castile, 3«6: in early Ireland, 146;
 Lanfucdoc aim Albigennian Crusade, 497;
 in Roman Empir^ Spanish
 
@@ -9263,7 +10222,9 @@ reforms of Leo 111 concerning. 179^
 LAMK-Poota, historian: on Arabic govern* ment of Egypt, 196; on medieval coins,
 803. note
 
-Laniranc, Archbishop of Canterbury: on en¬ forcement of celibacy, 66j Language, Languages {Sc* alMo Dialects, Creek, Germai.. Latin): German in Poland, 338: iDConvenirace of variety of, to com¬ merce, 376; influence of German inva¬ sions on Latin, 103
+Laniranc, Archbishop of Canterbury: on en¬ forcement of celibacy, 66j
+Language, Languages {Sc* alMo Dialects,
+Creek, Germai.. Latin): German in Poland, 338: iDConvenirace of variety of, to com¬ merce, 376; influence of German inva¬ sions on Latin, 103
 
 Languedoc: acquired by French crown, 48S;
 cloth export from, 489: devastation of.
@@ -9273,10 +10234,14 @@ Laon: bishopric of, 304; burgher rising in.
 
 1'**^ manufacturing at, 503; market
 
-La ^ocbelfe:^ commerce of, 307; effect of Anglo-French war on. 481; market hall. 477; shipping of, 479 Lsttfundts, great Roman palnmonies^ 8,
+La ^ocbelfe:^ commerce of, 307; effect of
+Anglo-French war on. 481; market hall.
+477; shipping of, 479
+Lsttfundts, great Roman palnmonies^ 8,
 36. 38
 
-Latin: culture of Midi, 489; language in Church, 376
+Latin: culture of Midi, 489; language in
+Church, 376
 
 Latin Empire of Constantinople {Set aUe
 Fourth Crusade): fall of, 4x1
@@ -9299,16 +10264,23 @@ Law, Maritime: growth of, 43 >' 3 o> 435 > 579 *
 Law. Market {Jierktreekt) {St* mlto Towns):
 385. 768
 
-Law, Mining: in Germany, 575 Law, Norman: in SictlT, 43^. 455 . 4S6 Law, Roman: compared vrila Koran, t9ji cruelty of criminal process of, 717; de¬ cline of, 48; effect of Christianity «». 39 ! effect of revival of, on depression of peasaatry, 316; influence on medieval political theory, 6^! revived study of, 445 Law. Urban. 781. 78a, 786, 788 LtA. Hexbt C., historian: quoted, 49 *< 660.
+Law, Mining: in Germany, 575
+Law, Norman: in SictlT, 43^. 455 . 4S6
+Law, Roman: compared vrila Koran, t9ji cruelty of criminal process of, 717; de¬ cline of, 48; effect of Christianity «». 39 ! effect of revival of, on depression of peasaatry, 316; influence on medieval political theory, 6^! revived study of, 445
+Law. Urban. 781. 78a, 786, 788
+LtA. Hexbt C., historian: quoted, 49 *< 660.
 
-L,a- iMtjght by Arabs, 184: exported from England, 307, 508: German production of, 373: in Britain, 14! in _ Roman Spain, la; mined in medieval Spain, 549; used to adulterate Roman coins, 41 , -
+L,a- iMtjght by Arabs, 184: exported from
+England, 307, 508: German production of, 373: in Britain, 14! in _ Roman Spain, la; mined in medieval Spain, 549; used to adulterate Roman coins, 41 , -
 
 League {See'aho Hanseatic League): Curif in Tuscany, 463; Hanseatic, s*9J Lombard. 440; of German cities. 310; of gildsmen, 797; of Rhine, 314; Pavian, 440-41 _
 
 Leather, Leather-Work; at Champagne Faire.
 483; by-product of pagan temple*. 58:
 Cordovan, 593; gild of workers in, 743:
-imported by Roman*, t6; in Baghdad Khalifate, 353-55 L •“ Mohammedan Spain, 349: in Roman Spain, 17; Moorish. 737; cwMuction in Castile, 555!—w-ork in Sicily, 431;—workers regulated by Ro¬ man government. 77, 4 >
+imported by Roman*, t6; in Baghdad
+Khalifate, 353-55 L •“ Mohammedan Spain, 349: in Roman Spain, 17; Moorish. 737; cwMuction in Castile, 555!—w-ork in
+Sicily, 431;—workers regulated by Ro¬ man government. 77, 4 >
 
 Legacy-hunting by clregy. 688
 
@@ -9318,22 +10290,26 @@ INDEX
 
 Ld«ir: furi Qf, ffowtb af, 5^6; plan
 ei, jr6; SI9.T oFi|;iq gf, 525
-Leo III, Ihc- luiaru^ Ejzvidac empnof^ Uw< fif, pi:n;iptuivi fcpuccluuc CgpifttTEru I9, frl; rc-fqraii □!, rctun
+Leo III, Ihc- luiaru^ Ejzvidac empnof^
+Uw< fif, pi:n;iptuivi fcpuccluuc CgpifttTEru I9, frl; rc-fqraii □!, rctun
 
 ef,
 
 Leon, Spsnllll kiOK^fVlT CAll^Ednl gf, ;6o, note; cbirKi^ of cicjr of, iTo^b '■gl
 
 kiOMau. J,J4;; ungga<]UeT«d ^ MolURI^ mcduti, MJ; uaigo wiib Cutik, js;
-Letter! of uarqne; on; of, sSj IjiiTt it ffirt: « fg™ or till of ugbangeH tel
+Letter! of uarqne; on; of, sSj
+IjiiTt it ffirt: « fg™ or till of ugbangeH tel
 
-f,^v>ik!, ter Brxindne tnaire, Cniwdeh hbmqiteia comiiiOf«, Oricnl Ltx t«rtui, Romvi Uw «tutiTLnj IgrciGo
+f,^v>ik!, ter Brxindne tnaire, Cniwdeh hbmqiteia comiiiOf«, Oricnl
+Ltx t«rtui, Romvi Uw «tutiTLnj IgrciGo
 
 ibt|}ortiluiqg, if
 
 Li^rr rottgriifin, book of ocgguntl in Romvi bank*. 44
 
-Libofty; rrU.dgn to property in Uiditle Afw, jgj
+Libofty; rrU.dgn to property in Uiditle
+Afw, jgj
 
 Librifr: Mlebliilied by PT-ioj- Minor at
 Cooio. 44; royal Exyptiin dHtroyed in
@@ -9351,19 +10327,25 @@ Litbtinf, in taedienl lOwua. iB?
 
 f^neni: III E;t}7]t, ifii; in Genaany, jor:
 lilteH'Oriperi in Florence, 7021 niann faclure at b prt!, $05; not prgdneed oti ifianon, 74^; produetEoB of, 404- trn^ at faira, ste; trade in SfidlE, 484;
-Irinialptne Uade in, joa: nted aa tnrrtney aJBnni early Slara, jas, *43 Uterecnre: Afabi^ i0c, jjj. deyelop.
+Irinialptne Uade in, joa: nted aa tnrrtney aJBnni early Slara, jas, *43
+Uterecnre: Afabi^ i0c, jjj. deyelop.
 
 mmt duttfif Cruaidei, 445; in Or^t, , .*JS ,
 
-uiurpca: rDremmeai ewtign of HrYieta WatttOtlE ConmiuaLion in Later Rotoan md
+uiurpca: rDremmeai ewtign of HrYieta
+WatttOtlE ConmiuaLion in Later Rotoan md
 
 ^ Byr utint Elapii^-
 
 Liirtpnnda Lomtiard tifi*; Csrfir a/, i^h- ftatom part nf p^g] patrijnoay 1 latrade treaty with Veaite, itS^io ^
 
-"ffiert, ''Iltook of tbf Olldi of Pana. by Ebenne Bollean, 40J Lnana (Jee atru BaDkiiip}; by Italian batilcen, ijt; by mor^terin, djS-jo
+"ffiert, ''Iltook of tbf Olldi of
+Pana. by Ebenne Bollean, 40J
+Lnana (Jee atru BaDkiiip}; by Italian batilc-
+en, ijt; by mor^terin, djS-jo
 
-“ 5 ^"' '* Frederick I. 5521 Biifagp of, fifiji: deatrUntinn gf, 44t l-oiTe riwr KSrt aTjo Si. Martin of Tnnra, TffUraJ: la t™^ route, jtet boundary line in Rmnan CaoL tj: moiLaiterieg of, r*Jdi ub vill^ nf^ water-
+“ 5 ^"' '* Frederick I. 5521 Biifagp of, fifiji: deatrUntinn gf, 44t l-oiTe riwr KSrt aTjo Si. Martin of Tnnra,
+TffUraJ: la t™^ route, jtet boundary line in Rmnan CaoL tj: moiLaiterieg of, r*Jdi ub vill^ nf^ water-
 
 Lotnterd Leamci eeonoinig Lntetert gf, 44*.
 
@@ -9388,17 +10370,20 @@ T
 
 t.«n^dyr breaMown gf fflanorUliuo En,
 
-*■*’ eommeree of, in E^ili t^riiry^ kCbThby gf
+*■*’ eommeree of, in
+E^ili t^riiry^ kCbThby gf
 
 i. ™ Gtrnu.n iHviilon -m. iQi:
 fcud ilim in, j 16; ■cofrapliEcai ftiin* Gertnao dgmlnatum ig, 41 j;
 
-LgAibardy (rowt.il: EIumilLul in, 4**! prof^ pcriiy of, 444i atrife in, 44a; uwn fife in, 77^i Tranulpine trade gf. 443 London: eommereiaf growth nf, aSe;;: dcolinr of Ngrweiun irufo iu. s+ 4 ; food eri«! tn <ta *00; forcEfo tnerebanta in,
+LgAibardy (rowt.il: EIumilLul in, 4**! prof^ pcriiy of, 444i atrife in, 44a; uwn fife in, 77^i Tranulpine trade gf. 443
+London: eommereiaf growth nf, aSe;;: dcolinr of Ngrweiun irufo iu. s+ 4 ; food eri«! tn <ta *00; forcEfo tnerebanta in,
 
 jDfi-oyt Fiend itjerobanta in, aeiaed, 481;
 friiilLfi m, f>4; Guiua okj-
 
-ebanU in, 5^; in pth nenlury. jyj; KoflC menhanti ip, 2^4; tiwodiah eonuneme wiiK Sjfi,; vtneiian (alky Krrice to, 48 1 MUidgn Widae: Ibopa gg, jyj
+ebanU in, 5^; in pth nenlury. jyj; KoflC menhanti ip, 2^4; tiwodiah eonuneme wiiK Sjfi,; vtneiian (alky Krrice to, 48 1
+MUidgn Widae: Ibopa gg, jyj
 l.oi 3 |iEyiiy in b 1 Eddie Afei, y 17^ t B
 Lgni fser aitu FeodaliaRi, Mpnart ; tte lytrage in Middle Agm }*; eontroc-^ral pature of relation of, wiib rauai. tePt “e*^ Of looff’itnn reota upon, ySii. ttiannriaJ iUrUdictign of, yj!
 
@@ -9407,14 +10392,18 @@ Euinci of, in Rgnan lioiea, jj; parijUnn of, , m Byo, 248
 
 Bigoaalcry; CafolEngian froBlicr Iradtng poM, aasj: market, 6joi wcalib gf, *04
 
-I- l^anlfitli ruipcrw; eepela jewa from asB, jby. lit 9 ; tcrrliorial aapiriitigni Of, 244: treaty Witb Veniee, 3S7 f^rihar II, Gentian cmpCTOt: and Venice, joi; eofibnaa ebarttr of German mcFehantf ^ Cothlind, iij: fear nf (rowEb of Aarmar power in Italy, iji: feudal polity gf. jo«: tn Italy, i-i'! 1 «pb life, jto IrOuEa the Pious, Frankiifa eraperorj comm^ee eO reilB of, abO; deglb, 344; de^
+I- l^anlfitli ruipcrw; eepela jewa from asB, jby. lit 9 ; tcrrliorial aapiriitigni
+Of, 244: treaty Witb Veniee, 3S7 f^rihar II, Gentian cmpCTOt: and Venice, joi; eofibnaa ebarttr of German mcFehantf ^ Cothlind, iij: fear nf (rowEb of
+Aarmar power in Italy, iji: feudal polity gf. jo«: tn Italy, i-i'! 1 «pb life, jto
+IrOuEa the Pious, Frankiifa eraperorj comm^ee eO reilB of, abO; deglb, 344; de^
 
 vcloptnent gf fendalinn in nifo of, 240- 4t_; diiupiiei ftiOj 44J,; favored Jews, fpundi bpipice Eg AJpa* jfti; (ronta lands fn Spaniib Mart, sjy; impne*
 
 penny tas gn rnyal manora for Holy
 t • fift* To church, 8|S
 
-Lwi* IT, FraiLkiili euipcrgrt poli-ikal iribn’ Fuinni of, J4R, J70; repaira boioicca Eit
+Lwi* IT, FraiLkiili euipcrgrt poli-ikal iribn’
+Fuinni of, J4R, J70; repaira boioicca Eit
 
 -out! ^Th King gf France: Charteri Fair of (te^Londtt, jSSj impro*MHenta made in Flni by, 477; rKOmltiOni gf nar^
 
@@ -9426,13 +10415,16 @@ of P*rS*» 478; egfiEraats rcaanrcei r *1 'Kl*^ ibnae of ^gland. 474
 
 f,ouia^ri Ktiig gf Fraimc; crtcLi ewered bi^fet al Pont Audemer, 477
 
-France; oKreea Engliili laatili in France asuit dJapoae gt them, or becgppfl FrtnCh sufaiCcU. 401; dcTelgpiBent of gitdi bn Faria under. 4 BJ: eitablisbe* non: at Aiguea Morten, 4 S»t cntenaujri gf power of, oeer Midi, 4te; on^ra iguneit concemipig ahuiea in “.^(uedoo, egr; perlnd gf. proaHcity
+France; oKreea Engliili laatili in France asuit dJapoae gt them, or becgppfl FrtnCh sufaiCcU. 401; dcTelgpiBent of gitdi bn Faria under. 4 BJ: eitablisbe* non: at Aiguea Morten,
+4 S»t cntenaujri gf power of, oeer Midi, 4te; on^ra iguneit concemipig ahuiea in
+“.^(uedoo, egr; perlnd gf. proaHcity
 
 U* rngii of 4^j; rantom oi, reapm
 
 lor feudal law, 496 - ’-oir
 
-“ Ftcricre*: valnc gf fala Ertten ai ntugneal tngreca, ate, 387, ayi. tee. tU UHlere; ertetlou gr,^7 ' 7 - “05, 7 5
+“ Ftcricre*: valnc gf fala Ertten ai ntugneal tngreca, ate, 387, ayi. tee. tU
+UHlere; ertetlou gr,^7 ' 7 - “05, 7 5
 
 Liw Couutrlca < 5 rc Hua Brpgca, Ftaodcia, uacntj; commerce gf, joii culture of.
 
@@ -9440,13 +10432,16 @@ Liw Couutrlca < 5 rc Hua Brpgca, Ftaodcia, uacntj; commerce gf, joii culture of.
 
 Lubeeh: md Baltic dgmlnaiicn. Co* of,
 
-4 JJ, Cnmi^Tce of, eBa; Giniin teainuay of, J 4 *; muoicipal iraproweEnentt in, 7BJ, 787:
+4 JJ, Cnmi^Tce of, eBa; Giniin teainuay of,
+J 4 *; muoicipal iraproweEnentt in, 7BJ, 787:
 
 granted, to,.by Ifmcy Ibe Lion,
 
 _ StJi trade wltb L^don, toB^
 
-Luca: ncnl^ti of, is Nime*. 401; rela-'uiil' Ffoteow. 484: silk manuiaelur^ “■ predoxu* of, oold at
+Luca: ncnl^ti of, is Nime*. 401; rela-
+'uiil' Ffoteow. 484: silk manuiaelur^
+“■ predoxu* of, oold at
 
 Mminpagnc Fgira. sgS: wcml irtde gf, ate.
 
@@ -9466,8 +10461,13 @@ tmtr 4f Meenccu ftipLrl'
 
 Ueu *f, u j T
 
-Ltunbci': ui 10(1111 FfUKC, -484; m^Lbod of liunbcrinB, JS7i SwediMk, 54)1 Vwrliwi trmle wiiJi E£YVt to, 4J4 LlUUrKS ^S^f alar AjC 3 tUldnO< Cniom^ve.
-Levoul, Orient^ UtitUt* of Ifido in, ;ts% a6t, 430 Ljrtrat: eoHUBcm ^f, lOj:; oou^l Df> 4 ^ 5 ';
+Ltunbci': ui 10(1111 FfUKC, -484; m^Lbod of
+liunbcrinB, JS7i SwediMk, 54)1 Vwrliwi
+trmle wiiJi E£YVt to, 4J4
+LlUUrKS ^S^f alar AjC 3 tUldnO< Cniom^ve.
+Levoul, Orient^ UtitUt* of
+Ifido in, ;ts% a6t, 430
+Ljrtrat: eoHUBcm ^f, lOj:; oou^l Df> 4 ^ 5 ';
 
 urtr Cfafitfiuittjr ifli :57ii ftir>
 
@@ -9481,7 +10481,8 @@ Mogdobujrf: ChorlcRugoc'D mdiitt wEib, ^v> «in oamaicKC under Snon
 
 kton ii7-Sii fwr* of, £0^; fopoduLi of ■rcbfaisboprk, Lowr of,
 
-MoiiAnte*; !□ EnedtenJ [OWrD, 780 Maffijtri Cfmatimii LoinbvtL fiUf of EiUr
+MoiiAnte*; !□ EnedtenJ [OWrD, 780
+Maffijtri Cfmatimii LoinbvtL fiUf of EiUr
 
 •on*. Hi. Cooto, Ifd
 
@@ -9491,7 +10492,8 @@ oppofitiDEi lo Cennari 4 ^ 0 Lf>ill£ 0 ti 0 B| S-^^t
 
 PfOETOti. of dTiliutiuD vooPE> S4JE iiiMi □f, lop, ass-efi. ji?
 
-Maia-EBeT Irode roofe, 51s Mmior; comroeTicc of, in leib MaluTT, jI*, jS? 4 Ai ^MrUEtion of wjk of. by FrHenck I, £[□; dEVcIopnkenL of town hfe in, »7 f PrituD inorebitntf ia, jjj, 060; sildi of kEcItaen ub Rhine ot, ffowtb tn
+Maia-EBeT Irode roofe, 51s
+Mmior; comroeTicc of, in leib MaluTT, jI*, jS? 4 Ai ^MrUEtion of wjk of. by FrHenck I, £[□; dEVcIopnkenL of town hfe in, »7 f PrituD inorebitntf ia, jjj, 060; sildi of kEcItaen ub Rhine ot, ffowtb tn
 
 IJlh «n 4 aTT, 4«J jioini cilT-LrtftK:,
 
@@ -9507,7 +10509,8 @@ M*f9r doHiij, Frukiih miyot of tbc imIko,
 Maioreii: UoLiauiiodini in, 444, $81 ^ipjorUn. RoOTiD cnywfsir: deplnrid dccliiK of public ipLfiL, <0; kpiUlHpn of, n?
 Xlafflliv Cout: Greu coloniAi- On, oe; frade of, rs
 
-MsUrut in Locabanlj. 444 Molly peaiEuuli^ Atibi 10, 374
+MsUrut in Locabanlj. 444
+Molly peaiEuuli^ Atibi 10, 374
 
 .UoJiOtEJ, nanK fOr lUOl impOKOi OO ttlOe
 
@@ -9515,13 +10518,19 @@ in mcdkvil towoi. ££<p
 Mutnen: deny of, in Ejtb ceatufy, Boi
 Manor, Uanorinl b-TADia iStt ofjo
 
-Dpniin, Lordj SerT Trnirrt. Villi, Vjlu a aniE ia Ihc fitf, 34B', ■> oruLD □f town, 7t7: u iDPTCE of fili oriaio, Wj bnik-dowb of induitry of, joU catapirto idrtb Roman rilla, 730; decline OE ayK lent, 043; dDeoBipuiition of, in gib «n^ Itirj, ptJi djeicripEjofl ot V 7i^i d^eloP' meat of, loionf Friakf. aoC'0<S' dilJIE'im ofi m: drift of pomilltilHI Emia, io i£Eh CEaEury, proarla of ayriCfU, JJSt lO"
+Dpniin, Lordj SerT Trnirrt. Villi, Vjlu a aniE ia Ihc fitf, 34B', ■> oruLD □f town, 7t7: u iDPTCE of fili oriaio, Wj bnik-dowb of induitry of, joU catapirto idrtb Roman rilla, 730; decline OE ayK lent, 043; dDeoBipuiition of, in gib «n^
+Itirj, ptJi djeicripEjofl ot V 7i^i d^eloP' meat of, loionf Friakf. aoC'0<S' dilJIE'im ofi m: drift of pomilltilHI Emia, io i£Eh
+CEaEury, proarla of ayriCfU, JJSt lO"
 
-dwetriu oryuExitien on, -iSg, 74^: ia-BueEiee of HofOan irillii. oci foraillEMI of, toj, an; Iwil tuition on, aao; tnooulie, dsij. Bot idip 4 ed la wine culture, 194^51 01 CafoUnfian $ic, raa, jjlice
+dwetriu oryuExitien on, -iSg, 74^: ia-
+BueEiee of HofOan irillii. oci foraillEMI of, toj, an; Iwil tuition on, aao; tnooulie, dsij. Bot idip 4 ed la wine culture, 194^51
+01 CafoUnfian $ic, raa, jjlice
 
-EP feudal ecDBQDy, yjo; Kif-iumEcocy of, etipBeratEd. ^43; aiie of, yjp: ayitra EondpeiTe to privaie war, 7 ej; tbcorie* of orifia of 727, 728-
+EP feudal ecDBQDy, yjo; Kif-iumEcocy of, etipBeratEd. ^43; aiie of, yjp: ayitra
+EondpeiTe to privaie war, 7 ej; tbcorie* of orifia of 727, 728-
 
-^danDrhoDiE; dcacrtprion 01 one of Cbirknuiue'i, erS; of fradal t’^riod, yjS .WaaJwj (minor); nijiuruet of word^ 7J7 Manuel Conncnoi. Vyiaatine empErnr; and foH-ifa EaETehatiE p, 4.18; Atempt' it eburcb
+^danDrhoDiE; dcacrtprion 01 one of Cbirknuiue'i, erS; of fradal t’^riod, yjS .WaaJwj (minor); nijiuruet of word^ 7J7
+Manuel Conncnoi. Vyiaatine empErnr; and foH-ifa EaETehatiE p, 4.18; Atempt' it eburcb
 refarm, j| 1; Frederkk f and, 4ib
 
 IdanafictiLrei, j» CoHetti, Copper, Colton,
@@ -9532,14 +10541,27 @@ MinuieriM- doetioe in produetion of, doJ
 Majhle: iron A frici, 10, 117; iuduetrir it
 Iton^ in Middle XfEl, 4J7; Roman tnf-
 
-ftc in, 4 Mireb, Mirlt
+ftc in, 4
+Mireb, Mirlt
 
-ji/arrJidM,ijr it ftv^r Puiuan awfobinti, 47J Marco Polo: triveu of, 435 MirtiLU Aurobui, Roman emperor: ifwinta baak eUUincn, 45; colonirra aninoOaed
+ji/arrJidM,ijr it ftv^r Puiuan awfobinti, 47J
+Marco Polo: triveu of, 435
+MirtiLU Aurobui, Roman emperor: ifwinta baak eUUincn, 45; colonirra aninoOaed
 liEid vilb t^rmaai, £i| hil atoiriioi, be;
-known to Cbineie. ad; niE of GeniMi ra Roaion army by, pJ-Sfi; Wlf wLtb Panini,
+known to Cbineie. ad; niE of GeniMi ra
+Roaion army by, pJ-Sfi; Wlf wLtb Panini,
 
-Miricime bommeree, Kf BilCik Byanliao Empife; Cruoadca, Genoa, H edilen-anean, Sieily, Veniee Uajicime lawt ri*e of, aja Mark (fiordsi Stato), j« Austria, Bi awlea^ burf,. Kit* Mark, Norfb Mark, SnasB Mark icoin): weiibt awl value of, ooS, ooie Mark feirW Gernian vLLtaje community).
-Ky^gi; all^d iadaetice on farmatuHi of maagrial nuem, yJJ; •* eoureo of towa oriiini, TO? , , j. ^ .
+Miricime bommeree, Kf BilCik Byanliao
+Empife; Cruoadca, Genoa, H edilen-anean,
+Sieily, Veniee
+Uajicime lawt ri*e of, aja
+Mark (fiordsi Stato), j« Austria, Bi awlea^
+burf,. Kit* Mark, Norfb Mark, SnasB
+Mark icoin): weiibt awl value of, ooS, ooie
+Mark feirW Gernian vLLtaje community).
+Ky^gi; all^d iadaetice on farmatuHi of
+maagrial nuem, yJJ; •* eoureo of towa
+oriiini, TO? , , j. ^ .
 
 Market, Markeu: u diatmeuLihed from tairi, j 8*T citabliibod by Norwmen io jjii ULmbk, too; increase of, m Ger¬ many, 4PP-JOO; in medieeal Franee, its, 4B0, ape; in Sunn Germany, 287; leslatation of Cbarlei tbo Bald concernLor, jd£t menuljc. Sjwji; of Ciilerciaaa, ESue; □n doEtuins in Raman Empire, 49; vri tandi of Frankiib dkureb, 201; on manoft, £84; on Roman froatier, tb, 94; riBbt lo establiidi, a ptoroiativc of eeown, jjo;
 EU, s^
@@ -9571,17 +10593,23 @@ Maraeiilet (Roman Mulilial; Airman trade of, ppi-ga; nrinuierbe nf, betorc Crwat
 Bartclonv siji of Frankish Empire.
 
 2op; Dublbc apirfl of riob Citiren of, 44:
-aaeked by ^araceoi, j.to-E]; track of. in Roman timet, ej: trade relation with Skily, 45° . „ ,1
+aaeked by ^araceoi, j.to-E]; track of. in
+Roman timet, ej: trade relation with
+Skily, 45° . „ ,1
 
 Marsbtt; drained lb GotbK Italy, liOj PotiEine, tJ 53 reclnmatitni of, 7ld
 
-Marie]. Cbarlei, Frankith miyer: admirni^ ErAiiT: reforma nf, 2ES-Ed; EonqueH of Friiia by, 224; defeiEi Saracent at Toura, ipi; rtilei Frankub Idnsdnoi. 214
+Marie]. Cbarlei, Frankith miyer: admirni^
+ErAiiT: reforma nf, 2ES-Ed; EonqueH of
+Friiia by, 224; defeiEi Saracent at Toura,
+ipi; rtilei Frankub Idnsdnoi. 214
 
 Maioni: gild of. in Florence, 79 lilded orBaniration of. in Konuo Eropite, jy; oumaatiC, 6 ^ 7 i of Cocao. trB; on eburds lindt. 85
 
 Malerialiim; irowth ol. in lytb oentnry, 47J:'rj
 
-Mitibda, tbo Great Counien of Tutcuy: dike* Ajmo rivet, jad; no coim nfj, tzd
+Mitibda, tbo Great Counien of Tutcuy: dike*
+Ajmo rivet, jad; no coim nfj, tzd
 
 MammtuB, law of, 4^', in GwbK Italy, 120;
 of Cbarkmame. 222
@@ -9606,7 +10634,8 @@ Jieit. M 4 ^, 466, txjy 7^1
 
 (Srf 'tUf M □hanmedj : ^^f,
 
-]fl6; eoffloecicd -witli Micdina fa)r Great EaM Saadi, ipG: piC^ifluea to, pel^tiieuric
+]fl6; eoffloecicd -witli Micdina fa)r Great EaM
+Saadi, ipG: piC^ifluea to, pel^tiieuric
 worahip at, uTon MgJiinjnKd, [ 5 &| ‘arheat
 UBtJftrtoil tq, tar pilgriiiia, iB^
 
@@ -9616,25 +10645,32 @@ mejcliaista eae]udc 4 fro^
 
 ^wing at, fiifi; CernLiiiii coloRkatiiHi in, 5Je: grape mllurc io, jafi- joiiu utr^MEUc, sag: orifin of une, jig, note
 
-^Todinai ud Meqva. 10$; uupDrU wLeat IrOia Egypt, 189; mrelt ftf,
+^Todinai ud Meqva. 10$; uupDrU wLeat
+IrOia Egypt, 189; mrelt ftf,
 
-J/rdLOfi'e^j aunb in itaTerT tD Viaiatitfaic Smui, lit
+J/rdLOfi'e^j aunb in itaTerT tD Viaiatitfaic
+Smui, lit
 
-Medttcminean (fee aJjq AmME. Getuu,, PalenDd. Ria, Veaktjjt and fiedi Sea, ip 7 ii Arabic tea-power in, ife, J17: tom-■THTElal iffipertBnee of, fteinr in Rp-
+Medttcminean (fee aJjq AmME. Getuu,,
+PalenDd. Ria, Veaktjjt and fiedi Sea, ip 7 ii Arabic tea-power in, ife, J17: tom-■THTElal iffipertBnee of, fteinr in Rp-
 
 pan expaniwfl, 1; I tuun maritime trade in^ 44di 44 ^* enorvcmen in, 074; pawer □f tn, jfii
 
 Mcreatoriu tbeorr cT town oriftaa, meaning of vjord. #63
 
 Merchant. Mtrebanii (Sn cj» Cnmiiieroel;
-arcompanT pLigriiHa, 388: anti-clcricaliBii et. in AliddTe Agnt, dry' U ageirta of Tnonu^rin,_ 147: at Cbaiapagne Faira, 5 * 7 , Gd Titian, in Mobamneoan ianda, lOi; tnmNM agmin^ :»rairt, 584; iOO' inbntf to danegeld ia Francr, aM: tonj ■. Bytantmc Empire, 3jj; desfMiled Bjr bngand'i En otfa ecnturv ri*'' caaetKM j 6 »x in England,
+arcompanT pLigriiHa, 388: anti-clcricaliBii et. in AliddTe Agnt, dry' U ageirta of
+Tnonu^rin,_ 147: at Cbaiapagne Faira, 5 * 7 , Gd Titian, in Mobamneoan ianda, lOi; tnmNM agmin^ :»rairt, 584; iOO' inbntf to danegeld ia Francr, aM: tonj ■. Bytantmc Empire, 3jj; desfMiled Bjr bngand'i En otfa ecnturv ri*'' caaetKM j 6 »x in England,
 
-rrink. Kingdom, aon; FritliLili in Sandinairia^ i«r f Frencli, 475, 4B3:
-Cerman, s»i itnportanee of, m fannation J j'Tl 1-i^’ r 7 <i, 77 ® r 3 r, Bacli-
+rrink. Kingdom, aon; FritliLili
+in Sandinairia^ i«r f Frencli, 475, 4B3:
+Cerman, s»i itnportanee of, m fannation
+J j'Tl 1-i^’ r 7 <i, 77 ® r 3 r, Bacli-
 
 3 |p: Byiantine Empin
 
-forbtddrn to trade abro^, iS*- l™, "^ 5 ? ift SflMn Ccrriuny j.™
+forbtddrn to trade abro^, iS*- l™,
+"^ 5 ? ift SflMn Ccrriuny j.™
 
 '■’ Viti*aibie gpib, natn^ iw*" « 460 ; itinerant
 
@@ -9658,7 +10694,10 @@ origin, eoEomme of, aBj. »8i,
 
 Men: coi^enrial Empartanee of, 1**
 
-Mokpo^u^ eenquerad hr emperor Yrmian '51 ernwed by Great Cwrlind Riiad from Aaia. ja; prodiKta ■“ Baghdad Khali,
+Mokpo^u^ eenquerad hr emperor Yrmian
+'51 ernwed by Great
+Cwrlind Riiad from Aaia. ja; prodiKta
+■“ Baghdad Khali,
 
 ?aEe+ jgj
 
@@ -9678,9 +10717,16 @@ origiD of word md relation to town orittai, 767
 
 MidiUe Clua iSft 4ln> Bourgeoiaie, fiorghcra): aipdratiooa of, to climb into utaatorial eJua due lo cDHioniic diitrcaa, 46; broken by imperial mBtocracy, 34; bur¬ den of Roman laaatloo cm. jy, jj, 30: diuppeuanoe ip. ftonun Empife, j;; earlir maniteatation of, among t^omltardih tay; growth of earU Cbriiuanity among, 46: in Byzantine Empire,
 
-Aliddienan: rite of, gjt:, 443 Midi (Sooibcra France}: tommerec of, aSd; flaUan mertharita ID, 4gj; fairi of, jBG; notable cofttire of, Jo+; racial elcmenH in, J04; trade with Genoa, 4B7; pnited to FfcBcb crown h? Albigeniian Cnuaiie*, ■tgi
+Aliddienan: rite of, gjt:, 443
+Midi (Sooibcra France}: tommerec of, aSd;
+flaUan mertharita ID, 4gj; fairi of, jBG;
+notable cofttire of, Jo+; racial elcmenH in,
+J04; trade with Genoa, 4B7; pnited to
+FfcBcb crown h? Albigeniian Cnuaiie*, ■tgi
 
-Migration: cauoci of Arabic, iBtf pf popu, jation to town i [n- Roman Empire, rd Migeaciaa, Geeraaniit. are VdEkee^ndEi-unic Milan: banka in, 4&St baailita jp, uied to ■'f™ wheat, dja: commerefal growth of. 43 Ht, 444: deitroyed by Fredcrfrt I. 4S6; deatructioo of, 1J3; Edict of. so. 64: fatr* of, 587; German mrrrfianti in.
+Migration: cauoci of Arabic, iBtf pf popu, jation to town i [n- Roman Empire, rd
+Migeaciaa, Geeraaniit. are VdEkee^ndEi-unic
+Milan: banka in, 4&St baailita jp, uied to ■'f™ wheat, dja: commerefal growth of. 43 Ht, 444: deitroyed by Fredcrfrt I. 4S6; deatructioo of, 1J3; Edict of. so. 64: fatr* of, 587; German mrrrfianti in.
 Joa: imMctaiKe under rHotlctiaa, m jealooiy of Ocpoa, 4*®; rivalry with Flor-4PJ j it ralngvc gcofiwpbic lonatioii of.
 With reference la Alpine poaHi, jtj;
 with Germany in feudal age.
@@ -9699,11 +10745,16 @@ Minerals; in Britain, 14; in Soman DbcEn, n®'"'”* *' ^ITTFt, liJ
 
 Byjtaatine mpniypoly of. iftSr early tg, do: Genoeae interext En «o*e_of Capcaiui. 433: pertained to Homrn^ impeRlI €k:. 15e rfchneu of SpOflilb.
 
-. Arebic invaaign, tpt; liavct worked ni Soman, jj Hiumg: Arabic Africa. 3«i in Harr moan, J^-aS: >n lEungarr, sjj; in Moor-Tj npa™. 54 l»; medieral ^ematiy, jpi;
+. Arebic invaaign, tpt; liavct
+worked ni Soman, jj
+Hiumg: Arabic Africa. 3«i in Harr moan,
+J^-aS: >n lEungarr, sjj; in Moor-
+Tj npa™. 54 l»; medieral ^ematiy, jpi;
 
 aoibt * 5 ''
 
-Miittricn*fe4, 30a, yoS-oft 7rf Mi.ianic play*, S44
+Miittricn*fe4, 30a, yoS-oft 7rf
+Mi.ianic play*, S44
 
 rr of 5l, BifrUti: on iodal structure.
 
@@ -9713,7 +10764,8 @@ luffering! of. in jJar- Tran*i]oinc trade of.
 
 -M _ -! , ^ ^ War wrtfa Rcgcio. 44d
 
-<i«up«trot5af. [74; Carpi 175 E Conned by G^bi, 4J:; nrgtniced ai Rrimia pmvincc,
+<i«up«trot5af. [74; Carpi
+175 E Conned by G^bi, 4J:; nrgtniced ai Rrimia pmvincc,
 
 Moh^lEiHlr birlli., la*; cjtIv liff zBltSS'
 
@@ -9733,14 +10785,30 @@ INDEX
 
 885
 
-MohanunedanUm (roaf.): pO(<cilat»o<i« tmrkr kwajr of, 104; Uxatian, 19s: treatmcia of oooqaerod pcoplra. 193 Mofvarchx: devciopment 01. in France in itth century, 496; cficiency of Norman-SicilUn, 453; oppoattion of Church to herediury. 077; oppoaitiott to papal, 64a Monaateriea: aboae of prtTilcfes by, 14*; acta of council of Chakedon in retard to, 141; appeal of, to feudal cluaea. 6^; aa nuclei of towna, 770: aaaimilated arith fiac by (^rlcnacne, aaj; colonizing actiri* ties in Eaatem Germany, $aa: commer¬ cial activity of. in Carolingian era. aai ff.: comntion of, by increaaine areallb. 141: curtaufaeut of libertiea ot, by emperor Manriep. 173: daily Hfe in. 146: decline of.
+MohanunedanUm (roaf.): pO(<cilat»o<i« tmrkr kwajr of, 104; Uxatian, 19s: treatmcia of oooqaerod pcoplra. 193
+Mofvarchx: devciopment 01. in France in itth century, 496; cficiency of Norman-
+SicilUn, 453; oppoattion of Church to herediury. 077; oppoaitiott to papal, 64a
+Monaateriea: aboae of prtTilcfes by, 14*;
+acta of council of Chakedon in retard to, 141; appeal of, to feudal cluaea. 6^; aa nuclei of towna, 770: aaaimilated arith fiac by (^rlcnacne, aaj; colonizing actiri* ties in Eaatem Germany, $aa: commer¬ cial activity of. in Carolingian era. aai ff.: comntion of, by increaaine areallb. 141: curtaufaeut of libertiea ot, by emperor
+Manriep. 173: daily Hfe in. 146: decline of.
 608. 630; deaertioo of, durina Lombard
-invaa i o n a, lad; did not auffer from Arian heresy, 14a: diatreaa during Norse invaaiona. 165; early legacies to. 6S: early rtgoUtiona of, 140: economic decline of, b3S-44; economic influence of. in Tus¬ cany. 346; cfl'ct of long-term rents upon imponrerishmer.l of. in 1 ^ Middle Ages. 800: exemptions of, 147: fairs of. aoo, $84; farms of. influencM by Columellas treatise on ag^ulture. 30: favored by Charles the Bald, zdi-oai fortified in 9th century. 454; CreM. m Italy, isp: ground plan of typical. 6s8; growth of. in western torope, t 4 $- 47 : in Alpine Passes, 447: in Castile. SS 5 ! in early Egypt, 139, 161; in England. 309: in Flanders, in Ireland. 14.9*
+invaa i o n a, lad; did not auffer from Arian heresy, 14a: diatreaa during Norse invaaiona. 165; early legacies to. 6S: early rtgoUtiona of, 140: economic decline of, b3S-44; economic influence of. in Tus¬ cany. 346; cfl'ct of long-term rents upon imponrerishmer.l of. in 1 ^ Middle Ages. 800: exemptions of, 147: fairs of. aoo, $84; farms of. influencM by Columellas treatise on ag^ulture. 30: favored by
+Charles the Bald, zdi-oai fortified in 9th century. 454; CreM. m Italy, isp: ground plan of typical. 6s8; growth of. in western torope, t 4 $- 47 : in
+Alpine Passes, 447: in Castile. SS 5 !
+in early Egypt, 139, 161; in England.
+309: in Flanders, in Ireland. 14.9*
 
-S3; in medieval France. 305-08; in Pound, «37; in Saxon Germauy, 487, apt: in Spaniu Mark. 437;^ incorporated in reign of Valcna, 139; tncreaae of land¬ holding in Cruaadea, 394 1 induatriea of, 311-44; industry in, 147: influence upm agriculture. 141; life in early, 140: main¬ tenance of rOiMs by, $ 6 s: motives of founding. 608: of France in 14th century. 47S; opposition to reforms of Leo we Isaorian, 181: rkhness of. attracted Mo¬ hammed^ raids, 191-94; sacked by ^racens in Italy, 349; aeculariution of, in loth century, 310: social effects of in¬ crease in numbn of. 140: spoliation of, 617: nread in weste r n Europe. 144; statistka of increase of. 603. 691: tolls of. 410; used as frontier fortresses in Egype 139, t6i; vineyards of. sis; weakness of gov¬ ernment of. 633; wine-growing by,_ 313 Monasticism (Sr* tdro Benedictines, Cister¬ cians. Cluny. Eg^t. Leo III. St. Basil.
+S3; in medieval France. 305-08; in
+Pound, «37; in Saxon Germauy, 487, apt:
+in Spaniu Mark. 437;^ incorporated in reign of Valcna, 139; tncreaae of land¬ holding in Cruaadea, 394 1 induatriea of, 311-44; industry in, 147: influence upm agriculture. 141; life in early, 140: main¬ tenance of rOiMs by, $ 6 s: motives of founding. 608: of France in 14th century. 47S; opposition to reforms of Leo we
+Isaorian, 181: rkhness of. attracted Mo¬ hammed^ raids, 191-94; sacked by ^racens in Italy, 349; aeculariution of, in loth century, 310: social effects of in¬ crease in numbn of. 140: spoliation of, 617: nread in weste r n Europe. 144; statistka of increase of. 603. 691: tolls of. 410; used as frontier fortresses in Egype 139, t6i; vineyards of. sis; weakness of gov¬ ernment of. 633; wine-growing by,_ 313
+Monasticism (Sr* tdro Benedictines, Cister¬ cians. Cluny. Eg^t. Leo III. St. Basil.
 St. Benedict): diffmences between eastern and western, 144-43; distincticn between regular and secular clergy, 144; grMt popularity of, in iitb century, 603 f.;
 In Bytantine Empire, i79;-8i. 349 'S>:
-crease of material prosperity due to. laS* 47: influence of democralisation upon de¬ cay of. 678: Irish, 147!.: opposition to. in 14 th century, 649: rise of, 79 f-< > 38 - 39: rivalry belsreen Irish and Benedictine. 144; social effects of spread of. 410 L; spread of, in West. 144 Money ( 5 /e afro Coin. Coinage. Mints): dKiinc in purchasing power of. in Ro¬ man Empire. 40: demand for ready money owing to Cruaades, 393; drain to Grkat, 53 ; fluctuations in value of, in early Middle Agea^ 418; burded. 40: in Me¬ rovingian bngdom. 419: increase of. 408, 431, 490, 501: reforms of Diocletian.
+crease of material prosperity due to. laS* 47: influence of democralisation upon de¬ cay of. 678: Irish, 147!.: opposition to. in 14 th century, 649: rise of, 79 f-< > 38 - 39: rivalry belsreen Irish and Benedictine. 144; social effects of spread of. 410 L; spread of, in West. 144
+Money ( 5 /e afro Coin. Coinage. Mints):
+dKiinc in purchasing power of. in Ro¬ man Empire. 40: demand for ready money owing to Cruaades, 393; drain to Grkat, 53 ; fluctuations in value of, in early
+Middle Agea^ 418; burded. 40: in Me¬ rovingian bngdom. 419: increase of. 408, 431, 490, 501: reforms of Diocletian.
 41
 
 Money Ecoaomv (CeUtrirttekoft)t growth of. ir later Middle .\ge«. 794-804
@@ -9748,29 +10816,59 @@ Money Ecoaomv (CeUtrirttekoft)t growth of. ir later Middle .\ge«. 794-804
 Mongols: altitude towards Christianity, 446;
 checked German eastward expansion, 538;
 commercial treaty of V’enke with, 441:
-conquer Baghdad Khalifatc. 3S9-bo: enter Europe. 106. note; revolution made in Orient by. aid
+conquer Baghdad Khalifatc. 3S9-bo: enter
+Europe. 106. note; revolution made in
+Orient by. aid
 
-Monks (Srr olto Monasticism): as dviliscrs, 609, 630; ^iddhist, 138: corruption of. 837*39; d^y life of. in Benedictine monasteor, 148; fanaticism of. in early Eastern Church, 73; French, in llungarv, 534; great increnae in number of Ordm of. 803; Irish, isof.; irrigating work done in Lombaidy. ^8; land reclamation br. in Carolingian Empire, 443; life in Egypt, 139 f.; opposition to Henry IV in Ger¬ many. too-oi; opposhton tp reforms of Leo_ 111 in Byzantine Empire, tSo: pene¬ tration of lower classes into midst of. 858 f.; prejudice against. 6od-oS; propapal inclination of. 841; spread of. to Western Europe, 145-47 Monopolies: of monasteries in Middle Ages, 83s: privileges granted in Ostrogothk Italy,
+Monks (Srr olto Monasticism): as dviliscrs, 609, 630; ^iddhist, 138: corruption of. 837*39; d^y life of. in Benedictine monasteor, 148; fanaticism of. in early Eastern
+Church, 73; French, in llungarv, 534;
+great increnae in number of Ordm of.
+803; Irish, isof.; irrigating work done in Lombaidy. ^8; land reclamation br. in Carolingian Empire, 443; life in Egypt, 139 f.; opposition to Henry IV in Ger¬ many. too-oi; opposhton tp reforms of
+Leo_ 111 in Byzantine Empire, tSo: pene¬ tration of lower classes into midst of. 858 f.; prejudice against. 6od-oS; propapal inclination of. 841; spread of. to
+Western Europe, 145-47
+Monopolies: of monasteries in Middle Ages, 83s: privileges granted in Ostrogothk Italy,
 119
 
 Mrmofolium 119
 
 Monaoona (trade winda in Indian Ocean):
 
-discovery of tbeir nature, 44 Montanists: econo m ic doctrines of, 66. 75, 81 Mont Cenis Pass, 344. 444 - 43 . 573. 5^9 Monte Casstno: founding of, 143 Mont Genevre: Alpine pass of, 573, 589 Montpellier: acquirra ^ France. 494; com¬ mercial treaty with (T^rua, 485; (Tasroati 9/. 433:, described 1 ^ Wnjafflin of Tudela, ^4: did not suffer d^astation from Albipensian Crusade, 491; fondreki of. in East, 484: foreigners in. 486; Genoese factory ti^ 487: Genoese merchants in. 448: imitates Cordovan leather, 595; quarter in Acre, 444; relation to Ara^n, 56:; tex¬ tile work in. 480; town election in, 784; woolen manufacturing in, 594 Montreuil-sur-Mer, sole Capetian port on Channel, 30c
+discovery of tbeir nature, 44
+Montanists: econo m ic doctrines of, 66. 75, 81
+Mont Cenis Pass, 344. 444 - 43 . 573. 5^9
+Monte Casstno: founding of, 143
+Mont Genevre: Alpine pass of, 573, 589
+Montpellier: acquirra ^ France. 494; com¬ mercial treaty with (T^rua, 485; (Tasroati 9/. 433:, described 1 ^ Wnjafflin of Tudela, ^4: did not suffer d^astation from
+Albipensian Crusade, 491; fondreki of.
+in East, 484: foreigners in. 486; Genoese factory ti^ 487: Genoese merchants in. 448: imitates Cordovan leather, 595; quarter in
+Acre, 444; relation to Ara^n, 56:; tex¬ tile work in. 480; town election in, 784; woolen manufacturing in, 594
+Montreuil-sur-Mer, sole Capetian port on
+Channel, 30c
 
-Moot St. Michel: fairs of, 588; revolt of serfs on lands of. 68 j Moors: commerce su'd industry of. 5:8; conquest of Spain by, 547 L conquered by Araha. 190-91; haired of Byzantine rule, 190: hold Christian Captives to ransom. 80: relstion with Chrtstisn populstion. 554^ their raids on Roman province of Aftsca. 11: trade with Franks, 437 Uorgmiamd, a day’s plowing, 444 5 foroccan leather (Srr aUo Antiochan. Cor¬ dovan leather), 549
+Moot St. Michel: fairs of, 588; revolt of serfs on lands of. 68 j
+Moors: commerce su'd industry of. 5:8;
+conquest of Spain by, 547 L conquered by
+Araha. 190-91; haired of Byzantine rule, 190: hold Christian Captives to ransom. 80: relstion with Chrtstisn populstion. 554^ their raids on Roman province of
+Aftsca. 11: trade with Franks, 437
+Uorgmiamd, a day’s plowing, 444 5 foroccan leather (Srr aUo Antiochan. Cor¬ dovan leather), 549
 
-Morocco: commerce^ of Pisa with, 449: com¬ mercial treaty with Norman Skiiy. SSO> conquered by Mohammedans. 180; mill¬ stones from, 10; relstions with Moorish Spain, 367
+Morocco: commerce^ of Pisa with, 449: com¬ mercial treaty with Norman Skiiy. SSO> conquered by Mohammedans. 180; mill¬ stones from, 10; relstions with Moorish
+Spain, 367
 
 Mortality: among children in Middle Ages,
 718
 
-Mortgages; in Frankish kingdom, 134; in Lombard las^ 148: in Rome. 33; uac of. aa a factor in grosirtb of lands of monasteries,_ 639 Mortmain, 843. 674
+Mortgages; in Frankish kingdom, 134; in
+Lombard las^ 148: in Rome. 33; uac of.
+aa a factor in grosirtb of lands of monasteries,_ 639
+Mortmain, 843. 674
 
-Mosaic worker^: in medieval Rome. 437: in Moorish Spam, 549
+Mosaic worker^: in medieval Rome. 437: in
+Moorish Spam, 549
 
-MoseiTe river: importance of. as a trade route, 93, 589; vineyards of. 411-14, 404 Moslems (Srr mlto Arabs. Mohammedjuis) commerce of. 378-79: conquer Spain, tto-13; in China. 37*; in Sicily, 453 Mosul: comrecree and industry of. 354. 353.
+MoseiTe river: importance of. as a trade route, 93, 589; vineyards of. 411-14, 404
+Moslems (Srr mlto Arabs. Mohammedjuis) commerce of. 378-79: conquer Spain, tto-13; in China. 37*; in Sicily, 453
+Mosul: comrecree and industry of. 354. 353.
 
 MMaraha, Arabized Christian Spaniards. 551.
 558
@@ -9798,7 +10896,8 @@ iffeifeio^ CH 9 mjD>: of Sjuin^ n; idfetioD le imperil qavEinment, 44; wfeitcfal
 M^feljert enierfe into |efe(i4r nf CeriDfeo
 dtini, ST 4
 
-Muteii: climfele of, 547; cHnnu-tvc with OeDua, Jip: fertniry «f, 1^49; inJEtilr^ in. 549
+Muteii: climfele of, 547; cHnnu-tvc with
+OeDua, Jip: fertniry «f, 1^49; inJEtilr^ in. 549
 
 N
 
@@ -9808,23 +10907,34 @@ Nlipint OlpttLre: at, by RogW II. 4J4; (ciqtrolled by Byuatiae Empire feftof Loo
 
 4;S; fimiEiCEfel didteulllei Bfcer JJ4|5, 4 S 9 :
 
-Slid* of. in yib centary ijs; Cr^ riviUmLOo in, ■to: hold of FlDrrnti-iic banlton. 4 ^ 9 : Ibbjjfe of, probfebly ufenelated Code of Irani, 45S; lom SicUy (in 459; Occajutwo of. by JuitinifeB. raj;
+Slid* of. in yib centary ijs; Cr^ riviUmLOo in, ■to: hold of FlDrrnti-iic banlton. 4 ^ 9 : Ibbjjfe of, probfebly ufenelated
+Code of Irani, 45S; lom SicUy (in 459; Occajutwo of. by JuitinifeB. raj;
 Mpal donalcife of, oonfiKfetrd. 1x77 pr^ta ffjMB, trade, ajo; oup^td Rooir
 
-wLtb Orirata] tnxuriofe, jaB; trade with Arawe Africai. jiT^'-^wiib AmlHe Esyni. ^ toy:—^witb Ol^ot. 3ja Narbonne: optared by Pcpin the Short fin ysoj from SfeTOtena. aiy; commefi^ trrefeiiiHA of, in ijili GenEurr^ 434; omicd.
-AlbipeitaUn Cniude, 491; CmooK lucrchania at, 44°: one of chief aoucbern porta of FrfenVitb ^aul, 309: ptlliKod by Aorae. jyj; ntLatiofej of, with Pita, 450: uEppiin of, 4fa; trade of, in i^th een-Tory, 4 ^ 6 : With Efypl in i ith oeOtOry.
+wLtb Orirata] tnxuriofe, jaB; trade with
+Arawe Africai. jiT^'-^wiib AmlHe Esyni.
+^ toy:—^witb Ol^ot. 3ja
+Narbonne: optared by Pcpin the Short fin ysoj from SfeTOtena. aiy; commefi^ trrefeiiiHA of, in ijili GenEurr^ 434; omicd.
+AlbipeitaUn Cniude, 491; CmooK lucrchania at, 44°: one of chief aoucbern porta of FrfenVitb ^aul, 309: ptlliKod by
+Aorae. jyj; ntLatiofej of, with Pita, 450:
+uEppiin of, 4fa; trade of, in i^th een-
+Tory, 4 ^ 6 : With Efypl in i ith oeOtOry.
 
 NatlhOfihr, Synod of fin 950>: fend pCfejCC moveiBcnt of Oth and toth oenturiea.
 
-Nferfeoa; Captured Rotnc, Izi; 4 tr-bai]dEaj propram of+ ij$; (eaeni of TtnUninn acfetnit OatrogoibL po7 Naomburf: developw bv Glietfa in I Jib ten. ttiry, 5ii; fain of, jlijl forti&ed epippoul oily, aSfi, , ^ r r-
+Nferfeoa; Captured Rotnc, Izi; 4 tr-bai]dEaj propram of+ ij$; (eaeni of TtnUninn acfetnit OatrogoibL po7
+Naomburf: developw bv Glietfa in I Jib ten.
+ttiry, 5ii; fain of, jlijl forti&ed epippoul oily, aSfi, , ^ r r-
 
 Nnula- Porinfecf; HHnnOCtiOa of, wiib Worrbefedr dr rcae. 4 ?S
 
 Navami^ chancier of poputation of, ssj;
 
-tuiLilanty to Lcoo. febd Caatik, ess iVooej ofeCJerier Romeo boavy-frdebt ihipi hroufht nurble to RotnCj. lo NM.’imlariil- Roman silda of batCORHi]. bifeMy orpintjcd, 17
+tuiLilanty to Lcoo. febd Caatik, ess iVooej ofeCJerier Romeo boavy-frdebt ihipi hroufht nurble to RotnCj. lo
+NM.’imlariil- Roman silda of batCORHi]. bifeMy orpintjcd, 17
 
-Naeifalioti: EbiprOTemenlfe in, 430 KavJitiiJon Code; iiaued by Leo ill. Byuar li^ rniKror, 179^80
+Naeifalioti: EbiprOTemenlfe in, 430
+KavJitiiJon Code; iiaued by Leo ill. Byuar li^ rniKror, 179^80
 
 Nfeviflid Urfendei COnitEtOlHa of <!n liyy □r ri 79 >. 445
 
@@ -9832,7 +10942,8 @@ Nfeviflid Urfendei COnitEtOlHa of <!n liyy □r ri 79 >. 445
 fffjafSsrOrej jVrk-Hf, RHrc-WnEi of T*™ii|r -
 ^lenea, 147
 
-Ntfrolaod : Arable eommeree wiib, ado's i Neootmii Chureti pTfertiee of. (94; of eartj eleriy, jji of Si(ilobia 111, 694
+Ntfrolaod : Arable eommeree wiib, ado's i
+Neootmii Chureti pTfertiee of. (94; of eartj eleriy, jji of Si(ilobia 111, 694
 
 ?ioror aJtc^ coinage ratio. I'd; Eftabli^bjmJ vufeal bim over Armenia, aa: improved porta, JL tnaLDialbcd Enod ■■'ir e m pwpt jn pnyfeuiCie^ pifeBDCtr CUd at CofUllb, r-B; punUbed bad (aTErnora, y; wfeftefoL, , 9f. il
 
@@ -9840,44 +10951,64 @@ Seflloriani^ ChriMiaa kci af: penetration of, to Cbina, Kttled niid-Aaia, tea
 
 Nctutriir failure of land lax in, joo;; pot' leuioni of b^oBfeitcry of SL GiU In. ojj; welded to Auairaaia by Cbarka Uund, at;
 
-New Teilfeineiit: aOvreo of e«4IPtnk Okoit of ebonrh, ^5; aouree of infamialien Ofl acrarifen trqublfea in Roman Ewpirr, ;a: tranaiidoa of early eburcb market In, '.5*
+New Teilfeineiit: aOvreo of e«4IPtnk Okoit of ebonrh, ^5; aouree of infamialien
+Ofl acrarifen trqublfea in Roman Ewpirr, ;a: tranaiidoa of early eburcb market In,
+'.5*
 
 Nioe^oruv If (^l^ocfei]i, Brtanilne Erawror;
-pat^ured Aouoch. jbi; probibiicd foundiu af new inonaitcrici fin 9^4}, reftotci Byzantine aea power, jGo; war with Sara-^cenK 84B
+pat^ured Aouoch. jbi; probibiicd foundiu af new inonaitcrici fin 9^4}, reftotci
+Byzantine aea power, jGo; war with Sara-^cenK 84B
 
 Nicbolu [V, Pope: loiaea of, in failnie qf _ aieane b^ken, 471
 
-Nile River: ffeniii ip Red Sea npened. by Araba, 197: eanied. famine Ibi die}, tdc: funre to flltb century;, ;b4t flir-
+Nile River: ffeniii ip Red Sea npened. by
+Araba, 197: eanied. famine Ibi die}, tdc:
+funre to flltb century;, ;b4t flir-
 
-nishod Tinaia with water, l«e importance of Tfefley and delta of. m l^ypt, ibe^:; reauilti af failpre of, to Bt™, jgb ninm, JEOt Arafonrae feojuiiilion of, in eziL Dentury,^ ;lSt; cloth man u fact urine in, 494; foreurp papulation of,, io I Jib cebEury, 434; Gcwone mcRhanta at, Ilalian catoay in fin layo), ikfc
+nishod Tinaia with water, l«e importance of Tfefley and delta of. m l^ypt, ibe^:; reauilti af failpre of, to Bt™, jgb ninm, JEOt Arafonrae feojuiiilion of, in eziL Dentury,^ ;lSt; cloth man u fact urine in, 494; foreurp papulation of,, io I Jib cebEury, 434; Gcwone mcRhanta at,
+Ilalian catoay in fin layo), ikfc
 
 at (in 7;j>, Ji;
 
-Niab: Honniah oriiin of, lop; poet on _ trade route up the Morava, jy Niiibia; Raman cuMomi bouie at, jj; allit cLirteina pott on ByaaniEae frontier, jO' Ailre: Ecy^un, idj^ Eiyrtiaa depaaiia of. derekp^ by Biabou qi Alexandria, export of ceoiral Afriea, jdq Nobility tStt olfo AfittocTfecy}: barcaEntii for nrteliiy, yott bulk cue!^ clovc'E
+Niab: Honniah oriiin of, lop; poet on _ trade route up the Morava, jy
+Niiibia; Raman cuMomi bouie at, jj; allit cLirteina pott on ByaaniEae frontier, jO'
+Ailre: Ecy^un, idj^ Eiyrtiaa depaaiia of.
+derekp^ by Biabou qi Alexandria, export of ceoiral Afriea, jdq
+Nobility tStt olfo AfittocTfecy}: barcaEntii for nrteliiy, yott bulk cue!^ clovc'E
 
 Tz.ak cf, in Pran-ce, 70S: decline of, ib^.'
-to entrance of nableo inio fecrviee of cfaurcfa, fiyB; ecOnomw diFlneiw of, iziblaih ccniuricfi, 793; efforte of, to indace laborerm Iq nlaEiOr, ypb; lotp af power of Ea ijtb eentury, 7Pel nm of new eloM in pEb and tnyEb CEatniriea, a;i^J: feiKiat eaalc, om raiional, aiS; oac ol ataditlcaL
+to entrance of nableo inio fecrviee of cfaurcfa, fiyB; ecOnomw diFlneiw of, iziblaih ccniuricfi, 793; efforte of, to indace laborerm Iq nlaEiOr, ypb; lotp af power of
+Ea ijtb eentury, 7Pel nm of new eloM in pEb and tnyEb CEatniriea, a;i^J: feiKiat eaalc, om raiional, aiS; oac ol ataditlcaL
 
 ycampr noan of, taxation of, in pili land irced of.
 
 dee-jniEpta, J4d:
-wbnaaterifii, dry Nobility, llyzanttne:
+wbnaaterifii, dry
+Nobility, llyzanttne:
 
-A ability, Carolinaiati: land ircecl of, 24J Nobility, Franltiini abme at tolla hy, xo', □aaif of, joa; copied CarolinEian daoufttat TOflep, 3 j 6 j decimation of, t;E; forced dJxuLon of Carolinjiian effipire, 340-4'- trwnctd ftefa in Spanith hlarch Igr Cbartei^me, zjO; jealout of boldinia of bipb elcrfy,. zjp: fife in Oirplin^ian erw, fejdto; "Inninaniiiefe” to win ircaler indepradtnce, 304
+A ability, Carolinaiati: land ircecl of, 24J
+Nobility, Franltiini abme at tolla hy, xo', □aaif of, joa; copied CarolinEian daoufttat
+TOflep, 3 j 6 j decimation of, t;E; forced dJxuLon of Carolinjiian effipire, 340-4'- trwnctd ftefa in Spanith hlarch Igr Cbartei^me, zjO; jealout of boldinia of bipb elcrfy,. zjp: fife in Oirplin^ian erw, fejdto; "Inninaniiiefe” to win ircaler indepradtnce, 304
 
-Nahilily, Frenehj kudallicd En aowtbern rnnee. ji3; pprertiDieat of. Lq iitb een-4741 pjoiiiijn of, in iJjtta ectiEury, 495 N ability, Cerman; lUitudE of, Eo reforma of Heo^ If, joi; effect of War of Invciiiinpe on proaperity of, ;oi: eodoaed forin I Jib century,, apS; lefaer, *iipfwrtod Ffeory IV, app-joo; opooi^ rtlornw Of Henry ly, joo-oi
+Nahilily, Frenehj kudallicd En aowtbern rnnee. ji3; pprertiDieat of. Lq iitb een-4741 pjoiiiijn of, in iJjtta ectiEury, 495
+N ability, Cerman; lUitudE of, Eo reforma of
+Heo^ If, joi; effect of War of Invciiiinpe on proaperity of, ;oi: eodoaed forin I Jib century,, apS; lefaer, *iipfwrtod Ffeory IV, app-joo; opooi^ rtlornw
+Of Henry ly, joo-oi
 
-NobiUty, Italian; eocnncrctfel acdvltiea of, in loth tnatury, JJa-ej: itrnMlc of nortSeni Iwian, in Gud f-Gnibtielice controversy, 4057 itrafflc of, with towui^ 37;
+NobiUty, Italian; eocnncrctfel acdvltiea of, in loth tnatury, JJa-ej: itrnMlc of nortSeni
+Iwian, in Gud f-Gnibtielice controversy, 4057 itrafflc of, with towui^ 37;
 
 INDEX
 
 8S7
 
-NebtlUr. Kerman T in Sidly, 454 NotailiEr. lIopi»nr 46: deprtTtd 01 iw*tr* 47; in Rohmji HrtuUle, Jfi _
+NebtlUr. Kerman T in Sidly, 454
+NotailiEr. lIopi»nr 46: deprtTtd 01 iw*tr* 47; in Rohmji HrtuUle, Jfi _
 
 Nslniityi Sajra; diiteied xrom rt*i of GcrmiD imhlily, jos^ *oei»J condsiuM
 
-of, in Xfftb cesiiLU^. aB 4-<5 flflbUixy. Viii*DtIitci too porwErful, iio-n SofxMbin^: GertBiB aettlemcni oL in-.j*** ctiitutT, 4Jj: leeowJ doirtMion ox Suva
+of, in Xfftb cesiiLU^. aB 4-<5 flflbUixy. Viii*DtIitci too porwErful, iio-n
+SofxMbin^: GertBiB aettlemcni oL in-.j*** ctiitutT, 4Jj: leeowJ doirtMion ox Suva
 
 (in i(K»J. 530
 
@@ -9890,33 +11021,52 @@ dtYrioptPcm of, IB cjib ecBtMnr* 4 ? 4 S trfecti of imerxi*! an. ix> •>
 
 turr, jxj; fairi in, SM, fttidaliiEn *1, 306;
 govoroucDt of, jn*i lud TMontre 01, 7I*'.
-fli-rth»Bt» gf. at Fropcb fairi, 5 P 4 : peasant revolt Lo <tB My), ?6i; ITiilip AufoiMi* CMiqunt of (troin lf04-oS)i a?®! proopCritr of, in lotfa eeatuiT, 505:—™ ttth «□- fury, J 07 ;—in t«h «nt«Fy, 47®; ipaxw durior Aflflo-FKDch war rfrera x 3^4-17 >, tuod lo roniocB Ricbard I, 4^: tfado with Eii(l^d Ed loib a.-nd iiila ce-oruciei, wine growiiLl iD, Ji3 „ ^ XoritiaDfr boflepm Dtiruzo Clxi t-oSy), 35 BfHintLQe ft*! of, . 439 ; flOnijDat Of ^CKithcrn It^jr and Siciijp J-Xj-i- STVo J3, 450; Effect of, OB trade in eni'
+fli-rth»Bt» gf. at Fropcb fairi, 5 P 4 : peasant revolt Lo <tB My), ?6i; ITiilip AufoiMi*
+CMiqunt of (troin lf04-oS)i a?®! proopCritr of, in lotfa eeatuiT, 505:—™ ttth «□- fury, J 07 ;—in t«h «nt«Fy, 47®; ipaxw durior Aflflo-FKDch war rfrera x 3^4-17 >, tuod lo roniocB Ricbard I, 4^: tfado with Eii(l^d Ed loib a.-nd iiila ce-oruciei, wine growiiLl iD, Ji3 „ ^
+XoritiaDfr boflepm Dtiruzo Clxi t-oSy), 35
+BfHintLQe ft*! of, . 439 ; flOnijDat Of ^CKithcrn It^jr and Siciijp J-Xj-i- STVo
+J3, 450; Effect of, OB trade in eni'
 
 tory, jofl; ewnotoic rcnltB of >onii*o
 
-ituTf). 484; nppo*«l *W fraocis, ■onlbom itaJy. 4SS1 pHEnted Romo fio&oJ, tj?: ralitioni oL m UrOtlhcm Italy. 457; rule in Sioity, 451, 453; tr^e wjtli Ro*- land in lotb ini Dili ccDiunci, 30^7 Noreo InVl^OM! olUfiKed t-oropein O^nemy, 353; damai* of, lo Frane^ iinal^ Fr«acb [lotilijjf^ J51; effect of, art commeno, 370:—00 rnva, joo’,—on 3*3, 363;—OB icrfdoxii in rrinto, J30: oC’ eupatioa of Santes, jC-o N oraetnen r aoceterato frudiliiin, rO'L aHon. itatod by Fftncli, joaL iituit or linoplc, jSt: mtlrKldl by ricbo* of Fra^‘ iib mBiMitcrioa, t^r; comiiifree with Enifand in 9tt oentoxy. Jfj; tn 3 73' eoiHineretiJ activity, jyj: doyprM fcfltortd nocLcy to cifcuti-twoi ODcd maritilBe lecJiBiqiie, oSa-Sjt cffcrt ^pn EcLTOpC-an OOininErCe, jaSt dtlRialO' of IW-
+ituTf). 484; nppo*«l *W fraocis, ■onlbom itaJy. 4SS1 pHEnted Romo fio&oJ, tj?: ralitioni oL m UrOtlhcm Italy. 457; rule in Sioity, 451, 453; tr^e wjtli Ro*- land in lotb ini Dili ccDiunci, 30^7
+Noreo InVl^OM! olUfiKed t-oropein O^nemy, 353; damai* of, lo Frane^ iinal^ Fr«acb [lotilijjf^ J51; effect of, art commeno, 370:—00 rnva, joo’,—on 3*3, 363;—OB icrfdoxii in rrinto, J30: oC’ eupatioa of Santes, jC-o
+N oraetnen r aoceterato frudiliiin, rO'L aHon.
+itatod by Fftncli, joaL iituit or linoplc, jSt: mtlrKldl by ricbo* of Fra^‘ iib mBiMitcrioa, t^r; comiiifree with
+Enifand in 9tt oentoxy. Jfj; tn 3 73' eoiHineretiJ activity, jyj: doyprM fcfltortd nocLcy to cifcuti-twoi
+ODcd maritilBe lecJiBiqiie, oSa-Sjt cffcrt ^pn
+EcLTOpC-an OOininErCe, jaSt dtlRialO' of IW-
 
-portaooe of eonqooata, 381-83; eafaiwion 01, jyi-yS; in 9 oen« of, no CMDorisl n^ Tejopokenl, 738: inlrtiiooa oarMniW
+portaooe of eonqooata, 381-83; eafaiwion 01, jyi-yS; in 9 oen« of, no CMDorisl n^
+Tejopokenl, 738: inlrtiiooa oarMniW
 
-Frarklih landa, jJ*! Nonnaody ceded to, zyfi; preempted FnaUa comnvetniaJ wiitioH, 335; primltEve life of. aya-ys; iaoked Pin fin Sod), jaG
+Frarklih landa, jJ*! Nonnaody ceded to, zyfi; preempted FnaUa comnvetniaJ wiitioH, 335; primltEve life of. aya-ys; iaoked
+Pin fin Sod), jaG
 
-Somy: Raffic Ciitcrciana trade in, oatj cbaraCEtr and oointilerce of, 1 b t^b ud Ijtb ceotariEi, 54^1 eommeroc wlEb IrelaDQ, jyj ? ^ith Iceland, aSo;. eipaniwr and eolBaiiaiiao of, 373 n; Fritiar trader
+Somy: Raffic Ciitcrciana trade in, oatj cbaraCEtr and oointilerce of, 1 b t^b ud
+Ijtb ceotariEi, 54^1 eommeroc wlEb IrelaDQ, jyj ? ^ith Iceland, aSo;. eipaniwr and eolBaiiaiiao of, 373 n; Fritiar trader
 |Haka in, 314; pari of Ndch cmpiixe, aSz;
 trade of, In i 3 tn cenmry, S4j^—with Rnt;
 land in jrtb ceniyry, 373;—-[r xrth and tjtfa Oealufiel, LuDcdlL J3g
 
-Notirfc*: 4t filn, f 9S: at Ostia ^ Porioa in Rgroan iJlBei^ 31 FlomnOC, ygj
+Notirfc*: 4t filn, f 9S: at Ostia ^ Porioa in
+Rgroan iJlBei^ 31 FlomnOC, ygj
 
-Xovfocwii ancKut oiiiini of, 341; b^ooxrt Vermiifian city, 347 ! coBicneTieial iraporlance of. In oth aod loifi Hniuric*. xSr;
+Xovfocwii ancKut oiiiini of, 341; b^ooxrt
+Vermiifian city, 347 ! coBicneTieial iraporlance of. In oth aod loifi Hniuric*. xSr;
 Gt^fory IX ferbidi Ciftetrkan trade with fin raap), Aai: oieO of, parlicEpated in altuli on ronetaDllnopIc fin ^ai), 54 J:
 
-Xovcorod feonfL): merebinta of. at Pfafuc faira in xltb centuxy, 33^1 Swodiih coixtrol of, aSi: Swodiui tridcfB in tiiib CeOEUryh $4^
+Xovcorod feonfL): merebinta of. at Pfafuc faira in xltb centuxy, 33^1 Swodiih coixtrol of, aSi: Swodiui tridcfB in tiiib
+CeOEUryh $4^
 
 Nobla: nunerall of, 163; Mid trifiiulE iB ^vea 10^ j^rabfl, i py: wrod UobarunedaB' um to ^odaB, 14 a
 
-N^ndiMot: dotMoia! markcu la laifr Koman EoipirE, 4p
+N^ndiMot: dotMoia! markcu la laifr Koman
+EoipirE, 4p
 
-XuBCRiburmi iTowtJi of, Jpi; Importiaw of, CB [rtb Artucy, 4M1 woolen cloEb indoa. try of, in ETth oentury, jot
+XuBCRiburmi iTowtJi of, Jpi; Importiaw of,
+CB [rtb Artucy, 4M1 woolen cloEb indoa.
+try of, in ETth oentury, jot
 
 0
 
@@ -9928,11 +11078,13 @@ Odo of Ouny, aG?; on eatatea of oociety ib pEb century, yOT
 
 OerPHOWEVay.' auditor of nmniaierr^ itS
 
-Offa: treaty WEEb Cb&rIcnaEnc, joi-aa, aa$ Offieea; sale of cborcb, in I alb and tdtn oenturica, *p4
+Offa: treaty WEEb Cb&rIcnaEnc, joi-aa, aa$
+Offieea; sale of cborcb, in I alb and tdtn oenturica, *p4
 
 Oil (Olive): import of Frankiib Gaol, rog;
 Ronun in Spain, la: Ronun E^pxf;t P;?'
-bibited export of, idl prodoced by CotEiie Italy, iro: leot by Rome from AqnLleia over Alpa, 93; triM in, via Midi Eb Ezlb century, 484; uio in raoaaHcriea of 7“^ cetitury, 140 _,
+bibited export of, idl prodoced by CotEiie
+Italy, iro: leot by Rome from AqnLleia over Alpa, 93; triM in, via Midi Eb Ezlb century, 484; uio in raoaaHcriea of 7“^ cetitury, 140 _,
 
 Ot^iMKi, "bawf” of: taken frocn Roodian maritiinc code, sJp , , ,
 
@@ -9949,12 +11101,22 @@ fia, eBB. 40j;^m Rocoan Africa, 91 oed by BBonbi in £f>pt of 4tb century.
 Orderv Military s ai weal^e« of Klntdom of JeruuEem, 4*7; of Spa<”. 5311
 
 Orient: balance of Roman irtde laTored. aa:
-comiucrec wiili FianlEiiJi Caul, aopj-—wxtb Rome, 34-as; coBimrrrial contacia WLtb medievaJ Gcrxnaiy, ago: European trade with, reopened by XoTK, aSj; export of cloUl TO, If ora LiPCuedot itt rjth «ntuiy, 489; ea; ported wine to Canf, aEa; Bnfluence of culture of, nn Cfa rilliana _ in HoEy Land, 454; EnducBce on social life of tbe w«l, 433: monaaticEim borrowed from, tjB; producti of. Ht Rajpauow Eb tjEb ceotucy, 4B3; revival of cEvHirition Of. Ej 6 ; ROinao uwa OB cKporEx from, td; eo^ao and coo* rruBie effecta of itworporatioei of mnnaaie*. iei, 140; ipicea exported to Caroli^npaq Franks f« wine, 3317 um dp Roffian ittipDrfj by, aa; trade of Maoduel brotb. era in pr^iKM oL in isEh century, 48s; trade rouEe to, opened by Roi^. 34; trade vEl Midi tU ] 3 lb oenEury, 484I Vcnctiop Eradc witb. JEO , - .
+comiucrec wiili FianlEiiJi Caul, aopj-—wxtb
+Rome, 34-as; coBimrrrial contacia WLtb medievaJ Gcrxnaiy, ago: European trade with, reopened by XoTK, aSj; export of cloUl TO,
+If ora LiPCuedot itt rjth «ntuiy, 489; ea;
+ported wine to Canf, aEa; Bnfluence of culture of, nn Cfa rilliana _ in HoEy Land, 454; EnducBce on social life of tbe w«l, 433: monaaticEim borrowed from, tjB; producti of. Ht Rajpauow Eb tjEb ceotucy, 4B3; revival of cEvHirition Of. Ej 6 ; ROinao uwa OB cKporEx from, td; eo^ao and coo* rruBie effecta of itworporatioei of mnnaaie*. iei, 140; ipicea exported to Caroli^npaq
+Franks f« wine, 3317 um dp Roffian ittipDrfj by, aa; trade of Maoduel brotb. era in pr^iKM oL in isEh century, 48s; trade rouEe to, opened by Roi^. 34; trade vEl Midi tU ] 3 lb oenEury, 484I Vcnctiop Eradc witb. JEO , - .
 
 Criental Itncunca; demapp for, Eb ConaianEi.
-Rtmle of 9tb ceoEory, 337-30; imported to CarolinfLan Franlca, 333-33: imported bo V enice from Eaxpt, jai; iwed by Pope* m lolh and Tttb oeptnne^ jzSj VcoirtiaB Commerre in. 330; VonoEian trade IB f9tb century), 3*8 . _ „ ,. .
+Rtmle of 9tb ceoEory, 337-30; imported to
+CarolinfLan Franlca, 333-33: imported bo
+V enice from Eaxpt, jai; iwed by Pope* m
+lolh and Tttb oeptnne^ jzSj VcoirtiaB
+Commerre in. 330; VonoEian trade IB f9tb
+century), 3*8 . _ „ ,. .
 
-Orleans: city of. 4741 fain of. 5 *^; Frankirt bac in, aoj: srealneia of <E 3 ill CcnlUryt, 4751 orieBta] Erodcra at, m Roman timci, 13- Paitourraux irovement in fin t3ji), M33 Erade vriEh England io 1 Eth CCBtnry.
+Orleans: city of. 4741 fain of. 5 *^; Frankirt bac in, aoj: srealneia of <E 3 ill CcnlUryt, 4751 orieBta] Erodcra at, m Roman timci, 13- Paitourraux irovement in fin t3ji),
+M33 Erade vriEh England io 1 Eth CCBtnry.
 
 Osirofolbi: oauaca of decbnc in Italy, tji, 3j; control of food toEipUEf m Italy, uo;
 
@@ -9967,9 +11129,11 @@ R8S
 dr^enETUiTE of IJuflK on, io«; dtup-
 
 pcar ■■ a ttact, loj; f^bilnf Mrnigih of.
-■ bnpprtnl wbfal tu llaly^ imiprcnr^'-J atntua of TtatLiii aBricuiiurc, iiy-jo; indui' Irjr of, ID Itnlf, I JO-31 t ^nvuon apKt Iu!n fan i^ial biUqco, ug; lulian clviliiatiaia
+■ bnpprtnl wbfal tu llaly^ imiprcnr^'-J atntua of TtatLiii aBricuiiurc, iiy-jo; indui'
+Irjr of, ID Itnlf, I JO-31 t ^nvuon apKt Iu!n fan i^ial biUqco, ug; lulian clviliiatiaia
 
-crnjfbMl 07 afar IB lilk CciiIutt, lud Itillrltl^iil of, iq lU-ly, 104, ElS; tialioq dosiToycd by Jusiitiixq, tjj/; mui^d Eisufa prci'riimf, ijU; rfforraad Iiuy* :il; woa^»l of HKlEty of. jqj
+crnjfbMl 07 afar IB lilk CciiIutt, lud Itillrltl^iil of, iq lU-ly, 104, ElS; tialioq dosiToycd by Jusiitiixq, tjj/; mui^d
+Eisufa prci'riimf, ijU; rfforraad Iiuy* :il; woa^»l of HKlEty of. jqj
 
 OttQ I, GarERio Sjopcrw, ji4; dtftacx Uaf.
 
@@ -9981,7 +11145,11 @@ Ottp 0/ Frratag.- dncnittiqn of Huuaarr in i;iB ETontory. 5i*: on chant* of ijth
 Oku Ifivitr: cTio**cd by hi qhamEnediniMn.
 iflj; on KDOtan trade route lO Orient, part of OrioDtel trade tottcq. 338
 
-Padua, 334; ooptured b7 LMbbirda (Ld froij tjd; ttBMrium of □□rfhcm ftalT darmr Koffian Eoipirr. fair* ^f. -gj. of itiile VeiHet, 1,59; f^B teniurv, S?i; tratile and ajrintliurat tcql« in RonuiL Irnifi, *; wj]] qf rj„ H9J]j 7-PO
+Padua, 334; ooptured b7 LMbbirda (Ld froij tjd; ttBMrium of □□rfhcm ftalT darmr
+Koffian Eoipirr. fair* ^f. -gj.
+of itiile VeiHet, 1,59;
+f^B teniurv, S?i; tratile and ajrintliurat tcql« in RonuiL Irnifi, *; wj]] qf rj„
+H9J]j 7-PO
 
 Pacaniim: jLlJjance of. with hofeoT. 8j: rtadicated from BTzantiue ElmpLrr, %a; idea of
 
@@ -10006,7 +11174,9 @@ by Saraeoq^ 3J7; cMCtoercial Im
 
 pmanee qf, ondtr Sonruni, 3J3; eourt of *ia; ramed hy Araitoni in jut, *6*-
 
-mcrobaiiti gf, at Earceloni Jq ijtb eeniqn PiM and, iq IjSjj 481; poilery ib. doatry ih 45^ aLtk tudHatry of, 453 l iFadc .with Arabic Afrita, 331- undt^
+mcrobaiiti gf, at Earceloni Jq ijtb eeniqn
+PiM and, iq IjSjj 481; poilery ib.
+doatry ih 45^ aLtk tudHatry of, 453 l iFadc .with Arabic Afrita, 331- undt^
 
 pfMPntk Up
 
@@ -10015,7 +11185,8 @@ Pdntanr: of a^ritulluf^ in.
 dHriBg drougfat, jt; captured by MBtleiai.
 IBH; wnquered by SatKeeni, 1785 CeqociO trader am. dqrin Gruiadeo, aof: Jaffa only
 port of |0J part of Bagbrfid Kbolifatc,
-35 2;—of Brant me Empire, itSo; prenporkty of, m Ifiddle Ageo, jS-j; Bocial a,qd eft,, nocoic eondkiiont of, Eh Rqman Enpirc, 33; aocial aqij eevnomk oonditioiu of Encorv poratton qf ^Ofiaeterirt In. t4oi taleen fro«i ftjrnhtme Empire by Pertia, lyfi; tra^ With Sicily, 4; i
+35 2;—of Brant me Empire, itSo; prenporkty of, m Ifiddle Ageo, jS-j; Bocial a,qd eft,, nocoic eondkiiont of, Eh Rqman Enpirc, 33; aocial aqij eevnomk oonditioiu of Encorv poratton qf ^Ofiaeterirt In. t4oi taleen fro«i ftjrnhtme Empire by Pertia, lyfi; tra^
+With Sicily, 4; i
 
 PaHn4iwtj. rarly moni.»tLc biMoriiB, m- ifcaenbe* early rtioniatie life, 140; inflikebeed ■neokml tnonuteriri, i4Sf hfe and worhe of, jo; menliODi ^ifta to early OiHfth
 68
@@ -10025,17 +11196,22 @@ P»1^3rra: Roniaq oUfllMD* baqae at, Jj; ruTned by drought jn^yili oentory, iftj
 Papacy; adminiitratioh of doiftaina qf. in ytb centqry 131-33; allianea niih Frank*.
 Tjy; and Cburch agalhH feqdallun, Gjj;
 
-Papacy from’.): and CnwdcK 4iJ; ByaaniiiiE (oireTTqiihDi planiied iroufer to Ravenna, ;j 9 k ctril governnienl of Rome in ytb i^n-^y. ayrupiqq in. in i^ita octilory,
+Papacy from’.): and CnwdcK 4iJ; ByaaniiiiE
+(oireTTqiihDi planiied iroufer to Ravenna, ;j 9 k ctril governnienl of Rome in ytb i^n-^y. ayrupiqq in. in i^ita octilory,
 
-*9a 1 depriTcd of patriaanoieo ;q nortbem llqly by 3 . 0 *nbajita. ijaj feoafliilic boii* of fehtlDeliAtic roBltonriy, [35-jb; effect of ahiwf of fficairfy, 410; eoemy of LaMhbird*, faqalarism qf. 435- finadsee* qf in lolb kind nth cedtpTiei, jaS; fuiaqcial factor in earJy dcreiopnient of, So; fain, power with land, rji; growina: OBhtrql of Rome by, [2j; inporcaiieG of revenora of, in Tib aqd 8tfa oEKturiei. ty;; increaoed hevennei of, 69 j; trLffhefkcc of, in lyth cenlury, 4.147 -^if PwaJ MliHty on rich aqd poor,, 410; tDliiKiM beljml Ibe ipnc-^d of TiJuia in ■ouibem Iialy^ jap; JaadBit property of early, 67; led lijJian I'orolt froiii Byxib. tine Empire, ij6; loaaea and gatna fnHL leonocliaaic cobtrorenr, ijy; metboda uied
+*9a 1 depriTcd of patriaanoieo ;q nortbem llqly by 3 . 0 *nbajita. ijaj feoafliilic boii* of fehtlDeliAtic roBltonriy, [35-jb; effect of ahiwf of fficairfy, 410; eoemy of LaMhbird*, faqalarism qf. 435- finadsee* qf in lolb kind nth cedtpTiei, jaS; fuiaqcial factor in earJy dcreiopnient of, So; fain, power with land, rji; growina: OBhtrql of Rome by,
+[2j; inporcaiieG of revenora of, in Tib aqd 8tfa oEKturiei. ty;; increaoed hevennei of, 69 j; trLffhefkcc of, in lyth cenlury, 4.147 -^if PwaJ MliHty on rich aqd poor,, 410; tDliiKiM beljml Ibe ipnc-^d of TiJuia in ■ouibem Iialy^ jap; JaadBit property of early, 67; led lijJian I'orolt froiii Byxib. tine Empire, ij6; loaaea and gatna fnHL leonocliaaic cobtrorenr, ijy; metboda uied
 
-iq atroule fp^ in 367, jyy: on enforcemcnE 01 cwtioacy, bfca; l^rtkipaiiqq. in conuneree of yib eentury, ijj; problem flf Roman proletariat in yth ecnlurv„ 135; meenoc and poweiK of. in ytb ce^torj, 153; reanlta of '^Satme lyileio, jjS; ■enlLpicql of Eukigainit, aio; locial ftuiciJMa of, in Jib centniy. 134; irtrugglc with Empire, fqqdaqiental lOaqae of, 463: yallie of landed citatc ID C-eiiEnn. 13]!
+iq atroule fp^ in 367, jyy: on enforcemcnE 01 cwtioacy, bfca; l^rtkipaiiqq. in conuneree of yib eentury, ijj; problem flf Roman proletariat in yth ecnlurv„ 135; meenoc and poweiK of. in ytb ce^torj, 153; reanlta of
+'^Satme lyileio, jjS; ■enlLpicql of Eukigainit, aio; locial ftuiciJMa of, in
+Jib centniy. 134; irtrugglc with Empire, fqqdaqiental lOaqae of, 463: yallie of landed citatc ID C-eiiEnn. 13]!
 
 CXpftrt^ from iSdS imltiiETT of
 
 ItatbeUd Kbalifaie, 357:"^f Byiantine -tlcKaodna, lOj
 
-Papymi: predueed in E^ypt, itS-i; uaed to P4y Koman taxea in Egypt. 39
+Papymi: predueed in E^ypt, itS-i; uaed to
+P4y Koman taxea in Egypt. 39
 
 rarii. 304; ebiracter _of fair in,
 
@@ -10043,18 +11219,27 @@ Ij'ljf 0 _f, 4 j-t: com pel It ion of fllfl --., j-,, etmditwq of, in ^h Crtltll
 
 ftitnliiiq of Bcw wall of, by rbilip Augurtu-^ 4Jy: 319^: PraDkiah hac in, aoj;
 
-f>ildi qf Ti*er ram at, j74; governmcDE of, IB FJth Century, 478; ghtauirai of, iin laib etfliuiy, 473^ hldu froin, toid at French fair*, 39 JE imported Duttundian Wine in Carol Lngian era, medktval origin of
+f>ildi qf Ti*er ram at, j74; governmcDE of,
+IB FJth Century, 478; ghtauirai of, iin laib etfliuiy, 473^ hldu froin, toid at French fair*, 39 JE imported Duttundian Wine in
+Carol Lngian era, medktval origin of
 
-inner beHilerard lyitefn of 7861: Llcmvin-(•*"/*ir», JopT pilUgert hr Norie, 174 k I'ont ^eui of, j.yit iHnitiaa at, in lotb cEotory, JOS k puMk imfMigvenimu of, in middle Met, ySyk Syrian trade colony in, in Roman time I, ij; terroriyed by wotf ffrom latS^lo), yjo; trade with Bncland iq iiEh —^ - ■ ■
+inner beHilerard lyitefn of 7861: Llcmvin-
+(•*"/*ir», JopT pilUgert hr Norie, 174 k I'ont ^eui of, j.yit iHnitiaa at, in lotb cEotory,
+JOS k puMk imfMigvenimu of, in middle
+Met, ySyk Syrian trade colony in, in
+Roman time I, ij; terroriyed by wotf ffrom latS^lo), yjo; trade with Bncland iq iiEh —^ - ■ ■
 
-^ *?* Parialli:
+^ *?*
+Parialli:
 
 century, 3O7J wpol prodlKtlOB of.
 
 germ of l^ombanl ecrnraunci, ’ll "riy, idcnlica! wilb fdCrEiniMiira, Es; ranakah berome -vicdmi of patronage, 039;
 Twntaoiaa tion qf, in Certtuny in laib a^ ijtfa itr^riea, ido; rural organiution of. In early Cttinb, 83
 
-Famta fS’re a(jo Papacylt 3a4; dreailaliGn arouDd, doting airugiffe of empire and P*ti“y, as8j deeelopmenl .01, bei^n by afatilda, jj*; War of, with CtecTBita I in [ 1 Jo), 440
+Famta fS’re a(jo Papacylt 3a4; dreailaliGn arouDd, doting airugiffe of empire and
+P*ti“y, as8j deeelopmenl .01, bei^n by afatilda, jj*; War of, with CtecTBita I in
+[ 1 Jo), 440
 
 ForJrj.' commercial Hbcbj. in Roman Empire,
 43 .
@@ -10094,7 +11279,8 @@ trt:UC of. in. Ca-'crJ iniian tjmoit 339 i. in 7tb 4 ;?nttlry lu.!?, a fieKw ia 
 
 49; nfht Ot, 6 iJl ri(1n of odvowioa ■□ obiu^h, fij j 1
 
-t'nvU, JJ4: u tndo contor. 439; fiunieo by M4«y4rt, 317 i fvTi of, jliyi fofip “yV*-
+t'nvU, JJ4: u tndo contor. 439; fiunieo by
+M4«y4rt, 317 i fvTi of, jliyi fofip “yV*-
 
 441; Icjiu Jk dTyf 4 «fflK, 4401 tOfdkviJ foin ■1. afiTi oiiddleman (jodocm trvle. rCMWtW Lom^rd WnqitMt, IJS; rOld ULV4 of, to ] jth oontnrr^ ST t: i™* oi._ 4JP;
 
@@ -10112,7 +11298,9 @@ I'cocc, f'Ti'toniii’iti of: formition □!. jo iict
 
 DCDtllTT, AA9
 
-Puce or Con* 4 «noc: tmni of. 441 IVmoo of God (abo P««, TrvcE of GodJ: u m forwud mov^Eot of Onurb polky ■□ diE 9tb mod loOi ccntufif*. at a.
+Puce or Con* 4 «noc: tmni of. 441
+IVmoo of God (abo P««, TrvcE of GodJ:
+u m forwud mov^Eot of Onurb polky ■□ diE 9tb mod loOi ccntufif*. at a.
 
 ■peOtlLOCOUl IBOVeHient. *4y; elltet of, on
 
@@ -10121,56 +11309,77 @@ Puce or Con* 4 «noc: tmni of. 441 IVmoo of God (abo P««, TrvcE of GodJ: u m f
 P^A94’ji: omonitioo of dootinul Tifhti.
 lax. on pedEftrUinm, lajc on winc in
 
-truuwft in Fnacf, jts; toll tax uiod by Mnwtopmnf, 7oB; UmOm cdlECtcd by kiSK,
+truuwft in Fnacf, jts; toll tax uiod by
+Mnwtopmnf, 7oB; UmOm cdlECtcd by kiSK,
 
 SW . . . c
 
-PcuuL, GtmtAn t nmditKm of, m Sai^y, joo, iu)Oc; cffoolm vt War of InynfituTC Ob pm i^c rity of. joi; Hnirrmtem (a Bun^
+PcuuL, GtmtAn t nmditKm of, m Sai^y, joo, iu)Oc; cffoolm vt War of InynfituTC
+Ob pm i^c rity of. joi; Hnirrmtem (a Bun^
 
 R ry in 'itb contory. SJ^: ■upJiOFlri Henry
 
 PeaMolry: African, mmlro] Donati** nenJt, 114;—^selmiod iinbbtry mfiEr V'andif in" vuion, ftA;— baitd ibe ttonvan oburob, E141:
-ByuiitiOE, and refaEDiobm ■□ Alia Minor, JJS; cbamcicf of oocnpitiiHVf 9f loedtEval. ^43;: claisifi^tion off in CaroUflsian cm. jjj; oondiLiooi nf German, in utt mod
+ByuiitiOE, and refaEDiobm ■□ Alia Minor,
+JJS; cbamcicf of oocnpitiiHVf 9f loedtEval.
+^43;: claisifi^tion off in CaroUflsian cm.
+jjj; oondiLiooi nf German, in utt mod
 
-IJtL Csnlury, jiA'.—of niEdirtm], diflioult lo mcralicEf yAj;^)f Spinifb. ki ■4tL EEDLury. oontcoUSEbl of fcodiJ, 750!
+IJtL Csnlury, jiA'.—of niEdirtm], diflioult lo mcralicEf yAj;^)f Spinifb. ki ■4tL
+EEDLury. oontcoUSEbl of fcodiJ, 750!
 
-tmnly cburct appoai to, effort of frudal life o^ 74^: cSorcm nfr In rEvlvt brisindi, 7r6T bfyptian^ oodcr ftoEnr, xtf nod of peuaot war of ija?, S^' fixation of rent m ulb ocatory aided, h«; impnOTEd pan' ditun af, in Tltb liEntuTT. Sofil'^^ftcr WEndiib CriUdM fin ii 47 )r S^J;—of Frpadir io rjtb oentnry, 474: ItlJian, not
+tmnly cburct appoai to, effort of frudal life o^ 74^: cSorcm nfr In rEvlvt brisindi, 7r6T bfyptian^ oodcr ftoEnr, xtf nod of peuaot war of ija?, S^' fixation of rent m ulb ocatory aided, h«; impnOTEd pan' ditun af, in Tltb liEntuTT. Sofil'^^ftcr
+WEndiib CriUdM fin ii 47 )r S^J;—of
+Frpadir io rjtb oentnry, 474: ItlJian, not
 
-E roteotod by Tboodorie, ii9» kep^ coowowd y bfobamiqcdBnP, T94+ fenitli of tcnnrc of, 739; lot of, !n out ccnniry, yad: t^atnent □f, Io ftmlLmq towni^ n^nw Rinditioni oIh afitt ijoo, B03: oncfEd indotremtou to on land, 7^! ^ cmialci of early Cborcfa, Sjt tirtfit of, by rile of towill, 791+ prniootca aymibii incTEaie of "i^na' tomi,'^ 7991-^7 ekorob in roth^ untory,
+E roteotod by Tboodorie, ii9» kep^ coowowd y bfobamiqcdBnP, T94+ fenitli of tcnnrc of, 739; lot of, !n out ccnniry, yad: t^atnent □f, Io ftmlLmq towni^ n^nw Rinditioni oIh afitt ijoo, B03: oncfEd indotremtou to on land, 7^! ^ cmialci of early
+Cborcfa, Sjt tirtfit of, by rile of towill, 791+ prniootca aymibii incTEaie of "i^na' tomi,'^ 7991-^7 ekorob in roth^ untory,
 
 AA 9 ; TCntETi, 7;t1 rrVoUi of. afinut fiaral
 
-exacthmi of ibr ebareb in ibc ijtb 'Otntnry, fill f~fci3di) aaE, yfi iin Foman tioMi, jl] afi, las: nfrhla of, 7a9' niUiad 'Ey bauianx of 9tfa CObtiiry, >54. luKoan, 49 -ji, St Alban I UonHtory fin 1^74), film; Sajuin revirit fia l 4 »)+ aasf,of, ofL manor, 74s: koi-iiI dUiyjfiomtion of, aal: noUl life o<f Frabkiib, arj; luRErinf of, duo to private war^ 4A6. 714; iaiiport Cnmdel, Jpj; LtldO' O-f, ajl; urhan notf-fraeni of, noloiMivc uobanniEHwii to
+exacthmi of ibr ebareb in ibc ijtb 'Otntnry, fill f~fci3di) aaE, yfi iin Foman tioMi, jl] afi, las: nfrhla of, 7a9' niUiad
+'Ey bauianx of 9tfa CObtiiry, >54. luKoan, 49 -ji, St Alban I UonHtory fin 1^74), film; Sajuin revirit fia l 4 »)+ aasf,of, ofL manor, 74s: koi-iiI dUiyjfiomtion of, aal: noUl life o<f Frabkiib, arj; luRErinf of, duo to private war^ 4A6. 714; iaiiport
+Cnmdel, Jpj; LtldO' O-f, ajl; urhan notf-fraeni of, noloiMivc uobanniEHwii to
 
 Portia, i9j
 
-Pcluiiuin: [lEBiicr of Eiyptian Iradc in Bylaotine Empire, ibj: part on iiiluBui of Suez, 107
+Pcluiiuin: [lEBiicr of Eiyptian Iradc in Bylaotine Empire, ibj: part on iiiluBui of
+Suez, 107
 
 F'Cnny; «1vor vaJuE of, in Roman kan^nro.
 4t: Talnc tn CaroUnfian myateni. >aa: wciibt and valuo of, Woj -oate _ „ ,
 
-Fepin Ibe Sbori: becmniE bijne of Ibe rraokK all; ■OMlflUCIt of Friyia, laa-J djOTC Samoeni fTom Gaul, aiy; iaaued nev coin, a 19
+Fepin Ibe Sbori: becmniE bijne of Ibe rraokK all; ■OMlflUCIt of Friyia, laa-J djOTC
+Samoeni fTom Gaul, aiy; iaaued nev coin, a 19
 
-PepbEr: impon of Fraikiib Caul. ao9: Indiail EfypliaU: LTads iOj in IJlh oentoxy, 4091 L^antinc trade m, 40$: Lembard tra^ in, with Levant Lb I Jib ocatuiT. 4 ^r Sidbaji. 451; trade in, 4^Si trade via Bapaumc in ufo oenmry, akj; uk of, ac9“ir=d by Europe in ijib century. 43°
+PepbEr: impon of Fraikiib Caul. ao9: Indiail EfypliaU: LTads iOj in IJlh oentoxy,
+4091 L^antinc trade m, 40$: Lembard tra^ in, with Levant Lb I Jib ocatuiT. 4 ^r
+Sidbaji. 451; trade in, 4^Si trade via Bapaumc in ufo oenmry, akj; uk of, ac9“ir=d by Europe in ijib century. 43°
 
-Perfomem: article, of trade in bfccoa, LEvaoiLoe tndc in, 49 S? Lombard tri^ in. with. Levant in latb ecatury, 444 ', prodiieEid in Sa^bdad Kbaitfate, trade in,
+Perfomem: article, of trade in bfccoa,
+LEvaoiLoe tndc in, 49 S? Lombard tri^ in.
+with. Levant in latb ecatury, 444 ', prodiieEid in Sa^bdad Kbaitfate, trade in,
 
 via. Sicily In latb cennary, 4 ii
 
 Peniat attempt to dominate Orienta] cortn, meroo, bouibt oF by ^xaotLoe Em¬
 
-pire. tdd. 171; cotiuneroc oL in lotb to I alb centuries, ifio; ooutjuEred by HohM-
+pire. tdd. 171; cotiuneroc oL in lotb to
+I alb centuries, ifio; ooutjuEred by HohM-
 
 iDEdana, [fiy: CAtiquefU of, fKHB ByzantLOE
 
 Empire, 1^;—in Byiantioe EmpirE, iM.;
-Controlled OriEnlaJ trade rOntC, 3 J: con¬ trolled lilk trade, ifij, lAA-dy; oom of Bafbdad Rhalifate, jjia; internal eoodition of, ib 71b century, lyyyST luxueiei of, at¬ tracted Mobitnmettail tribea. tS?: proouee of, at Faira of Cbampvne, 595: relationi cf, with Bveantine Emperor Hauiicc, lyj: re-Tiral of, uoder Saaiaoidi, IjtSj: Ronia Win witb, jS; lent eint»Hr to Cbina io yth □entury. 37^1 aicppcd ov-erLind aillt trade, temporam eoou^ol of rfi);
+Controlled OriEnlaJ trade rOntC, 3 J: con¬ trolled lilk trade, ifij, lAA-dy; oom of
+Bafbdad Rhalifate, jjia; internal eoodition of, ib 71b century, lyyyST luxueiei of, at¬ tracted Mobitnmettail tribea. tS?: proouee of, at Faira of Cbampvne, 595: relationi cf, with Bveantine Emperor Hauiicc, lyj: re-
+Tiral of, uoder Saaiaoidi, IjtSj: Ronia Win witb, jS; lent eint»Hr to Cbina io yth □entury. 37^1 aicppcd ov-erLind aillt trade, temporam eoou^ol of rfi);
 
 ibreatened by formatiiyn of Turbiu Empire, itSA; war with Bycantinc Empire, iS 9 , ifii. i 4 A; weaJnieaa of, perceived by Amba, 1^;—nevraled by eooqucit of Efypt,
 
 Fcriiao Golf: aiset to Mobammedani, 104^ boiEDdary of Arabia, iSj; iSfobaoiEaedan eoncroJ of,
 
-Philip 1 , Kin* of Franect and ttidiaa inerehanta. at fairs of Fm^oee, j9i; btryi Eourfei, 394
+Philip 1 , Kin* of Franect and ttidiaa inerehanta. at fairs of Fm^oee, j9i; btryi
+Eourfei, 394
 
 Pbitip I[ fAn|^Beua), Kinj of France, 474 i
 adviaed to foliow Kerman ayatem of dninee, 4J4; aje cf, yiSi and Third Cmiadc, 41 r; b^D afreet pavement of Part*. 477: nreaka nway from moEiaatie tutellfC, ooouiiErr
@@ -10181,9 +11390,13 @@ UTpErfation cf Fan a 47^? lefiilaiion of, favoeaUc to Cniaaiierf, 4C9j ^promoiio
 
 FtaiLcp fll. Kins of France: ebanera Italian c9ton7 at Nimei, 493; treaty of, wjtb TnnLi tin layo), 4M ,
 
-Fhllip TV, King of Fmnee: Durnod heireai of Chamijui^ fin 1184), reiatloBt of,
+Fhllip TV, King of Fmnee: Durnod heireai of
+Chamijui^ fin 1184), reiatloBt of,
 
-with Italian bankcri, 431 Piaeeou: eSTorta of. to protect mErcbioU, Syo; faira of, 5S7; invenraenta of. In Emlliib wool trode (in layj), 468 note; !Limberda fall to cipture, laij reprtnented at Nimtl la IJtb eentury, * 93 : HHU laml Of, ■n ijtb centorr, 57 ': i^f (in ttjl),
+with Italian bankcri, 431
+Piaeeou: eSTorta of. to protect mErcbioU,
+Syo; faira of, 5S7; invenraenta of. In Emlliib wool trode (in layj), 468 note; !Limberda fall to cipture, laij reprtnented at
+Nimtl la IJtb eentury, * 93 : HHU laml Of, ■n ijtb centorr, 57 ': i^f (in ttjl),
 
 yBA
 
@@ -10197,7 +11410,9 @@ Pecar^^ Freikcli pjmCTol nf, incrcWntt ot,
 
 cmtnnr, wine Erewinf tUi
 
-PnjrTim««^ eridcEuit pf neie iroujt ipirit it Midate A^e*. 670; bDCreuc Ln numb^ pf (ram $th tq iili HiTnlUliei^ iBSt—ia lilC of, 3U; Rujer, ^ \Sj; rtuau tor^ 36^; ■wuid n^n ai fi c nw in Eorope, 141: to Holy Laoil. protjHied bT' ClLB.rtePi 4 Sne,
+PnjrTim««^ eridcEuit pf neie iroujt ipirit it Midate A^e*. 670; bDCreuc Ln numb^ pf
+(ram $th tq iili HiTnlUliei^ iBSt—ia lilC of, 3U; Rujer, ^ \Sj; rtuau tor^ 36^; ■wuid n^n ai fi c nw in Eorope, 141: to
+Holy Laoil. protjHied bT' ClLB.rtePi 4 Sne,
 
 III
 
@@ -10207,9 +11422,19 @@ Plrity i Anhie, pa Meditemnuo, iflo; bese-
 
 fiti from luiifireMlaEL nf^ by EIeu^
 
-pire^ Gl; eacu^ dEpflpc qf BrHUItine CODtr HKToe in ^th century, iBa; ebin£ke 4 by f-cv ibe luunsp I dinccf to commerce of RcpuUicu KoiBe^ 4; (rtivih pf, duri^ AnelO'Frppcb PRT of IJf 4 -l 4 »» iSi; id M iddle sSa; in Rpmaa Eiupire, 44;
+pire^ Gl; eacu^ dEpflpc qf BrHUItine CODtr
+HKToe in ^th century, iBa; ebin£ke 4 by f-cv
+ibe luunsp I dinccf to commerce of
+RcpuUicu KoiBe^ 4; (rtivih pf, duri^
+AnelO'Frppcb PRT of IJf 4 -l 4 »» iSi; id
+M iddle sSa; in Rpmaa Eiupire, 44;
 
-injured Tyriw cptmnerioe, jfaj DCmCe in Swedish commerce in mb >14 1 atb ccp^ turia^ j4j; mpixu. of wief-sce in mh nnd rytta ccntcrief, stj; nxc^iiiEia pf urEy XorKipcp. aya-yj: on Fillic, jwt; «■ MedJternDcao tn 9th pnd mb ccnturicf,
+injured Tyriw cptmnerioe, jfaj DCmCe in
+Swedish commerce in mb >14 1 atb ccp^
+turia^ j4j; mpixu. of wief-sce in mh nnd
+rytta ccntcrief, stj; nxc^iiiEia pf urEy
+XorKipcp. aya-yj: on Fillic, jwt; «■
+MedJternDcao tn 9th pnd mb ccnturicf,
 
 jdy] DP Red Sep >up|if«Hd by SpUe,
 
@@ -10221,16 +11446,22 @@ ni a mt el. in ijlli <?enrurr, 45 a; Medilerra^
 Rcan, in Otb Uld lOlfa tznCurVa, zjo; Stn^
 CeP. Pp TyTTbenc Sci, jafl
 
-Piu: wnunem in irth peutory, jay; with Arabic cidei in Africa, igo; cpinmerdal charaptor of, 436; comm ere Lai EmfDftanec ef, 4SOh eomthpu paiLK with ArafOn ayainat Ccn», COmjKlitinci wLtH C«» it3
+Piu: wnunem in irth peutory, jay; with
+Arabic cidei in Africa, igo; cpinmerdal charaptor of, 436; comm ere Lai EmfDftanec ef, 4SOh eomthpu paiLK with ArafOn ayainat
+Ccn», COmjKlitinci wLtH C«» it3
 
-im eeaturja ' cnq^CMOiLl in CauWi' liDopte, 4^9; d«lint Qfi pritw [□ iiib lury, jSs; rauern coimincroc of, 404; rffect pf Ara-b POPtrol of McdjteTxanean on. jiG; envy of conuBemp pf the Midi in ■ Jlh ecDlnij, 406; cxpMtltifla Ip CpTpica ind Sii^lnii, ^S 7 + fkira of, iBti Florcntipp alliapCe whb flq II7l)i. 4^1 Fiarm. tine drairc for, 4'f4; aaina by Cm^c*,, 400; EmLu frtm GenocK defeat at Acre, 4a t; (eompbioal infinCDCe PD eommerep in, 43 JI Irani, banking houae of, at, 4 j 5 i loa* pf luebor, 461^ maritime policy oE, in I Jib century, 4 S 7 : MediEcrraoEan eapianaicA of, 44G; iPErcliJjitB of, at Barcelona, in tjtb century, Pair of Si GiUea in
+im eeaturja ' cnq^CMOiLl in CauWi' liDopte, 4^9; d«lint Qfi pritw [□ iiib lury, jSs; rauern coimincroc of, 404; rffect pf Ara-b POPtrol of McdjteTxanean on. jiG; envy of conuBemp pf the Midi in ■ Jlh ecDlnij, 406; cxpMtltifla Ip CpTpica ind Sii^lnii, ^S 7 + fkira of, iBti Florcntipp alliapCe whb flq II7l)i. 4^1 Fiarm. tine drairc for, 4'f4; aaina by Cm^c*,, 400; EmLu frtm GenocK defeat at Acre, 4a t; (eompbioal infinCDCe PD eommerep in, 43 JI Irani, banking houae of, at, 4 j 5 i loa* pf luebor, 461^ maritime policy oE, in
+I Jib century, 4 S 7 : MediEcrraoEan eapianaicA of, 44G; iPErcliJjitB of, at Barcelona, in tjtb century, Pair of Si GiUea in
 
 ] Ab COtLtPry, 4^4; nlTal aticnxtb of, yi7;
-on Golden Horn, 43S; nilluca by None, *74; proraiaea of Fredpnpk I Ip ( Eb t ifril, 4 S'"t qujUTCl wvlb Lucca, 4ja; tepreientod at N'LmH' in mb ceotary, 4pj; rivalry viEb Gmipa and Vpfiipc, 411; r«M lam pf. fn ijlh eenlury, 47i! aipb^ by Cceone fin iaS4). 46T;’—by NpFie and ^raeeu, jifit laelH AraaJfl ftn iiye), iravpf pf.
+on Golden Horn, 43S; nilluca by None, *74; proraiaea of Fredpnpk I Ip ( Eb t ifril,
+4 S'"t qujUTCl wvlb Lucca, 4ja; tepreientod at N'LmH' in mb ceotary, 4pj; rivalry viEb
+Gmipa and Vpfiipc, 411; r«M lam pf. fn ijlh eenlury, 47i! aipb^ by Cceone fin iaS4). 46T;’—by NpFie and ^raeeu, jifit laelH AraaJfl ftn iiye), iravpf pf.
 
 sy 6 ; ibired PDriMapoty pf Byaantiue eorpmerpp, 351; aplp Lonbard aa port. itO; ftruEilc with Genoa. 431 Saracena,
 
-jji; auprporta ArafopcM ambitioo In aoutb-' cm Italy, 4^0;^ trade of, 44^;—dprinji Cm-•adea, 4jd;—with Granada ut lelh century, Sjp;^voth Skily, esni^^-nrith Spain in tub century, jsja;-;—with Syria lp iiib ceuluTy, 36J; trade privilpgep m ^zantine Empire, ajr;—in Sicily after lafj, 461; p«c of piracy atalnai rivala in uili npd ijtb century, jBj; Venetian aftiaDee, 41T; watt of tin iHib3>, 786; war with GtnPa in mh centpry, jey, 4591 wlib Lucca ED rylh een‘ lury, 4*4
+jji; auprporta ArafopcM ambitioo In aoutb-' cm Italy, 4^0;^ trade of, 44^;—dprinji Cm-•adea, 4jd;—with Granada ut lelh century,
+Sjp;^voth Skily, esni^^-nrith Spain in tub century, jsja;-;—with Syria lp iiib ceuluTy, 36J; trade privilpgep m ^zantine Empire, ajr;—in Sicily after lafj, 461; p«c of piracy atalnai rivala in uili npd ijtb century, jBj; Venetian aftiaDee, 41T; watt of tin iHib3>, 786; war with GtnPa in mh centpry, jey, 4591 wlib Lucca ED rylh een‘ lury, 4*4
 
 tTafw: Eyiaoilpe Empire (1 b 54J, Jjsl, tyt;
 eaLwed dccTvaac is populanpo in Rpcimn tirara, jj; dedmatigfi of Italy by. Ip ^ cculnry, TH-JJJ: in Byzantine Empire fin 749>* iSll to Egypt (965}, Jd4i St inaecla a iDcruioe to farm, yjp; of Third Cruaade,
@@ -10243,13 +11474,15 @@ mereiil imp^iapcr of. in tJih century, 479; condEtion^ of, is gib CcDtpry, jba; 
 Por^j developtneni of, in uth century, 4J4:
 dlaaTpejrance ef aerfdnm io, in lytb ccstury, 490; Fbilip Aucunua <tmi;;^i.EBt pif, 47S.; prwperiiy of, in 13th century, 4791 trade of. wEth Enilaad iu mli peniucy, 3or',^^^b Ireland in Ciroliniiaii tiraea,
 
-Pofo:^; aff«lcd by Tartar inraaioti pf 1341, jle; Ccrmaei imislgraiipn in ijtb oenlury, 5391 ticrraaii induenco in tjth eeptury, SJJE roerrtiJiti of, at FrcHeb taira fm ■■79), $941—4t PraiiH! fairs ia itib cep^ lury. jjfi; pplilical ■jnla.Ijpq of, HI I Jib oesturr, >J7
+Pofo:^; aff«lcd by Tartar inraaioti pf 1341, jle; Ccrmaei imislgraiipn in ijtb oenlury, 5391 ticrraaii induenco in tjth eeptury,
+SJJE roerrtiJiti of, at FrcHeb taira fm ■■79), $941—4t PraiiH! fairs ia itib cep^ lury. jjfi; pplilical ■jnla.Ijpq of, HI I Jib oesturr, >J7
 
 Fpllpcc, Srk FaxBuicEt quoted «« origiii of manat, yzQ
 
 pipLLoeK. and Maitland: on attitude ef ebutch tpward serfdom, 691
 
-Poijfflifkfim; medreval ■UlUtkal dOfllRKfltl, JoS, J46; monutie surveya of Si Germain and St. Itctny, J47
+Poijfflifkfim; medreval ■UlUtkal dOfllRKfltl,
+JoS, J46; monutie surveya of Si Germain and St. Itctny, J47
 
 rocneraniat cBararter of, in utb cencnry.
 ctimlb of nnaeltied COUHlfy of, 613;
@@ -10262,13 +11495,20 @@ Poor relief; wprJt of medieval church in, 4S4
 
 Pope iS^e alac indiTidiLz] nauei, of FOfira, and Papacy): oouderniu Narbosne for trade
 
-With inMcll (in 14 ?]), 48 *: fipUld 4 l rel4l4«w* with lislian binkera, 431; bead of feuds] efautcb, 647; «licy of, in iHrrtbem Italy, 46S;—tpward italtan bankers,, 4W1 quarrel wiih Fredcriefc tl In nortbcm Ttaly. 4 fiJ; relalioBI with Siena fin I3^), Jjot war_ wLlh Ptederieh If, 4}?
+With inMcll (in 14 ?]), 48 *: fipUld 4 l rel4l4«w* with lislian binkera, 431; bead of feuds] efautcb, 647; «licy of, in iHrrtbem
+Italy, 46S;—tpward italtan bankers,, 4W1 quarrel wiih Fredcriefc tl In nortbcm Ttaly. 4 fiJ; relalioBI with Siena fin I3^), Jjot war_ wLlh Ptederieh If, 4}?
 
 PojWriDjcbE: faira of, jiB
 
-Pppplauoq; came of decrease of. Ln Rotnsn Cnwire, j I; ebaracter pi urban, in ■ -iih OcntPiy* 776: cpngosEien nf. in m^feval town, 7831—ED German oolonlea nf xzib and. j3th ocsiuncs. jj?:— in Hungary nf izEh nnlury. 535; cMfpsion ef Spuiiib. 53 e; coi«D]]oliiait character- pf, jei Midi of ijEh century, 486; dcelme of, in ilh tenlury, 117^lauied labor sbor-tage, 1:0; dc-™ 9tb century, Greece
+Pppplauoq; came of decrease of. Ln Rotnsn
+Cnwire, j I; ebaracter pi urban, in ■ -iih
+OcntPiy* 776: cpngosEien nf. in m^feval town, 7831—ED German oolonlea nf xzib and. j3th ocsiuncs. jj?:— in Hungary nf izEh nnlury. 535; cMfpsion ef Spuiiib. 53 e; coi«D]]oliiait character- pf, jei Midi of ijEh century, 486; dcelme of, in ilh tenlury, 117^lauied labor sbor-tage, 1:0; dc-™ 9tb century, Greece
 
-pf Homan times, iS; depiily pf. in Byaan" tine Empire. 13?:—in Low Countrira of t3lh oentury, 5087—10 S^uin of oii and TOln Ceplurieai J4B; ditlJaDeinrnt of, in Jth centprr, 3j; drift Ed (owns Stonped in WHnan titncs, jp; eastward, mqvemenl of PrSnlu IB plh cenlbjy. 134; effect of ■rowih or, pr pHvaie wan, ?ij ;—op serf-4*"^ 7-19: Cftiinalc of Frapkish.
+pf Homan times, iS; depiily pf. in Byaan" tine Empire. 13?:—in Low Countrira of t3lh oentury, 5087—10 S^uin of oii and
+TOln Ceplurieai J4B; ditlJaDeinrnt of, in
+Jth centprr, 3j; drift Ed (owns Stonped in
+WHnan titncs, jp; eastward, mqvemenl of
+PrSnlu IB plh cenlbjy. 134; effect of ■rowih or, pr pHvaie wan, ?ij ;—op serf-4*"^ 7-19: Cftiinalc of Frapkish.
 
 (rpm Sts Ip EQlh cenluriea, ai*; tatipiatr of.
 ^ Roniafl EmpErc. ti;^Flandefa in tAh ienlTiry. jpj;—FloTcnee iit ]3tb and
@@ -10288,13 +11528,19 @@ cantiK pf MslHipin«Un. 194: «I.
 Miij rbt ftf toml, wctB in-
 
 crtiK in nutnbcir of rfiur«»P*F *SJl 't*;
-CT«a»e nf< Hfidenced hy «xginE«in^ fealJ Pj IllJl Jflij I Jill wntujiiJF 75^ incjiCMM nr^atth Qf uitap ppputiliom in FTaPet, 49i.! lauliMI of, in 556: miitd hr (retl Ul-
+CT«a»e nf< Hfidenced hy «xginE«in^ fealJ Pj
+IllJl Jflij I Jill wntujiiJF 75^ incjiCMM nr^atth Qf uitap ppputiliom in FTaPet, 49i.! lauliMI of, in 556: miitd hr (retl Ul-
 
-gralinnv IQj: Hiovcmcnl tS IOwn» in ItWV, flt CtaunidsiK, s^i: raevci^ii of, in nib ettllurTi iJJ'SS! ®f ftminJ jjn; ef fEjjit iDBiKtr. ?js; of Saohiinmed^ stlU, l9-(; nf Ronun prpvmM nt Pitied of tiermiinje Invivigm, In^i of Sjnn mtucd L-o RoMU linn?*, IST PrtMUre ofh ■ ClDb? for Cnuadean J;^; aod nrhan
+gralinnv IQj: Hiovcmcnl tS IOwn» in ItWV, flt CtaunidsiK, s^i: raevci^ii of, in nib ettllurTi iJJ'SS! ®f ftminJ jjn; ef fEjjit iDBiKtr. ?js; of Saohiinmed^ stlU, l9-(; nf Ronun prpvmM nt
+Pitied of tiermiinje Invivigm, In^i of Sjnn mtucd L-o RoMU linn?*, IST PrtMUre ofh ■
+ClDb? for Cnuadean J;^; aod nrhan
 
-■lolictic* nOh 7 W'i l^ifl in 9^0 ■oo_ totb -n-biuHtS, JJi'r JbrJnl tD Boman EffiJliT'e 1* Wfltcr of rnijHTc ifrttb advent of ■(•ei'TilA'ttK iDi; ^rinkiax &f, in .KniPOi irioia-
+■lolictic* nOh 7 W'i l^ifl in 9^0 ■oo_ totb -n-biuHtS, JJi'r JbrJnl tD Boman EffiJliT'e 1*
+Wfltcr of rnijHTc ifrttb advent of ■(•ei'TilA'ttK iDi; ^rinkiax &f, in .KniPOi irioia-
 
-lory diorootoi' ^ C1sri*ti-im. Ln K.incdon of Trmj»a3crti, J»: fltce bf Mooriih. in Spain, js*i Vtnrtiwi. in CotialPinlinopte- JJB Portuial fJiT -nfip Litiilaniji 1: n*eT«t»ntJ of. >E PmKh fal» (in 11 j8). spi ; rcteUibn of [in iijpfT i* 7 - wins, t™fe pf< ai Caltn ■P lact and Ijlh Kflfone*. 17B
+lory diorootoi' ^ C1sri*ti-im. Ln K.incdon of Trmj»a3crti, J»: fltce bf Mooriih. in
+Spain, js*i Vtnrtiwi. in CotialPinlinopte- JJB
+Portuial fJiT -nfip Litiilaniji 1: n*eT«t»ntJ of. >E PmKh fal» (in 11 j8). spi ; rcteUibn of [in iijpfT i* 7 - wins, t™fe pf< ai Caltn ■P lact and Ijlh Kflfone*. 17B
 
 Ilortcry: Endiiflir "f o*rlir Slav*, JJJi
 
@@ -10308,16 +11554,22 @@ limn. B; wgrti dcPtrOycd by mauk ij ,
 
 Poi:n4: unit nf valbO of -CaiiolEniiin ibonctair iyilfln. jjo
 
-Powiritit, FibP. F. W.. tiisiwiap; ijpMed, 47 Sf jt 8 . jjs: on iticTcitpriM] tboot-y of towo, y-jy; pit roanlla pf feiwlll 111111* J'Id P iracbe: citaUiibnetil of BLihopno of. lo Eptb. Htiipir, Jtfi; (icrinan mEnchaEito to filth ubtiifyl, liS _
+Powiritit, FibP. F. W.. tiisiwiap; ijpMed, 47 Sf jt 8 . jjs: on iticTcitpriM] tboot-y of towo, y-jy; pit roanlla pf feiwlll 111111* J'Id
+P iracbe: citaUiibnetil of BLihopno of. lo
+Eptb. Htiipir, Jtfi; (icrinan mEnchaEito to filth ubtiifyl, liS _
 
-PrefanuBi- root bt feudoUlin, porrb'OHl py Fraoki ftvn RoHum, Jo*
+PrefanuBi- root bt feudoUlin, porrb'OHl py
+Fraoki ftvn RoHum, Jo*
 
 Precibui metali i^rt *fjO Gaul. SLtrEi):
-nHVnfixnl oE from Poraati Empire i* «•«* 40: prpdutnd ip Rbmatl piwinbe*, 94; K:^ man EEnpirr probibiled ugwrt pF, _i*; uarf hr V'iiirallii in SpaJn, 111; uied in art in I^mBP tmpi«, 40 ... FIX
+nHVnfixnl oE from Poraati Empire i* «•«* 40: prpdutnd ip Rbmatl piwinbe*, 94; K:^ man EEnpirr probibiled ugwrt pF, _i*; uarf hr V'iiirallii in SpaJn, 111; uied in art in
+I^mBP tmpi«, 40 ... FIX
 
-Preripflii lEbbcJ ISit aitff Jemrli) 1 artiolE 01 trade bef wwn HbO»E and Ori onr, jo i ?*■ Part pF V'andaJ Africa, ii 7 : *f ^^BST***
+Preripflii lEbbcJ ISit aitff Jemrli) 1 artiolE 01 trade bef wwn HbO»E and Ori onr, jo i ?*■
+Part pF V'andaJ Africa, ii 7 : *f ^^BST***
 
-<ij; irtld bjf Vppt* m FrirdiP, jj?: uaid by Viilfptbi lb Spain, rir rr«nonirtratcniu.na: colbbiaipf and iiionfcnnji ■rrrico bf, tli; decay oF, icrrilb on-
+<ij; irtld bjf Vppt* m FrirdiP, jj?: uaid by
+Viilfptbi lb Spain, rir rr«nonirtratcniu.na: colbbiaipf and iiionfcnnji ■rrrico bf, tli; decay oF, icrrilb on-
 
 aioa oF. *78 ^ . ...
 
@@ -10329,34 +11581,57 @@ Prifrta; a.ppOLaiEd ty Fraittnli n^lei in etanbHal pariihpi* at:: apwnt^ by Urge
 
 Jprd in flib eentiiry. 6JJ ^ . j
 
-Pci tiMifcr fture : atiltude of churcb toward, iyy: enabliahnient of law of. 7143 lafen" practice of. In Spain* J59 PiTvltete: medieval Ideal p-t. rTxrfuetibbt incceaie of. m iJlb oeuimy*
+Pci tiMifcr fture : atiltude of churcb toward, iyy: enabliahnient of law of. 7143 lafen" practice of. In Spain* J59
+PiTvltete: medieval Ideal p-t.
+rTxrfuetibbt incceaie of. m iJlb oeuimy*
 
 Prorayitula.; uie of. by Cruiaden, 393
 
-lYopeity: and eiiiicnabip ip ItalLia tov^s* :y8; l^icr of, to rtue fundi for Cm-■adea, jw; eocnmuiHLl boldina of, amani Slav*, JJ4 3 conflict pf real W persooal. in iDEdicvaf Italy, jjs: depcpdenec pF Feudal libecEy oo, Toj; early cnLFch ndei cm inheriiance of, JTL hcAkI of ijih ccninry chanfEi on landnL 79?; elTort of f^nKb to prbtHt privjtE. iR Eorb ecpinry, ooS; feonaJ theory of, JOi; boldLaf of iTB^cn on feudal niapor. ?45: Wiiat ol, in early lowpi, 7783 in early Iceland, nB; claiMi oE, ip 131b ceotury, 79SLn(rt hetil by aarly Chorcb it jtrt, jo; of CbriinaDi m Icruulem, 410; of eacly CbrlBtiani for,
+lYopeity: and eiiiicnabip ip ItalLia tov^s* :y8; l^icr of, to rtue fundi for Cm-■adea, jw; eocnmuiHLl boldina of, amani
+Slav*, JJ4 3 conflict pf real W persooal. in iDEdicvaf Italy, jjs: depcpdenec pF Feudal libecEy oo, Toj; early cnLFch ndei cm inheriiance of, JTL hcAkI of ijih ccninry chanfEi on landnL 79?; elTort of f^nKb to prbtHt privjtE. iR Eorb ecpinry, ooS; feonaJ theory of, JOi; boldLaf of iTB^cn on feudal niapor. ?45: Wiiat ol, in early lowpi, 7783 in early Iceland, nB; claiMi oE, ip 131b ceotury, 79SLn(rt hetil by aarly Chorcb it jtrt, jo; of CbriinaDi m
+Icruulem, 410; of eacly CbrlBtiani for,
 
 f^icdp of pipT391fDp UnOUQ'tOfi
 
-prwjit* iDtrd by t-arty Chiir^b4 private, DCrt PCcune iu -RocniJi Empif^i U; pndected by Ken-an. ipj; “i-
+prwjit* iDtrd by t-arty Chiir^b4 private, DCrt PCcune iu -RocniJi Empif^i
+U; pndected by Ken-an. ipj; “i-
 
 lA ItSc-rty 513 S'li'ddl^ jaj: riitni*
 
 guardjCfi by LijEiiti4rii todCp uSe WUClilJf pf Chufcb, pitnbEiibed, 84= t^ciyate,
 
-acwmp early GemiaDV 91; lEndalmnop oi, Ln Italy of ;iib copI^. iji P coprietDri: lift* to Church by rrenhiab, aoa: place Ln Franhiili, eociety al larie landed. JoJi Roffinrii in ecMiMnK cotnpetitinn with ttbnailenei, t4T PrrnrLetbTihln, landed iSrt FeuiEabiin).
+acwmp early GemiaDV 91; lEndalmnop oi,
+Ln Italy of ;iib copI^. iji
+P coprietDri: lift* to Church by rrenhiab, aoa: place Ln Franhiili, eociety al larie landed. JoJi Roffinrii in ecMiMnK cotnpetitinn with ttbnailenei, t4T
+PrrnrLetbTihln, landed iSrt FeuiEabiin).
 
 bull of C-aratlniian lyat^, a to ntj-’,.
-Provence (Fee »fr" Acln, StarMOtc*, Midi J - and. Venice, 4ti: anuconiun to norlbem Franiu JiSl^ pomiberce of, lO 9tli oeninry, aTp; decline in Carcliiviian era of. at?; ytlopmruL nrf, in iJth CCntonf* 474: fendattaaboli of, Jll-u: fienottf merchafite in, in 17th century, 448; idetcLiiiU of. a1 Freoeb fair*. »*: Saraefitne Jiiid* in, 3 to¬ ut trade via liapanne in ij^tb cratury, 383 Pruaaia3 commerec with Haoteape Leaiue.
+Provence (Fee »fr" Acln, StarMOtc*, Midi J - and. Venice, 4ti: anuconiun to norlbem
+Franiu JiSl^ pomiberce of, lO 9tli oeninry, aTp; decline in Carcliiviian era of. at?; ytlopmruL nrf, in iJth CCntonf* 474: fendattaaboli of, Jll-u: fienottf merchafite in, in 17th century, 448; idetcLiiiU of. a1
+Freoeb fair*. »*: Saraefitne Jiiid* in, 3 to¬ ut trade via liapanne in ij^tb cratury, 383
+Pruaaia3 commerec with Haoteape Leaiue.
 
-pj!lfani.' udal potition of, Ep tIMy Land, 39B Prcence*; hpunoary of Ilom*o Aquitotufi Uj en Christian Spain, sJJ; front kt of ^lohammedan eonqncfliB. 191: preU^wo Iw traveler over, J73; ftoman road ay item ifva-, aop; nbeep ralilni ip, 401
+pj!lfani.' udal potition of, Ep tIMy Land, 39B
+Prcence*; hpunoary of Ilom*o Aquitotufi Uj en Christian Spain, sJJ; front kt of ^lohammedan eonqncfliB. 191: preU^wo Iw traveler over, J73; ftoman road ay item ifva-, aop; nbeep ralilni ip, 401
 
-Raeiia: omoueii and orKaniaatrob of, bv Pomui F.mjpirt. 1*3 fmtilify o/.^anraeted G^’ ma n itjeadetor 98: trade *ntb Cennan* 94 Raauia: faundini of, i?*; mercharH* oi. to Canauminopte, 4JJ3 Raii;»= qoartw at (Silata. no; Homan remaini in, 173 trade with Towtbem Italy and Sicily, 4!9 Ramtneliherl ipmCl, jgj, JJ* ^
+Raeiia: omoueii and orKaniaatrob of, bv Pomui F.mjpirt. 1*3 fmtilify o/.^anraeted G^’ ma n itjeadetor 98: trade *ntb Cennan* 94
+Raauia: faundini of, i?*; mercharH* oi. to
+Canauminopte, 4JJ3 Raii;»= qoartw at
+(Silata. no; Homan remaini in, 173 trade with Towtbem Italy and Sicily, 4!9
+Ramtneliherl ipmCl, jgj, JJ* ^
 
-H^icaaT, Sia WiM-iAii j. dHoEeJ. 191. biB ltjiberLb.4. birbop of Verona, am, lUtJ diviM cririB of ilBvery, fj; reiTiEary tendmey in church offic e™ Ravenna: CMlMJiiT lO, ™pnR*d by UilrO^M un; PyEanlifiC pivilitotiOP to, tlfl; coital of fhoMiorie Ibe Great, ui: caplnredJW Byunlinr emperor, ua;. endcnce or ira^ vLv*l pf Roman eotlcfia to. tj*: mdoitnrt Jn olh and 1 otli emlonft, aa 1 : papj^i paErTmony near, ija; aeii ^ Byr^r^ne
+H^icaaT, Sia WiM-iAii j. dHoEeJ. 191. biB ltjiberLb.4. birbop of Verona, am, lUtJ diviM cririB of ilBvery, fj; reiTiEary tendmey in church offic e™
+Ravenna: CMlMJiiT lO, ™pnR*d by UilrO^M un; PyEanlifiC pivilitotiOP to, tlfl; coital of fhoMiorie Ibe Great, ui: caplnredJW
+Byunlinr emperor, ua;. endcnce or ira^ vLv*l pf Roman eotlcfia to. tj*: mdoitnrt
+Jn olh and 1 otli emlonft, aa 1 : papj^i paErTmony near, ija; aeii ^ Byr^r^ne
 
 ler*" in, ijo: irame in oncnia] luaorici,
 
-Re'liliionf of ArlSjpM. ?a: of Babrtm t* lia. jyi, ir«: of flataviiiii ajaioJl Rontiaft Empire, Efi,; of CalP^ne, asB; of pEnjaimrj En Uyiantine Empire, lls: o* jpcaspiry. In R«nJn Ganl. J*- **'
+Re'liliionf of ArlSjpM. ?a: of Babrtm t*
+lia. jyi, ir«: of flataviiiii ajaioJl Rontiaft
+Empire, Efi,; of CalP^ne, asB; of pEnjaimrj
+En Uyiantine Empire, lls: o* jpcaspiry. In
+R«nJn Ganl. J*- **'
 
 of Henry IV, apB; of »erfi Lo.r<!'"“l ySi; of Srefftopj Saxony to flto cen-
 
@@ -10368,24 +11643,36 @@ Rtdevnctt Or ■'rcndEn." (Hunan*!
 
 nra s«: 111 Iriflp TWttf in Itnnuq Empii*.
 JI j ea.TuJ |ig^ mtdf tr Sliriricrf, 1-9; i. Ff yp-
-Tiin «oflomie contreJ of, Jot iinpo^nK' [□ yatumninSinf, in.itr«t of Ebiiicpor
+Tiin «oflomie contreJ of, Jot iinpo^nK' [□
+yatumninSinf, in.itr«t of Ebiiicpor
 
-Juit’imaa i-d, r6j,; olehoitiflAedoiv control of^ in MirWIe .\iH, J38; Romon «rt du« lo. ifr Rcf^mationT iTiifoUrifil OnEi^crinlFhit at end of MiddSc .^nfe* w IkIoc in. 6Sjj papi.1 tamtipn ai loum of, 691 ReircniljUt^: U Fnanir 1r»diil( po't, k^; diet ^JS; f»jri of, jS*; BrourlS of, atj^ aSS, iflSt IR IJth centurr. 4.00; Ilalliiq incfchutli
+Juit’imaa i-d, r6j,; olehoitiflAedoiv control of^ in
+MirWIe .\iH, J38; Romon «rt du« lo. ifr
+Rcf^mationT iTiifoUrifil OnEi^crinlFhit at end of MiddSc .^nfe* w IkIoc in. 6Sjj papi.1 tamtipn ai loum of, 691
+ReircniljUt^: U Fnanir 1r»diil( po't, k^; diet ^JS; f»jri of, jS*; BrourlS of, atj^ aSS, iflSt IR IJth centurr. 4.00; Ilalliiq incfchutli
 in, Jor; nvolry vrjtb Municb, |il: Enman
 mci'eiUiDt'i in. 04: rtrotijibr'ild •fi.raii: Hbit' tr^Ty, jSs; IrHue with Aunrix,
 
-Rcgirt'CTii land, j'jf Cirtulirtea, Fofjfpticlu, Revindioalion of tic. Sur'voirx Eeriijor dem, Ifp cieroy Htlifiqn i^rr dfio Christ Luittr, Chorcli, UrTieiy, Moliiniinfdanl’Mn J f etonorp-re fcjcion in Cpnversion lo (Cliriittxn), in Raman Em-^0+ 46]. ilBimrlancc of tOmparil ive hilEOry □I, 56; imiiorluKc of diBrrcoce of, in GerrajR ItiQldOm*. ipg-JOIt fPnnis) iD Rntmin .\frii:a, 114
+Rcgirt'CTii land, j'jf Cirtulirtea, Fofjfpticlu,
+Revindioalion of tic. Sur'voirx
+Eeriijor dem, Ifp cieroy
+Htlifiqn i^rr dfio Christ Luittr, Chorcli,
+UrTieiy, Moliiniinfdanl’Mn J f etonorp-re fcjcion in Cpnversion lo (Cliriittxn), in Raman Em-^0+ 46]. ilBimrlancc of tOmparil ive hilEOry □I, 56; imiiorluKc of diBrrcoce of, in GerrajR ItiQldOm*. ipg-JOIt fPnnis) iD Rntmin .\frii:a, 114
 
 RtlifirOD* Ordcfi; nipiulislic undEsiHtici of,
 
-Kent; (Towmir prcvidcroe of nwiiey rents, ?!S-e : tn money paid hy 'Bomiii firfojif, joj, medieval llicory of. frp- 00 ClStcrriaq lantfi, Qto; relaiion lo vHleiq tenure, yjg; SoCiO] IrntaEipq cauied lack of fjiiity of. yQs;
-Eenrfflsey lt»'4rdl Ian E^tcrm lEasoi, y^P^o 0/ Pnim, sfatisiiral documriit, jiS Hr^CAenUlion: Itimlcf of, in medirea] t0*n,
+Kent; (Towmir prcvidcroe of nwiiey rents, ?!S-e : tn money paid hy 'Bomiii firfojif, joj, medieval llicory of. frp- 00 ClStcrriaq lantfi,
+Qto; relaiion lo vHleiq tenure, yjg; SoCiO]
+IrntaEipq cauied lack of fjiiity of. yQs;
+Eenrfflsey lt»'4rdl Ian E^tcrm lEasoi, y^P^o 0/ Pnim, sfatisiiral documriit, jiS
+Hr^CAenUlion: Itimlcf of, in medirea] t0*n,
 
 D fEi! mnnino nf, j^y
 
 K^nirc ] increaif of ; of qvcdicVfel
 
-nutch. esj; ibrinlctEf of CbuEcfa'i landed, 69J: lojrees of tiapal, tigs C, if <^*''' "fM Bxjrmdac, Rrheltign.
+nutch. esj; ibrinlctEf of CbuEcfa'i landed, 69J: lojrees of tiapal, tigs
+C, if <^*''' "fM Bxjrmdac, Rrheltign.
 
 htellrnra}; ConqrctLon willi incrEased lutes in Roman ^jilre, tcanDmic baili pf.
 IR HPiptn Caul Jipqcril alneqcc of
@@ -10394,7 +11681,10 @@ IR HPiptn Caul Jipqcril alneqcc of
 
 IJM, y 4 jE of pann ^ajanlrr in Rn^n ttoipire, Ba; of Saxon pexuntry in Olh ccniu^, 04;
 
-Rcvoluiicin: atrorim Ir Roman Africa lu-JOJ economic in Italy ID ad cenlury. a. c. 19', economic at lath Ceotm-y, jej- eradtil economiE: and social in r;itb Centary, JOi’ ^itMw^KiBl lU Fnnkiali Kin(dofn (in Jis
+Rcvoluiicin: atrorim Ir Roman Africa lu-
+JOJ economic in Italy ID ad cenlury. a. c.
+19', economic at lath Ceotm-y, jej- eradtil economiE: and social in r;itb Centary, JOi’ ^itMw^KiBl lU Fnnkiali Kin(dofn (in
+Jis
 
 Rhine: as ha^rian frontier, sa boandqrv of Roman Retpea. is; CliarfcinaBar's pro/, eel lo conpe^ *]tli iHnube by eana], Tjjt lommeteiiJ impoTlsncc of. virb ftsnderf, jojl delt* so*; jpdrfs of keeltnen on, ays;
 
@@ -10408,7 +11698,11 @@ f^xyoc ef eHt. 514
 
 JfAodioji CaJe. Byxantinc Code of cotametee and nniaaEion liir», 179.
 
-Rlione {Ste atm Arid, f^onn.. Prpvcriee>t as ITOW POsrfe m Roman Empire, 9J: Bur^qndiin Hipcpiiatwn of valley of roo; ewqmerca i ’ "* tenluty, jyo; m later Middle Ases, 589: Homaii eorpOToiKmi of irotcrmeti irti, 4: vincyirdi m valley ef, vi 1 Hicliard f, Cwur dc Ijoo. K\nf pf Enalani; eonfirm* privjleoea nf llansers En Undnn
+Rlione {Ste atm Arid, f^onn.. Prpvcriee>t as
+ITOW POsrfe m Roman Empire, 9J: Bur^qndiin Hipcpiiatwn of valley of roo; ewqmerca i ’ "* tenluty, jyo; m later Middle
+Ases, 589: Homaii eorpOToiKmi of irotcrmeti irti, 4: vincyirdi m valley ef, vi 1
+Hicliard f, Cwur dc Ijoo. K\nf pf Enalani;
+eonfirm* privjleoea nf llansers En Undnn
 Sfl#; CfiJiode of, 4M.ia: elTarU |o rrn-ei.,,
 ■a-rwkittf, 58a: favpr* merriiaiiin pf Calais *7*' TfS: iirivileaes ip mri'
 
@@ -10416,27 +11710,42 @@ clUxits of Colofhe, Jpg; raonini of, 4?^, fijg
 
 XiCiii immbTti, efu of Spanisli MohiEiiy,
 
-Rina: Hameatic nwrcWptJ in, sjo-it Rights: feudal ibepry of, ynt Rivers: as tire tosrtei, jSo; inBueoce oo t'TttKh Riatory, 4 ~ 9 i Ramaq Tarr on viUv Id, 44S: tTSVal on, 574 Road, roads iMcdievalJt britaodaae on, aiot huilE: ^ tomaiicriei, u&i general c{indi> tioo 01. tq Midillo improreitieDi
+Rina: Hameatic nwrcWptJ in, sjo-it
+Rights: feudal ibepry of, ynt
+Rivers: as tire tosrtei, jSo; inBueoce oo t'TttKh Riatory, 4 ~ 9 i Ramaq Tarr on viUv
+Id, 44S: tTSVal on, 574
+Road, roads iMcdievalJt britaodaae on, aiot huilE: ^ tomaiicriei, u&i general c{indi> tioo 01. tq Midillo improreitieDi
 
-□t, ^ 9 -? It tq Hyuotme Emtnre. i6b; [« rranfe t,mpire, wj. aag; fn 9(h ocnliiry JO Ostrogoihre liily, iij ■ in lOEll ^Rlnry. joj; in ToSCanT. loS: Jol,
+□t, ^ 9 -? It tq Hyuotme Emtnre. i6b; [« rranfe t,mpire, wj. aag; fn 9(h ocnliiry
+JO Ostrogoihre liily, iij ■ in lOEll ^Rlnry. joj; in ToSCanT. loS: Jol,
 
-'Biereai iq good, tyi; or Bagli^d KbaEifafe, ig^ JU-J5J of Cbarlcmagne. jjo, relaikon of had, tp fxminea. >(4: «- to commerce, 5M,*ft; ”pofc ,1,;,
+'Biereai iq good, tyi; or Bagli^d
+KbaEifafe, ig^ JU-J5J of Cbarlcmagne.
+jjo, relaikon of had, tp fxminea. >(4: «- to commerce, 5M,*ft; ”pofc ,1,;,
 
 road,
 
 Hoad, roids fRomani r alonjr Blact Sea c«*t.
 
-Africa, a; in Ceeniahy, U'ls, 04: in Swn, ij; ufikerp of. fie
+Africa, a; in Ceeniahy, U'ls, 04: in
+Swn, ij; ufikerp of. fie
 
 Robbcf-Rirotis f.rte oJjo Rritonds.
 
 hDiglits]; a.rTHt pf, ai fairs 199 : in rjlh crolltry GerqilBy, Jl^; nvenacc lo frircLen. 57 ^
 
-Rpbert Guiicaird, King pf Xwpian flalyr con-^oeoti of. 53?; tLrcain of Mediterranean OPmmeTcia] supremacy, JiJ'Jj; fleet destmy^l hy Jienetiini, jji Rwe II, Kmi of Norman Italy ind SicilyadmimifratEve gnina ipd atiteamantbip of, SSJ-fa; eoiin Uif. 3;yy; ba cooaUMS JeSJ hrn ruler lo com eJ^ diicil, 805. noac; En-“ff to Crusades *5Jr intrilectitaiiiy oE, 455; fiLSTTiaga, 3x9; relatioa eo papacy, 41 ^
+Rpbert Guiicaird, King pf Xwpian flalyr con-^oeoti of. 53?; tLrcain of Mediterranean
+OPmmeTcia] supremacy, JiJ'Jj; fleet destmy^l hy Jienetiini, jji
+Rwe II, Kmi of Norman Italy ind SicilyadmimifratEve gnina ipd atiteamantbip of,
+SSJ-fa; eoiin Uif. 3;yy; ba cooaUMS JeSJ hrn ruler lo com eJ^ diicil, 805. noac; En-
+“ff to Crusades *5Jr intrilectitaiiiy oE, 455; fiLSTTiaga, 3x9; relatioa eo papacy, 41 ^
 
 jeoTfe Of OUreitt code of comiaerrial law so called, 43J
 
-Honun ComiDefc*. Chapter I Ru^n Empire (Jre aJro Bugiudz, Cbrtrtiin’ Jtyl: XgrLeullpre m, j8-si; aEterpptl M re. loTiB, 59-4j; ccntriELcarion of, 6; Chttreb } 9 -oJ; efnniBercc of, prj*; mowing de. cLme of, 44-51; growth of lind monowlr
+Honun ComiDefc*. Chapter I
+Ru^n Empire (Jre aJro Bugiudz, Cbrtrtiin’
+Jtyl: XgrLeullpre m, j8-si; aEterpptl M re.
+loTiB, 59-4j; ccntriELcarion of, 6; Chttreb } 9 -oJ; efnniBercc of, prj*; mowing de. cLme of, 44-51; growth of lind monowlr
 
 ■iia ji-jj; af EmmUipiiia \ti.
 
@@ -10444,7 +11753,10 @@ atidui^nti of, 'pronrKikl ioTCTiaincnE
 
 „p- 71 i proviHcla] rebel lions in, rm-ie" miblic ewoomy of, y; leaHMa for decIFnc ^ 'walum ro aocial c 1 jan»ei, ii.jyt
 reutHMis wiih, and influenee ii|ion ihe Ger¬
-mans W'lOj: rcitorsiipq of, m th« \Ve»E in Bon, rjj; rtwr And nnit Ende of. c; mad SyiHCiq of, J; ffurcry io, jl-ja; taxaliciL Afei,^V“’ background trf Middle
+mans W'lOj: rcitorsiipq of, m th« \Ve»E in
+Bon, rjj; rtwr And nnit Ende of. c; mad
+SyiHCiq of, J; ffurcry io, jl-ja; taxaliciL
+Afei,^V“’ background trf Middle
 
 Ko-om hlMtowy ef Amniaqui UarccllEbus:
 Clled, jg, 43, yy, gj.
@@ -10453,7 +11765,8 @@ of contiDitEty
 
 of, i», 444 , agsp, yjS-je, ^6*
 
-Rome Aqeimi (Stg aln, Alexatukr lU, Afv ^Ed of Rreiica, Gregpfv I, Clregorr fX ^□c^iqs fir, T^pcent Iff, Tnh^^i Lm IVj- BitAcked by Saracens, gj*-' 'bank-
+Rome Aqeimi (Stg aln, Alexatukr lU, Afv ^Ed of Rreiica, Gregpfv I, Clregorr fX ^□c^iqs fir, T^pcent Iff, Tnh^^i
+Lm IVj- BitAcked by Saracens, gj*-' 'bank-
 
 rSlv* Joirtiiuati upon, laorze;
 
@@ -10476,7 +11789,8 @@ INDEX
 Rttotit urtde wiUi EngliniJ, tbIu^
 
 Ilf Kutliih |itnny in. 8*5, imc: ifcine unde
-ef, Mfr “Ji': 'uoUfn nnpLir»ciui‘? in, sflS rHcrmnn Ir^uters ta. ^37; (iwn niDiJt]f Hif, $75i mnn-iitt-ry in, fWiM-fitiirf:
+ef, Mfr “Ji': 'uoUfn nnpLir»ciui‘? in, sflS rHcrmnn Ir^uters ta. ^37; (iwn niDiJt]f
+Hif, $75i mnn-iitt-ry in, fWiM-fitiirf:
 
 1!b^}hh^of fimmion merciuiiti
 
@@ -10501,17 +11815,22 @@ LonlMrd Irado ip. w^iii Lnnnt fn i atn
 
 HT^ulprTf* 4 U
 
-SahsfjL; T^netralTon 01, tj AraTs*, jeS f-Sainti: lUTrenl qf (iJdi, 7B9; T^otrliMMI of, b7 Frulci, J 4 K
+SahsfjL; T^netralTon 01, tj AraTs*, jeS f-
+Sainti: lUTrenl qf (iJdi, 7B9; T^otrliMMI of, b7 Frulci, J 4 K
 
 Saint Aa^ilnnr^ An law, 70d; 111 CtHf of
 
 uale, Ago
 
-Saint nfma^: and foundini of HuUiliLft, aM; ti cfitte of c«no™io ^inr of tbureli, ABs, A86; a* l-Eadicr of S«ond Crusade.
+Saint nfma^: and foundini of HuUiliLft, aM; ti cfitte of c«no™io ^inr of tbureli,
+ABs, A86; a* l-Eadicr of S«ond Crusade.
 P'aj.'r EtifliLEoee of, on Second Cruudt, 410;
 leader of Sreond Criitide, 390: dd midii}>]i(ci[jE of lancPLEei of >TiddIe Ajeea, sjA; neconeiTe* fienna and Piia, 411
 
-Saipl Bernard, Cftat Pau of, 44^^ aod PriTBCb pnmmetce. jBo; rantrOl of, aas: tlaiiont bf refnar foe IfRVelen on. S?3 Saint flenia^ fair of. in Parj«. ,■, 88 '; marfiet uf nlnna^ttrr pf. * 30 , 6 j 1 1 '^'Wf Piannfaefure in. so*
+Saipl Bernard, Cftat Pau of, 44^^ aod
+PriTBCb pnmmetce. jBo; rantrOl of, aas:
+tlaiiont bf refnar foe IfRVelen on. S?3
+Saint flenia^ fair of. in Parj«. ,■, 88 '; marfiet uf nlnna^ttrr pf. * 30 , 6 j 1 1 '^'Wf Piannfaefure in. so*
 
 Saint FranCic rliaraCEer bf. A**; mottve bf, in forrnini order, 64$: proterii afalD«( rlibreb P'orldilbeu, A94
 
@@ -10522,36 +11841,61 @@ Ctiarlebu.'irne, * 49 : on lot bf glh ccnEunr
 
 [wa*ant, 74*
 
-St. I^^eorge: ntnlt of in Oenoa. aJt St, Clillei; fain of, sSS; Cenonc demitid'
+St. I^^eorge: ntnlt of in Oenoa. aJt
+St, Clillei; fain of, sSS; Cenonc demitid'
 refanJlins fin 4 to^iK + 5 ?: infi^ltrnt* n|
-(latb coni-ury), 4B4: Sieneoe merelunii at, 47 ''
+(latb coni-ury), 4B4: Sieneoe merelunii at,
+47 ''
 
-SL Ivea: fain of, 588; Foiaure of Frencli merebani* at fair of I in taaj), 461 St. Jean d'Atrr. lit Aere St, Louia rLemii IX. King- oE Franetl, ajaJ and Cob ml of fair*, expenic of oniudr, mentibn of, 47^: ulver atod m ranviDt nt fin lajbi, -Bos.
+SL Ivea: fain of, 588; Foiaure of Frencli merebani* at fair of I in taaj), 461
+St. Jean d'Atrr. lit Aere
+St, Louia rLemii IX. King- oE Franetl, ajaJ and Cob ml of fair*, expenic of oniudr, mentibn of, 47^: ulver atod m ranviDt nt fin lajbi, -Bos.
 
-St. Xieltofat, Hint of menebanu. ?Ss ^ St. Onirr: charter bf fin tia'V, 77^: tnira of, 5M: jBvertj of, ai end of 1.31b ectiluTT. *4,1: vqtol manu faetbte In, sda St. Thoraai Aquina*: op rburch commetee,
+St. Xieltofat, Hint of menebanu. ?Ss ^
+St. Onirr: charter bf fin tia'V, 77^: tnira of, 5M: jBvertj of, ai end of 1.31b ectiluTT. *4,1: vqtol manu faetbte In, sda
+St. Thoraai Aquina*: op rburch commetee,
 
 Sata^Ln; arnditiee with Ifiebard I, 413: capturea JernuJeni. 4t*t treatment of Chriittanj, *ior victorka in U0X7 4 *®
 
 aalerno: faira of, Greek efel Eienlion in, lag; proAla from Sklliab trade. *30: trade wiib Chriebt in iilh eeoTbry, 330;. trade i^itb Saraeeii*, 331
 
-SaJqnika: lOfiortanee of, In CruudtRi epoch, 415; JWtt on Roman Danube trade rOolc, VeoetiBl ^onJdfo at fin la??)- 4*o Sail; Breton trade in fotb eertarF], aitt eontrot of trade of, in Faria, 47*: exported br Arahr, 184; from Daria to Rome, tot
+SaJqnika: lOfiortanee of, In CruudtRi epoch, 415; JWtt on Roman Danube trade rOolc,
+VeoetiBl ^onJdfo at fin la??)- 4*o
+Sail; Breton trade in fotb eertarF], aitt eontrot of trade of, in Faria, 47*: exported br Arahr, 184; from Daria to Rome, tot
 
 Salt feopir >: frtMti Tiitibuclw to Rotne, 9; in' porljtbon of, tb febjjal nianar, 743;—to Au*' tna tjth ccDtury, sjt; Lombard trade tn, with Levant in nth ceatuty. 444; piedlevat Itatiab trade lb, jijj meihoda bf min-- iafl, id .Middle Ai^ prepaftni for
 
-Hk, AjA; bvqnaaiin produetiod of, *^7: [no< naitle mde in, 63;; ptodneetl io medieni Germany, agj: Roman Empire frroliLbiEed ^porl ot. 4*: Simhan. oiLtiea of, 4]i: trade in, at Frencli fairi. 993: trade of Low Conntrie* IP t ejlh eentbry}, joyf trade rt^latiooi of. In GalatLa, aaa Samarfeandr ipduilrj of, JS 7 Sanerb, Soraeeni (See ofjo Aralia, ^feham,^ medatiLin): cottnneroc on kJediterranean Sea in loik and iiih centorka, jw: deairoy pit' rrita bbipieet in Alpa in lotb century, eAEect of coraaira on European eoi^etee, 7 * 0 ; effect on Franka of conque*t of Med' iterranean, '017; extent of oOPtrol of Med' iEerraneab, 31B: iTidneiice of, 00, duvalry, 7 Ji: invantma chanited Emropean eCbpoffl^, aja; inva-ubni m -Uabl llreiu'tlietied POfi* lion bf ,\uiira*ia, aij; penetrathni of Aai^ J 7 '^- 7 S; pirtitea dcfeat« by X'enice (in 870}' 36a;—on Tyrrhene Sea, 329 j raida on Italian (onn* in lotb and tith tnbiuriec, 3^; raraged MeditETrabean land*, jeo'f;]; relailoba wuii Cbriitian* dnrinr aiige of .\c'e. 41,1,: uaed 41 Rbiuan cayalry, i 9 s Sardibia: claimed by Fredenck I, *5*: eonqiiefi of. hy Gentu. aivd E^iu. in I lib eCEImry, 3 aA- 37 :—by Safieeni, 310; corttmllej by .\fTPean Arahi^ jdA; execuiTe flyiantioe taxei Jb, ijoi exponed wheat to Rome. 4;
-Plorcntliie wool trade, 4^SI importance of, tb Rome. 8 ; hlohanimettana expelled from Hh ]i; 7 >H 449 : mpal penperty in (yth Cto-Itiry), xjat rCtaurCr* Of ( I lib ecfitnryl, .tJy. Pbir; Saracen atlaoka nn, mi trade dufillf Crviade*. 436
+Hk, AjA; bvqnaaiin produetiod of, *^7: [no< naitle mde in, 63;; ptodneetl io medieni
+Germany, agj: Roman Empire frroliLbiEed ^porl ot. 4*: Simhan. oiLtiea of, 4]i: trade in, at Frencli fairi. 993: trade of Low Conntrie* IP t ejlh eentbry}, joyf trade rt^latiooi of. In GalatLa, aaa
+Samarfeandr ipduilrj of, JS 7
+Sanerb, Soraeeni (See ofjo Aralia, ^feham,^ medatiLin): cottnneroc on kJediterranean Sea in loik and iiih centorka, jw: deairoy pit' rrita bbipieet in Alpa in lotb century, eAEect of coraaira on European eoi^etee, 7 * 0 ; effect on Franka of conque*t of Med' iterranean, '017; extent of oOPtrol of Med' iEerraneab, 31B: iTidneiice of, 00, duvalry,
+7 Ji: invantma chanited Emropean eCbpoffl^, aja; inva-ubni m -Uabl llreiu'tlietied POfi* lion bf ,\uiira*ia, aij; penetrathni of Aai^
+J 7 '^- 7 S; pirtitea dcfeat« by X'enice (in 870}' 36a;—on Tyrrhene Sea, 329 j raida on
+Italian (onn* in lotb and tith tnbiuriec, 3^; raraged MeditETrabean land*, jeo'f;]; relailoba wuii Cbriitian* dnrinr aiige of .\c'e. 41,1,: uaed 41 Rbiuan cayalry, i 9 s
+Sardibia: claimed by Fredenck I, *5*: eonqiiefi of. hy Gentu. aivd E^iu. in I lib eCEImry, 3 aA- 37 :—by Safieeni, 310; corttmllej by .\fTPean Arahi^ jdA; execuiTe flyiantioe taxei Jb, ijoi exponed wheat to Rome. 4;
+Plorcntliie wool trade, 4^SI importance of, tb Rome. 8 ; hlohanimettana expelled from
+Hh ]i; 7 >H 449 : mpal penperty in (yth Cto-
+Itiry), xjat rCtaurCr* Of ( I lib ecfitnryl, .tJy. Pbir; Saracen atlaoka nn, mi trade dufillf Crviade*. 436
 
-Sa^oy: Alpine pa*«ea of, 44a: control nt Al¬ pine parse* in i.ith peniury, 4aJi once induTfi^ by German loeal orBanirHinn, Bg Sarony: Ca^injian fire in. a 49 : caitlcJ built tn, lo cheek Maiiyar*, eauaex nf
+Sa^oy: Alpine pa*«ea of, 44a: control nt Al¬ pine parse* in i.ith peniury, 4aJi once induTfi^ by German loeal orBanirHinn, Bg
+Sarony: Ca^injian fire in. a 49 : caitlcJ built tn, lo cheek Maiiyar*, eauaex nf
 
 pppcnithni of, to Henry IV. Jon. hmc; eon' nui of, hy Charlemagne (in 777I1, ojA: cbn, quc*t of, by Cbarlcnume. aaj-—oy Frank*, 733-3*1 de''ETL'CtL<Hi of (In llBlI, de'
 
-velbpmrbl of (lOth eentmry), jB*; Eneclt of War of Jnvcittture mt, JOlHia; cpiKnpU jnarkeE* lb, eJy: famine* in fgth to r.jlh ceiituneil. :*>: Frartub (tade witE aij: free pcBMiit* in, J.tl, grape CulCitre m, Aip;
+velbpmrbl of (lOth eentmry), jB*; Eneclt of
+War of Jnvcittture mt, JOlHia; cpiKnpU jnarkeE* lb, eJy: famine* in fgth to r.jlh ceiituneil. :*>: Frartub (tade witE aij: free pcBMiit* in, J.tl, grape CulCitre m, Aip;
 Creiofy VII nipporte fehelligrn in, *77;
 peaiOnE retoB in (in 44 ^, 799 , 7*11
 
-rebellion nf fin tbjjL 39#; trade whb \'ikeii tn mil eentury, fiaa ScandtnflVta; cnrltmeree -with EngLaud in 9tn cenEury, jyj^ giebgraphy nf, J 7 J, Import* of French tnue tn, jfi: Lombard* in, py SclileiwEf: co*'eted hy Denmark 113th cen¬ tury’), s3oi ruin* of. in ;ath cenrury„ $aoi trade uiib Swedr*. aSo Sciiuoi.Lei, German hLRiorfan 1 on weaving induilry of ri'iterciant in SircMbuii:, Ai®: qiKrted on riK of lowni, pAj Schoolxt church, mainlamed by landed wcaltb, 8s t mainiamed by papacy in yih ceniury. i.tj; aionaittc, compared wilh catfaedru of I alb HSentnry, **3; anpportcd by early -monk* in Ivgypt, 141^
+rebellion nf fin tbjjL 39#; trade whb \'ikeii tn mil eentury, fiaa
+ScandtnflVta; cnrltmeree -with EngLaud in 9tn cenEury, jyj^ giebgraphy nf, J 7 J, Import* of French tnue tn, jfi: Lombard* in, py
+SclileiwEf: co*'eted hy Denmark 113th cen¬ tury’), s3oi ruin* of. in ;ath cenrury„ $aoi trade uiib Swedr*. aSo
+Sciiuoi.Lei, German hLRiorfan 1 on weaving induilry of ri'iterciant in SircMbuii:, Ai®: qiKrted on riK of lowni, pAj
+Schoolxt church, mainlamed by landed wcaltb, 8s t mainiamed by papacy in yih ceniury. i.tj; aionaittc, compared wilh catfaedru of I alb HSentnry, **3; anpportcd by early -monk* in Ivgypt, 141^
 
-Sent'LTii, Cernian blrEnrlan: ettJjiiaJe of memberthip o£ eariy Church, 63 Science r grnwib nf. 435 1 of igTlculruml. m i3ih century. 8O71 3 *arrb tm Roman, 30 Sea power: growth of, 4 3*! indtKnce of. in lecund CruHide, 4 t;
+Sent'LTii, Cernian blrEnrlan: ettJjiiaJe of memberthip o£ eariy Church, 63
+Science r grnwib nf. 435 1 of igTlculruml. m i3ih century. 8O71 3 *arrb tm Roman, 30
+Sea power: growth of, 4 3*! indtKnce of. in lecund CruHide, 4 t;
 
 894
 
@@ -10559,7 +11903,9 @@ INDEX
 
 Sa travel: perils d^,
 
-Srcniir c[«^, it* CtcTify SEXPdnii^ EiiBliili liiilDniuq: qwried, 719, Suck, OemuH ^iaurlan: ^dnint m
+Srcniir c[«^, it* CtcTify
+SEXPdnii^ EiiBliili liiilDniuq: qwried, 719,
+Suck, OemuH ^iaurlan: ^dnint m
 SEICNOaO^ FreniJi l 9 i|((irij|n: flUlrt«r+ ^33
 Seme Kiv«r: boundafj' cif Raaiui LujtiLmeiuLi, eaiancree pn in citti Huiurr, j^; aotk raida an, 1, Ranan waiennen ■ aild «t, j; mule at trwia, 589 .SeI)o^ Turin? eantro] nl Sirria, dorainauaa ID SjrrLn, jijn
 
@@ -10569,17 +11915,24 @@ e^«t ot ipprEivDf number! of, $4; fnrmrd tinded Biifwenjcj of Aomin Ernttre, 39
 Sepitimer Pau: eniitralkd by Ssmq Cemuay, fmpurU.R« of, ja^-a^
 
 Serbi: efibqneata iq Byeantme Eraptn:, 178;
-Bilranw to Allkaa pedkilitLla, 173^74; Kttkmear of maritime Serbt> ije Serf. Serta? ameliDralJan of cqniiitioni of. in U iddle A^ea. 7eg j attitude of Cfanreb toward cDLindpitHm ai, Cburiih on m-intimia-
+Bilranw to Allkaa pedkilitLla, 173^74; Kt-
+tkmear of maritime Serbt> ije
+Serf. Serta? ameliDralJan of cqniiitioni of. in
+U iddle A^ea. 7eg j attitude of Cfanreb toward
+cDLindpitHm ai, Cburiih on m-intimia-
 
 ■ioEi 01, &Ko; CiatereiiD IheaEmcni of. in
 
 ■ J.EI1 cmlurr, d-ejt dasjea qf, in gib eon-
 
-Jury, 74 s; eo<m]>cTltd to hold [q religum of laqdowiiirr io late Rotman Animre, 83; cob. ditioB! ia Spain impreved fay MqbamEnedan mqucf*, 113 y copdition modenied amom Lotabardi. taS? -differed fimD m/oju of -RoiijqjMrc, 4t: dEspoaition of, in EDtdieval villa, yoS: emancipatiDa of, in Italian toa-ni of tjth and fjtli oemariea, J5oa; equivajeni of, >on Ciuereiaa landi, big? e^- eitijrtiqq of. frou Diitilqi-y n-nrLee, 74S4 frro. cfaKD_ of tin '.sw), freedom inrrted
+Jury, 74 s; eo<m]>cTltd to hold [q religum of laqdowiiirr io late Rotman Animre, 83; cob. ditioB! ia Spain impreved fay MqbamEnedan mqucf*, 113 y copdition modenied amom
+Lotabardi. taS? -differed fimD m/oju of -RoiijqjMrc, 4t: dEspoaition of, in EDtdieval villa, yoS: emancipatiDa of, in Italian toa-ni of tjth and fjtli oemariea, J5oa; equivajeni of, >on Ciuereiaa landi, big? e^- eitijrtiqq of. frou Diitilqi-y n-nrLee, 74S4 frro. cfaKD_ of tin '.sw), freedom inrrted
 
-^ fnar tawiu Cmi^ 40tt^—i actcaicdL after Firit Cruude, -toSj German Lqduftrial, alSot
+^ fnar tawiu Cmi^ 40tt^—i actcaicdL after
+Firit Cruude, -toSj German Lqduftrial, alSot
 fa eariy lowiii jyS: in l|o|y LjmJ. io¥; in
-norman Sidly. 454; lamlowqiixg ambitieo of, 803: l.ombaedi reduiDed prOprietora to, lay; M of, eotiq]>4red and. ornTraued with tbai qf rtlleio, 740; mnvcJ fay FranJdfb prupnetOfi to German laudi, ajJ; of feudal lEunor^ y«; qf Spaia, 560: on early Cboreh Citale*, 84; qq l^mff ol Fraakiih Church.
+norman Sidly. 454; lamlowqiixg ambitieo of, 803: l.ombaedi reduiDed prOprietora to, lay; M of, eotiq]>4red and. ornTraued with tbai qf rtlleio, 740; mnvcJ fay FranJdfb prupnetOfi to German laudi, ajJ; of feudal lEunor^ y«; qf Spaia, 560: on early Cboreh
+Citale*, 84; qq l^mff ol Fraakiih Church.
 
 ou monaatK laadi dd CaroliafLao frqutict, arj; oa Roman viEift, 73a; Off fin of, 73 ?: Driyin and tteaiiou of, 00 feud^
 
@@ -10589,7 +11942,8 @@ P“t Mf. reiclleil
 
 iq Roman Afnea, ie4-e 4; reen^ized by 443: .icLatioa of, 10
 
-filda, yoo: ri0BLi Df, rcceBni-Kcd m baronial OQUiti of luLh -century, ast; mnawiy, la
+filda, yoo: ri0BLi Df, rcceBni-Kcd m baronial
+OQUiti of luLh -century, ast; mnawiy, la
 Kotnan hjnjiire, jj;^|!qckcJ. t& NurmanJj
 40 lOtb ernlqry, joO;—movement of, to
 
@@ -10598,7 +11952,8 @@ towTii Jq Italy* jae; Bocial clataibcatlon of,
 
 CinjE^nfrin era, Uuilf^iiy flf, 754;
 
-ciy iqr miOMPttrieip 63J berfuDin: itollbhcrt in B-jz^Ji^inc ^EnprlCT hy L™ 18a; abolition of, appeal by
+ciy iqr miOMPttrieip 63J berfuDin: itollbhcrt in B-jz^Ji^inc ^EnprlCT hy
+L™ 18a; abolition of, appeal by
 
 eaurca in n-yaaniLDe Empire, iw; advaiir tafca of, yjo; amonf Pulrard. i;j; and iuBV eif, 34, eoj, CBUKa
 oecJine of ^ilda iq yt|i ocfllury Italy, 334;
@@ -10609,19 +11964,24 @@ deETet of liberty under, yi*: dltappcarcd from Byaaai3nc Empire in ofh teqtqry, 
 
 4^8-; in Prankiiii Kingdom, 103.06;
 
-Serfdom (coal,) : in Italy of yih antnry, JJOji; inertaae La, iq Byaaotiae Empire: fiotb ceuturyj, uo-jo; iBereaied by Hcial ueoea. ube! of the g-th oenlury, 334:—:a ttom-an Empire. 34;—iti Saaony of lolb ceotmry, a^; iBiJbtDtion dcfcaded liiy Cburcb, 6j; in* atitutionalized in lEyeantinc Empire, ido;" b wtilco, y 3 JE aiDderatiqq of tami of, oee. c^ry ID keep men on manor -origint
+Serfdom (coal,) : in Italy of yih antnry, JJOji; inertaae La, iq Byaaotiae Empire: fiotb ceuturyj, uo-jo; iBereaied by Hcial ueoea. ube! of the g-th oenlury, 334:—:a ttom-an
+Empire. 34;—iti Saaony of lolb ceotmry, a^; iBiJbtDtion dcfcaded liiy Cburcb, 6j; in* atitutionalized in lEyeantinc Empire, ido;" b wtilco, y 3 JE aiDderatiqq of tami of, oee. c^ry ID keep men on manor -origint
 
 of. pi, 335.56; rapid decline al. m ccn.
 tnty, JS5: Romaa, bordenaome cm Africa,
 
 114
 
-Savua, cdiKnyiDf wciainf of, 137 Serial uptured by JuiEiniko. 313; f*in of, JeSt Sl^iib coqqneit of tin 1^48), sjy:
-Phidy of africuEtuxe in ftnh century), 54S Sheep: eulttlK of, in Luianed^ of Lfth Celi-
+Savua, cdiKnyiDf wciainf of, 137
+Serial uptured by JuiEiniko. 313; f*in of,
+JeSt Sl^iib coqqneit of tin 1^48), sjy:
+Phidy of africuEtuxe in ftnh century), 54S
+Sheep: eulttlK of, in Luianed^ of Lfth Celi-
 tury, 488;—in S|iaia of totb ccitEury, 5.4B;
 imnrtcd loiD HqmS-Q Spain, 30; iadUiEry ■ iP piil^ ““i 'olb aatnrtca, 370;
 
-:q Koraaa Spaiu, 44, VdL productton of. [q S^b, j4o 3 railed by early mofnk-i in
+:q Koraaa Spaiu, 44, VdL productton of. [q
+S^b, j4o 3 railed by early mofnk-i in
 
 14 i i 'by FrinSaL a r 1;—fnr laorL-
 
@@ -10629,16 +11989,23 @@ fe«k in Romaa time*, jS; raiiinc by Ciaterciaai. 6t8;^a Fritia, j**;—iq jjidi
 *r'^n Tuscany, dOe | *oJd at mOfclatm
 itiarliela, 633; taa-co qy Mohammcdlfl Empj«, xgj^ tr^ of lEaJy it wilb BorfuDJiy 44 j:— in, at French faiia, hdc of. at fair#, sps
 
-ShillLnE; Fraakikli coin, value of, ng; ia Caruliufian ayitcm, aio 'Ship Law'*; rile of, 43D Sbipvrcek: frcq.uEacy of, fa Middle Aa« 3yb; Uw -of. 361
+ShillLnE; Fraakikli coin, value of, ng; ia
+Caruliufian ayitcm, aio
+'Ship Law'*; rile of, 43D
+Sbipvrcek: frcq.uEacy of, fa Middle Aa«
+3yb; Uw -of. 361
 
 Sbipi; iianii ruction of, in totta ami tiLt pen.
 iqriei, loadiai of, io M:dd.le Acea,
 
-m^ai of prapeLtiog, jyy; liia of. jyy Sienna Veopera fin ^ laSa); revolutionayy eboncter of, 460: role of AriCOo in, 4dg.
+m^ai of prapeLtiog, jyy; liia of. jyy
+Sienna Veopera fin ^ laSa); revolutionayy eboncter of, 460: role of AriCOo in, 4dg.
 
 Sieity: aequir^ by Henry VI, 437; becrmiei -yjjTonrte (b izBjI, 4jgi4 burdeu of Byua'
 uoe tai» caUHd veLcomc of Saraocap |Q,
-137-30: Hyfantine eontfol of, in 8th century, TjSj Byiartinc enlture in, IJOi Byuqliac taic* -on, 13s; CauKf of COtumcreLll BEZlivity ifl, of loth century, 317; commerce and io' '** (century, ijq; comneree vith riia, Jzy; comiuefeiiiJ LutponatKC of
+137-30: Hyfantine eontfol of, in 8th century,
+TjSj Byiartinc enlture in, IJOi Byuqliac taic* -on, 13s; CauKf of COtumcreLll BEZlivity ifl, of loth century, 317; commerce and io'
+'** (century, ijq; comneree vith riia, Jzy; comiuefeiiiJ LutponatKC of
 (Trutu lEoOrijonJ 4S6; eODr|ucred by Araba,
 499; eemqu^ of, by Normani, tea, 3:*, 3JIJ DwtroJIod by African Arab*, xb 6 : decliM of fin TaSd>, ajS; dcv clopiuient of, in fOtt and Iith eentorici, 3x9.33; eaperted *” “ j ^J^BOcie plan* for
 
@@ -10650,7 +12017,8 @@ ttwarlinr Frenih trade la. 487; Cennesc ttlaunni With 41;: Ceaocae trade with, ^
 
 iilk eullurr in, ifiy; U|j[ dretea of,^ln'*Hi>
 man Empire, ah; lerrodud by Vandal d.
-,1 *?■, ''''“■1= vilh Aragqn, 16J ;—mqlb Motoeeo
+,1 *?■, ''''“■1= vilh Aragqn, 16J ;—mqlb
+Motoeeo
 
 rr 2 »J uqdtT Egyptiau cantnil
 
@@ -10663,10 +12031,12 @@ INDEX
 895
 
 SumriCi AfotxiKAii*, JbLplio|> of Ocnnooi:
-wntians extent of cirljf Church tmldiDC* in Ciul, icculjLr uiivjtiei
+wntians extent of cirljf Church tmldiDC* in
+Ciul, icculjLr uiivjtiei
 
 Siena: H:nmiB«tial *nd Saduitriil ini|)OrtiBct
-of, 4 jS: wmpaml vtOi FIcrcnACi 47a: ^ dine pi, 4?t; de*doFrami of, beswa p 7 Ifla^lda, jrf; riTxlry with naineDce> 464,
+of, 4 jS: wmpaml vtOi FIcrcnACi 47a: ^ dine pi, 4?t; de*doFrami of, beswa p 7
+Ifla^lda, jrf; riTxlry with naineDce> 464,
 
 4 7 ® ,,, .
 
@@ -10680,30 +12050,50 @@ bpushi hr Arabs, t&i: 01 w Pcr»*a'
 BjrxantiiH war, eultufc *f, in Co^uji 41s: detnand for, la Cdnitaniiaople a* Bth wntorr. jjj: rfftet of Pn^an wari. pBt ^ b mturjr, iM; En< 3 iili (in pjJpJj 474 ! criwa-ti to EonifK to IP th ceaiu ry. jC j :
 Flprentiae lunVeir* ronlml of, in NapJeS, 469; iniporl pf, taxed bf Ron»e'. 16; impoi'- tmcE to Eurojkean tndp, 164-45;
 
-^ Efypl, 164; uoppTtaTLtin pf Franxtin (tiul, aqp-—dij Ratne fniHn Orieat, >5, > 4 : la^ia triide vilh E*yi?t, ia. iJtli cmmir, 42J; iadniarj ■<> Flpeencc (in :3i4)» anJI LuBuehCe on ByunliTK dipt^prr, i 75 ; tradueed into Europe (b. JSJ>, 1*7; tuSian trade in (7th OULtUir), '54; LtvaillllW Irid* Ed, 4*5; roaPttfjwtprp ia AtboM pnd Tbetei of tjth rtntoijj, 435;—B/iaBliae Empire, 16ft:—in Thebes, etjf 453 I” in northern Unlr, 4^7;—in mviet pt EaSa. 4^3 £ trade in ChLnese, ru Sleilv io iilh eentufT, 4jSi: trade at Ata’ padm, 44j;^hr<Hifh Bapauinp of Pjth ttntunr, 4B3;—at BarttEoni, jajt—*t
+^ Efypl, 164; uoppTtaTLtin pf Franxtin
+(tiul, aqp-—dij Ratne fniHn Orieat, >5, > 4 :
+la^ia triide vilh E*yi?t, ia. iJtli cmmir, 42J; iadniarj ■<> Flpeencc (in :3i4)» anJI
+LuBuehCe on ByunliTK dipt^prr, i 75 ;
+tradueed into Europe (b. JSJ>, 1*7; tuSian trade in (7th OULtUir), '54; LtvaillllW
+Irid* Ed, 4*5; roaPttfjwtprp ia AtboM pnd
+Tbetei of tjth rtntoijj, 435;—B/iaBliae Empire, 16ft:—in Thebes, etjf 453 I” in northern Unlr, 4^7;—in mviet pt EaSa. 4^3 £ trade in ChLnese, ru
+Sleilv io iilh eentufT, 4jSi: trade at Ata’ padm, 44j;^hr<Hifh Bapauinp of Pjth ttntunr, 4B3;—at BarttEoni, jajt—*t
 
-French furs, jBq. 594, S?S> i 9 *S—^ hlidi, 4B4;—in stray, 45IL'^n •oott ItaVjf fjth «ntiiry>, ijo; ute of by Eurape in LJtb e^ntury, 459;"—in Middle AsPfr 7ai; eilue af. in, yd century, aa iHte SiHt Indoptry r breshdovn of Byaintine monopoEy of, 45^^ Sldliao, profited tbrauin Bpfler ll'a eannoevti^ 453 ■^SElt Roote"; EuTPpeits CVnenlal Iradc rproie,
+French furs, jBq. 594, S?S> i 9 *S—^ hlidi, 4B4;—in stray, 45IL'^n •oott ItaVjf fjth «ntiiry>, ijo; ute of by Eurape in
+LJtb e^ntury, 459;"—in Middle AsPfr 7ai;
+eilue af. in, yd century, aa iHte
+SiHt Indoptry r breshdovn of Byaintine monopoEy of, 45^^ Sldliao, profited tbrauin
+Bpfler ll'a eannoevti^ 453 ■^SElt Roote"; EuTPpeits CVnenlal Iradc rproie,
 
 Silk worm: oulHvitipo pf. ia Sicily of latb century, 4tj
 
 Silver: article of trade wiih Armhi,
 
-ehicf metal of Rboiaa Repuvi^ 4': tuf-Tcncy of Rome, i&; depreciation of (in la^a], Soj; ^uctoafaHTo a( lold rctio Eo Middle Afci, S04; Cennan export Io £»■- land, 50^1. German pTodaetipn of^ irr;; rained in medircal Germany, 393: ramea in llprx, 5J4J predopcd in Ro«ap Spain, la; ^n Spain, (44; ratio to lold m Italy of 7lh century, tad; trade iiv at FrcMh ijir*, job; workrrx of, led. xiat aci>nif St- ndl,
+ehicf metal of Rboiaa Repuvi^ 4': tuf-
+Tcncy of Rome, i&; depreciation of (in la^a], Soj; ^uctoafaHTo a( lold rctio Eo
+Middle Afci, S04; Cennan export Io £»■- land, 50^1. German pTodaetipn of^ irr;; rained in medircal Germany, 393: ramea in llprx, 5J4J predopcd in Ro«ap Spain, la; ^n Spain, (44; ratio to lold m Italy of 7lh century, tad; trade iiv at FrcMh ijir*, job; workrrx of, led. xiat aci>nif St- ndl,
 
-Simoay: xtiapked br early Cnunctli, 79 : do, yelo^ed in Churen after ^ 313, 79 J Bale qF officer OEL papEda-TitT* 4 f CitUT^p ^3* inenuc of. f«dal titaTch. S<^:
+Simoay: xtiapked br early Cnunctli, 79 : do, yelo^ed in Churen after ^ 313, 79 J
+Bale qF officer OEL papEda-TitT* 4 f CitUT^p ^3* inenuc of. f«dal titaTch. S<^:
 
 priE'n in Byiantjoc Empire nader Leo ill,
 
 191
 
-Sjaiplon raia: tenportanoe, jaj Slavery 1 and aerfdom, yji; atlitode pi earljr church taward, fio; canici for locrcaie_of, In Rwida Empire, yij In Roman Africa, 101 in Roman Erapirc, xt^jj; laslLtuticn defroded Vy rburch, dj-^Sol nwderatma of, in Italy of rth century, ijo-^fl fbe catLK of Fall 0* Rome, 54; pnjpulxtipfi of Oipla aold intos hy Raman Empire,
+Sjaiplon raia: tenportanoe, jaj
+Slavery 1 and aerfdom, yji; atlitode pi earljr church taward, fio; canici for locrcaie_of,
+In Rwida Empire, yij In Roman Africa, 101 in Roman Erapirc, xt^jj; laslLtuticn defroded Vy rburch, dj-^Sol nwderatma of, in Italy of rth century, ijo-^fl fbe catLK of Fall 0* Rome, 54; pnjpulxtipfi of
+Oipla aold intos hy Raman Empire,
 
-of I^aiuMiin utd IlIlD, 16-17;, preveoted dc, velppraent of raiddlc elai* in OUfocotnie Italy, iio; Spaaish Jeiri reduced to, ny ^'■rifolhri ity; tpread unrlcr ch-ureh, S 6
+of I^aiuMiin utd IlIlD, 16-17;, preveoted dc, velppraent of raiddlc elai* in OUfocotnie
+Italy, iio; Spaaish Jeiri reduced to, ny ^'■rifolhri ity; tpread unrlcr ch-ureh, S 6
 
 Slave trade: amo^f Ucrovlmivt Franlu, ao?:
 aad Fapj^, 4044 attitude of Church toward,
 
-86 , 679: Cb^lemasBc'i attempt to pupprcaa Veaeuan, aai; Frarddib, controHed by Jen in. oth omtory, aiS-jflt German exTorta to Spain, aai, 093; ect[vl 4 t(d by treaty bc^ tween. Ruhu and BycaoGne Empire, 3437 Slava of Baltic ciifaced in, aafi; Venedait iotETeeU Ln, 319
+86 , 679: Cb^lemasBc'i attempt to pupprcaa
+Veaeuan, aai; Frarddib, controHed by Jen in. oth omtory, aiS-jflt German exTorta to Spain, aai, 093; ect[vl 4 t(d by treaty bc^ tween. Ruhu and BycaoGne Empire, 3437
+Slava of Baltic ciifaced in, aafi; Venedait iotETeeU Ln, 319
 
 Slaves: additioru to, in \^fcpMh^c Spain, 111;
 appeal of ChrittiaaiLy Io, in Rpman EmpEre,
@@ -10712,11 +12102,24 @@ appeal of ChrittiaaiLy Io, in Rpman EmpEre,
 
 Rome, 994 cUar of. un l-eiidal matw, 74-1!
 
-Roman Etopite, j ]; CduoKlIa du treatment of, ]PI cprupelled to bohl to re-' Sfion of owner, in. late Rorniun Empire, Aj;
+Roman Etopite, j ]; CduoKlIa du
+treatment of, ]PI cprupelled to bohl to re-'
+Sfion of owner, in. late Rorniun Empire, Aj;
 CoFidUimi of, moderated amamt Lombards.
 
-I aB:—in ViH^hie Spai □, 111 t^mpeoved in Siwin by Hobacniitodan pooquExt, iij; crmiloilx, Eb laler Romao Empir^ 4®1 CnXl ihcoloxy in CoosUntinOj^C of 41b tury, exported from (>nira 1 Afriea. jffl;—ftorn cast Africa, i 7 tl—, 1 ?'''^ Afrka, pit:--!!! Rome from (be Cnssra, po; few In Romau RepubJic. fnim Germany Hid to Romr at Aquilei-i, G; fnsitivc, prnteeted by creat proprieiora in later Rooun Empire, 4 ®: itnport of, taxed by Rome, pfi; imponed Io Roman Italy, 4;; in Byeantioe Empire, beantie Mobarai^ dans, iBB; in Egyptian pofralaticm under Rome, 3 i; lefaE ri^U of, 964 Utile used m E^ptian Endustrica of Romafi Empire, ai;
-Itaa of Sprbeniand to Germaoy liD 9 J 6 If jip; lot of, eomppred to that of serf, 74 J 7 nade conCnblnn by Mohammedani, 1947 on estates of early Cbnrcb. ha, 94; on Roman villa, 730: or^aniaed in Byranilnc Empire, 167; paid in tribute .lo .\rabs. by i^IqnijsiU, 197; partly emancijialed, form eolomlei 45: position in Italy uodcr Tbcvfaa-ic. tiQ! protected by Koran, t 93 i— by inouaatcriea in stb century, 141 i twIm in R.ooutp Africa., 114-16; result of alobammedatJ conquest of Somn, Hi! Kornttn use of, ja; rent from Africa to Rome, 97 Slava uiM by Cburch in Gemumy a« alavei. ax*: locul status of, in Roman Empire, js; aotd alt fair of Si. Cyprian io Cotbie Ilaly, lai;—by Gcrmana to Romans, 93; and condition of, lo Frankiih iiinfdDm,
+I aB:—in ViH^hie Spai □, 111 t^mpeoved in Siwin by Hobacniitodan pooquExt, iij; crmiloilx, Eb laler Romao Empir^ 4®1
+CnXl ihcoloxy in CoosUntinOj^C of 41b tury, exported from (>nira 1 Afriea. jffl;—ftorn cast Africa, i 7 tl—, 1 ?'''^
+Afrka, pit:--!!! Rome from (be Cnssra, po; few In Romau RepubJic. fnim
+Germany Hid to Romr at Aquilei-i, G; fnsitivc, prnteeted by creat proprieiora in later Rooun Empire, 4 ®: itnport of, taxed by Rome, pfi; imponed Io Roman Italy, 4;; in Byeantioe Empire, beantie Mobarai^ dans, iBB; in Egyptian pofralaticm under
+Rome, 3 i; lefaE ri^U of, 964 Utile used m
+E^ptian Endustrica of Romafi Empire, ai;
+Itaa of Sprbeniand to Germaoy liD 9 J 6 If jip; lot of, eomppred to that of serf, 74 J 7 nade conCnblnn by Mohammedani, 1947 on estates of early Cbnrcb. ha, 94; on
+Roman villa, 730: or^aniaed in Byranilnc
+Empire, 167; paid in tribute .lo .\rabs. by i^IqnijsiU, 197; partly emancijialed, form eolomlei 45: position in Italy uodcr
+Tbcvfaa-ic. tiQ! protected by Koran, t 93 i— by inouaatcriea in stb century, 141 i twIm in R.ooutp Africa., 114-16; result of alobammedatJ conquest of Somn, Hi! Kornttn use of, ja; rent from Africa to Rome, 97
+Slava uiM by Cburch in Gemumy a« alavei.
+ax*: locul status of, in Roman Empire, js;
+aotd alt fair of Si. Cyprian io Cotbie Ilaly, lai;—by Gcrmana to Romans, 93; and condition of, lo Frankiih iiinfdDm,
 
 07;—iu Soman Empira. S**! Sw«ifb trade in (tub ceoturyl, 54J! .it*- °r Slava.
 
@@ -10724,9 +12127,16 @@ J40; traded by Slavs to Franks, aij, 335;
 traded to Gaul by Crfmana, 937 treatment of, by Rotnant, ja; used in aarieullure m.
 Soman Empire, ja;—in industry, rf, ji;
 
-aa artiaaiti in Gotbic IiaJy, lam— in Roman Itoly, Si used to pBLaye Rooian EmncrEsl domaioa by landowner*, 40; use of, on landed estate*, 55: Venetian eicpcsrt of, lo ElTPt, JJI „ . . J
+aa artiaaiti in Gotbic IiaJy, lam— in Roman Itoly, Si used to pBLaye Rooian
+EmncrEsl domaioa by landowner*, 40; use of, on landed estate*, 55: Venetian eicpcsrt of, lo ElTPt, JJI „ . . J
 
-Slava, j«t auimllaie Bulfars, 17479: border war* with RoJne, 9s; charturtei: of toi^ m path Century, sx 6 j cotntneKial acuntie* In Carolinfian era, aa 5 -s 6 ; oomiueMt front Byaantice Empire, lyfit treated, in ByiantEne t-mpiin 1797 enter Byaannpe Empire, wJ’Ja: failed m develop teiwat system, 176'; Frantili trade with, xijl furnii^d Roman siettefali, _ lyxS irifluen« on Ciermaruc social arwnlxaiion. to 4 inroads of, Greece, 178: invauon of esrij Sla-ra in wrmany, 9S: invasions of. oppooed by Byaartme Empite. 169; namei to mariy German CltkSS, saj: Norse raid* on. xfii; orjtanlraiion. 174; piraECi ind fli-vc Er-ldcf* 0 ° BulK',, IJtfr;. promEBenl barbarians in 4 lb century. 9-7 ■;
+Slava, j«t auimllaie Bulfars, 17479: border war* with RoJne, 9s; charturtei: of toi^ m path Century, sx 6 j cotntneKial acuntie*
+In Carolinfian era, aa 5 -s 6 ; oomiueMt front
+Byaantice Empire, lyfit treated, in ByiantEne t-mpiin 1797 enter Byaannpe
+Empire, wJ’Ja: failed m develop teiwat system, 176'; Frantili trade with, xijl furnii^d Roman siettefali, _ lyxS irifluen« on
+Ciermaruc social arwnlxaiion. to 4 inroads of,
+Greece, 178: invauon of esrij Sla-ra in wrmany, 9S: invasions of. oppooed by Byaartme
+Empite. 169; namei to mariy German CltkSS, saj: Norse raid* on. xfii; orjtanlraiion. 174; piraECi ind fli-vc Er-ldcf* 0 ° BulK',, IJtfr;. promEBenl barbarians in 4 lb century. 9-7 ■;
 
 896
 
@@ -10742,11 +12152,18 @@ Fruki ta aj$i- tradr witb, bj
 prnkf, upriiiPi of., ifiiait G«rD>n
 inviden |‘iii jaq
 
-Social coaditloni; offend bjr caloaEutkm nf Ctfgttri 113 RgrtUm Empiric, PS! aiBOtlfl Ucnviflfiu^ Fnnki^ jsj-aS; cause breilap of bide r^io Tirntcc amms mBna> to; caodC drilC af h'ranlu 'Ip C^rmaiii land* in 9fb aad olb emturini, diUr for dcrlinc of Raiiian Empgrc, cittH ia ntibliibmcat of rclitiaoi, sfi; caiur af Exodus of Irisb ippqln, Ifi; COUK of cremnuoaof urljr ChriBdjjaLtf, frj: cause of FrutldiJi EzpanikHi HOK of ClJlic
+Social coaditloni; offend bjr caloaEutkm nf
+Ctfgttri 113 RgrtUm Empiric, PS! aiBOtlfl
+Ucnviflfiu^ Fnnki^ jsj-aS; cause breilap of bide r^io Tirntcc amms mBna> to; caodC drilC af h'ranlu 'Ip C^rmaiii land* in 9fb aad olb emturini, diUr for dcrlinc of Raiiian Empgrc, cittH ia ntibliibmcat of rclitiaoi, sfi; caiur af Exodus of Irisb ippqln, Ifi; COUK of cremnuoaof urljr ChriBdjjaLtf, frj: cause of FrutldiJi EzpanikHi HOK of ClJlic
 
 revolt in Roman Empire, i^i cause of banuuedu i^oq^ocar of Spam, ipi; «uk of Nerac exuoaioo. CbarlcnrafBe'a
 
-lime, sjj; eBcct of CbnniaoiTr in Rpriu E mpire, dr, 74, cfFeel of Inveiiiture Strug' gle oa, 30143; c?cot of StoKtun OlV, 6i; c^ect on carlr Gerauna. m pib eeutuTT, in BTeantiiw Empire of lotb rcH.- Iurr» J49-j01 in ptfa and tOlb ceuluric^ t;3; incTcuH serfdom and infmdatioEi ia ptb century, a$4.; in Rooiau. Emiiirc, adi in Saiian Sasopj, 300, note; fo Saxuaf uf lotii ceniury, JS4-&;; in VisieiptliK bini^om, ni; of nrfjr Christiana, ipTrad cc Chri a^aniiv caused by, in (UniD empire, iji of mral pnaantry in later Runum Em¬ pire, am: on Rumau imperial estates, jj;
+lime, sjj; eBcct of CbnniaoiTr in Rpriu
+E mpire, dr, 74, cfFeel of Inveiiiture Strug' gle oa, 30143; c?cot of StoKtun OlV, 6i; c^ect on carlr Gerauna. m pib eeutuTT, in BTeantiiw Empire of lotb rcH.-
+Iurr» J49-j01 in ptfa and tOlb ceuluric^ t;3;
+incTcuH serfdom and infmdatioEi ia ptb century, a$4.; in Rooiau. Emiiirc, adi in
+Saiian Sasopj, 300, note; fo Saxuaf uf lotii ceniury, JS4-&;; in VisieiptliK bini^om, ni; of nrfjr Christiana, ipTrad cc
+Chri a^aniiv caused by, in (UniD empire, iji of mral pnaantry in later Runum Em¬ pire, am: on Rumau imperial estates, jj;
 TcvoltiHonitcd by acceuioo of Caruti uctans, atj,—by iocurfnrptrop of monaVerira, uo: rise of new feudality Eo oib aod iHsth eco' iuriei, asi-jj; eertmal liwa of societj' of plb oentory, 74S
 
 S^aiisin: adrocated by early farreiics. $1
@@ -10755,29 +12172,59 @@ Social rerofviroD; in Roman Africa, ii4^3d;
 
 based oa early beresies,
 
-Society: A rabEao, reformed by Mohammedant, ■ py: ariEtDcraiic in spirit in Roman Eui' pirc. 341 change In, in t.itb century, yot!— in Fraoce duripg sjib tcntuty, apj; CUT. actor ^ of feudal, ;or; ^clao nyr^ianixstion of Arabian. 1B4- daises in feudal peasant k> cictyL ytfl^ rneers of nitron if e in Rooran, afl; Egyptian, 30 3i; Grrmao, of 13th ecotury, $ FOt criidation of, in feudal agr^ yisp; induEbce Of church, in ine 4 ieea[, '^47 ; Ita.K^ Bynnline. jio ji: of merchants of Framre.
+Society: A rabEao, reformed by Mohammedant, ■ py: ariEtDcraiic in spirit in Roman Eui' pirc. 341 change In, in t.itb century, yot!— in Fraoce duripg sjib tcntuty, apj; CUT. actor ^ of feudal, ;or; ^clao nyr^ianixstion of
+Arabian. 1B4- daises in feudal peasant k> cictyL ytfl^ rneers of nitron if e in Rooran, afl; Egyptian, 30 3i; Grrmao, of 13th ecotury, $ FOt criidation of, in feudal agr^ yisp; induEbce Of church, in ine 4 ieea[, '^47 ; Ita.K^
+Bynnline. jio ji: of merchants of Framre.
 Moj. of Roman Rcfiufalip. aB; organk na¬ ture of Frankish, joi; serfs and silleins in feudal, j jB; scaius of slares in Rpinan Em.' pEre, soi^if roliiiti, jo; ifrcnfth of Franktsh, aO^ii. sCruCloTe of manorial. 744; Syrian, mixed, ig; underlying tbeoriea of early Cetv man, victm of St Augustine on, yS;
 
-^'Lllgo^bie legislation on, 1 ta Sofdiana: cotHiueit nf, by Saracens, jyj; middle man m Cbmete silk rri^lc. rdii post on Roman Orirnlal trade routr*, as; trade of Byranline Empire vilh,
+^'Lllgo^bie legislation on, 1 ta
+Sofdiana: cotHiueit nf, by Saracens, jyj;
+middle man m Cbmete silk rri^lc. rdii post on Roman Orirnlal trade routr*, as; trade of Byranline Empire vilh,
 
 Soil exuuitien. caured ebange i-n early Ger.
 man famt melhod'. BB; in lower Moselle and Rbinc rcgioni of ptb and totb eenturies, 344
 
-SoiOU-.CN, Roman 1ii>tnrian: gifts to early ehureh, meutloni diairihiilion of clergy in early thurrh, 66; rules for asceiica, tyB Spain. S4y^-! ibaises In Visigvtbk government degraded coFoh^ m; Beoedinihiam In, tajf henefils from Roman rule, d: brigands of. in feudal age, yts; espiure of seaboard of V'Lligerthie, by ^nltinian, Ceniers qf
+SoiOU-.CN, Roman 1ii>tnrian: gifts to early ehureh, meutloni diairihiilion of clergy in early thurrh, 66; rules for asceiica, tyB
+Spain. S4y^-! ibaises In Visigvtbk government degraded coFoh^ m; Beoedinihiam In, tajf henefils from Roman rule, d: brigands of. in feudal age, yts; espiure of seaboard of
+V'Lligerthie, by ^nltinian, Ceniers qf
 
 fairs in, jSB; CBursh awued riavei in, S4;
 
 Swii fenlrjF ciiiliaatkm of Chriatiia, jm;
-cluDatic cooditiona of, Say; cotonLat reguutioB of, 413; cofnuneree of, ia Orient, S 5 ®J eomrasTce under V'Jsiimhs, ua; coanmereial control of Tieers in Komin tuurt, icooqqcred by Mobaemsedani, cp;; coasiant: ilrufgle of infidel and Chrlsiiaq, in, 555; wn^st of norcberu apd SOUlbCnl. ijj; cjn' trolled by tUrw in CMbic, itj; defeat of \lhgi(Khi by AlotiamraedaDi, 110; dcacripturn of CbriiMian, sjj; division of, ac e-sj of 13th cetiEory, «*i early cHHUitieisrtn in, i*a; economy at Roman, u, 1]; expanaEon of Cbnstian Spiin^ in t3ih ceotury, jjj; ex¬ ported metals To f.!iaibk Italy, im; eep^td wheat to Rosdo, 4; exports to Gardi011431 Franko, 333; forest! of Roman, tj; French monks expoeted! 'wine to, in ytb cetuorj, P 47 : Genoese eommerce wHh, 444; imperial Esc appropriated by ’Gernianie Inogi, losi; impCTOiannsCC^ of (kttLio effect, llj; im. puru from Germany, Jiy; indud^ea of Aiiignthsi^ III; Snflneneed by Gcrmaiiic lo¬ cal oniDiutim, 89; lack of unity in Chris-"*>■ of Middle^ .\gei. 553J laivl SeMlemeuts of Viiigothi m, lost merthanls of, at f'“ tiySJ. 59 *;—at fair of St. GiEtCs, aAs;—I el Tyre, 435; kfobam. roc^n ■wnqnm estabi ished Je»i ih prospnity, toi; iurtially ctuiqucfed by Franks. 90; patroii^e in Roman, 48; poor geo-
+cluDatic cooditiona of, Say; cotonLat reguutioB of, 413; cofnuneree of, ia Orient, S 5 ®J eomrasTce under V'Jsiimhs, ua; coanmereial control of Tieers in Komin tuurt, icooqqcred by Mobaemsedani, cp;; coasiant: ilrufgle of infidel and Chrlsiiaq, in, 555; wn^st of norcberu apd SOUlbCnl. ijj; cjn' trolled by tUrw in CMbic, itj; defeat of \lhgi(Khi by AlotiamraedaDi, 110; dcacripturn of CbriiMian, sjj; division of, ac e-sj of 13th cetiEory, «*i early cHHUitieisrtn in, i*a; economy at Roman, u, 1]; expanaEon of Cbnstian Spiin^ in t3ih ceotury, jjj; ex¬ ported metals To f.!iaibk Italy, im; eep^td wheat to Rosdo, 4; exports to Gardi011431
+Franko, 333; forest! of Roman, tj; French monks expoeted! 'wine to, in ytb cetuorj,
+P 47 : Genoese eommerce wHh, 444; imperial
+Esc appropriated by ’Gernianie Inogi, losi;
+impCTOiannsCC^ of (kttLio effect, llj; im.
+puru from Germany, Jiy; indud^ea of
+Aiiignthsi^ III; Snflneneed by Gcrmaiiic lo¬ cal oniDiutim, 89; lack of unity in Chris-
+"*>■ of Middle^ .\gei. 553J laivl SeMlemeuts of Viiigothi m, lost merthanls of, at f'“ tiySJ. 59 *;—at fair of
+St. GiEtCs, aAs;—I el Tyre, 435; kfobam.
+roc^n ■wnqnm estabi ished Je»i ih prospnity, toi; iurtially ctuiqucfed by Franks. 90; patroii^e in Roman, 48; poor geo-
 frlpfak position of, |) 3 ; population at dose
-of Roman Empire, 104; reason foe M&- bammedan corutneit of, tpi; relationa with Moon, j<4 4 riohei and ahtisca cause sue-Htess of Mohaminedaii invasion, ipi; Ronun eonoued and orglUiaatkin of. la; RortiBn immEgratloii luio, 13 ; Roman mLli fti. u;
-Roiuniration oC Ja- seal of RriseHlEadsi SrrBT' *,'► Sornan, jo;^tn of, in
+of Roman Empire, 104; reason foe M&- bammedan corutneit of, tpi; relationa with
+Moon, j<4 4 riohei and ahtisca cause sue-
+Htess of Mohaminedaii invasion, ipi; Ronun eonoued and orglUiaatkin of. la; RortiBn immEgratloii luio, 13 ; Roman mLli fti. u;
+Roiuniration oC Ja- seal of RriseHlEadsi
+SrrBT' *,'► Sornan, jo;^tn of, in
 
 Middle Agea, 57?; apri'ad of Cbnsiiaiuiy ® ^ supplied meddrvaJ Oemuny
 
-With Uneutal produeil apa; loo big for Visigotbs In control, t Fo; tradje TU fta-
+With Uneutal produeil apa; loo big for
+Visigotbs In control, t Fo; tradje TU fta-
 
-G ume in ijih ceuiury, 4BJ; trade of Mcmmedan, vilh Asirakuan, 410; lyadc relitioni ,'*ilh Cyirros, 43S;^'nill3 sciotfaern July m ijth ceuiury. 4 so; uled as base of Saneeti sciark on Sicily, ai*: Vandal ™. raiea riUaxe coosis of, iri; Vandals driven ui3tj 114; t iiigvrhic Iciiigd^ Ed, 110; vw gOthl destTOy ^rosperuy of. III; Wen Go^lis Jo, J4: wire trade at Csllis Eo larh iud ]jib eentury, 4?lt; wool trade icitb Hr™* in liFtb century, Jo*;—srilh Eng. land (rn ijyjJ. 466 noie Spjf'ish March: Char km ague''a faoEer ajEamst Mobamtuedaps, jjfi: coloniaed hy Coots tbe Pkras, 357,! t 7 Rr* of inhlbitaqtS in, 3tfi S™eei: araele of trade iq Heeea* ifid; Catakn trwde IP, jfij; demand for. in medieval Germany, 350; import of Fraokiah t^ul, jos; uoport of taixed by Rome. f 6 ; Italian trade _iB fytn eentoryj, 111; Leraotine trade in 4oei Oriental, imported by Carolipgi an Franka for wine, j 11; trade in. it eJtF-^wt Frmcii fairs,
+G ume in ijih ceuiury, 4BJ; trade of Mcmmedan, vilh Asirakuan, 410; lyadc relitioni ,'*ilh Cyirros, 43S;^'nill3 sciotfaern
+July m ijth ceuiury. 4 so; uled as base of
+Saneeti sciark on Sicily, ai*: Vandal ™.
+raiea riUaxe coosis of, iri; Vandals driven ui3tj 114; t iiigvrhic Iciiigd^ Ed, 110; vw gOthl destTOy ^rosperuy of. III; Wen
+Go^lis Jo, J4: wire trade at Csllis Eo larh iud ]jib eentury, 4?lt; wool trade icitb
+Hr™* in liFtb century, Jo*;—srilh Eng.
+land (rn ijyjJ. 466 noie
+Spjf'ish March: Char km ague''a faoEer ajEamst
+Mobamtuedaps, jjfi: coloniaed hy Coots tbe
+Pkras, 357,! t 7 Rr* of inhlbitaqtS in, 3tfi
+S™eei: araele of trade iq Heeea* ifid; Catakn trwde IP, jfij; demand for. in medieval
+Germany, 350; import of Fraokiah t^ul, jos; uoport of taixed by Rome. f 6 ; Italian trade _iB fytn eentoryj, 111; Leraotine trade in 4oei Oriental, imported by Carolipgi an Franka for wine, j 11; trade in. it eJtF-^wt Frmcii fairs,
 v|3 Mhdl in 13th Century, 484;—via Sicily,
 411 ; Irarifd In sfutbcrn Italy af yth cmfury, Tjo; uie of iu Europe of ijth een.’ rury, 4Jo; \ coetian trade ria RapauiUe,
 
@@ -10786,7 +12233,9 @@ State: IrtMtal interpretation of, yoj; medieval
 Sjp; reLation of cb'ureb to, in
 Middle Aget, 66 $
 
-SratisticK; uio nf, in Middle -Agea. 246 Steelyai-d nf l.endo<tt. soB, 540 JfrifiaiTtf: rebillicin ip Saxony of pth teutury,
+SratisticK; uio nf, in Middle -Agea. 246
+Steelyai-d nf l.endo<tt. soB, 540
+JfrifiaiTtf: rebillicin ip Saxony of pth teutury,
 359
 
 INDEX
@@ -10804,7 +12253,11 @@ Moan in gth ind lath crDtnn'Ciy i4&; frob-^Enp p(, Dn 74 ■! MlHIl fot dtTplpp^
 
 tticnE ut Cbnsiiu Spain, ssd
 
-Stuki, Kptnin tiittonini sfcscfibrt Gcn^n u nPEIudl, iadicitn caitK of G«r-Bun1e iniEntiDn*, 97; iDrotlpiti Ti»]ic >1 African IrlitE CcnCb'. 9; OIcnTIWia Yci^n a> fcrliic country, iSj; rccordt civilitiiion □!
+Stuki, Kptnin tiittonini sfcscfibrt Gcn^n
+u nPEIudl, iadicitn caitK of G«r-
+Bun1e iniEntiDn*, 97; iDrotlpiti Ti»]ic >1
+African IrlitE CcnCb'. 9; OIcnTIWia Yci^n a>
+fcrliic country, iSj; rccordt civilitiiion □!
 RHHiian Spain, la
 
 Struiburf I eoRiincriiul importance pf, in tPtn
@@ -10827,7 +12280,8 @@ hammEiiizaticia pf, pencirmiion by
 
 Anbi, t6S
 
-Sneri: polpnipicd IP Gpnl by Rome, gti «r 1 y Gcfmuu menlii^nfed Crur and Strabo,
+Sneri: polpnipicd IP Gpnl by Rome, gti «r 1 y
+Gcfmuu menlii^nfed Crur and Strabo,
 
 85 ; early mTjiwi of Rp*p»n landv 90,
 
@@ -10835,7 +12289,8 @@ Bun Tri^, tradc 4 ;l in (iaui, 9JI 10 LdSeij ■nd Luiictnia hoitilr I0 1 ip
 
 Sii|ari Catalin indc in, Cmudcrt' dia-
 
-epTcry of tin legy), J9n: expert to Eorope In iiilii eeqlvry, jir: prodoeed in Eiypl, i 5 r: pflKtLieticti Pf, in Syr^a in iJib een^ lory, 444,’—in Arabic Africa, Syrian
+epTcry of tin legy), J9n: expert to Eorope
+In iiilii eeqlvry, jir: prodoeed in Eiypl, i 5 r: pflKtLieticti Pf, in Syr^a in iJib een^ lory, 444,’—in Arabic Africa, Syrian
 
 m^nctim] nf, uc; trade in, at rreneb tiJri, 4 Pn i~^a Midi, 484; u»r oF in Europe, 4 jei VnciLaJi trarte in. P'ilb EppI pf litll teniury, 445
 
@@ -10843,40 +12298,54 @@ Sufac cine: introduced into Eurcpc by MOpra in 8tb century, 947; railed, by Arab
 
 Swabia: Carpiingiau fiic in, 449; erniiralipn to (^marli,^ jii; Ant vineyardi in, medieval inmiiw iu, T9J; jioiieilioni PI ^tgiLiitery nf St. Gall m, pji: tpwna pf. ioitv Lra^e^c of Rhine ciUe*. sr4
 
-Sweden: Fn^n tradmit p«il« in, 444: diaraeter oF. iu ritfa emtury, $4$; liwa rtftilat-Ecc number el inm in, ST 31 part of Xgrv cnpifE, 4S4; irmdc with Ldbech in ixtfa eenlurj-, 5JP
+Sweden: Fn^n tradmit p«il« in, 444: diaraeter oF. iu ritfa emtury, $4$; liwa rtftilat-
+Ecc number el inm in, ST 31 part of Xgrv cnpifE, 4S4; irmdc with Ldbech in ixtfa eenlurj-, 5JP
 
 Swedci fSrt pfip Jlfti, \'aranpiani) L rxpan.
 eipfl and colanEtatnn pf. 474 ft, 4 b{v 4 r:
-fbrtttalion, pf Ruiiia by, 4S1: Himilened ihe Cberipn, crorLe on Blade Sea Lu vtb
+fbrtttalion, pf Ruiiia by, 4S1: Himilened ihe
+Cberipn, crorLe on Blade Sea Lu vtb
 
 century, J4J
 
 Swine: produciinn pf. by ClaterCEana in ijib and r4tfa cceituricai 6171 railed in Eirpi. 181; by Vranbl. ate
 
-S witcrrland: civilircd by frilh mpnaatcriei German. cKnnpIlbei fomatinD pf ,Ein 4 frtp/, 59: tPWBl of, in RbenLib LeHur, SI 4
+S witcrrland: civilircd by frilh mpnaatcriei
+German. cKnnpIlbei fomatinD pf
+,Ein 4 frtp/, 59: tPWBl of, in RbenLib LeHur,
+SI 4
 
 Syna: Arab faiBiion pF, in ytb centnry, jft 4 :
-benefila from Rotnau rule, 0 ; caplured from Byanntmc Empire by hCobammcdani. tabl pcntn pf leariy Cbrj^tiauJiy, di: eooioieree of, in ijih century, 4441 eommcreinl cgn. neefion with Mecca. iSpt cmnnerdal deyclnpinenE pf, lotfa to ] 4 lb cenfuric*, 451)- d4; a»i]uerod by Arab^ 188;—by rOfua (in 540I. by Sarucni from By ran'
+benefila from Rotnau rule, 0 ; caplured from
+Byanntmc Empire by hCobammcdani. tabl pcntn pf leariy Cbrj^tiauJiy, di: eooioieree of, in ijih century, 4441 eommcreinl cgn. neefion with Mecca. iSpt cmnnerdal deyclnpinenE pf, lotfa to ] 4 lb cenfuric*, 451)- d4; a»i]uerod by Arab^ 188;—by rOfua
+(in 540I. by Sarucni from By ran'
 
 line Etunirt, 178: cwtrnl by Conuanlituple,
 
-■ j7: craft ofyinirationi in. in Roman timea, 49; decline' pf prinCipaliliei bn, 446; rLitilike tor Cbriftiant after io«. ccpnpmy of, under Rome, a9-4n: Freweb bn (ijih eon-Inry), 44^; Genoeie colonr iu. 449;.
+■ j7: craft ofyinirationi in. in Roman timea, 49; decline' pf prinCipaliliei bn, 446; rLitilike tor Cbriftiant after io«. ccpnpmy of, under Rome, a9-4n: Freweb bn (ijih eon-
+Inry), 44^; Genoeie colonr iu. 449;.
 
 Syria feiinr.li: indninj bp (fith ecocury), lAS;
 luxuries artiraclcd Mofaaoimcdjn tnbei, tflrnumbera of mriy biibopi tn, t) 6 ; npauoff of trade [iF. tp GenM. tm 1194), 049 . part of
 BayhEtid Khali Fitc, ,|5 -r.^f Bytautino
 Empire, i do; ppor hyrbHira no Uediterrauemu, ,3; pr^uce of, ml Faira of ChampaEne, $93; of in failure nf Third
 
-Cronade. 4TJi prooperity of, t 8 S, jSji—ohdrr .'Vrob cont^, ipsj rcwn for dcretoi^ mrnt of nMmonfayiimi in. 8 i; rotiral pf Orienta] eiTiliHtbftd lOj ] Roman OrieoUl Iradn roulca in, 44: Rome
+Cronade. 4TJi prooperity of, t 8 S, jSji—ohdrr .'Vrob cont^, ipsj rcwn for dcretoi^ mrnt of nMmonfayiimi in. 8 i; rotiral pf Orienta] eiTiliHtbftd lOj ] Roman
+OrieoUl Iradn roulca in, 44: Rome
 
-of Nriioriu Cbniiiana, 1941 aeporation from E«ypt in nth century. 3,83; tomal and ccongrpio effncii nF I'oeprporLtban pf loettiav tenet, uo; Spaoiah commerce in fiolb centJTy), SJ0L anreivat of commerce wiTh Ii^y b [nitL ceoiury jiy; UJhoi from Dynnlinc Empire by Peniau i?*: lertnlnut nf iride nrulei. J4; traded 'witb Arabia, rA41—with Franldt]i Gaul. 400;—with Iu 1 y iu ytb eentury, 334^—with S:Ci1y, 41 ( 1 .— with Huthecfi Italy in 1 ilh century, 4$ 9 Syrions: held trudi^ riibti in Conanntbuopte.
+of Nriioriu Cbniiiana, 1941 aeporation from E«ypt in nth century. 3,83; tomal and ccongrpio effncii nF I'oeprporLtban pf loettiav tenet, uo; Spaoiah commerce in fiolb centJTy), SJ0L anreivat of commerce wiTh
+Ii^y b [nitL ceoiury jiy; UJhoi from Dynnlinc Empire by Peniau i?*: lertnlnut nf iride nrulei. J4; traded 'witb Arabia, rA41—with Franldt]i Gaul. 400;—with Iu 1 y iu ytb eentury, 334^—with S:Ci1y, 41 ( 1 .— with Huthecfi Italy in 1 ilh century, 4$ 9
+Syrions: held trudi^ riibti in Conanntbuopte.
 J37: in Levaot'Eniotie.io epmaiorce, 13^:
-raerefaanla in Ftanki^b Caul. 4 ip:— m Fringe oF gib peutury. 4 ^ 9 : meirehLnl eeloitiei Fn Rotnj'n GauT, iji^n rgntbern Italy of ytb cmicEry, 130. ti4t pmfeaaloftiJ nerehanla of Franbtiih tinffdom, aan, puibcd gut pf Fraucc by Venetiaui, ayo; treaiiaent of, by hf'OKaRiTneclaui, 19)
+raerefaanla in Ftanki^b Caul. 4 ip:— m
+Fringe oF gib peutury. 4 ^ 9 : meirehLnl eeloitiei Fn Rotnj'n GauT, iji^n rgntbern
+Italy of ytb cmicEry, 130. ti4t pmfeaaloftiJ nerehanla of Franbtiih tinffdom, aan, puibcd gut pf Fraucc by Venetiaui, ayo; treaiiaent of, by hf'OKaRiTneclaui, 19)
 
 TxetTua, Rpisan biatoriati; piled, y„ S, 18, 88 , 93 . roe, 134
 
 Tdiffr: an emanation uf domaoLaE aulborlly.
-rS 4 ; derivilinn of word,' ysJl ort wine gF Paria, Jlj: tpcein pf tax, in Franlc Env-}kirc. Jo 3
+rS 4 ; derivilinn of word,' ysJl ort wine gF
+Paria, Jlj: tpcein pf tax, in Franlc Env-}kirc. Jo 3
 
 Tntrie. Trench hlktorlan: bia deaCrbpliOO pf bC' fflnninifi of feudal n^ime. 431: on break, up gf Prauk Entplre in 9ih century, 433-38
 
@@ -10886,13 +12355,16 @@ Tarenlo. Tareninm: tSyeantbne rEnkiea of, 1 r^:
 fair nf, 439: Greek CLViliralien in. 149;
 trude relation* wiih Oicot, jiB. 330
 
-TariR: qt end of Middle Ateis >189. CU'lom* Gtreleo in Romin Emptrr, 48: impiirt duiica
+TariR: qt end of Middle Ateis >189. CU'lom*
+Gtreleo in Romin Emptrr, 48: impiirt duiica
 'Cullecird on Roman froiitipr|n 16; on Oncu-
-lal impOllJtipu*, 44; on aiEk in ByianiilH Empire. iSj-dA
+lal impOllJtipu*, 44; on aiEk in ByianiilH
+Empire. iSj-dA
 
 Tartar. Tartara: ineaiipu of in t3ib ceu-■tiry, jjy, SjSf Llndrid (0 rtU-Hlh IP8
 
-Taxalion, Tixe* (^ye pfjo Banaliiei, Ikdc, Cipitulip, Ceni, Chf 7 iarryrura, Cnreee.
+Taxalion, Tixe* (^ye pfjo Banaliiei, Ikdc,
+Cipitulip, Ceni, Chf 7 iarryrura, Cnreee.
 DancKeld, [h]n 4 .ue. Jofcra, Liiuriiep. Mnnrm. Tailte, Tariff, TeloniiT Tube, Tolkl: 41 factor iu IcnfMi^«.tic Conlrovmy. >. 18 ; rirty cieny cxemrted f™ni. fendal-
 
 ifaiiofl of n|ht pf. 4j4.j8; Gerttian in*adna
@@ -10900,11 +12372,18 @@ wrknmeil ai protcelori fmm. ion; frowinic lyitcfnaTiMrinn nF. in later Middle Aa
 
 aantinc Empate. 347, (. 39 , i 6 t. r??.
 
-180-81, 188: in ftyranline Italy. ti 9 ^ " Gemau Icins'i^mni, Toj-chi In Mohammedan Egypi; 3G3; in Kerman Sicily^ 4 SJ' 84 L 'b OditoaothiE Italy, iiB, 141 : in Rgmau Emmre, S. i 4 , 181 rt, 47, j 5 'SPf in VitafOtbic
+180-81, 188: in ftyranline Italy. ti 9 ^ "
+Gemau Icins'i^mni, Toj-chi In Mohammedan
+Egypi; 3G3; in Kerman Sicily^ 4 SJ' 84 L 'b
+OditoaothiE Italy, iiB, 141 : in Rgmau Em-
+mre, S. i 4 , 181 rt, 47, j 5 'SPf in VitafOtbic
 Spam, ixp; iuSunree of wci|bt of, on dp-
 wclgpmnt pf heruy. Si- 84: Mgbaoitn^an.
-i9}-^^ pf Cbarlcmanw, 4»-jj: pf CrM, fry 1, Jjar of MerOTOtpin FTmifcs. lor-nn;
-Pertun. 177,78', reform ©fj bj Empeirof Henry TV, jon-oii reform or, in Bynanilne Euipire. ^34-3*, 349
+i9}-^^ pf Cbarlcmanw, 4»-jj: pf CrM,
+fry 1, Jjar of MerOTOtpin FTmifcs. lor-nn;
+Pertun. 177,78', reform ©fj bj Empeirof
+Henry TV, jon-oii reform or, in Bynanilne
+Euipire. ^34-3*, 349
 
 898
 
@@ -10917,13 +12396,18 @@ UCmViqf^ llCjrdCrpi, H>S
 T^plar^ oipiuuixiii af, 431; jq
 
 4 J 4 ;, psj^lar iq ijih Mfliurr. fixe:
-rclaliem 'wiib. Vciijec, 411 Tefticiti, TnuLfltfY, #« CoJorL Deaua, ilit»r, Serfa, VitltuH Tlitulliait, tailjf cliqrcb faibwj: oq e«lt mpfUitic miaifqFUCiMts, tjjS; wi ^rocwiiT □1 f(a(nan EidBiK, 6; cn Ifiread of ItMMTji fix; ricbii]D» Cbri^ni cscai^ in []a^aTll3on of tcEiipLtfs, tB
+rclaliem 'wiib. Vciijec, 411
+Tefticiti, TnuLfltfY, #« CoJorL Deaua, ilit»r, Serfa, VitltuH
+Tlitulliait, tailjf cliqrcb faibwj: oq e«lt mpfUitic miaifqFUCiMts, tjjS; wi ^rocwiiT □1 f(a(nan EidBiK, 6; cn Ifiread of
+ItMMTji fix; ricbii]D» Cbri^ni cscai^ in
+[]a^aTll3on of tcEiipLtfs, tB
 
 TnhMiir Kni^hUr Qixicr of: iu HoJr
 
 hf- ■ in jjs. jjS, 64 a; r,-
 
-l■1Ion. to Tcnipliri. 411 Teililci alia C 3 «!ih Colloo lo-
+l■1Ion. to Tcnipliri. 411
+Teililci alia C 3 «!ih Colloo lo-
 
 Win. SiJJf, Txptetnr. lfr«Tinr,
 
@@ -10938,13 +12422,15 @@ fBCtlllC Ol, in Inirpt, Ifij; micqfanairc of, m of Sjfrii, prite
 
 of Djwloliait. 4,^ 4, fair ol
 
-Sb C^prjin Eq DxtfqgOtDic ItiJr, 1 j 1; uxcf P*w iP. iti wsritfri titded br Rx^q Ciovcmmerti, tj
+Sb C^prjin Eq DxtfqgOtDic ItiJr, 1 j 1; uxcf
+P*w iP. iti wsritfri titded br Rx^q Ciovcmmerti, tj
 
 Tl^ir dnuxi 7 c 4 bj Bfimim, jS; Cupoh / oNHforO qs, 4aj; ,ad£«l b, Bo^rr 11 of Si-
 
 dV. C*rjri44 off IlliC iwctflld-f, 4Sjt Irldc lOd lodi^ry^ of, (6. ^ IJ
 
-Thioax, bitifi^o: dc^of#4 ontniKc of ratn 0; lenrlfc blrlll Lqla rnotmiETbEl, fits TI^Dnl: Gffck (fidinB aimn tm
+Thioax, bitifi^o: dc^of#4 ontniKc of ratn 0; lenrlfc blrlll Lqla rnotmiETbEl, fits
+TI^Dnl: Gffck (fidinB aimn tm
 
 niKH jSj Ofqocie [Tpcliqf Cio>]£iiiw
 
@@ -10997,9 +12483,11 @@ D^aiuo n^ption ftsm, AIJ! of Bipiumc,
 *AS| SIO, 6^Jt wn IHda
 and bndae^ sAB
 
-Tvubiue; Eponreoii ol,. 480; chubniooiii^ 4^1 cnaiula of, 7B4; ^putroai effect of AJbi(Enii4n Cruude op. 43}; CcfKme itL, i^Pi^rtitice under Rocnana, ij; Sidkoti de Monifort refopOf to burq, 400: wool pivductiou. of, ip4
+Tvubiue; Eponreoii ol,. 480; chubniooiii^ 4^1 cnaiula of, 7B4; ^putroai effect of
+AJbi(Enii4n Cruude op. 43}; CcfKme itL, i^Pi^rtitice under Rocnana, ij; Sidkoti de Monifort refopOf to burq, 400: wool pivductiou. of, ip4
 
-Town, Towna ISef airo BtHirfeoisjer Ronlierii ConiBQnn, Ftpiiden, Ciikes; for
+Town, Towna ISef airo BtHirfeoisjer Ronlierii
+ConiBQnn, Ftpiiden, Ciikes; for
 
 Roman E^jurt aqe CDfiHei^ Muoieiiiial:
 beyond Elbe rieer, jafr.a'?; cauaea for rive of, and ifacorfca of oriaiD, pAi-Sd; cbaqni 1 x"l ®“f®nes, jja, ati 4 -dli Jii*
@@ -11015,25 +12503,35 @@ raaady, jpj; iq S^xm ajd SiUu Germany, f“ Spain, Jj4, jj^do: lojaueoee tf. “
 Swnn^ ju;
 
 Layoimciin Ernpire, aiyj nuu-brta i|t, **<;
-□efrri 111, sPfli of Ffaiwe, 47S, of Jle-F t^twa, 474 ^^; re¥oIiitl» wmoehi by n**j *1^1 tSw^zs rile of, f,; tEh of land TiJoei anouinJ, 640 .
+□efrri 111, sPfli of Ffaiwe, 47S, of Jle-
+F t^twa, 474 ^^; re¥oIiitl» wmoehi by n**j *1^1 tSw^zs rile of, f,; tEh of land TiJoei anouinJ, 640 .
 
 T^de, Cemmetre
 
-Tmc Reuie* ( 5 ef , Adriatic, Ajotoc Afii^ Balti't Black Sea, Caapian, Cbatiipt^t Fairii f^qbe, Fniice, Cer* ^ny* adedi^rraneaq, Ueqto, NaraemeB.
+Tmc Reuie* ( 5 ef , Adriatic, Ajotoc
+Afii^ Balti't Black Sea, Caapian,
+Cbatiipt^t Fairii f^qbe, Fniice, Cer*
+^ny* adedi^rraneaq, Ueqto, NaraemeB.
 
 ^ Sea, Rhioe,
 
-Control of, ipf-pi; Daitrc-^ Bladi : Byiantine, jiS.jo; Caa-
+Control of, ipf-pi; Daitrc-^
+Bladi : Byiantine, jiS.jo; Caa-
 
 TKa, m-jni of Prarec. jfiy; of Cemaor.
 
-JSorth Italy’ uf, rfHooi, iimpire UK OneBE, zfrzi; Red Sennlndia, 3, 'SJ; RhiDc-Daonbe unAir Roqurti, paE Kame-Mtoie, pj. jij; river ealleya 44, jijt
+JSorth Italy’ uf, rfHooi,
+iimpire UK OneBE, zfrzi; Red Sennlndia, 3,
+'SJ; RhiDc-Daonbe unAir Roqurti, paE
+Kame-Mtoie, pj. jij; river ealleya 44, jijt
 
 TiSi ^^1 *’*■ }? Cortnuatiwroile, 147
 
 ^ ^wlpui' Coeporaiiotii, Cn]({a, jp^
 
-Trajao, Rpraan cppcron tkarliabfe fgiiodiii^a of. 6 ; ffical i-efomi of. 44: ioiereat in Ittlian pirta, 3, s; iHirr to^oy Mi^r" »► qppMlian to Orpaniaatiixn of iqdwitfy, a?, pmeLDoial Cttwernnieiit of, 6 ; twritori^ aonesationi uadc by, 13, ai, ae Tvto.portaiioi.iiJrf cJm fearjU, B«u, Cars.
+Trajao, Rpraan cppcron tkarliabfe fgiiodiii^a of. 6 ; ffical i-efomi of. 44: ioiereat in
+Ittlian pirta, 3, s; iHirr to^oy Mi^r" »► qppMlian to Orpaniaatiixn of iqdwitfy, a?, pmeLDoial Cttwernnieiit of, 6 ; twritori^ aonesationi uadc by, 13, ai, ae
+Tvto.portaiioi.iiJrf cJm fearjU, B«u, Cars.
 
 If **“'"■ Sbipr*> : foona
 
@@ -11078,7 +12576,8 @@ Trnsa Dti i,Stt Mlta Trace of Codi \ prctccikm of mtrdHiikii VlTi fU; appH^: Ot,
 Tiripiiji.|.iq AfHu)- AnbK GOaq^CTt of,
 cwpnercc 190; fAnui iddepepdcni tmmiDcd^n itste, tr*dc wiib Omoi^
 
-Tripoli (tq StTU) iSH olttf CfuUdd) £ «IL^ eicni nrifiii nf (p; cannicniC «f, JS^f J*<»- Ai; o«HU£)f¥d far Anfai, gdlh ndbiiiKiUrC inf 4aj
+Tripoli (tq StTU) iSH olttf CfuUdd) £ «IL^ eicni nrifiii nf (p; cannicniC «f, JS^f J*<»-
+Ai; o«HU£)f¥d far Anfai, gdlh ndbiiiKiUrC inf 4aj
 
 Truy inctclit; cri^B pf^ jpA
 
@@ -11090,7 +12589,8 @@ Tnwf of afAt ?'«■« of God}^ fir*t
 
 Bpjiur^opo iq Untoiuip, jio; infloEacr on otvil law, ^rpgmftec paiurc of, i 6 *E ro]c_ of Cliiav IB popul^uA'iiDfi of, jrll mirit of, j 5 o; ifq^d of, JflO
 
-Tuoig tSer dfA> KiiirwBii)^ brOoiOP iodepopd' ent Mr^ipioedoii italo, 3A7; cooqisrrK of leBiW wilfa, ^xAi rOniiTimce' witb Ara^OOn sfaa: H;Btmwrt7'L«] iraporlutH of, under Arghp, ipd, }^e Gepoeac DiMMdiviri io, 5 ^; uf (iu IP70>, 4 ^^, Pilao irude
+Tuoig tSer dfA> KiiirwBii)^ brOoiOP iodepopd' ent Mr^ipioedoii italo, 3A7; cooqisrrK of leBiW wilfa, ^xAi rOniiTimce' witb Ara^OOn sfaa: H;Btmwrt7'L«] iraporlutH of, under
+Arghp, ipd, }^e Gepoeac DiMMdiviri io, 5 ^; uf (iu IP70>, 4 ^^, Pilao irude
 
 H'ilb, 440i Tf-lariOni wilb Chjrtof of .^ojoD.
 
@@ -11103,19 +12603,24 @@ qjk trade throurrHL rAf
 
 TurVn, OrtOnun: CluiplitQ hatr«) of V^h boirunedon fsHi peTMuaird ^ ibetn. 191
 
-TiUcanr fjee dlfo IlaplsiEU, EWcPOe}; contojtm Bod indurtTT of, ejd-: comitetciir ^V 4 ]rT Wilh Ljvpbiirdr, 464 E rOTErorprirt of CntmtcM MBtilda of, jjd; frowtb of free in, 751 ’ HbUliliBli iu. aifr*?} >rid.ultTk# 1 i -llfqkd IP, baoi^oiciil pl
+TiUcanr fjee dlfo IlaplsiEU, EWcPOe}; contojtm Bod indurtTT of, ejd-: comitetciir ^V 4 ]rT Wilh Ljvpbiirdr, 464 E rOTErorprirt of
+CntmtcM MBtilda of, jjd; frowtb of free in, 751 ’ HbUliliBli iu. aifr*?} >rid.ultTk# 1 i -llfqkd IP, baoi^oiciil pl
 
 ™O0^bJ Br<teoi in, ftoj
 
-^ CAcc slid 'Cniifxtrv Cc^TUu., Venice)' BOUquilr of, lO; caplurc fif (10 4ME
+^ CAcc slid 'Cniifxtrv Cc^TUu., Venice)'
+BOUquilr of, lO; caplurc fif (10 4ME
 
-cpintneroc HMrr Arafaa, jUji Gerotte ip, 4at, 44^; rhnnoFBOtcjTfl of, duriot -CroMder, 405: iHprcliaittc of, in PiktEoli, 4- meerlLAili ^lopiptllier and Maradlln iB, 4844 pb 7* tiibvEC IP Eirpc, aaA; qUBrlcn of [UEiiO J^rC-liunti in, 404; pillf irdtialrjf in, i65j VenrtiBB rrvJc with. 414
+cpintneroc HMrr Arafaa, jUji Gerotte ip, 4at, 44^; rhnnoFBOtcjTfl of, duriot -CroMder, 405: iHprcliaittc of, in PiktEoli, 4- meerlLAili ^lopiptllier and Maradlln iB, 4844 pb 7* tiibvEC IP Eirpc, aaA; qUBrlcn of [UEiiO
+J^rC-liunti in, 404; pillf irdtialrjf in, i65j
+VenrtiBB rrvJc with. 414
 
 U
 
 Vmivfrt^as‘ mraniiii- of, 4$J.
 
--CfNFE'rrn'j'p;,'' pf LMUbard! and Tmcan mcr* CSUTIH, tfadLTtored br Pfailip III of FriBM,
+-CfNFE'rrn'j'p;,'' pf LMUbard! and Tmcan mcr*
+CSUTIH, tfadLTtored br Pfailip III of FriBM,
 
 fjinrrraoc] dnvm:^ Mlure of, in medieval
 
@@ -11125,7 +12630,8 @@ L pite-nitticB; rotatioo of Fradci-roaoB (o, *JS
 
 Ural fiatcE fadrbarLaii inmiona ifaroasb, lob, nod B 4 ] 4 a
 
-Urlup fl. Pope: BppeaJa to Ociwp for afaip ninji Bid,^ 44^; eooeutiipoaa of, 67; I declarca Truce of Cod to be univormT law, Ado; bSe preootuns of rbe Cruaidra, Jp 3 , 40B. 434
+Urlup fl. Pope: BppeaJa to Ociwp for afaip ninji Bid,^ 44^; eooeutiipoaa of, 67; I declarca Truce of Cod to be univormT law,
+Ado; bSe preootuns of rbe Cruaidra, Jp 3 , 40B. 434
 
 Ifrtan IV, Popet fiioal ralBtkmi with Floreatirte bardie^ 4dj
 
@@ -11148,10 +12654,12 @@ merce of, JI6-X7: HHIqoral pf Afnra. bv, j4, ip 34 } 4 , jsj-ifi; in GermaBr, pi
 
 Hpck of Rone by, 117; anfajoiaied o/ Joatinian, 117-18
 
-VavDiaKiHOEax, hialwrianT on ^nditioo Pf ■erfa oB thpreb lap,]i, t8i Vann^fan Route: impOrtaoec of, 4S>, 487.
+VavDiaKiHOEax, hialwrianT on ^nditioo Pf ■erfa oB thpreb lap,]i, t8i
+Vann^fan Route: impOrtaoec of, 4S>, 487.
 -01
 
-A’aringiBpa (Jf# aPjO Rila) : ineaaton of Rofata ^7, Ji4i; reialiona with Byiancipe Enipirr, Me- 4 B
+A’aringiBpa (Jf# aPjO Rila) : ineaaton of Rofata ^7, Ji4i; reialiona with Byiancipe Enipirr,
+Me- 4 B
 
 Vardar river; imronaBce of, pi trade renic,
 
@@ -11159,9 +12667,11 @@ ipji
 
 Vaualaec: eiemcola So McroTiBpiipa. prripd,
 
-fcdt trpwifa of, iP pib eopturr, a^a: oppow' ^rion of frcctocn to, 710 Vcnipc fSrr afro 03 «fa S«. Craaotinc Em¬ piric, CmiadcK Feypt, Foortb Crojoi^lit pnd Cmiiippiiooiilc, 4ip,aj; Bnxwly over
+fcdt trpwifa of, iP pib eopturr, a^a: oppow' ^rion of frcctocn to, 710
+Vcnipc fSrr afro 03 «fa S«. Craaotinc Em¬ piric, CmiadcK Feypt, Foortb Crojoi^lit pnd Cmiiippiiooiilc, 4ip,aj; Bnxwly over
 
-dcai£oa of Cfaat-rci of Anipu, 4)s>bOE araeBaE pl, 580; Capttafarc A^owriHrum of, 4JJJ Clurlemagne'* war npoB, aai; eommeTCE 1^ fore Crpaadei. 4 * 3 - 74 - 318-Jl, J.30-3J, jji; rarl^ comiBCree of, ]j 4 , laS-jo; roiera Joto l^eviniine trade, ,180, citabliBbea
+dcai£oa of Cfaat-rci of Anipu, 4)s>bOE araeBaE pl, 580; Capttafarc A^owriHrum of, 4JJJ
+Clurlemagne'* war npoB, aai; eommeTCE 1^ fore Crpaadei. 4 * 3 - 74 - 318-Jl, J.30-3J, jji; rarl^ comiBCree of, ]j 4 , laS-jo; roiera Joto l^eviniine trade, ,180, citabliBbea
 
 galloT' Bervioc WLib Brugei and London.
 aSr; euaUriboKPt of, 400; imcral ipn..:niCC on CiimDierte, ajdrjp; boM opinaie of, 80s; FTpptti pf, duridfr Crusadci. 400, 4IE-1BL impariaoCC gf pn^apbioa] aittUligp, 109; Ipfci irwnp^y of Elsypciao trade, 448; tidalionp wlili Id 00^1, sjB; pup^ prcfiion pf piracy iB Arlnptbc by, trade with CermaBy. JPa, 5JS vlkinia, itr ^Ecricnieti
@@ -11169,7 +12679,8 @@ aSr; euaUriboKPt of, 400; imcral ipn..:niCC on CiimDierte, ajdrjp; boM opinaie o
 \'a]a (Tar dJjp ItfaBor)- clianee fo biIutc of, in jtfa century, 47: jivro to earty ^orofa, oK mraniPf of, jti; of Mcrwintian f'c, Joy; traptformacioo inip maitDr. 103.
 Villayc iSt* clap Mpopr), fieroipo.
 
-rcr Dorfli, iSlaeoiiic, are RopdEkirl > 1 jp Epai CeTii^7, 5ii: in Spain, sj*: rnedirval 777-44
+rcr Dorfli, iSlaeoiiic, are RopdEkirl > 1 jp
+Epai CeTii^7, 5ii: in Spain, sj*: rnedirval 777-44
 
 ViJlrEp, VtJIcinafe (Tee afrp falangr, $erfa^
 Tfoum), J4S. 554 . 748-47. 7 SJ
@@ -11180,7 +12691,8 @@ V'lriucaaporr, Pior, Pawl, biarpriBo on money ceotmny, 8«4; on pri««, 800: on
 V'lcifoiba (Ter afjo S«in)t defeated by Oovif, 84: dcApnil gribcoop cLcrfy, 80: ecofiPfnEC and KCEit cnodFtiona of kiiudom ip Spain.
 Etoia: expeJlMLffotP Caul by Fronki, irc;
 piturc of land Kttlcmrtu |n Gaul and
-Spain. iP 4 J SaraCeP conqu«( pf, uj f, Viitiila fiver : B> trade roole, 91
+Spain. iP 4 J SaraCeP conqu«( pf, uj f,
+Viitiila fiver : B> trade roole, 91
 I'ira ^nJ-faorr:' □□ early Fni.nlc:-lqni|l|. trade
 _ relitwn», j8p^
 
@@ -11190,51 +12702,89 @@ lieiun, 1^7^ Em Epipiance of Franlciib eler^, 150
 
 tViO Crffioni niiipjtt: li^ of IMtlAl palriopnicB rrcOrdell in, ijl
 
-VlTIV. JaCPUCI &t; rlanted go Crpudctk, 474 rriJJfmpenor'rvap (German ic mifraEifmij (Trr afjp Early Germana): caotei gf, 97-79 i
+VlTIV. JaCPUCI &t; rlanted go Crpudctk, 474 rriJJfmpenor'rvap (German ic mifraEifmij
+(Trr afjp Early Germana): caotei gf, 97-79 i
 
 900
 
 INDEX
 
 VoUcerwudemnc ((Ml.): cndual tutare o(.
-99-100: bardMlpt of. 9^99: influence on •peead of early German inatitutioaa, 89: land-huncer in, 104: retolu of, loi-oj VotVbov river: as trade route, aSi-ta Vorafca (Set clto Arabt in Indian Ocean, Ex^ration, Navigation, Noraemen): duratwo of, sfli
+99-100: bardMlpt of. 9^99: influence on •peead of early German inatitutioaa, 89: land-huncer in, 104: retolu of, loi-oj
+VotVbov river: as trade route, aSi-ta
+Vorafca (Set clto Arabt in Indian Ocean,
+Ex^ration, Navigation, Noraemen): duratwo of, sfli
 
 W
 
-Wage*: ri*e in trtli century, floa; acbolaatic theory of. 697 Waldenaiana, 435, ^66, 689 Wall, Walla (See olio Burgwarde, Faubourg):
+Wage*: ri*e in trtli century, floa; acbolaatic
+theory of. 697
+Waldenaiana, 435, ^66, 689
+Wall, Walla (See olio Burgwarde, Faubourg):
 
-of ncdicval town*, 785 WatTKa Mar. hiatorian: cited, 474 W'ar (See cite Cruaadea, Peace of (wd. Truce of God): character of medieval, 706-43; cooaceration of. by Cruaade*, 390: effort* of Church and government* to aupfuea*. 666-68; famines due to, 76*; increase 01 serfdom by, 745
+of ncdicval town*, 785
+WatTKa Mar. hiatorian: cited, 474
+W'ar (See cite Cruaadea, Peace of (wd. Truce of God): character of medieval, 706-43; cooaceration of. by Cruaade*, 390: effort* of Church and government* to aupfuea*. 666-68; famines due to, 76*; increase 01 serfdom by, 745
 
 Warehouses (See also Are*, Fondaco): of monasteries. 633; on rivers, aC^
 
-Wax: Frank trade in. ass: Frisian trade in, *74; in Germany, aflr, 5*6; in Russia. 346; on manors, 7^1; sold at Champagne Fairs, S9S: taxes p«id in, 743 Wcalib (See also Com m erce. Industry, Land.
-Money Economy): as qualification for loan oAce, 776; concentration of. in Rotnan Em¬ pire. 47. 3*; desire (or. as factor in Crusade*. 389; growinf wealth of Europe in 13th century. 47a; increase of movable, ror; of clergy in 9lh century. 630: of Jews in Spain. $s^ of monasteries, 6*3 Weavers, Weaving (See also Teititet)t among Slavs, aas: encouraged br Fatiraile Lhalifi, 196: in Egypt, i 6 j; in Lombardy, 466: in Low Countnes, $03; in monasteries, 637: industry of pagan temples. 58; use of slave labor in Roman Em;Mre. 3a Weights: of Champagne Fairs, 396; Roman system adopted by Goths, isi Wer^eU, so8, *18-19
+Wax: Frank trade in. ass: Frisian trade in, *74; in Germany, aflr, 5*6; in Russia. 346; on manors, 7^1; sold at Champagne Fairs,
+S9S: taxes p«id in, 743
+Wcalib (See also Com m erce. Industry, Land.
+Money Economy): as qualification for loan oAce, 776; concentration of. in Rotnan Em¬ pire. 47. 3*; desire (or. as factor in
+Crusade*. 389; growinf wealth of Europe in 13th century. 47a; increase of movable, ror; of clergy in 9lh century. 630: of
+Jews in Spain. $s^ of monasteries, 6*3
+Weavers, Weaving (See also Teititet)t among
+Slavs, aas: encouraged br Fatiraile Lhalifi, 196: in Egypt, i 6 j; in Lombardy, 466: in
+Low Countnes, $03; in monasteries, 637:
+industry of pagan temples. 58; use of slave labor in Roman Em;Mre. 3a
+Weights: of Champagne Fairs, 396; Roman system adopted by Goths, isi
+Wer^eU, so8, *18-19
 
-Wheat: crop failure in Egypt owing to failure of Nile to rise. 363; Elfish, in Normandy, 544; exported from Eg^ to Constanlinotde, 167; exported from England to Norway, *73; imported from Egypt into Mecca, • m, 197: in Aragon. 363; in Frankish (^ul, 109; in Gothic Italy, 1*0; in Ile-de-France. 47s; in Roman Britain. 14: in Roman E^pt. 4; in Syria. 18^ of Roman Afr^. 9: sold at medieval fmrs, 589: sold by Creeory 1, 133: specnlation in. by Bislm of Alexandria. 77; trade of Narbonne witli Boogia, 4M
+Wheat: crop failure in Egypt owing to failure of Nile to rise. 363; Elfish, in Normandy, 544; exported from Eg^ to Constanlinotde, 167; exported from England to Norway, *73; imported from Egypt into Mecca, • m, 197: in Aragon. 363; in Frankish (^ul, 109; in Gothic Italy, 1*0; in Ile-de-France. 47s; in Roman Britain. 14: in Roman
+E^pt. 4; in Syria. 18^ of Roman Afr^.
+9: sold at medieval fmrs, 589: sold by
+Creeory 1, 133: specnlation in. by Bislm of Alexandria. 77; trade of Narbonne witli
+Boogia, 4M
 
 Widows: attitude of earir church towards, 60;
 great number of, in earlv church. 6*; in feudal law, 711; in FranKish church, aoi; remarriage of, 117
 
-WtixiAM or MaL Sti asuar, historian: on .Nngto-German trade, 308- on collective spirit of i*th century, 380: on English commerce, S09: on siege of Antioch, 396 WiLUAM or Newbuboh, historian: on changes in isth century, 807
+WtixiAM or MaL Sti asuar, historian: on .Nngto-German trade, 308- on collective spirit of i*th century, 380: on English commerce, S09: on siege of Antioch, 396
+WiLUAM or Newbuboh, historian: on changes in isth century, 807
 
 William the Connueror: age of, 718; en¬ courages Anglo-Norman trade, 306-07
 
 Wine (See a/m Vineyards): Annenian, 4x0;
-Charlemagne’s interest in growtnf of, *31- 3*: cultivation of. in Merovingian oom, jio-i*; culture of. in Italy protcctM by tariff, 8: export of, prohibited by Roman Empire. 16; exported from Nonnandy to England. 307; Gallic trade urith Gernums in, u; Greek, 41s: imported into Frank¬ ish Gaul. *09; in Austria, 331; in Gothic Italr, 1*0; in Languedoc. 4M; in M6doc. 483: in monasteries, 146; in Moselle valley in Roman times, 13; in Norway, 543; in Saxon Germany, *87, *94: Italian m Roman time^ 8; Jewish merchants in, *38; Norse¬ men’s love of, *7*; of Burgundy, 479; of Orient, 403; regulation of wine trade in
+Charlemagne’s interest in growtnf of, *31- 3*: cultivation of. in Merovingian oom, jio-i*; culture of. in Italy protcctM by tariff, 8: export of, prohibited by Roman
+Empire. 16; exported from Nonnandy to
+England. 307; Gallic trade urith Gernums in, u; Greek, 41s: imported into Frank¬ ish Gaul. *09; in Austria, 331; in Gothic
+Italr, 1*0; in Languedoc. 4M; in M6doc.
+483: in monasteries, 146; in Moselle valley in Roman times, 13; in Norway, 543; in
+Saxon Germany, *87, *94: Italian m Roman time^ 8; Jewish merchants in, *38; Norse¬ men’s love of, *7*; of Burgundy, 479; of
+Orient, 403; regulation of wine trade in
 Paris, 476: shipped over A||>s by Roman*.
 9 s: spread of culture in France. 3jx-i3;
-Syrian, 13; taxes on. $66-68; traffic on Rhine in, 308
+Syrian, 13; taxes on. $66-68; traffic on
+Rhine in, 308
 
 WUby: centre of Baltic commerce. 34$; Cede of, 43 J: commerce of, *8*; seix^by Han¬ seatic 1.caguc. 330; ship-law of, $8*; wealth of. 530
 
-Women: life of, in Middle Ages, yii, y*o; on pilgrimages, 38*; prcuUar app^ of early Christianity to. 37
+Women: life of, in Middle Ages, yii, y*o; on pilgrimages, 38*; prcuUar app^ of early
+Christianity to. 37
 
 Wood, eee ‘Timber
 
-Wool (See aha Textiles): English export to Ciermany, 30S; English, exported to Scandinayta, *73: Frisian, **4; from Crimea, 19; importance of medieval trade in. 589: imported into Norway, 343;—into Sueden.
-J45; in Lombardy. 444; manufacture in Flanders, 300:—in Florence, 463-67; price regulation of. by Diocletian, 41; prMuction of, in England. 307-09; prMuction of. in Roman Spain, •*: sold at Cbarapagne Fair*. 389. 394; Spanish, 348, 333; Syrian. 403; taken across Alp*. 30*; trade at Bruges in, 506; trade of Ntorl in, 479;— of Narbonne with Bongia in, 486
+Wool (See aha Textiles): English export to
+Ciermany, 30S; English, exported to Scandinayta, *73: Frisian, **4; from Crimea, 19; importance of medieval trade in. 589: imported into Norway, 343;—into Sueden.
+J45; in Lombardy. 444; manufacture in
+Flanders, 300:—in Florence, 463-67; price regulation of. by Diocletian, 41; prMuction of, in England. 307-09; prMuction of. in Roman Spain, •*: sold at Cbarapagne
+Fair*. 389. 394; Spanish, 348, 333; Syrian.
+403; taken across Alp*. 30*; trade at
+Bruges in, 506; trade of Ntorl in, 479;— of Narbonne with Bongia in, 486
 
-Worms: commercial importance of, in lofh century, *8^; dri'elopexient of burgher spirit in. *97: Diet of. interdicts LeagiM of the Rhine, 514: early gilds in, Frisian
+Worms: commercial importance of, in lofh century, *8^; dri'elopexient of burgher spirit in. *97: Diet of. interdicts LeagiM of the
+Rhine, 514: early gilds in, Frisian
 
 merchants In, »6o* market of, *87; Roman origin of, 13; walls of. *86
 
@@ -11246,11 +12796,14 @@ Ypres; doth hall at, 477; industries of, J09;
 linen marking at. 305; origin of. *64;
 wooirn manufacturing at. 394; working-•uen’s riot in (in 1*48), 79*
 
-YmcI: development of, as trade route due to Norse invasions, **$
+YmcI: development of, as trade route due to
+Norse invasions, **$
 
 Z
 
-Z*ra: captuted ^ Venetians. 416; commerce _ of. 439, 313; Roman origin of, 17 ZoaiSMrs. Roman historiaii: d^Iored Conriuttne s fiscal policy, 47: on harfaorian colonisation in Roman Empire, $ 1: resent* (Thorch’s acquisition of imperial fisc, 8 * 2aera, Arahtc word (or sugar, 396
+Z*ra: captuted ^ Venetians. 416; commerce _ of. 439, 313; Roman origin of, 17
+ZoaiSMrs. Roman historiaii: d^Iored Conriuttne s fiscal policy, 47: on harfaorian colonisation in Roman Empire, $ 1: resent*
+(Thorch’s acquisition of imperial fisc, 8 * 2aera, Arahtc word (or sugar, 396
 
 ( 4 )
 

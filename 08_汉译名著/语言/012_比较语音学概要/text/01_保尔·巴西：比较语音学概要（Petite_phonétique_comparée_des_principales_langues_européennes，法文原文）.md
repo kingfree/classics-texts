@@ -45,7 +45,8 @@ i  \
 
 >t"
 
-PETITE PHONÉTIQUE  COMPARÉE
+PETITE
+PHONÉTIQUE  COMPARÉE
 
 DES  PRINCIPALES  LANGUES  EUROPÉENNES
 
@@ -171,9 +172,11 @@ Voyelles  normales.  93
 
 Voyelles  anormales  95
 
-Voyelles  moyennes  96 Voyelles  tendues  et
+Voyelles  moyennes  96
+Voyelles  tendues  et
 
-relâchées ....  97 Détail  des  voyelles
+relâchées ....  97
+Détail  des  voyelles
 
 orales 97
 
@@ -235,9 +238,11 @@ KEMARQUES  PRELIMINAIRES.
 OBJET  DE  CE  LIVRE.
 
 1]  Il  est  très  instructif,  quand  on  étudie  les  langues étrangères,  d'obsei*ver  la  manière  dont  les  étrangers  parlent le  Français.  Presque  jamais,  ils  n'arrivent  à  le  parler tout-à-fait  bien  —  c'est -à-dii'e,  tout-à-fait  comme  nous le  parlons.  Leurs  erreurs  sont  de  diverses  sortes.  Tantôt ils  emploient  un  mot  pour  un  autre:  un  Italien,  par  exemple, dira,  «Je  vais  me  fermer»,  pour  «Je  vais  m'arrêter».
-Tantôt  ils  emploient  les  mots  autrement  que  nous;  un Allemand  dit  «Hier  je  venais  vous  voir»  pour  «Hier  je suis  venu  vous  voir».  Tantôt  enfin  ils  prononcent  mal <les  mots  du  reste  coiTectement  employés.
+Tantôt  ils  emploient  les  mots  autrement  que  nous;  un
+Allemand  dit  «Hier  je  venais  vous  voir»  pour  «Hier  je suis  venu  vous  voir».  Tantôt  enfin  ils  prononcent  mal <les  mots  du  reste  coiTectement  employés.
 
-*2]  Les  fautes  de  cette  dernière  catégorie  sont  ordinairement les  plus  persistantes.  Tout  le  monde  a  pu  entendre des  Anglais,  qui  paraissent  très  bien  connaître  notre  langue, et  qui  sont  incapables  d'articuler  d'une  manière  intelligible un  petit  mot  comme  vu  ovi  comme  été.  Un  Allemand  du Sud  ne  manque  pas  de  dire,  quand  il  commence  à  pleuvoir, Il  pleut  des  chats  (déjà),  ou  encore,  Il  tombe  des  petits couteaux  (des  petites  gouttes  d'eau).  Un  Italien  nous apprend  qu'il  a  été  un  âne  en  France  et  un  âne  en
+*2]  Les  fautes  de  cette  dernière  catégorie  sont  ordinairement les  plus  persistantes.  Tout  le  monde  a  pu  entendre des  Anglais,  qui  paraissent  très  bien  connaître  notre  langue, et  qui  sont  incapables  d'articuler  d'une  manière  intelligible un  petit  mot  comme  vu  ovi  comme  été.  Un  Allemand  du
+Sud  ne  manque  pas  de  dire,  quand  il  commence  à  pleuvoir, Il  pleut  des  chats  (déjà),  ou  encore,  Il  tombe  des  petits couteaux  (des  petites  gouttes  d'eau).  Un  Italien  nous apprend  qu'il  a  été  un  âne  en  France  et  un  âne  en
 Angleterre   (un  an).  .  .  .
 
 Mais  nous  ne  pouvons  guère  nous  moquer  des  étrangers sous  ce  rapport,  car  nous  écorchons  leurs  langues  d'une manière  analogue.
@@ -266,7 +271,8 @@ OBJET  DE  CE  LIVRE  3
 sont  incapables  de  savoir  si  vous  dites  pain  ou  6mw;  et plus  d'un  professeur  qui  essayait  de  faire  prononcer  une rue  à  un  jeune  Anglais,  a  pu  l'entendre  dire  avec  impatience, «Mais  je  dis  comme  vous;  je  dis  youne  roue'». 6]  Presque  toujours,  cependant,  il  est  facile  d'arriver  à entendre  et  à  reproduire  la  nuance  caractéristique  d'un  son étranger.  Il  suffit  pour  ça  de  quelques  exercices  systématiques. Ces  exercices  se  présentent  pour  ainsi  dire d'eux-mêmes,  quand  on  a  une  connaissance  générale  de  la formation  des  sons  du  langage;  mais  cette  connaissance est  tout-à-fait  indispensable.  C'est  cette  connaissance  des sons  du  langage  que  nous  procure  la  phonétique .,  science qui  a  pour  objet  l'étude  du  langage  envisagé  par  son  côté matériel.
 
 7]  Ce  petit  livre  est  un  traité  élémentaire  de  phonétique, destiné  en  première  ligne  aux  professeurs  de  langues  vivantes.
-On  y  trouvera  donc  une  brève  description  des  sons  du Français,  comparés  à  ceux  des  langues  étrangères  les  plus importantes  —  en  première  ligne  l'Anglais  et  l'Allemand, puis  l'Italien  et  l'Espagnol;  plus  rarement,  les  autres langues  européennes,  et  aussi  les  charmants  patois  ou parlers  populaires  de  nos  campagnes,  si  injustement  méprisés en  général,  si  riches  en  observations  précieuses  pour le  linguiste  comme  pour  le  littérateur.
+On  y  trouvera  donc  une  brève  description  des  sons  du
+Français,  comparés  à  ceux  des  langues  étrangères  les  plus importantes  —  en  première  ligne  l'Anglais  et  l'Allemand, puis  l'Italien  et  l'Espagnol;  plus  rarement,  les  autres langues  européennes,  et  aussi  les  charmants  patois  ou parlers  populaires  de  nos  campagnes,  si  injustement  méprisés en  général,  si  riches  en  observations  précieuses  pour le  linguiste  comme  pour  le  littérateur.
 
 8]  Remarques.  —  Dès  qu'il  s'agit  d'étudier  la  prononciation d'une  langue,  on  est  amené  à  se  poser  la  question,  quelle  prononciation'} Nous  savons  tous  qu'un  Marseillais  ou  un  Gascon prononcent  autrement  qu'un  Parisien;  à  y  regarder  de  plus près,  on  s'aperçoit  qu'il  n'y  a  pas  deux  personnes  prononçant exactement  de  même.  Ce  qui  est  vrai  du  Français  l'est  naturellement aussi  des  autres  langues.  Chaque  variété,  considérée à  un  point  de  vue  abstrait,  peut  être  regardée  comme  également bonne;  mais  pour  l'enseignement,  on  est  obligé  de  faire un  choix.
 
@@ -339,7 +345,10 @@ c
 Ç
 d
 
-qui  (populaire) Alem.  ich c^ent Angl.  tliQU
+qui  (populaire)
+Alem.  ich
+c^ent
+Angl.  tliQU
 
 i
 
@@ -368,7 +377,8 @@ s
 
 £
 
-fait Y  in
+fait
+Y  in
 
 m
 
@@ -630,7 +640,8 @@ CONSONNES  SOUFFLÉES  ET  VOCALIQUES.
 36]  Ce  qui  précède  est  d'une  grande  simplicité.  Mais si  nous  examinons  les  choses  d'un  peu  plus  près,  nous sommes  amenés  a  reconnaître  que  l'opposition  entre  voyelles et  consonnes  ne  se  montre  pas  toujours  d'une  manière aussi  tranchée.  Ici  comme  ailleurs,  la  nature  ne  procède pas  par  sauts,  mais  par  degrés.
 
 37]  Nous  avons  dit  que  les  voyelles  peuvent  se  chanter, mais  pas  les  consonnes  comme  f,  S.  C'est  incontestable.
-Mais  si  nous  essayons  de  chanter  une  consonne  comme V,  Z,  m,  nous  y  réussissons  parfaitement.  De  fait,  quand  on chantonne  un  air  'sans  paroles',  on  emploie  souvent  la  consonne m.  En  nous  bouchant  les  oreilles  avec  la  paume  de la  main,  nous  percevons,  pour  ces  consonnes,  le  bourdonne-
+Mais  si  nous  essayons  de  chanter  une  consonne  comme
+V,  Z,  m,  nous  y  réussissons  parfaitement.  De  fait,  quand  on chantonne  un  air  'sans  paroles',  on  emploie  souvent  la  consonne m.  En  nous  bouchant  les  oreilles  avec  la  paume  de la  main,  nous  percevons,  pour  ces  consonnes,  le  bourdonne-
 
 CONSONNES  SOUFFLÉES  ET  VOCALIQUES  15
 
@@ -733,7 +744,8 @@ Toutefois  il  arrive  souvent  que  deux  ou  trois  phrases élémentaires  so
 
 La  correspondance  entre  le  groupe  de  souffle  et  la phrase  élémentaire  a  surtout  lieu  dans  la  prononciation familière  ralentie.
 
-62]  Dans  récritur-e  ordinaire,  les  signes  de  ponctuation servent  à  marquer  la  limite  des  jDhrases  élémentaires;  ils doivent  donc  correspondre  plus  ou  moins  exactement  aux arrêts  qui  séparent  les  groupes  de  souffle.  En  effet,  une virgule  indique  assez  généralement  un  aiTêt  très  court; un  point  -  virgule  ou  deux -points,  un  arrêt  plus  long;  un point,  un  arrêt  plus  long  encore.  Mais  cette  correspondance n'est  pas  du  tout  absolue;  la  virgule,  notamment, indique  souvent  un  changement  de  ton  sans  aiTêt  aucun [§  140].
+62]  Dans  récritur-e  ordinaire,  les  signes  de  ponctuation servent  à  marquer  la  limite  des  jDhrases  élémentaires;  ils doivent  donc  correspondre  plus  ou  moins  exactement  aux arrêts  qui  séparent  les  groupes  de  souffle.  En  effet,  une virgule  indique  assez  généralement  un  aiTêt  très  court; un  point  -  virgule  ou  deux -points,  un  arrêt  plus  long;  un point,  un  arrêt  plus  long  encore.  Mais  cette  correspondance n'est  pas  du  tout  absolue;  la  virgule,  notamment, indique  souvent  un  changement  de  ton  sans  aiTêt  aucun
+[§  140].
 
 53]  C'est  ici  le  lieu  d'examiner  une  question  que  le lecteur  attentif  a  pu  se  poser  en  lisant  ce  qui  précède.
 N'y  a-t-il  donc  aucune  espèce  d'arrêt  entre  les  mots?  Ou bien,  s'il  n'y  a  pas  arrêt,  qu'est-ce  que  c'est  donc  qui  en marque  nettement  la  séparation?
@@ -759,11 +771,14 @@ GROUPES  DE  SOUFFLE  23
 
 désirer,  c'est  souvent  la  division  par  mots.  On  y  rencontre des  formes  comme  celles-ci:
 
-Je  vous  penserait  reconnaissant.  —  Giait  hen  pensé.  — Notre  père,  il  marche  a  sait  bien.  —  Pour  voir  si  cela  y rais.  —  Je  suisage  avecmane  moisel.^)
+Je  vous  penserait  reconnaissant.  —  Giait  hen  pensé.  —
+Notre  père,  il  marche  a  sait  bien.  —  Pour  voir  si  cela  y rais.  —  Je  suisage  avecmane  moisel.^)
 
 C'est  que  ces  personnes  n'ont  poui*  se  guider  que  des souvenirs  de  leurs  lectures  peu  nombreuses,  et  les  efforts instinctifs  d'une  analyse  logique  très  peu  développée.  Ces fautes  ne  se  produiraient  pas,  s'il  y  avait  entre  les  mots une  séparation  matérielle  et  tangible.
 
-57]  La  plupart  des  calcnibours  seraient  impossibles,  s'il y  avait  entre  les  mots  une  limite  phonétique.  On  dit, «Quel  est  le  roi  le  plus  manchot?  —  C'est  le  roi  du Népaul*;  c'est  que  Je  roi  du  Népanl  ou  le  roi  d'une  épaule se  prononcent  de  même  lorwtt  dynepoil.  De  même Lapin  7  ou  la  pincette  lapSSSt,  Pourceau  6  ou  jjo?o-  saucisses pursosis,  la  Tessalie  et  la  Beotie  ou  l'athée  sali  et l'abbé  aussi,  etc.^)
+57]  La  plupart  des  calcnibours  seraient  impossibles,  s'il y  avait  entre  les  mots  une  limite  phonétique.  On  dit, «Quel  est  le  roi  le  plus  manchot?  —  C'est  le  roi  du
+Népaul*;  c'est  que  Je  roi  du  Népanl  ou  le  roi  d'une  épaule se  prononcent  de  même  lorwtt  dynepoil.  De  même
+Lapin  7  ou  la  pincette  lapSSSt,  Pourceau  6  ou  jjo?o-  saucisses pursosis,  la  Tessalie  et  la  Beotie  ou  l'athée  sali  et l'abbé  aussi,  etc.^)
 
 58]  On  sait  aussi  que  les  plus  anciennes  inscriptions,  les plus  vieux  manuscrits,  écrivent  les  mots  à  la  suite  les  uns des  autres,  et  cela  dans  toutes  les  langues.  C'est  avec l'étude  de  la  grammaire  que  s'introduit  la  division  par mots;  encore  les  principes  qui  la  fixent  ne  sont -ils  pas partout  les  mêmes.
 
@@ -775,7 +790,8 @@ jnii  edlè.»     [A.  Darmesteter,  Bel.  Scient.,  2:  322].
 
 2)  On  connaît  les  vers  de  Marc  Meunier:
 
-Gai,  amant  de  la  Reine,  alla,  tour  magnanime, Galamment  de  l'Arène  à  la  Tour  Magne,  à  Nîmes.
+Gai,  amant  de  la  Reine,  alla,  tour  magnanime,
+Galamment  de  l'Arène  à  la  Tour  Magne,  à  Nîmes.
 
 24  DIVISIONS  DU  LANGAGE
 
@@ -818,7 +834,8 @@ Mais  cette  catégorie  étant  connue  de  tous  au  moins  en  gros, nous  po
 
 26  DIVISIONS  DU  LANGAGE
 
-est  en  partie  détei'minée  par  un  principe  rythmique.  Les syllabes  fortes  et  faibles  alternent  d'une  manière  assez régulière.  Si  dans  un  groupe  de  trois  syllabes  la  troisième est  forte,  nous  pouvons  être  à  peu  près  sûrs  que  la  première est  plus  forte  que  la  deuxième,  à  moins  qu'il  n'y  ait quelque  raison  particulière  d'appuyer  sur  la  deuxième;  c'est ce  qui  a  lieu  dans  les  groupes  animal,  voulez -vous,  tu comprends,  Constantinople,  Nabucodowsor.  Ça  nous  dispense de  représenter  les  degrés  intermédiaires,  dont  la  force  relative découle  le  plus  souvent  de  leur  position  même.  — Parfois  le  rythme  peut  être  un  peu  moins  simple,  deux syllabes  brèves  jouant  le  rôle  d'une  longue,  etc.
+est  en  partie  détei'minée  par  un  principe  rythmique.  Les syllabes  fortes  et  faibles  alternent  d'une  manière  assez régulière.  Si  dans  un  groupe  de  trois  syllabes  la  troisième est  forte,  nous  pouvons  être  à  peu  près  sûrs  que  la  première est  plus  forte  que  la  deuxième,  à  moins  qu'il  n'y  ait quelque  raison  particulière  d'appuyer  sur  la  deuxième;  c'est ce  qui  a  lieu  dans  les  groupes  animal,  voulez -vous,  tu comprends,  Constantinople,  Nabucodowsor.  Ça  nous  dispense de  représenter  les  degrés  intermédiaires,  dont  la  force  relative découle  le  plus  souvent  de  leur  position  même.  —
+Parfois  le  rythme  peut  être  un  peu  moins  simple,  deux syllabes  brèves  jouant  le  rôle  d'une  longue,  etc.
 
 63]  Or,  l'oreille  et  l'esprit  ont  une  tendance  naturelle à  grouper  les  parties  moins  fortes  autour  des  parties  plus fortes.  Quoique  dans  la  phrase,  L'animal  qui  s'enfuit  en courant,  il  n'y  ait  aucune  interruption,  nous  l'entendons volontiers  comme  si  elle  était  divisée  en  trois  parties:
 L'animal     qui  s'enfidt     en  courant.
@@ -884,9 +901,11 @@ porter  sur  une  des  deux  syllabes  précédentes.    Ainsi  on  a
 
 en  Italien:  vir'tù  Vertu';  a' more  '^ amour';  a' mobile ^aimable';  pren'devano  'ils  prenaient';
 
-en  Espagnol:  a 'mor 'amour';  a'mi^o 'ami';  'arholes ' arbres '  ;
+en  Espagnol:  a 'mor 'amour';  a'mi^o 'ami';  'arholes
+' arbres '  ;
 
-en  Portugais:  a'mor  'amour';  a'migo  'ami';  le'gitimo 'légitime'.
+en  Portugais:  a'mor  'amour';  a'migo  'ami';  le'gitimo
+'légitime'.
 
 Le  même  genre  d'accentuation  se  retrouve  dans  les autres  langues  romanes,  et  même  dans  les  patois  de  la
 France   du  Midi;   ainsi   en  Béarnais:
@@ -921,10 +940,12 @@ sans    grand    changement    à  la  plupart    des   autres  langues
 
 GROUPES  D'INTENSITÉ  31
 
-germaniques:  Néerlandais,  Danois,  Norvégien,  Suédois.  — En  Islandais,  il  y  a  une  petite  dififérence;  les  préfixes sont  accentués,  c'est  donc  toujotirs  la  première  syllabe  qui
+germaniques:  Néerlandais,  Danois,  Norvégien,  Suédois.  —
+En  Islandais,  il  y  a  une  petite  dififérence;  les  préfixes sont  accentués,  c'est  donc  toujotirs  la  première  syllabe  qui
 est  forte:  fyrirgefa  ('feirer^jEIva)   'pardonner'.
 
-78]  L'Anglais  occupe  une  place  à  part  parmi  les  langues germaniques,  à  cause  du  très  grand  nombre  de  mots d'origine  française  qui  ont  été  ajoutés  au  vocabulaire primitif  des  mots  anglo-saxons.  Pour  ces  derniers,  c'est bien  la  règle  germanique  qui  prévaut:  ainsi  earth,  'eartJily, 'earihy,  'earthen-ware^  to  un'earth  —  y  compris  l'accentuation du  déterminant  dans  les  mots  comme  'tvind-mill, 'house-top-  y  compris  aussi  la  non-accentuation  des  préfixes dans  les  mots  comme  be' corne,  for'give.  La  principale différence  est  que  les  mots  anglais  sont  en  général  plus courts,  de  sorte  qu'il  y  a  un  grand  nombre  de  monosyllabes accentués.
+78]  L'Anglais  occupe  une  place  à  part  parmi  les  langues germaniques,  à  cause  du  très  grand  nombre  de  mots d'origine  française  qui  ont  été  ajoutés  au  vocabulaire primitif  des  mots  anglo-saxons.  Pour  ces  derniers,  c'est bien  la  règle  germanique  qui  prévaut:  ainsi  earth,  'eartJily, 'earihy,  'earthen-ware^  to  un'earth  —  y  compris  l'accentuation du  déterminant  dans  les  mots  comme  'tvind-mill,
+'house-top-  y  compris  aussi  la  non-accentuation  des  préfixes dans  les  mots  comme  be' corne,  for'give.  La  principale différence  est  que  les  mots  anglais  sont  en  général  plus courts,  de  sorte  qu'il  y  a  un  grand  nombre  de  monosyllabes accentués.
 
 79]  Mais,  d'autre  part,  les  mots  d'origine  française  ont en  général  conservé  leur  accentuation;  ou  bien,  ils  ont plus  ou  moins  rapproché  l'accent  du  commencement  du mot,  mais  sans  aboutir  a  un  système  uniforme.  On  a  ainsi plusieurs  mots  de  la  même  famille  accentués  différemment: 'admirable,  ad' mire,  admi' ration  (tous  les  mots  en  -ation sont  accentués  sur  l'avant -dernière).  Dans  certains  cas un  nom  et  un  verbe  de  la  même  famille  se  distinguent essentiellement  par  l'accent:  'rebel  'rebelle',  re'bel  'se  révolter'. —  Toutefois,  pour  les  dérivés  formés  des  mots français  par  des  procédés  anglais,  la  règle  germanique reparaît:  de  ad 'mire  on  forme  ad'miring-^  de  joy ,  'joyful, 'joyfuHy,  'joyless,  en' joy ^  et  même  'joyons^  quoique  ce  mot soit  dérivé  du  Français  joyeux.
 
@@ -943,14 +964,16 @@ exprime    cette   idée.     Il  en   résulte   des  accents  renforcés:
 
 Ce  n'est  pas  "toi  qui  as  fait  ça,  c'est  "moi.
 
-Ce  jeune  homme,  pour  moi,  c'est  le  "frère  entre  les "frères.
+Ce  jeune  homme,  pour  moi,  c'est  le  "frère  entre  les
+"frères.
 
 Parfois    aussi    il    peut    en    résulter    un    déplacement
 d'accent,  si,  dans  un  mot  de  plusieurs  syllabes,  une  syllabe
 autre   que  la  dernière  paraît  plus  importante:
 Il  faudra  se  "soumettre  ou  se  "démettre.
 
-De  même  un  mot,  normalement  faible  dans  un  groupe de  foi'ce,  peut  devenir  fort:
+De  même  un  mot,  normalement  faible  dans  un  groupe
+de  foi'ce,  peut  devenir  fort:
 C'est  "très  bien.
 C'est  la  "même  personne.
 C'est  "pas  vrai,  ce  que  tu  dis  là.
@@ -1001,7 +1024,8 @@ GROUPES  D'INTENSITÉ  35
 
 88]  L'accent  déplacé  étant  plus  fort  que  l'accent  normal, se  remarque  plus.  Aussi  des  étrangers,  dont  l'observation n'est  pas  corrigée  par  le  sens  linguistique,  ont  pu  croire que  l'accent  français  porte  ordinairement  sur  la  première syllabe.
 
-89]  Il  y  a  encore,  en  Français,  un  autre  mode  de  renforcement, qui  consiste  à  prononcer  également  fortes  toutes les  syllabes  du  mot  important  (comme  dans  l'Anglais 'ioi'Jcnown):  Avant  tout,  il  te  faut  'tra'vaïl'ler.
+89]  Il  y  a  encore,  en  Français,  un  autre  mode  de  renforcement, qui  consiste  à  prononcer  également  fortes  toutes les  syllabes  du  mot  important  (comme  dans  l'Anglais
+'ioi'Jcnown):  Avant  tout,  il  te  faut  'tra'vaïl'ler.
 
 Ce  système  est  bien  plus  rarement  employé.
 
@@ -1024,7 +1048,8 @@ est  laissé   libre  à  la  recherche  inconsciente   du  rhytme.
 
 94]  Ce  principe  a  une  grande  iniiuence  en  Fi-anyais.
 Comparez  les  deux  phrases,  l'ami  de  Pierre^  et  l'ami  d'Alfred.
-Elles  sont  tout  à  fait  semblables  au  point  de  vue  logique, et  il  semble  que  dans  toutes  les  deux,  le  groupe  l'ami devrait  se  prononcer  (-la'mi  ).  Mais  dans  la  première, Pierre  se  prononce  fort,  et  le  principe  rhytmique  intervient, qui  pousse  à  prononcer  (-^la-lllï(l'pJ£ir)  comme  (-^a-lli'mal).
+Elles  sont  tout  à  fait  semblables  au  point  de  vue  logique, et  il  semble  que  dans  toutes  les  deux,  le  groupe  l'ami devrait  se  prononcer  (-la'mi  ).  Mais  dans  la  première,
+Pierre  se  prononce  fort,  et  le  principe  rhytmique  intervient, qui  pousse  à  prononcer  (-^la-lllï(l'pJ£ir)  comme  (-^a-lli'mal).
 Souvent  alors  on  prend  un  moyen  terme  et  on  prononce les  deux  premières  syllabes  a  peu  près  égales.  Dans  la deuxième  phrase  au  contraire  on  dit  nettement  (-la'lïli-dal-
 'frsd).     De  même,  le  roi  Jean,  le  roi   Guillaume.
 
@@ -1080,7 +1105,10 @@ TJie  'woods  are  'wrapt  in  'deeper  'brown,
 The  'owl  a'wdkens  'from  her  'delî,
 TJie  'fox  is  'heard  u'pon  the  'fell.        „^  ^
 
-'Tell  me  'not,  in  'mournful  'numbers, 'Life  is  'but  an  'empty  'dream; 'For  tJw  'soid  is  'dead  that  'slumhers. 'And  tJiings  'are  not  'wJiat  they  'seem.
+'Tell  me  'not,  in  'mournful  'numbers,
+'Life  is  'but  an  'empty  'dream;
+'For  tJw  'soid  is  'dead  that  'slumhers.
+'And  tJiings  'are  not  'wJiat  they  'seem.
 
 LoNGFELLOW.
 
@@ -1101,9 +1129,11 @@ Thomas  Mooee.
 
 40  DIVISIONS  DU  LANGAGE
 
-I  hâve  'read,  in  sonie  'old  'marvelloiis  'iale, Some  'legend  'strange  and  'vague,
+I  hâve  'read,  in  sonie  'old  'marvelloiis  'iale,
+Some  'legend  'strange  and  'vague,
 
-That  a  'midnight  'liost  of  'spectres  'pale Be'leaguered  the  'ivalls  of  'Pragne.
+That  a  'midnight  'liost  of  'spectres  'pale
+Be'leaguered  the  'ivalls  of  'Pragne.
 
 LONGFELLOW.
 
@@ -1126,7 +1156,14 @@ bCHILLER.
 Notons  l'absolue  indifférence  du  nombre  des  syllabes faibles,  dans  le  vieux  vers  épique  ressuscité  avec  tant d'éclat  par  W.  JorJian:
 
 Da  'hog  sich  der  'banm,  der  'saal  er'bebte:
-Auf  die  'dielen  des  'daches  'stUrzten  ' donner nd 'Asie  der  'eiche;  ein  'adler  'schwang  sich ' Kreischend  em'por  aus  der  'oberen  'brone, Als  'stiirze  den  'sfamm  ein  'plôtzlicher  'sturmuind: 'Qualmender  'ranch  ent'quoU  der  'rinde Mit  'lantem  ge'zisch,  und  'leuchtend  'ztickte, Ent'rissen  dem  'bamn,  in  der  'rechten  'Sigmunds Die  ge'waltige  'tvaffe  des  'Tconigs  von  'Walhall.
+Auf  die  'dielen  des  'daches  'stUrzten  ' donner nd
+'Asie  der  'eiche;  ein  'adler  'schwang  sich
+' Kreischend  em'por  aus  der  'oberen  'brone,
+Als  'stiirze  den  'sfamm  ein  'plôtzlicher  'sturmuind:
+'Qualmender  'ranch  ent'quoU  der  'rinde
+Mit  'lantem  ge'zisch,  und  'leuchtend  'ztickte,
+Ent'rissen  dem  'bamn,  in  der  'rechten  'Sigmunds
+Die  ge'waltige  'tvaffe  des  'Tconigs  von  'Walhall.
 
 105]  En  Français,  nous  sommes  habitués  par  la  prosodie traditionnelle  à  considérer  les  vers  comme  formés  d'un nombre  fixe  de  syllabes,  sans  qu'il  soit  question  d'une alternance  des  fortes  et  des  faibles.-')  Mais  un  peu  d'observation suffit  pour  nous  faii-e  reconnaître,  que  ce  nombre
 
@@ -1142,7 +1179,9 @@ parfois  séparées  par  des  arrêts  plus   ou  moins  longs.
 cause  le  rbytme.     Ex.:
 
 Oui,  je  riens  dans  son  'temple  ado' ver  l'Eter'nél;
-Je  'viens,  selon  Vu' sage  antique  et  solennel, Célé'hrer  avec  'vous  la  fameuse  jour' née 'Où  sur  le  mont  Si'na  la  'loi  nous  fut  don' née.
+Je  'viens,  selon  Vu' sage  antique  et  solennel,
+Célé'hrer  avec  'vous  la  fameuse  jour' née
+'Où  sur  le  mont  Si'na  la  'loi  nous  fut  don' née.
 
 Racine.
 
@@ -1155,7 +1194,8 @@ Ce  tait  sous  des  "hai'llons  que  "bat'taient  des  cœurs
 
 Baebiek.
 
-107]  Quand  le  nombre  des  syllabes  fortes  dans  un  vers  est supérieur  ou  inférieur  à  celui  des  vers  voisins,  on  doit  le considérer  comme  ayant  un  mètre  différent,  quand  même  il a  le  nombre  réglementaire  de  syllabes  écrites  ou  prononcées: 'Dieu!  le  pi' lot  e  a  cri'é:  Sainte-Hé'lène, Et  voilà  'donc  où  languit  le  hé'ros.
+107]  Quand  le  nombre  des  syllabes  fortes  dans  un  vers  est supérieur  ou  inférieur  à  celui  des  vers  voisins,  on  doit  le considérer  comme  ayant  un  mètre  différent,  quand  même  il a  le  nombre  réglementaire  de  syllabes  écrites  ou  prononcées: 'Dieu!  le  pi' lot  e  a  cri'é:  Sainte-Hé'lène,
+Et  voilà  'donc  où  languit  le  hé'ros.
 
 BÉRAiJGER.
 
@@ -1170,11 +1210,16 @@ ne   sait  pas  sur  quoi  il  repose.
 
 109]  En  Italien,  on  trouve  à  peu  de  chose  près  le  rhytme tel  qu'il  devait  exister  en  Français  du  temps  où  on  prononçait tous  les  ^c  muets';  c'est-à-dire,  qu'il  y  a  un  nombre de  syllabes  à  peu  près  fixe,  et  une  distribution  à  peu  près régulière  d'un  nombre  fixe  d'accents:
 
-'Oh!  quante  'volte  al  'tacito Mo'rir  d'un  'giorno  i'nerte, Chi'nati  i  'rai  ful'minei, Le  'braccia  al  'sen  con'serte, 'SteUe,  e  dei  'di  che  'furono
+'Oh!  quante  'volte  al  'tacito
+Mo'rir  d'un  'giorno  i'nerte,
+Chi'nati  i  'rai  ful'minei,
+Le  'braccia  al  'sen  con'serte,
+'SteUe,  e  dei  'di  che  'furono
 
 L'as'salse  il  sovve'nir.  Manzoni.
 
-Il  en  est  à  peu  près  de  même  en  Espagnol  et  en Portugais.
+Il  en  est  à  peu  près  de  même  en  Espagnol  et  en
+Portugais.
 
 2"  SYLLABES.
 
@@ -1307,7 +1352,8 @@ tyran  tira,  tirant  ti'l'â;   couvent  kuvâ,  couvant  ku'vâ.
 
 130]  Syllabes  filiales.  —  En  syllabe  finale  ouverte,  la voyelle  est  toujours  brève,  quelque  soit  la  manière  dont elle  s'écrit:  pas  pa,  tôt  to,  boue  bu,  ami  ou  atnie  ami, licée  lise.
 
-C'est  la  prononciation  de  Paris,  et  celle  de  tout  le Nord  de  la  France,  je  ci'ois,  en  dehors  des  patois.  Ailleurs, notamment  dans  la  Suisse  romande  et  en  Belgique,  les voyelles  autrefois  suivies  d'un  9  sont  restées  longues;  venue, amie,  boue,  fermée,  se  prononcent  T9nyi ,  auiil ,  l)u:,  fsrniei, ou  même  T8nyq,  aillij,  Mw,  fsrmei,  et  se  distinguent nettement  de  venu,  ami,  bout,  ferme.  Dans  la  déclamation, on  fait  parfois  de  même  à  Paris.
+C'est  la  prononciation  de  Paris,  et  celle  de  tout  le
+Nord  de  la  France,  je  ci'ois,  en  dehors  des  patois.  Ailleurs, notamment  dans  la  Suisse  romande  et  en  Belgique,  les voyelles  autrefois  suivies  d'un  9  sont  restées  longues;  venue, amie,  boue,  fermée,  se  prononcent  T9nyi ,  auiil ,  l)u:,  fsrniei, ou  même  T8nyq,  aillij,  Mw,  fsrmei,  et  se  distinguent nettement  de  venu,  ami,  bout,  ferme.  Dans  la  déclamation, on  fait  parfois  de  même  à  Paris.
 
 DURÉE  49
 
@@ -1377,7 +1423,8 @@ d0'  fwa.
 
 135]  Autrement,  il  y  a  analogie  entre  les  cas  où  la voyelle  est  longue  en  syllabe  initiale  ou  médiale,  et  en syllabe  finale.  Les  voyelles  0,  J0f,  5,  fi,  S,  ÔB,  sont  toujours demi-longues  en  syllabe  non  finale  ouverte:  AaMfeMrhO'toeir, queuter  kjB^'te,  longueur  IS'goeir,  lancer  lÛ'Se.  —  a  aussi est  presque  toujours  demi-long,  6  très  souvent;  l)âton  btt'tS, cliâteau  Jtt'to,  maçon  lUa'SÔ,  gémir  je'miir.  Les  consonnes V,  Z,  5,  r,  sont  souvent  allongeantes:  raison  r£'z5, léger  le'je,  Paris  pa'ri,  pourrir  pu'riir,  guéri  ge'ri, curé  kyre.
 
-136]  Une  voyelle,  longue  en  syllabe  finale,  conserve  le plus  souvent  la  durée  demi-longue  en  syllabe  non  finale; ainsi  on  dit  aimer  E'me  comme  5  Sim,  couler  ku'le comme  58  kuil,  baisser  bS'Se  comme  39  bSIS,  etc.  — Mais  il  arrive  aussi  que  la  voyelle  est  abrégée:  courir kuriir  malgré  39  kuir.  Ceci  a  lieu  souvent  quand  la voyelle  de  la  syllabe  finale  est  allongée  par  3  ^t  sur-
+136]  Une  voyelle,  longue  en  syllabe  finale,  conserve  le plus  souvent  la  durée  demi-longue  en  syllabe  non  finale; ainsi  on  dit  aimer  E'me  comme  5  Sim,  couler  ku'le comme  58  kuil,  baisser  bS'Se  comme  39  bSIS,  etc.  —
+Mais  il  arrive  aussi  que  la  voyelle  est  abrégée:  courir kuriir  malgré  39  kuir.  Ceci  a  lieu  souvent  quand  la voyelle  de  la  syllabe  finale  est  allongée  par  3  ^t  sur-
 tout   par  j;    courage   kliraij,    mais    courageux    kura30;
 
 DURÉE  51
@@ -1421,7 +1468,8 @@ nous  les  représentons  par  ei,   OU.
 
 En  outre,  toute  voyelle  anglaise  accentuée  suivie de  J  est  longue.
 
-142]  Les  règles  que  nous  venons  de  donner  sont  encore compliquées  par  l'influence  des  consonnes  suivantes.  En Anglais,  les  consonnes  vocaliques  ont  un  pouvoir  allongeant, les  consonnes  soufflées  un  pouvoir  abrégeant.  Il  s'ensuit qu'une  voyelle,  qui,  autrement,  serait  brève,  devient  moyenne, quand  elle  est  suivie  d'une  consonne  vocalique:  hit  bit, hid  bi'd;  let  Ist  'laisser',  leacl  IS'd  'plomb';  bat  bat  'cbauvesouris',  had  ba'd  'mauvais'.  D'autre  part,  les  voyelles  qui, autrement,  seraient  longues,  deviennent  moyennes  devant une  consonne  soufflée:  wreathe  rild  'tresser',  wreafh  ri'6 'couronne';  Jialve  haiv  'partager',  Jialf  htt'f  'moitié'.  — Les  diphtongues,  elles  aussi,  sont  plus  longues  devant vocalique  que  devant  soufflée.
+142]  Les  règles  que  nous  venons  de  donner  sont  encore compliquées  par  l'influence  des  consonnes  suivantes.  En
+Anglais,  les  consonnes  vocaliques  ont  un  pouvoir  allongeant, les  consonnes  soufflées  un  pouvoir  abrégeant.  Il  s'ensuit qu'une  voyelle,  qui,  autrement,  serait  brève,  devient  moyenne, quand  elle  est  suivie  d'une  consonne  vocalique:  hit  bit, hid  bi'd;  let  Ist  'laisser',  leacl  IS'd  'plomb';  bat  bat  'cbauvesouris',  had  ba'd  'mauvais'.  D'autre  part,  les  voyelles  qui, autrement,  seraient  longues,  deviennent  moyennes  devant une  consonne  soufflée:  wreathe  rild  'tresser',  wreafh  ri'6 'couronne';  Jialve  haiv  'partager',  Jialf  htt'f  'moitié'.  — Les  diphtongues,  elles  aussi,  sont  plus  longues  devant vocalique  que  devant  soufflée.
 
 143]  Remarque.  —  La  durée  des  voyelles  dans  la prononciation  américaine  suit  des  règles  toutes  différentes.
 
@@ -1480,11 +1528,14 @@ la  détente.    (Voir  au  chapitre  des  sons  transitoires.)
 56  DIVISIONS  DU  LANGAGE
 
 151]  Les  consonnes  doubles  se  rencontrent  assez  fréquemment en  Français,  soit  dans  des  mots  savants  comme illégal  illégal,  Anna  anna^);  soit  dans  des  formes  grammaticales comme  je  mourrai  5amiirre,  nous  croyions  nukl'wajjS, ou  dans  des  contractions  comme  netteté  nstte,  Ja- dedans laddfi;  soit  dans  des  rencontres  de  mots  comme  clic  lit slli,  ça  ne  coupe  pas  sankuppa,  ils  montent  tous  imSttuis.
-Le  redoublement  des  consonnes,  quand  il  a  lieu  en Français,  est  très  marqué,  et  c'est  un  des  points  sur  lesquels  il  faut  attirer  l'attention  des  étrangers.
+Le  redoublement  des  consonnes,  quand  il  a  lieu  en
+Français,  est  très  marqué,  et  c'est  un  des  points  sur  lesquels  il  faut  attirer  l'attention  des  étrangers.
 
 152]  Quand  on  parle  sous  l'influence  d'une  forte  émotion, il  arrive  constamment  qu'on  allonge  ou  qu'on  redouble une  consonne  habituellement  simple:  allons  boni  al51)'b5; c'est  dvsolantl  SSd'dezolÛ.  Même  sans  émotion  le  pronom  h\ entre  deux  voyelles,  se  prononce  souvent  11:  Je  l'ai  vu jalleTy,  notis  l'avons  dit  niillaTÔdi.
 
-153]  En  Anglais,  les  consonnes  doubles  sont  plus  rares qu'en  Français.  On  les  trouve  dans  quelques  mots  savants comme  illégal  iUiigl,  et  dans  quelques  mots  composés comme  miknoivn  AnilOUll  'inconnu',  unnatnral  Allliatjaral 'pas  naturel';  puis  dans  quelques  contractions  familières comme  probahly  probble  'probablement',  et  surtout  dans des  rencontres  de  mots  comme  some  more  SAm  IIIOIJ 'un  peu  plus',  a  good  deed  9  Qud  dild  'une  bonne  action'.
+153]  En  Anglais,  les  consonnes  doubles  sont  plus  rares qu'en  Français.  On  les  trouve  dans  quelques  mots  savants comme  illégal  iUiigl,  et  dans  quelques  mots  composés comme  miknoivn  AnilOUll  'inconnu',  unnatnral  Allliatjaral
+'pas  naturel';  puis  dans  quelques  contractions  familières comme  probahly  probble  'probablement',  et  surtout  dans des  rencontres  de  mots  comme  some  more  SAm  IIIOIJ
+'un  peu  plus',  a  good  deed  9  Qud  dild  'une  bonne  action'.
 
 154]  En  Allemand,  les  consonnes  doubles  sont  plus  rares encore.  On  les  trouve  dans  x\n  petit  nombre  de  mots composés  comme  unnotig  UlllljBf: tlk  'inutile',  scliifffahrt Jift'ftirt  'voyage  en  bateau';  et  dans  des  rencontres  de
 mots   comme    not  tun   noit  tuill  'faire  besoin',   lauf  fort
@@ -1930,7 +1981,8 @@ L'articulation  n'en  diffère  pas  sensiblement  d'une  langue à  une  autre.
 
 COÎ^SONNES  69
 
-Le  son  varie  selon  que  c'est  la  pointe  seule  de  la langue  qui  ferme  le  passage,  ou  la  pointe  et  une  partie de  la  face;  et  selon  le  point  précis  de  fermeture.  En Français,  du  moins  dans  la  prononciation  du  Nord,  on appuie  le  plus  souvent  la  pointe  contre  les  dents  d'en-bas, et  la  face  supérieure  contre  les  dents  d'en -haut  et  les gencives;  c'est  la  face  qui  ferme  le  passage.  En  Anglais, on  appuie  la  pointe  contre  les  gencives;  le  son  est  sensiblement différent.  En  Portugais  et  en  Islandais,  c'est la  pointe  seule  qui  agit  comme  en  Anglais:  mais  elle S'appuie  contre  les  dents.  En  Allemand,  l'articulation  paraît en  général  semblable  à  celle  du  Français,  sauf  que  le  point d'articulation  se  trouve  un  peu  plus  en  arrière,  ce  qui  n'a
+Le  son  varie  selon  que  c'est  la  pointe  seule  de  la langue  qui  ferme  le  passage,  ou  la  pointe  et  une  partie de  la  face;  et  selon  le  point  précis  de  fermeture.  En Français,  du  moins  dans  la  prononciation  du  Nord,  on appuie  le  plus  souvent  la  pointe  contre  les  dents  d'en-bas, et  la  face  supérieure  contre  les  dents  d'en -haut  et  les gencives;  c'est  la  face  qui  ferme  le  passage.  En  Anglais, on  appuie  la  pointe  contre  les  gencives;  le  son  est  sensiblement différent.  En  Portugais  et  en  Islandais,  c'est la  pointe  seule  qui  agit  comme  en  Anglais:  mais  elle
+S'appuie  contre  les  dents.  En  Allemand,  l'articulation  paraît en  général  semblable  à  celle  du  Français,  sauf  que  le  point d'articulation  se  trouve  un  peu  plus  en  arrière,  ce  qui  n'a
 guère   d'importance.
 
 187]  La  plosive  palatale  C  j  ne  se  trouve  pas  en  Français littéraii'e  ;  on  peut  l'entendre  dans  la  prononciation  populaire à  l'Ouest  de  Paris,  où  elle  remplace  souvent  k  ^  devant les  voyelles  d'avant;  une  oreille  mal  exercée  croit  alors entendre  tç,  dj  ou  tf,  dj,  et  c'est  ce  qu'on  cherche  à exprimer  en  écrivant  tiense,  tiuré,  litieur,  guieic,  pour  quinze, curé,  liqueur.  Dieu:  ces  formes  représentent  CSIZ,  Cyire, licœir,  J0.  —  Cette  consonne  est  assez  difficile  à  prononcer quand  on  n'en  a  pas  l'habitude;  on  y  arrive  en tenant  la  pointe  de  la  langue  baissée,  par  exemple  avec un  crayon,  et  en  essayant  d'articuler  t  d.  —  On  rencontre cette  consonne  dans  les  patois  de  diverses  parties  de  la France:  Ezy-sur-Eure  baco  ^bateau',  rijO  ^rideau';  Foûgerolles  pWEIC  'porte',  kwEj  'corde';  etc.  —  et  dans  diverses langues  étrangères:  Croate  woc  noi C  'nuit',  Hongrois  Magyar
@@ -1964,7 +2016,8 @@ Nasales.
 
 Aussi  la  plupart  des  langues  n'ont  régulièrement  que les  nasales  vocaliques:  ce  qu'on  entend  alors,  c'est  le  son de  la  voix,  modifié  par  la  résonance  du  nez,  et  accompagné d'un  léger  frottement  et  d'une  légère  explosion.  Les  nasales soufflées  ne  se  trouvent  dans  ces  langues  que  dans  des cas  tout-à-fait  exceptionnels.  —  Ceci  s'applique,  pour  des raisons  analogues,  aux  autres  consonnes  dites  liquides.
 
-Parmi  les  langue?  qui  possèdent,  régulièrement,  des  liquides soufflées,  il  faut  citer  l'Islandais,  dans  des  mots  comme hnakl'ur  ''selle',  IdaÔa  'charger',  hrînçiur  'anneau',  et  le  Gallois, dans  des  mots  comme  mhen  'ma  tête',  nhad  'mon  père', Llandrindod,  etc.
+Parmi  les  langue?  qui  possèdent,  régulièrement,  des  liquides soufflées,  il  faut  citer  l'Islandais,  dans  des  mots  comme hnakl'ur  ''selle',  IdaÔa  'charger',  hrînçiur  'anneau',  et  le  Gallois, dans  des  mots  comme  mhen  'ma  tête',  nhad  'mon  père',
+Llandrindod,  etc.
 
 Quoique  les  nasales  sonnent  tout  autrement  que  les plosives,  on  voit  que  leur  mode  de  formation  s'en  rapproche beaucoup,  puisque  la  seule  différence,  c'est  l'ouverture  du nez.  Aussi,  si  on  essaye  de  prononcer  une  nasale  en  se bouchant  le  nez,  on  prononce  presque  la  plosive  correspondante (non  pas  tout-à-fait,  car  la  résonance  nasale  existe en  partie):  mon  ami  iu5nami  devient  presque  Ibodabi, un  homme  œildlll  devient  presque  œdoli).  La  même  chose
 arrive   quand  on   est  enrhtmié:  on  dit  Jsificirybe.
@@ -1982,7 +2035,8 @@ de  même  souvent  lehen  leilbm  au  lieu  de  le:  ban  ou  leibll.
 
 I  I
 
-193]  La  nasale  linguale  n  correspond  exactement,  en Français,  à  t  d.  La  soufflée  n  existe  dans  une  prononciation rapide  avant  une  soufflée  à  l'initiale:  je  ne  sais pas  nsepa  ou  tsepa.  Partout  ailleurs  on  a  n:  nord  llOir, aune  Oin.
+193]  La  nasale  linguale  n  correspond  exactement,  en
+Français,  à  t  d.  La  soufflée  n  existe  dans  une  prononciation rapide  avant  une  soufflée  à  l'initiale:  je  ne  sais pas  nsepa  ou  tsepa.  Partout  ailleurs  on  a  n:  nord  llOir, aune  Oin.
 
 Dans  la  plupart  des  autres  langues,  11  correspond
 aussi   exactement  à  t  d;    ainsi    en  Anglais  il  se  prononce
@@ -2040,11 +2094,13 @@ n  est  facile  de  fonner  une  consonne  latérale  labiale,  mais elle  n'est
 198]  La  latérale  linguale  1  correspond  en  général  exactement à  t  d.  C'est  ce  qui  a  lieu  en  Français,  en  Anglais, en  Allemand.  Les  deux  1  Français  et  Anglais  sont  nettement distincts  Fun  de  l'autre,  surtout  à  la  finale,  où  la difierence  est  beaucoup  plus  sensible  que  pour  t.  On  peut l'exprimer  en  écrivant  1h  et  l-i.  —  Mais  le  1  portugais ne  correspond  pas  au  t  d  de  la  même  langue:  il  vaut  1h et  est  sensiblement  semblable  au  1  anglais.  Le  1  hollandais, et  le  1  de  différents  patois  allemands,  sont  aussi  sem-
 blables  au  1   anglais.
 
-En  Français,  1  final  est  dévocalisé  après  une  consonne —  complètement  après  une  soufflée,  plus  ou  moins aussi  après  une  vocalique,  de  manière  à  ne  pas  faire  syllabe: peuple  pœpl,  table  tabl.  C'est  une  difficulté  pour  les Anglais  qui  sont  habitués  à  dire  piipl,  teibl;  et  d'autre  part la  prononciation  Anglaise  est  difficile  poixr  les  Français.  • — Dans  un  parler  rapide,  1  peut  aussi  se  trouver  en  tête d'un  groupe,  devant  consonne.
+En  Français,  1  final  est  dévocalisé  après  une  consonne —  complètement  après  une  soufflée,  plus  ou  moins aussi  après  une  vocalique,  de  manière  à  ne  pas  faire  syllabe: peuple  pœpl,  table  tabl.  C'est  une  difficulté  pour  les
+Anglais  qui  sont  habitués  à  dire  piipl,  teibl;  et  d'autre  part la  prononciation  Anglaise  est  difficile  poixr  les  Français.  • — Dans  un  parler  rapide,  1  peut  aussi  se  trouver  en  tête d'un  groupe,  devant  consonne.
 
 Dans  les  mots  comme  peuple,  table,  1  redevient  vocalique si  une  voyelle  suit  immédiatement:  la  table  est  prête  latablsprsit.  —  Si  c'est  une  consonne  qui  suit  immédiatement,  on intercale  a,  ou  bien  on  supprime  1:  le  peuple  français  lapœpl» frôss;  boucle  d'oreille  bukla  dors:.)  ou  biik  dorsij.  —  Le  1 soufflé  ne  se  trouve  guère  qu'à  la  fin  d'un  groupe.
 
-199]  La  latérale  palatale  É^  n'existe  pas  dans  le  Français du  Nord;  c'est  le  ^l  mouillé'  des  Français  du  Midi  et  des Suisses  romands,  qui  prononcent  œil  œj£,  briller  brij£e, vieillard  VJSjÇair.  Dans  la  France  du  Nord,  jt  a  été régulièrement  remplacé  par  j  (par  1  en  Picardie);  même les  personnes  qui  essayent  de  prononcer  ^l  mouillé'  y réussissent  le  plus  souvent  mal  et  disent  œlj,  brilje, YJSljair.  C'est  en  effet  un  son  difficile  à  acquérir;  on  y arrive  en  tenant  la  pointe  de  la  langue  baissée  (sans avancer  le  fond)  pendant  qu'on  essaye  d'articuler  1.
+199]  La  latérale  palatale  É^  n'existe  pas  dans  le  Français du  Nord;  c'est  le  ^l  mouillé'  des  Français  du  Midi  et  des Suisses  romands,  qui  prononcent  œil  œj£,  briller  brij£e, vieillard  VJSjÇair.  Dans  la  France  du  Nord,  jt  a  été régulièrement  remplacé  par  j  (par  1  en  Picardie);  même les  personnes  qui  essayent  de  prononcer  ^l  mouillé'  y réussissent  le  plus  souvent  mal  et  disent  œlj,  brilje,
+YJSljair.  C'est  en  effet  un  son  difficile  à  acquérir;  on  y arrive  en  tenant  la  pointe  de  la  langue  baissée  (sans avancer  le  fond)  pendant  qu'on  essaye  d'articuler  1.
 
 76     •  ETUDE  DES  SONS
 
@@ -2095,7 +2151,8 @@ Le  son  r  était  autrefois  seul  employé  en  France.
 Ce  sont,  paraît -il,  les  ^Précieuses'  du  17'^  siècle  qui  ont mis  R  à  la  mode,  dans  le  but  de  se  distinguer  du  vulgaire.
 Il  ne  semble  pas,  pourtant,  qu'elles  l'aient  inventé:  c'est plutôt  un  défaut  de  prononciation  qui  a  une  tendance  à se  produire  dans  les  villes,  et  que  les  Précieuses  ont  affecté d'imiter.  En  tout  cas,  la  mode  s'est  répandue  à  tel  point qu'aujoui'd'hui  r  est  presque  inconnu  dans  les  grandes villes,  surtout  à  Paris;  seuls,  les  chanteurs,  les  orateurs, les  acteurs  le  préfèrent  comme  plus  sonore,  plus  harmonieux et  moins  fatiguant  pour  la  gorge.
 
-•  Dans  les  campagnes,  déjà  à  5  lieues  à  l'Ouest  de Paris,  et  dans  les  petites  villes,  1*  est  presque  seul  en usage;  en  somme,  je  crois  que  c'est  le  son  employé  par la  grande  majorité  des  Français,  surtout  hommes.
+•  Dans  les  campagnes,  déjà  à  5  lieues  à  l'Ouest  de
+Paris,  et  dans  les  petites  villes,  1*  est  presque  seul  en usage;  en  somme,  je  crois  que  c'est  le  son  employé  par la  grande  majorité  des  Français,  surtout  hommes.
 
 Au  point  de  vue  de  la  voix  et  du  souffle,  R  est traité  en  Français  exactement  comme  r.
 
@@ -2122,13 +2179,16 @@ et  en  Arabe,   un  R   soufflé   a   remplace   parfois  X  ou  H.
 
 le  passage  de  l'air,  mais  une  fois  seulement;  le  son  qui résulte  fait  l'effet  d'une  plosive  très  molle,  ou  d'un  intermédiaire entre  plosive,  latérale  et  roulée.
 
-207]  La  semi-roulée  linguale  i  se  trouve  parfois  en Français  comme  remplaçant  de  r  entre  voyelles:  âizt  pour arSt.  D'autres  fois,  dans  une  prononciation  nonchalante, il  peut  remplacer  d  ou  D;  j'ai  entendu  YaJ5  pour  va  donc!\ et  à  la  station  de  la  Porte- Maillot -Neuilly  (Paris),  on peut  entendre  crier  pdRtmajeiil.
+207]  La  semi-roulée  linguale  i  se  trouve  parfois  en
+Français  comme  remplaçant  de  r  entre  voyelles:  âizt  pour arSt.  D'autres  fois,  dans  une  prononciation  nonchalante, il  peut  remplacer  d  ou  D;  j'ai  entendu  YaJ5  pour  va  donc!\ et  à  la  station  de  la  Porte- Maillot -Neuilly  (Paris),  on peut  entendre  crier  pdRtmajeiil.
 
-C'est  ce  i  qui  existe  régulièrement  à  côté  de  1*  dans le  Français  du  Sud -Ouest,  en  Espagnol  et  en  Portugais (§  202).
+C'est  ce  i  qui  existe  régulièrement  à  côté  de  1*  dans le  Français  du  Sud -Ouest,  en  Espagnol  et  en  Portugais
+(§  202).
 
 En  Anglais  du  Sud,  1"  est  habituellement  remplacé par  .i  entre  deux  voyelles  dont  la  première  est  brève: very  TSie,  tandis  qu'il  est  remplacé  par  J  dans  d'autres positions  (§  218).  En  Anglais  d'Amérique,  t  entre  deux voyelles  brèves  passe  souvent  à  i:  cottage  kûàcdg.
 
-En  Norvégien,  une  variété  de  j,  obtenue  en  relevant la  pointe  de  la  langue,  joue  un  grand  rôle  dans  la  prononciation populaire  de  l'Est;  elle  remplace  1  et  porte le  nom  bizarre  de  "l  épais'.  Ex.:  Olitt  'Olaf;  Siva 'le  fleuve'.
+En  Norvégien,  une  variété  de  j,  obtenue  en  relevant la  pointe  de  la  langue,  joue  un  grand  rôle  dans  la  prononciation populaire  de  l'Est;  elle  remplace  1  et  porte le  nom  bizarre  de  "l  épais'.  Ex.:  Olitt  'Olaf;  Siva
+'le  fleuve'.
 
 Ailleurs,  on  trouve  accidentellement  i  pour  d  entre voyelles,  par  exemple  en  Danois  Imn  du  khaill  'peux-tu?'
 
@@ -2165,7 +2225,8 @@ sonne  soufflée,   par  exemple  dans  poids  pwa,   quoi  kwa.
 
 Dans  le  Midi  de  la  France,  W  parait  remplacé  par un  U  consonant.
 
-W  n'existe  ni  en  Italien,  ni  en  Espagnol,  ni  en Allemand.
+W  n'existe  ni  en  Italien,  ni  en  Espagnol,  ni  en
+Allemand.
 
 En  Anglais,  au  contraire,  on  a  un  W  plus  consonantique  qu'en  Français,  et  qui  peut  être  vocalique  ou soufflé:  ivitch  witj*,  ivMch  Aiitf  (plus  souvent  liwitf).^) n  y  a  aussi  dévocalisation  partielle  après  les  consonnes soufflées,  comme  en  Français:  queen  kwilll.
 
@@ -2204,7 +2265,8 @@ comme   sel  S£l,   rosse  ras,   zèle  ZSl,    rose  l'OIZ.     Elle  ne
 
 84  ETUDE  DES  SONS
 
-présente  guère  de  difficultés  en  général;  cependant  les Allemands  du  Sud,  les  Scandinaves,  les  Espagnols,  ont quelque  peine  à  prononcer  le  Z  vocalique,  et  par  contre les  Allemands  du  Nord  ont  une  tendance  à  prononcer  Z pour  S  à  l'initiale.  En  outre,  les  peuples  qui  n'ont  pas de  J*  (Islandais,  Malgaches,  même  Espagnols),  ont  une tendance  à  remplacer  S  par  un  S^  formé  plus  en  arrière.
+présente  guère  de  difficultés  en  général;  cependant  les
+Allemands  du  Sud,  les  Scandinaves,  les  Espagnols,  ont quelque  peine  à  prononcer  le  Z  vocalique,  et  par  contre les  Allemands  du  Nord  ont  une  tendance  à  prononcer  Z pour  S  à  l'initiale.  En  outre,  les  peuples  qui  n'ont  pas de  J*  (Islandais,  Malgaches,  même  Espagnols),  ont  une tendance  à  remplacer  S  par  un  S^  formé  plus  en  arrière.
 
 En  Allemand,  S  et  Z  existent  tous  les  deux,  mais on  prononce  toujours  Z  a  l'initiale:  so  ZOI;  à  la  finale c'est  toujours  S,  car  l'Allemand  n'a  ni  plosives  ni  fricatives vocaliques  finales.  Les  Allemands  du  Sud  prononcent  S partout.  —  Mentionnons,  à  propos  de  S,  la  fréquence  du groupe  ts  (écrit  z)^  combinaison  très  intime  qu'on  trouve dans  les  mots  seit  tsciit,  zwei  tsuai,  etc.
 
@@ -2218,7 +2280,8 @@ z  n'existe  pas.     Le  S  espagnol  vaut  S  h.
 
 216]  La  deuxième  consonne,  J*  5,  se  forme  en  relevant les  côtés  de  la  langue  comme  pour  S  Z;  mais  au  lieu d'appuyer  la  pointe  contre  les  dents  d'en-bas,  on  l'approche, ainsi  qu'une  partie  de  la  face  supérieure,  des  gencives ou  même  du  palais  dur,  en  laissant  pour  l'air  un  passage plus  court  et  plus  large.  C'est  du  moins  la  formation la  plus  commune.
 
-On  trouve  cette  consonne  en  Français  dans  champ Jâ,  chou  J*U,  vache  vaj;  Jean  5Û,  joue  311,  cage  kai5.
+On  trouve  cette  consonne  en  Français  dans  champ
+Jâ,  chou  J*U,  vache  vaj;  Jean  5Û,  joue  311,  cage  kai5.
 Elle  est  souvent  accompagnée  d'un  léger  arrondissement des  lèvres.
 
 CONSONNES  85
@@ -2234,7 +2297,8 @@ Ce  Jh  reste  distinct  du  J*  ordinaire  :  scena  et  cena,  j^escr  et  pec
 
 En  Espagnol,  J"  n'existe  que  dans  la  combinaison  tJ*: mucJio  miltjb.  —  En  Portugais  J*  et  5  sont  fréquents.
 
-21 7J  La  troisième  consonne  6  5  se  distingue  des  deux précédentes  en  ce  qvie  le  rétrécissement  est  formé  par  la pointe  seule  de  la  langue,  la  face  supérieure  ne  jouant aucun  rôle  actif.  La  pointe  peut  se  placer  entre  les  dents ou  simplement  effleurer  les  dents  d'en  haut;  l'effet  est sensiblement  le  même.  Du  reste  cette  consonne  ressemble étonnamment  à  f  V.  Elle  n'est  pas  difficile  à  prononcer, malgré  un  préjugé  encore  courant  dans  les  écoles  de France:  il  suffit  de  fixer  la  pointe  de  la  langue  entre  les dents,  et  de  chasser  l'air  comme  si  on  voulait  dire  SZ. 6  0,  qui  n'existe  pas  en  Français  (abstraction  faite
+21 7J  La  troisième  consonne  6  5  se  distingue  des  deux précédentes  en  ce  qvie  le  rétrécissement  est  formé  par  la pointe  seule  de  la  langue,  la  face  supérieure  ne  jouant aucun  rôle  actif.  La  pointe  peut  se  placer  entre  les  dents ou  simplement  effleurer  les  dents  d'en  haut;  l'effet  est sensiblement  le  même.  Du  reste  cette  consonne  ressemble étonnamment  à  f  V.  Elle  n'est  pas  difficile  à  prononcer, malgré  un  préjugé  encore  courant  dans  les  écoles  de
+France:  il  suffit  de  fixer  la  pointe  de  la  langue  entre  les dents,  et  de  chasser  l'air  comme  si  on  voulait  dire  SZ. 6  0,  qui  n'existe  pas  en  Français  (abstraction  faite
 de  quelques   patois  Savoyards  et  Vaudois),   ni  en  Italien
 
 86  ETUDE  DES  SONS
@@ -2308,12 +2372,14 @@ Ce  ç^  ressemble  parfois  au  R  parisien.  Un  Espagnol  ma  une  fois deman
 
 90  ETUDE  DES  SONS
 
-exemple  en  Suisse.  Il  y  a  même  des  parties  de  l'Allemagne où  r  et  ^f  ou  ch  se  confondent:  hach  et  Barr  valent également  ban,  wagen  et  ivaaren  valent  V(L'B811.  En Hollandais  aussi,  ch  g  peuvent  se  prononcer  HB.
+exemple  en  Suisse.  Il  y  a  même  des  parties  de  l'Allemagne où  r  et  ^f  ou  ch  se  confondent:  hach  et  Barr  valent également  ban,  wagen  et  ivaaren  valent  V(L'B811.  En
+Hollandais  aussi,  ch  g  peuvent  se  prononcer  HB.
 
 Comme  son  régulier,  on  trouve  B  en  Danois,  dans ro  BO:,  tranquillité'.  Ce  B  est  très  faible  après  voyelle, et  peut  même  disparaître  en  laissant  seulement  une  modification de  la  voyelle.  Après  p  t  k,  il  est  complètement
 dévocalisé,  p.  e.  dans  jpr/s  imilS  '^prix',  tro  IhOI   'foi'.
 
-En  Arabe,  H  et  B  existent  comme  sons  réguliers, par  exemple  dans  Malifa  nalifa  lieutenant',  maghréb Iliaifr£l)  'occident'.  Parfois  il  y  a  un  peu  de  roulement, c'est  presque  HR;  parfois  aussi  B  se  forme  avec  fermeture presque  complète,  c'est  presque  G  (comparer  §  208).
+En  Arabe,  H  et  B  existent  comme  sons  réguliers, par  exemple  dans  Malifa  nalifa  lieutenant',  maghréb
+Iliaifr£l)  'occident'.  Parfois  il  y  a  un  peu  de  roulement, c'est  presque  HR;  parfois  aussi  B  se  forme  avec  fermeture presque  complète,  c'est  presque  G  (comparer  §  208).
 
 223]  La  fricative  laryngale  h  11  se  forme  entre  les  cordes vocales.  Lorsqu'on  prononce  h,  les  cordes  vocales  sont rapprochées  de  telle  manière  que  l'air  passe  avec  un  bruit de  frottement  plus  ou  moins  marqué.  Pour  fi,  semble-t-il, la  partie  antérieure  de  la  glotte  reste  ouverte,  de  telle manière  que  l'air  y  passe  avec  un  frottement  marqué,  tandis
 que   la  partie   postérieure  est  mise  en  vibrations  sonores.
@@ -2541,15 +2607,18 @@ L'Italien  la  possède  aussi  dans  Mtte  lîOtte,  corne  koime.
 En  Allemand  nous  avons  encore  6  long  et  6  bref: sohn  ZÔIll,  sonne  zbllO.  Mais  on  entend  aussi  prononcer
 ZdUd   avec  3  au  lieu  de  0.
 
-En  Anglais  01,  tendu  long,  n'existe  plus  que  dans la  prononciation  écossaise,  qui  dit  rose  rÔIZ  comme  en Français.  Ailleurs  cet  01  s'est  diphtongue,  en  OÙ"^  dans la  prononciation  du  Nord,  en  bîl^  ou  même  56  dans  celle
+En  Anglais  01,  tendu  long,  n'existe  plus  que  dans la  prononciation  écossaise,  qui  dit  rose  rÔIZ  comme  en
+Français.  Ailleurs  cet  01  s'est  diphtongue,  en  OÙ"^  dans la  prononciation  du  Nord,  en  bîl^  ou  même  56  dans  celle
 
 •     VOYELLES  99
 
 du  Sud.  Une  des  conséquences,  c'est  que  les  Anglais  ont une  terrible  difficulté  à  prononcer  notre  6,  surtout  le  0 bref  final:  ils  disent  JOO  pour  cîmud,  etc.  —  Au  contraire, les  Français  arrivent  facilement  à  prononcer  la  dipbtongue anglaise.
 
-239]  —  D.  —  Ce  son  s'entend  rarement  pui-  en  Français, où  il  est  généralement  remplacé  par  un  Oh  plus  ou  moins avancé:  comme  kom,  tort  toir.  —  Dans  le  Midi  de  la France,  on  remplace  généralement  tant  0  que  0  par  un son  intermédiaire,  0"^  ou  0-l;  la  même  voyelle  existe  seule en  Espagnol.
+239]  —  D.  —  Ce  son  s'entend  rarement  pui-  en  Français, où  il  est  généralement  remplacé  par  un  Oh  plus  ou  moins avancé:  comme  kom,  tort  toir.  —  Dans  le  Midi  de  la
+France,  on  remplace  généralement  tant  0  que  0  par  un son  intermédiaire,  0"^  ou  0-l;  la  même  voyelle  existe  seule en  Espagnol.
 
-En  Italien,  9  existe  très  net,  dans  ÏKOgo  lïioigo, Po  po.  La  distinction  entre  0  et  0  peut  être  significative:
+En  Italien,  9  existe  très  net,  dans  ÏKOgo  lïioigo,
+Po  po.  La  distinction  entre  0  et  0  peut  être  significative:
 botte  Uonneau',  botte   'coups'.
 
 L'Allemand  ne  possède  pas  de  3  régulier,  mais  peut remplacer  6  par  d.
@@ -2624,16 +2693,19 @@ L'Anglais  du  Sud  remplace  i:  par  ij  et  le  groupe  ira par  19.  —  LA
 244]  —  y.  —  C'est  notre  voyelle  de  nu  ny,  pur  pyir.
 On  la  retrouve  en  Allemand,  tendue  longue  et  relâchée brève:  hfite  hyrta,  Mitte  hyta.  Elle  existe  aussi  dans  les langues  Scandinaves;  le  Suédois  en  a  même  deux  variétés, l'une  partiellement  désarrondie  dans  kyrka  CÇycrka,  skyta Jydta;  —  l'autre,  que  nous  représentons  par  Y,  fonnée avec  la  langue  à  peu  près  comme  pour  e  et  les  lèvres comme  po\ir  y:  Jnts  hYIS.
 
-Au  contraire,  y  manque,  ainsi  que  les  autres  anormales d'avant,  aux  Anglais,  aux  Italiens,  aux  Espagnols.  Ces peuples  prononcent  généralement  très  mal  notre  y;  les Anglais  surtout  ne  manquent  guère  de  dire  jun  rui  pouiune  rue  yn  ry.  Ce  défaut,  heureusement,  est  facile  à vaincre:  il  suffit  de  prononcer  un  u  énergique,  avec  les lèvres  bien  projetées  en  avant;  puis,  en  maintenant  les lèvres  dans  cette  position  (au  besoin  avec  les  doigts)  on essaye  de  prononcer  i:  le  résultat  est  y.  —  Après  ça  on fait  des  exercices  tels  que  i-y,  i-y,  en  z-emarquant  que la  langue  reste  immobile  tandis  que  les  lèvi'es  changent;
+Au  contraire,  y  manque,  ainsi  que  les  autres  anormales d'avant,  aux  Anglais,  aux  Italiens,  aux  Espagnols.  Ces peuples  prononcent  généralement  très  mal  notre  y;  les
+Anglais  surtout  ne  manquent  guère  de  dire  jun  rui  pouiune  rue  yn  ry.  Ce  défaut,  heureusement,  est  facile  à vaincre:  il  suffit  de  prononcer  un  u  énergique,  avec  les lèvres  bien  projetées  en  avant;  puis,  en  maintenant  les lèvres  dans  cette  position  (au  besoin  avec  les  doigts)  on essaye  de  prononcer  i:  le  résultat  est  y.  —  Après  ça  on fait  des  exercices  tels  que  i-y,  i-y,  en  z-emarquant  que la  langue  reste  immobile  tandis  que  les  lèvi'es  changent;
 
 VOYELLES  103
 
 Il -y,  U-y,  en  remarquant  que  les  lèvres  restent  immobiles tandis  que  la  langue  change.  Par  ces  exercices,  on  arrive à  posséder  la  prononciation  de  y,  et  on  se  prépare  à acquérir  celle  des  autres  voyelles  anormales.
 
-2-1:5]  —  0.  —  C'est  notre  voyelle  de  peu  p0,  meute lH0lt.  On  la  retrouve  en  Allemand,  longue  tendue  dans scliôn  Jj01ll,  bi'ève  relâchée  dans  konnen  kjBfnan.  Elle manque  en  Anglais,  en  Italien,  en  Espagnol.  Pour  les Anglais,  elle  est  encore  plus  difficile  au  début  que  G,  0; mais  quand  une  fois  on  possède  ces  deux  voyelles  et  y, on  en  vient  vite  à  bout.
+2-1:5]  —  0.  —  C'est  notre  voyelle  de  peu  p0,  meute lH0lt.  On  la  retrouve  en  Allemand,  longue  tendue  dans scliôn  Jj01ll,  bi'ève  relâchée  dans  konnen  kjBfnan.  Elle manque  en  Anglais,  en  Italien,  en  Espagnol.  Pour  les
+Anglais,  elle  est  encore  plus  difficile  au  début  que  G,  0; mais  quand  une  fois  on  possède  ces  deux  voyelles  et  y, on  en  vient  vite  à  bout.
 
 246]  —  œ.  —  Notre  voyelle  de  peuple  pœpl,  peur  pœir.
-Se  trouve  dans  certaines  prononciations  allemandes  au  lieu du  0  relâché  de  k0n911.  Manque  en  Anglais,  Italien, Espagnol.
+Se  trouve  dans  certaines  prononciations  allemandes  au  lieu du  0  relâché  de  k0n911.  Manque  en  Anglais,  Italien,
+Espagnol.
 
 Les  Français  du  Midi  remplacent  généralement  0  et  (n par  un  son  intermédiaire.
 
@@ -2669,7 +2741,8 @@ Mais  l'emploi  de  voyelles  nasalées  d'\in  timbre  déterminé, ayant  un  
 
 Les  voyelles  nasalées  françaises  sont  formées  avec le  voile  du  palais  complètement  baissé,  de  sorte  que  la nasalité  est  très  forte.  Elles  sont  parfaitement  homogènes d'un  bout  à  l'autre,  quelque  longtemps  qu'on  les prolonge.
 
-Il  s'agit  toujours  de  la  prononciation  du  Nord.  Les Méridionaux,  au  contraire,  prononcent  souvent  des  combinaisons diverses  de  voyelle  faiblement  nasalée  et  de  consonne  nasale.
+Il  s'agit  toujours  de  la  prononciation  du  Nord.  Les
+Méridionaux,  au  contraire,  prononcent  souvent  des  combinaisons diverses  de  voyelle  faiblement  nasalée  et  de  consonne  nasale.
 Ceci  a  surtout  lieu  devant  consonne  plosive:  Zam^e^lômpa, tante  tôiita,  longue  loggd.
 
 252]  La  prononciation  des  nasalées  françaises  cause naturellement  des  difficultés  aux  étrangers  qui  étudient notre  langue.  On  les  surmonte  en  rendant  consciente  pour eux  l'action  du  voile  du  palais  qui  produit  la  nasalisation.
@@ -2702,7 +2775,8 @@ troisième  k-i  dans  mardi.  Mais  ces  nuances  sont  peu  importantes.
 
 256]  Ce  qui  l'est  plus,  c'est  l'existence  chez  nous  d'une voyelle  remontant  à  des  affaiblissements  plus  anciens:  celle qu'on  appelle  d'ordinaire  'e  muet'  ou  '^e  féminin',  et  qu'on entend  par  exemple  dans  la  première  syllabe  de  crever, refrain.  Cette  voyelle,  qui  est  notre  voyelle  neutre,  est à  peu  près  intermédiaire  entre  0  et  CB,  mais  avec  la  laugue un  peu  moins  avancée  et  les  muscles  relâchés,  c'est  donc rigoureusement  dB-L h;  nous  écrivons  0  pour  plus  de  simplicité.
 
-Ce  que  cette  voyelle  a  de  particulier,  c'est  qu'elle ne  joue  jamais  un  rôle  significatif.  Il  n'y  a  pas  dans notre  langue  un  seul  mot  dont  le  sens  puisse  être  altéré par  la  présence  ou  l'absence  de  9.  Son  seul  rôle,  c'est ■de  soutenir,  de  rendre  plus  distincts,  les  groupes  de  consonnes trop  compliqués.  Aussi  disparaît-elle  et  reparaît-elle avec  la  plus  grande  facilité,  dans  le  même  mot:  la  même personne  prononcera  successivement  venez  V81ie,  vous  venez TU  Yne;  —  genou  SOnu,  son  genou  s5  jnu,  Mir  genou Icei*  39nil,  —  sans  se  douter  qu'elle  a  changé  la  forme du  mot.  Même,  il  anùve  souvent  qu'on  ajoute  un  9  à la  fin  d'un  groupe,  pour  rendre  plus  distinctes  des  consonnes finales,  et  lors  même  qu'il  n'y  a  pas  d'e  dans récriture:  un  arc  œil  arka.
+Ce  que  cette  voyelle  a  de  particulier,  c'est  qu'elle ne  joue  jamais  un  rôle  significatif.  Il  n'y  a  pas  dans notre  langue  un  seul  mot  dont  le  sens  puisse  être  altéré par  la  présence  ou  l'absence  de  9.  Son  seul  rôle,  c'est ■de  soutenir,  de  rendre  plus  distincts,  les  groupes  de  consonnes trop  compliqués.  Aussi  disparaît-elle  et  reparaît-elle avec  la  plus  grande  facilité,  dans  le  même  mot:  la  même personne  prononcera  successivement  venez  V81ie,  vous  venez TU  Yne;  —  genou  SOnu,  son  genou  s5  jnu,  Mir  genou
+Icei*  39nil,  —  sans  se  douter  qu'elle  a  changé  la  forme du  mot.  Même,  il  anùve  souvent  qu'on  ajoute  un  9  à la  fin  d'un  groupe,  pour  rendre  plus  distinctes  des  consonnes finales,  et  lors  même  qu'il  n'y  a  pas  d'e  dans récriture:  un  arc  œil  arka.
 
 La  conservation  ou  la  suppression  de  0  dépend  en partie  d'habitudes  personnelles  et  surtout  du  degré  de rapidité  avec  lequel  on  parle.  Cependant  on  peut  poser la  règle  suivante,  applicable  surtout  à  la  prononciation familière  ralentie:  La  suppression  de  8  est  habituelle  toutes les  fois  qu'il  n'en  résulte  pas  un  groupe  de  deux  consonnes en  tête  ou  à  la  fin  des  groupes,  de  trois  consonnes  à l'intérieur:  ainsi  le  petit  garçon  la  pti  garsS,  quel  petit garçon  \t\  poti  garsS.
 
@@ -2738,7 +2812,8 @@ Voyelles  et  consonnes.
 
 Le  même  rapport  existe  entre  U  et  W,  entre  y  et  IJ, c'est-à-dire  entre  les  voyelles  fermées  et  les  fricatives  correspondantes, souvent  appelées  semi-voyelles.  D'une  manière générale  d'ailleurs,  la  différence  entre  une  voyelle  et  une consonne  vocalique  est  une  affaire  de  degré,  puisque  c'est la  prédominance  de  la  voix  dans  un  cas,  du  bruit  dans l'autre,  qui  nous  détermine  à  ranger  les  sons  sous  l'une ou  l'autre  rubrique.
 
-C'est  donc  avec  raison  qu'à  la  suite  du  professeur Viëtor  de  Marburg,  on  a  pris  récemment  l'habitude  de réunir  les  voyelles  et  les  consonnes  dans  un  même  tableau.
+C'est  donc  avec  raison  qu'à  la  suite  du  professeur
+Viëtor  de  Marburg,  on  a  pris  récemment  l'habitude  de réunir  les  voyelles  et  les  consonnes  dans  un  même  tableau.
 Nous  donnons  ici  un  tel  tableau,  comprenant  les  principaux sons  catalogués  jusqu'à  ce  jour.
 
 260]  Quand  il  s'agit  d'une  seule  langue,  ce  tableau  se trouve  naturellement  très  simplifié,  car  on  laisse  vides les  cases  correspondantes  à  des  sons  non  représentés  dans
@@ -2845,7 +2920,11 @@ Mi-ouvertes
 
 ^  Ouvertes
 
-Plosives Nasales Latérales Eoulées ^  Fricatives
+Plosives
+Nasales
+Latérales
+Eoulées
+^  Fricatives
 
 CT-
 
@@ -2895,7 +2974,8 @@ B
 
 112
 
-ETUDE  DES  SONS Anglais.
+ETUDE  DES  SONS
+Anglais.
 
 Laryngale
 
@@ -2915,7 +2995,10 @@ oc
 
 O
 
-/  Plosives Nasales liatérales Roulées
+/  Plosives
+Nasales
+liatérales
+Roulées
 
 Fricatives
 
@@ -3045,7 +3128,8 @@ SONS  INVERSES.
 
 202]  Il  y  a  d'abord  les  sons  inverses,  formés  en  inspirant l'air  au  lieu  de  le  chasser.  Il  y  en  a  toute  une  série, parallèle  à  celle  des  sons  normals;  mais  la  voix  est  presque toujours  remplacée  par  le  chuche  ou  le  souffle,  les  cordes vocales  vibrant  difficilement  pendant  l'inspiration.  —  Nous représentons  les  sons  inverses  en  ajoutant  (*)  au  signe d'un  son  normal.
 
-Les  consonnes  inverses  sont  assez  communes  comme interjections:  f*  marque  la  douleur;  1*,  le  plaisir.  Le  mot oui,  prononcé  d'une  manière  douteuse,  devient  W*!*.  En Anglais,  dans  le  même  état  d'esprit,  pes  se  prononce  Ç*  e*  S,
+Les  consonnes  inverses  sont  assez  communes  comme interjections:  f*  marque  la  douleur;  1*,  le  plaisir.  Le  mot oui,  prononcé  d'une  manière  douteuse,  devient  W*!*.  En
+Anglais,  dans  le  même  état  d'esprit,  pes  se  prononce  Ç*  e*  S,
 le  S  restant  normal.     De  même   en  Allemand  ja  Ç*(l*.
 
 Dans  les  baisers,  il  y  a  formation  de  p*  r*  ou  de  p*  m*,
@@ -3099,7 +3183,8 @@ la  consonne:   ak   est  ainsi  suivi  d'un  ^  momentané.
 Ces  sons  produits  comme  accidentellement  portent le  nom  de  sons  transitoires.  Quand  il  est  nécessaire  de les  indiquer,  ce  qui  est  rare  du  reste,  nous  les  mettons
 entre  crochets,   ainsi  lb[l5](l.
 
-267]  Arrivée,  tenue,  détente.  —  Un  son  complet  se compose  en  réalité  de  trois  parties:  l'arrivée,  ce  qui  se produit  pendant  qu'on  prend  la  position  spécifique  du  son; la  tenue,  ce  qui  se  produit  pendant  qu'on  reste  dans  cette position;  la  détente,  ce  qui  se  produit  pendant  qu'on  la quitte.  Ainsi,  dans  une  plosive  comme  p,  l'arrivée  a  lieu pendant  que  les  lèvres  se  ferment;  la  tenue,  pendant  qu'elles sont  fermées;  la  détente,  pendant  qu'elles  s'ouvrent.  — Dans  les  consonnes  doubles  [§  150],  l'arrivée  et  la  détente sont  séparées  par  un  temps  appréciable.
+267]  Arrivée,  tenue,  détente.  —  Un  son  complet  se compose  en  réalité  de  trois  parties:  l'arrivée,  ce  qui  se produit  pendant  qu'on  prend  la  position  spécifique  du  son; la  tenue,  ce  qui  se  produit  pendant  qu'on  reste  dans  cette position;  la  détente,  ce  qui  se  produit  pendant  qu'on  la quitte.  Ainsi,  dans  une  plosive  comme  p,  l'arrivée  a  lieu pendant  que  les  lèvres  se  ferment;  la  tenue,  pendant  qu'elles sont  fermées;  la  détente,  pendant  qu'elles  s'ouvrent.  —
+Dans  les  consonnes  doubles  [§  150],  l'arrivée  et  la  détente sont  séparées  par  un  temps  appréciable.
 
 L'arrivée  et  la  détente  ne  sont  que  des  sons  transitoires,
 
@@ -3172,7 +3257,8 @@ Mais  elle  n'est  fortement  marquée  que  dans  un  parler rapide.  En  somme
 
 277]  Il  est  encore  utile  de  prémunir  contre  des  assimilations très  fortes,  particulières  à  certaines  langues  ou  à certaines  régions,  qui  deviennent  choquantes  si  on  les transporte  ailleurs.
 
-Les  Français  de  quelques  régions  —  Normandie, Beauce,  Artois  —  exagèrent  l'assimilation  de  k  g  devant ^1  i?  y?  J?  ^^  point  de  remplacer  ces  consonnes  par  Cj: qui  ci,  curé  cyire,  guêpe  jeip.  Cette  prononciation,  qui paraît  parfois  bizaiTe  même  en  Français,  serait  intolérable en  Anglais  ou  en  Allemand.
+Les  Français  de  quelques  régions  —  Normandie,
+Beauce,  Artois  —  exagèrent  l'assimilation  de  k  g  devant ^1  i?  y?  J?  ^^  point  de  remplacer  ces  consonnes  par  Cj: qui  ci,  curé  cyire,  guêpe  jeip.  Cette  prononciation,  qui paraît  parfois  bizaiTe  même  en  Français,  serait  intolérable en  Anglais  ou  en  Allemand.
 
 Les  Russes  font  de  même;  en  outre,  ils  changent t  d  1  n  à  peu  près  en  C  j  1  Jl  dans  les  mêmes  positions  :
 
@@ -3338,7 +3424,8 @@ ik  ben  en  g-rot  reizeg-ei';  ik  reis  den  g-ehelen  hemel runt,  ik  bout 
 
 ik  g-ef  y  lixt,  en  ik  g-ef  y  isormte;  Tsant  ik  mak aies  uarm.  ik  du  de  vrexten  reipen,  en  ik  du  et  koren reipen.  als  ik  nit  sxen  up  de  akers  en  tœynen,  dan  zou er  nits  g-ruien.
 
-(Accent  de  force  et  diphtongues  comme  en  Anglais.  — T  Z  (1.  souvent  dévocalisés,  surtout  après  consonne  soufflée, ainsi  ik  aef  est  presque  ik  xef.  —  i,  e,  a,  0,  II,  plus longs  que  I,  £,  a,  9,  u.  —  C,  0  valent  parfois  ei,  OU.  — r  est  r  ou  R.  —  Une  consonne  soufflée  suivie  d'une vocalique  ou  même  d'une  voyelle  se  vocalise,  ainsi  ik  hZU est  presque  ig  lb£ll.  —  n  à  la  fin  des  syllabes  faibles
+(Accent  de  force  et  diphtongues  comme  en  Anglais.  —
+T  Z  (1.  souvent  dévocalisés,  surtout  après  consonne  soufflée, ainsi  ik  aef  est  presque  ik  xef.  —  i,  e,  a,  0,  II,  plus longs  que  I,  £,  a,  9,  u.  —  C,  0  valent  parfois  ei,  OU.  — r  est  r  ou  R.  —  Une  consonne  soufflée  suivie  d'une vocalique  ou  même  d'une  voyelle  se  vocalise,  ainsi  ik  hZU est  presque  ig  lb£ll.  —  n  à  la  fin  des  syllabes  faibles
 tombe   souvent.)
 
 DANOIS.
@@ -3353,7 +3440,9 @@ jai  'Fai'sK  'maieS,  jai  ifai'sK  'be:le  'bemln  'Kon't. jai  'sdansK  'aldE
 
 TEXTES  129
 
-jai  giK  dai  'ly's,  jai  qiv  dai  'vaitfme,  fo  jai  'vaEniB' 'al't;  jai  'moSnK  fKoxdn  o  jai  'moSnK  'kho'KnaS.  noK  jai 'ege  'sgeneSa  po  'maKgKne  o  'haivKna,  kune  'endaS  'vogsa.
+jai  giK  dai  'ly's,  jai  qiv  dai  'vaitfme,  fo  jai  'vaEniB'
+'al't;  jai  'moSnK  fKoxdn  o  jai  'moSnK  'kho'KnaS.  noK  jai
+'ege  'sgeneSa  po  'maKgKne  o  'haivKna,  kune  'endaS  'vogsa.
 
 ('  se  prononce  après  une  voyelle,  mais  en  même temps  qu'une  consonne  écrite  avant.  —  V,  0,  O-,  sont
 dévocalisés  à  la  finale.  —  Lire  b,  d,  g;   S-";  S-^,  6-^.)
@@ -3374,7 +3463,8 @@ SUÉDOIS.
 
 SDilan  'seiar:
 
-ja  lieitaa  'sd:1.  ja  er  ^mykka  'kla:r.  ja  goir  'op  i '0star,  0  user  ja  go:r  'op,  e  de  da:g.  ja  titar  'in  i  dit 'f0nstar  me  mit  'klaira  jylna  '0:ga,  o  ja  'seiaj  dei  nsea de  e  'ti:d  at  sti:ga  'op;  o  ja  'seiar:  'sti:g  'op,  'Xv^soivore!
+ja  lieitaa  'sd:1.  ja  er  ^mykka  'kla:r.  ja  goir  'op  i
+'0star,  0  user  ja  go:r  'op,  e  de  da:g.  ja  titar  'in  i  dit 'f0nstar  me  mit  'klaira  jylna  '0:ga,  o  ja  'seiaj  dei  nsea de  e  'ti:d  at  sti:ga  'op;  o  ja  'seiar:  'sti:g  'op,  'Xv^soivore!
 ja  'Jiinar   'inta    fœr    at   dv    ska  'ligga    i   'seggan    o  'so:va,
 
 Passy,  Petite  phonétique.  9
@@ -3385,12 +3475,14 @@ Yitoii  ja  'Jiinar  fœr  at  dv  ska  stiigci  'op  o  'ai-be:ta  o  'le: sa 0
 
 ja  'reisar  'mykka,  ja  'rersar  he:la  'himlan  'rônt.  ja stonnar  'aldri:  o  ja  e  aldri:  'trœt.  ja  hor  og  'kru:na  po liôvet,  ag  'kro:na  av  'klaira  'stroiloi-,  o  ja  'Jikkor  mina stroilar  ot  'alla  hol.  ja  'Ji-n^i'  P^  treina,  po  'hYison,  po 'vatne,  o  'ait  se:.i  'stroilanda  o  'vakka.it  'y:!,  naer  ja  'Jimar po  de.
 
-ja  'je:.i  dei  'jy:s,  ja  'je:.t  dei  vaeiina,  fœr  ja  'vaermar 'altig.  ja  jœr  'froktn  o  'sedan  'mugna.  om  jag  inta  vila
+ja  'je:.i  dei  'jy:s,  ja  'je:.t  dei  vaeiina,  fœr  ja  'vaermar
+'altig.  ja  jœr  'froktn  o  'sedan  'mugna.  om  jag  inta  vila
 Xiina  po   'feltan  o  'treigo.idana,  konda  'iggantiij   veksa.
 
 (De  même.)
 
-ISLANDAIS, 'sooilm  'sejir:
+ISLANDAIS,
+'sooilm  'sejir:
 
 jeg^  heiiti  'souil.     jeg.  e:r  'mjœg.  'sjaiir.
 

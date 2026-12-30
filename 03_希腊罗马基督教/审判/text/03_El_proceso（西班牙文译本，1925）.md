@@ -42,8 +42,12 @@ Se han corregido errores evidentes de puntuación y otros errores tipográficos 
                      Colección Clásicos en Español
                              El Cid Editor
 
-Colección: Carrascalejo de la Jara © El Cid Editor S.A.
-Juan de Garay 2922 3000-Santa Fe Argentina TeleFax: 54 342 458-4643
+Colección: Carrascalejo de la Jara
+© El Cid Editor S.A.
+Juan de Garay 2922
+3000-Santa Fe
+Argentina
+TeleFax: 54 342 458-4643
 
 ISBN 1-4135-1493-6
 
@@ -3165,7 +3169,8 @@ Consideraba esas palabras severas de K como un perdón o como el comienzo del pe
 
 No dijo nada más, se limitó a esperar a que K hablase o consintiese que ella lo siguiera haciendo. K, sin embargo, la puso a prueba, removió pensativo el café con la cuchara y calló. Luego la miró y dijo:
 
---¿Ha renunciado ya a su sospecha referente a la señorita Bürstner?--Señor K--exclamó la señora Grubach, que había estado esperando esa pregunta, doblando las manos ante K--, usted tomó tan mal hace poco una mención ocasional. Jamás he pensado en insultar a nadie. Usted me conoce ya desde hace mucho tiempo, señor K, para estar convencido de ello. ¡No sabe lo que he sufrido los últimos días! ¡Yo, difamar a uno de mis inquilinos! ¡Y usted, señor K, lo creía! ¡Y dijo que debería echarle! ¡Echarle a usted!
+--¿Ha renunciado ya a su sospecha referente a la señorita
+Bürstner?--Señor K--exclamó la señora Grubach, que había estado esperando esa pregunta, doblando las manos ante K--, usted tomó tan mal hace poco una mención ocasional. Jamás he pensado en insultar a nadie. Usted me conoce ya desde hace mucho tiempo, señor K, para estar convencido de ello. ¡No sabe lo que he sufrido los últimos días! ¡Yo, difamar a uno de mis inquilinos! ¡Y usted, señor K, lo creía! ¡Y dijo que debería echarle! ¡Echarle a usted!
 
 El último grito se ahogó entre las lágrimas, se llevó el delantal al rostro y sollozó.
 
