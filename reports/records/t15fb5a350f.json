@@ -1,0 +1,37 @@
+{
+ "id": "t15fb5a350f",
+ "path": "08_汉译名著/政治法律社会学/080_女权辩护 妇女的屈从地位/text/03_沃斯通克拉夫特：女权辩护（中译）.md",
+ "src": "08_汉译名著/政治法律社会学/080_女权辩护 妇女的屈从地位/text/01_沃斯通克拉夫特：女权辩护・密尔：妇女的屈从地位（英文原文）_·_女权辩护.md",
+ "srcSha256": "dec0323400598f5876b76b5b15297d5a9851ed397f30be0cb037623a29d197a6",
+ "outSha256": "5d7726e294862958ba92a81cb53dcd2015b0b341679076eb1158369b96354692",
+ "bytes": 470336,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 te919c017c1"
+ ],
+ "translatedFrom": "te919c017c1",
+ "fm": {
+  "title": "沃斯通克拉夫特：女权辩护（A Vindication of the Rights of Woman，1792，中译）",
+  "author": "沃斯通克拉夫特",
+  "edition": "本库中译（据 1792 / 1869 年英文原刊本 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/3420",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 Project Gutenberg #3420 英文原本逐段译出；随文脚注、引诗与星号分隔行照译；原文 OCR 小疵按语义译出，未加译者按语",
+  "translated_from": "te919c017c1",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "dec0323400598f5876b76b5b15297d5a9851ed397f30be0cb037623a29d197a6"
+ }
+}
