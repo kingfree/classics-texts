@@ -1,0 +1,37 @@
+{
+ "id": "td5cde1605d",
+ "path": "07_艾德勒书单/113_易卜生_戏剧海达·高布乐·玩偶之家·野鸭/text/06_易卜生：野鸭（中译）.md",
+ "src": "07_艾德勒书单/113_易卜生_戏剧海达·高布乐·玩偶之家·野鸭/text/03_易卜生：野鸭（The_wild_duck）.md",
+ "srcSha256": "0893276d7650923cd5a69e4e0b7063859fa5c3db871328b8da3cff52ee529fe3",
+ "outSha256": "08e2a0213b46fe4f1bba8f10ba0423f0436932e74cf8f3f5fe05e77d6e09617b",
+ "bytes": 182682,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 ta5767cfbb4"
+ ],
+ "translatedFrom": "ta5767cfbb4",
+ "fm": {
+  "title": "易卜生：野鸭（中译）",
+  "author": "易卜生",
+  "edition": "本库中译（据 Project Gutenberg #73631 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/73631",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据本库英文原著文本逐块译出（1992 段）",
+  "translated_from": "ta5767cfbb4",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "0893276d7650923cd5a69e4e0b7063859fa5c3db871328b8da3cff52ee529fe3"
+ }
+}
