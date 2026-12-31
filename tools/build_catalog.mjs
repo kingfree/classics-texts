@@ -96,6 +96,45 @@ for (const r of recs) {
   s.words += words;
 }
 
+// ---------- 重复入库合并（tools/shared-texts.json） ----------
+const sharedFile = path.join(ROOT, "tools", "shared-texts.json");
+if (fs.existsSync(sharedFile)) {
+  const shared = JSON.parse(fs.readFileSync(sharedFile, "utf8"));
+  const drop = new Set();
+  for (const e of shared.entries || []) for (const d of e.drop || []) drop.add(d);
+  let dropped = 0;
+  for (let i = texts.length - 1; i >= 0; i--) if (drop.has(texts[i].path)) { texts.splice(i, 1); dropped++; }
+  // 书目聚合按合并后的文本重算
+  for (const b of books.values()) { b.texts = []; b.chars = 0; b.words = 0; b.langs = new Set(); b.licenseClasses = new Set(); }
+  for (const t of texts) {
+    const b = books.get(t.bookId);
+    if (!b) continue;
+    b.texts.push(t.id); b.chars += t.chars; b.words += t.words; b.langs.add(t.lang); b.licenseClasses.add(t.licenseClass);
+  }
+  const byPath = new Map(texts.map((t) => [t.path, t]));
+  let sharedApplied = 0;
+  const sharedProblems = [];
+  for (const e of shared.entries || []) {
+    const kt = byPath.get(e.keep);
+    if (!kt) { sharedProblems.push("shared-texts.json：keep 指向的文本不在目录里：" + e.keep); continue; }
+    for (const bp of e.alsoIn || []) {
+      const bid = "b" + crypto.createHash("sha1").update(bp).digest("hex").slice(0, 10);
+      const b = books.get(bid);
+      if (!b) { sharedProblems.push("shared-texts.json：alsoIn 书目不存在：" + bp); continue; }
+      if (b.texts.includes(kt.id)) continue;
+      b.texts.push(kt.id); b.chars += kt.chars; b.words += kt.words; b.langs.add(kt.lang); b.licenseClasses.add(kt.licenseClass);
+      sharedApplied++;
+    }
+  }
+  for (const b of books.values()) if (!b.texts.length) sharedProblems.push("合并后书目没有任何文本：" + b.path);
+  if (sharedProblems.length) {
+    console.error("重复入库合并有 " + sharedProblems.length + " 处问题，已中止：");
+    for (const p of sharedProblems) console.error("  " + p);
+    process.exit(1);
+  }
+  console.log("重复入库合并：剔除 " + dropped + " 份重复件，" + sharedApplied + " 处跨书目共享");
+}
+
 const bookList = [...books.values()].map((b) => ({ ...b, langs: [...b.langs].sort(), licenseClasses: [...b.licenseClasses].sort() }))
   .sort((a, b) => a.path.localeCompare(b.path, "zh"));
 

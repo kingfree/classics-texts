@@ -1,0 +1,31 @@
+{
+  "_说明": "重复入库的合并声明。keep 指向保留的那一份成品；drop 里的路径不再入库（内容与 keep 相同）；alsoIn 列出共享该文本的其他书目路径（须与 catalog/books.json 的 path 一致）。clean.mjs 与 build_catalog.mjs 都读它，原始语料树不需要改动。",
+  "entries": [
+    {
+      "keep": "03_希腊罗马基督教/旧约/text/01_旧约（King_James_Version，全本圣经）.md",
+      "drop": [
+        "03_希腊罗马基督教/新约/text/02_新约（King_James_Version，全本圣经）.md"
+      ],
+      "alsoIn": [
+        "03_希腊罗马基督教/新约"
+      ],
+      "note": "KJV 全本圣经（Project Gutenberg #10）在旧约、新约两处各入库一次。逐字节比对：第 496 字符之后完全相同，差异只在 front matter（title/author/note/src_sha256）与 H1 标题，正文为同一份全本圣经。合并为一份，旧约、新约两书共用。"
+    },
+    {
+      "keep": "07_艾德勒书单/125_怀特海_数学导论·科学与近代世界·教育的目的·观念的冒险/text/01_怀特海：科学与近代世界（Science_and_the_modern_world）.md",
+      "drop": [
+        "07_艾德勒书单/125_怀特海_数学导论·科学与近代世界·教育的目的·观念的冒险/text/02_怀特海：科学与近代世界（Science_and_the_modern_world）.md"
+      ],
+      "alsoIn": [],
+      "note": "同一份 Project Gutenberg #68611 扫描在同书内入库两次，两文件 sha256 完全相同（b3284e8628af7ec0…）。合并为一份。"
+    },
+    {
+      "keep": "07_艾德勒书单/131_爱因斯坦_相对论的意义·理论物理学的方法·物理学的进化与英费尔德合著/text/01_爱因斯坦：狭义与广义相对论浅说（Relativity__The_Special_and_General_Theory）.md",
+      "drop": [
+        "07_艾德勒书单/131_爱因斯坦_相对论的意义·理论物理学的方法·物理学的进化与英费尔德合著/text/02_爱因斯坦：狭义与广义相对论浅说（Relativity__The_Special_and_General_Theory）.md"
+      ],
+      "alsoIn": [],
+      "note": "同一份 Project Gutenberg #301 扫描在同书内入库两次，两文件 sha256 完全相同（e0d274fb5c067612…）。合并为一份。"
+    }
+  ]
+}

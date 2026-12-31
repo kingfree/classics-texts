@@ -38,6 +38,15 @@ for (const [dir, ext, merge] of [["config.d", ".json", (j) => CFG.books.push(...
     else merge(loadEmendTable(p));
   }
 }
+// 重复入库合并声明：drop 里的路径不再清洗入库（内容与 keep 指向的那一份相同）
+const SHARED_FILE = path.join(HERE, "shared-texts.json");
+const DROP = new Set();
+if (fs.existsSync(SHARED_FILE)) {
+  try {
+    const sh = JSON.parse(fs.readFileSync(SHARED_FILE, "utf8"));
+    for (const e of sh.entries || []) for (const d of e.drop || []) DROP.add(d);
+  } catch (e) { console.error("shared-texts.json 解析失败：" + e.message); process.exit(1); }
+}
 const SKIP_DIRS = new Set(["sources", "raw", "node_modules", ".git", "build", "dist"]);
 const META_FILES = new Set(["catalog.json", "catalog.csv", "书目总表.md", "条目.json"]);
 
@@ -184,14 +193,30 @@ function copyMeta(book, outBookDir) {
   }
   const idx = path.join(book.textDir, "INDEX.md");
   if (fs.existsSync(idx) && !DRY) {
+    let txt = fs.readFileSync(idx).toString("utf8");
+    // 合并声明里属于本书的重复件：从索引里去掉对应行，并把「共 N 个」改成合并后的数量
+    const prefix = book.stream + "/" + book.rel + "/text/";
+    let removed = 0;
+    for (const d of DROP) {
+      if (!d.startsWith(prefix)) continue;
+      const base = d.slice(prefix.length);
+      const lines = txt.split(/\r?\n/);
+      const kept = lines.filter((l) => !l.includes(base));
+      removed += lines.length - kept.length;
+      txt = kept.join("\n");
+    }
+    if (removed) {
+      txt = txt.replace(/共 (\d+) 个 Markdown 文本/, (m, n) => "共 " + (Number(n) - removed) + " 个 Markdown 文本");
+      if (!txt.endsWith("\n")) txt += "\n";
+    }
     fs.mkdirSync(path.join(outBookDir, "text"), { recursive: true });
-    fs.writeFileSync(path.join(outBookDir, "text", "INDEX.md"), sanitize(fs.readFileSync(idx)));
+    fs.writeFileSync(path.join(outBookDir, "text", "INDEX.md"), sanitize(Buffer.from(txt, "utf8")));
   }
   return n;
 }
 
 const books = findBooks(SRC);
-let files = 0, skipped = 0, changed = 0, metaCopied = 0;
+let files = 0, skipped = 0, changed = 0, metaCopied = 0, droppedFiles = 0;
 const t0 = Date.now();
 const perStream = {};
 for (const book of books) {
@@ -204,6 +229,15 @@ for (const book of books) {
   metaCopied += copyMeta(book, outBookDir);
   for (const name of md) {
     const relOut = book.stream + "/" + book.rel + "/text/" + name;
+    if (DROP.has(relOut)) {
+      // 合并声明里的重复件：不再入库，并清掉历史遗留的成品与记录
+      if (!DRY) {
+        try { fs.unlinkSync(path.join(outBookDir, "text", name)); } catch { /* 本来就没有 */ }
+        try { fs.unlinkSync(path.join(OUT, "reports", "records", textId(relOut) + ".json")); } catch { /* 本来就没有 */ }
+      }
+      droppedFiles++;
+      continue;
+    }
     const r = cleanFile(path.join(book.textDir, name), path.join(outBookDir, "text", name), relOut);
     files++;
     if (r.skipped) { skipped++; continue; }
@@ -216,6 +250,6 @@ for (const book of books) {
 }
 console.log(JSON.stringify({
   src: SRC, out: OUT, only: ONLY || null, dry: DRY,
-  books: books.length, files, changed, skipped, metaCopied,
+  books: books.length, files, changed, skipped, metaCopied, dropped: droppedFiles,
   seconds: ((Date.now() - t0) / 1000).toFixed(1), perStream,
 }, null, 1));
