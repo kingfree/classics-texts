@@ -1,0 +1,37 @@
+{
+ "id": "tbc52430875",
+ "path": "07_艾德勒书单/070_贝克莱_人类知识原理/text/02_贝克莱：人类知识原理（中译）.md",
+ "src": "07_艾德勒书单/070_贝克莱_人类知识原理/text/01_贝克莱：人类知识原理（A_Treatise_Concerning_the_Principles_of_Human_Knowledge）.md",
+ "srcSha256": "ab3171624ef4f9ebda75a84bc308c739b92bd3ad57047565acf28c965ab37894",
+ "outSha256": "d74f03ca185f5fd550f0db1049efb355aeeb042c191634bb746b81151307ca5f",
+ "bytes": 204130,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 ta73007483f"
+ ],
+ "translatedFrom": "ta73007483f",
+ "fm": {
+  "title": "贝克莱：人类知识原理（A Treatise Concerning the Principles of Human Knowledge，中译）",
+  "author": "贝克莱",
+  "edition": "本库中译（据 Project Gutenberg #4723 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/4723",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 Project Gutenberg #4723 英文原本逐段译出，全书分 6 份片段并行翻译后统一术语",
+  "translated_from": "ta73007483f",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "ab3171624ef4f9ebda75a84bc308c739b92bd3ad57047565acf28c965ab37894"
+ }
+}

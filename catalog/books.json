@@ -4737,14 +4737,17 @@
   "era": "",
   "streamTitle": "艾德勒书单（137 部）",
   "texts": [
-   "ta73007483f"
+   "ta73007483f",
+   "tbc52430875"
   ],
-  "chars": 9,
-  "words": 37193,
+  "chars": 58185,
+  "words": 37950,
   "langs": [
-   "en"
+   "en",
+   "zh"
   ],
   "licenseClasses": [
+   "nc",
    "pd"
   ],
   "year": 1710,
