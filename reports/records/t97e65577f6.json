@@ -1,0 +1,37 @@
+{
+ "id": "t97e65577f6",
+ "path": "07_艾德勒书单/058_弥尔顿_著作短诗、论出版自由·失乐园·力士参孙/text/03_弥尔顿：诗集（The_Poetical_Works_of_John_Milton，中译）.md",
+ "src": "07_艾德勒书单/058_弥尔顿_著作短诗、论出版自由·失乐园·力士参孙/text/03_弥尔顿：诗集（The_Poetical_Works_of_John_Milton）.md",
+ "srcSha256": "e4647ae697d2a7aa34cedea7ac75c34c406dfc99023c4da5b43e590e5c067606",
+ "outSha256": "57b96bfbd1fc510697fd89c0e8ba62bdd642e20bba367bf528e264e4db5d3f1a",
+ "bytes": 956566,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 t8d3e2d8781"
+ ],
+ "translatedFrom": "t8d3e2d8781",
+ "fm": {
+  "title": "弥尔顿：诗集（The Poetical Works of John Milton，中译）",
+  "author": "[英] 约翰·弥尔顿",
+  "edition": "本库中译（据 Project Gutenberg #1745 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/1745",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 Project Gutenberg #1745 英文原本逐块译出",
+  "translated_from": "t8d3e2d8781",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "e4647ae697d2a7aa34cedea7ac75c34c406dfc99023c4da5b43e590e5c067606"
+ }
+}

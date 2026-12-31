@@ -1,0 +1,37 @@
+{
+ "id": "ta4c53ab1d4",
+ "path": "08_汉译名著/政治法律社会学/082_潘恩选集/text/02_潘恩：人的权利（Rights_of_Man，中译）.md",
+ "src": "08_汉译名著/政治法律社会学/082_潘恩选集/text/02_潘恩：常识・人的权利（英文原文）_·_人的权利.md",
+ "srcSha256": "67db892f957c6101848f895ee99f17da3edc9e033aeac931f57ebae12505acc2",
+ "outSha256": "2853c0d58b69c8dbc5939f48c1985d94a61c3570bccdc6544b6fea92d9a3c6ab",
+ "bytes": 482324,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 t860de44cae"
+ ],
+ "translatedFrom": "t860de44cae",
+ "fm": {
+  "title": "潘恩：人的权利（Rights of Man，中译）",
+  "author": "[美] 托马斯·潘恩",
+  "edition": "本库中译（据 1776 / 1791-92 年英文原刊本 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/3742",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 1791-92 年英文原本（Project Gutenberg #3742）逐块译出",
+  "translated_from": "t860de44cae",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "67db892f957c6101848f895ee99f17da3edc9e033aeac931f57ebae12505acc2"
+ }
+}

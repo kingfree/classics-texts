@@ -1,0 +1,37 @@
+{
+ "id": "ta68b2eee7f",
+ "path": "08_汉译名著/政治法律社会学/082_潘恩选集/text/01_潘恩：常识（Common_Sense，中译）.md",
+ "src": "08_汉译名著/政治法律社会学/082_潘恩选集/text/01_潘恩：常识・人的权利（英文原文）_·_常识.md",
+ "srcSha256": "e2410b287479690675ae7f746186b33dc41ded9038b6d3cf8f62f0c138cf1e44",
+ "outSha256": "afd4dc17ad462ef0c77600fa94b820f9200251335d31e4a584806ed275f8b8aa",
+ "bytes": 116215,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 t9e08a561d2"
+ ],
+ "translatedFrom": "t9e08a561d2",
+ "fm": {
+  "title": "潘恩：常识（Common Sense，中译）",
+  "author": "[美] 托马斯·潘恩",
+  "edition": "本库中译（据 1776 / 1791-92 年英文原刊本 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/147",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 1776 年 Bradford 增订版英文原本（Project Gutenberg）逐块译出",
+  "translated_from": "t9e08a561d2",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "e2410b287479690675ae7f746186b33dc41ded9038b6d3cf8f62f0c138cf1e44"
+ }
+}

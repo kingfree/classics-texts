@@ -1,0 +1,37 @@
+{
+ "id": "t4d225279ac",
+ "path": "07_艾德勒书单/058_弥尔顿_著作短诗、论出版自由·失乐园·力士参孙/text/02_弥尔顿：论出版自由（Areopagitica，中译）.md",
+ "src": "07_艾德勒书单/058_弥尔顿_著作短诗、论出版自由·失乐园·力士参孙/text/02_弥尔顿：论出版自由（Areopagitica）.md",
+ "srcSha256": "cad3f41bcb4aec3805a372370247ce935050c54ac4e30d431d26df8e030fb76b",
+ "outSha256": "688a8b772af9f48f64dd8f82bc50cd68cc5c8ee5d920c83dc922a154aa8d1313",
+ "bytes": 103428,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 t3fdf978fe4"
+ ],
+ "translatedFrom": "t3fdf978fe4",
+ "fm": {
+  "title": "弥尔顿：论出版自由（Areopagitica，中译）",
+  "author": "弥尔顿",
+  "edition": "本库中译（据 Project Gutenberg #608 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/608",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 Project Gutenberg #608 英文本逐块译出；原文第 48 块有底本重复（put by the Papist 重复两次），按语义译出一次",
+  "translated_from": "t3fdf978fe4",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "cad3f41bcb4aec3805a372370247ce935050c54ac4e30d431d26df8e030fb76b"
+ }
+}
