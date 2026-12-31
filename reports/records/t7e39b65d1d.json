@@ -1,0 +1,37 @@
+{
+ "id": "t7e39b65d1d",
+ "path": "07_艾德勒书单/019_贺拉斯_著作颂歌·书简·诗艺/text/03_贺拉斯：颂歌与世纪之歌（中译）.md",
+ "src": "07_艾德勒书单/019_贺拉斯_著作颂歌·书简·诗艺/text/01_贺拉斯：颂歌与世纪之歌（The_Odes_and_Carmen_Saeculare_of_Horace）.md",
+ "srcSha256": "e2ad4738b1617834bdc774711c61cab814a7151fe20fe11bfc4718ade227dba7",
+ "outSha256": "a695299aa2a353ee3c9942b2173d36e66934f91dfaadf9042457db84e1886a18",
+ "bytes": 199062,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 t9ed70d06d1"
+ ],
+ "translatedFrom": "t9ed70d06d1",
+ "fm": {
+  "title": "贺拉斯：颂歌与世纪之歌（The Odes and Carmen Saeculare of Horace，中译）",
+  "author": "贺拉斯",
+  "edition": "本库中译（据 Project Gutenberg #5432 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/5432",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 Project Gutenberg #5432 英译本逐段译出；同书另收拉丁文原文（t4223ddf698）",
+  "translated_from": "t9ed70d06d1",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "e2ad4738b1617834bdc774711c61cab814a7151fe20fe11bfc4718ade227dba7"
+ }
+}

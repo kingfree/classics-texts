@@ -1,0 +1,37 @@
+{
+ "id": "t00a0583367",
+ "path": "07_艾德勒书单/059_莫里哀_喜剧吝啬鬼·太太学堂·厌世者·无病呻吟·伪君子/text/04_莫里哀：伪君子（中译）.md",
+ "src": "07_艾德勒书单/059_莫里哀_喜剧吝啬鬼·太太学堂·厌世者·无病呻吟·伪君子/text/01_莫里哀：伪君子（Tartuffe;_Or,_The_Hypocrite）.md",
+ "srcSha256": "640244133688425ee683fe6ca3c3133368424abd977e36173f93014481e651ef",
+ "outSha256": "f59592b2cf391246e49eef8dd0c39826ea766d3d27ab66d9b53592b098081fcd",
+ "bytes": 105234,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 tf3c0e12006"
+ ],
+ "translatedFrom": "tf3c0e12006",
+ "fm": {
+  "title": "莫里哀：伪君子（Tartuffe，中译）",
+  "author": "莫里哀",
+  "edition": "本库中译（据 Project Gutenberg #2027 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/2027",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 Project Gutenberg #2027 柯蒂斯·希登·佩奇（Curtis Hidden Page）英译本逐段译出",
+  "translated_from": "tf3c0e12006",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "640244133688425ee683fe6ca3c3133368424abd977e36173f93014481e651ef"
+ }
+}

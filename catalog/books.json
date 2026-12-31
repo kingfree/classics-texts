@@ -3962,15 +3962,18 @@
   "streamTitle": "艾德勒书单（137 部）",
   "texts": [
    "t9ed70d06d1",
-   "t4223ddf698"
+   "t4223ddf698",
+   "t7e39b65d1d"
   ],
-  "chars": 24,
-  "words": 45874,
+  "chars": 47902,
+  "words": 47336,
   "langs": [
    "en",
-   "la"
+   "la",
+   "zh"
   ],
   "licenseClasses": [
+   "nc",
    "pd"
   ],
   "year": -23,
@@ -4508,14 +4511,19 @@
   "texts": [
    "tf3c0e12006",
    "tecbf1f1aaa",
-   "tbfd92b3138"
+   "tbfd92b3138",
+   "t00a0583367",
+   "tbe1ca0efea",
+   "t242c735ded"
   ],
-  "chars": 19,
-  "words": 62889,
+  "chars": 88954,
+  "words": 63291,
   "langs": [
-   "en"
+   "en",
+   "zh"
   ],
   "licenseClasses": [
+   "nc",
    "pd"
   ],
   "year": 1662,
@@ -10238,14 +10246,20 @@
    "t04137e9e87",
    "t856b7ea381",
    "t8a24e70a0f",
-   "t89098d2e33"
+   "t89098d2e33",
+   "t4304bdb51d",
+   "t89f7bf6929",
+   "td33aabb069",
+   "t0cd72a1b55"
   ],
-  "chars": 52,
-  "words": 105337,
+  "chars": 152673,
+  "words": 105687,
   "langs": [
-   "en"
+   "en",
+   "zh"
   ],
   "licenseClasses": [
+   "nc",
    "pd"
   ],
   "year": 1670,

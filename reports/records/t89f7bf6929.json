@@ -1,0 +1,37 @@
+{
+ "id": "t89f7bf6929",
+ "path": "08_汉译名著/政治法律社会学/106_神学政治论/text/06_斯宾诺莎：神学政治论（中译）_·_卷二.md",
+ "src": "08_汉译名著/政治法律社会学/106_神学政治论/text/02_斯宾诺莎：神学政治论（Theologico-Political_Treatise，英译）_·_卷二.md",
+ "srcSha256": "eb4130476674f9cb6c62eb104d93cddbff7123a62f7553d1c890e60b4ee23956",
+ "outSha256": "306fb8cdd8dd5bb8d1efd8f58dbacdd99a964ca1abbe477d3dcd52d16fd015b9",
+ "bytes": 156687,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 t856b7ea381"
+ ],
+ "translatedFrom": "t856b7ea381",
+ "fm": {
+  "title": "斯宾诺莎：神学政治论（Theologico-Political Treatise，中译）· 卷二",
+  "author": "斯宾诺莎",
+  "edition": "本库中译（据 英译 R. H. M. Elwes（Bohn Library） 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/990",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 Project Gutenberg #990（R. H. M. Elwes 英译）逐段译出；原文为拉丁文",
+  "translated_from": "t856b7ea381",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "eb4130476674f9cb6c62eb104d93cddbff7123a62f7553d1c890e60b4ee23956"
+ }
+}
