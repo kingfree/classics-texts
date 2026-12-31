@@ -13,6 +13,7 @@ const RECDIR = path.join(ROOT, "reports", "records");
 const today = new Date().toISOString().slice(0, 10);
 
 import crypto from "node:crypto";
+import { loadEraTable, compareByEra } from "./lib/era.mjs";
 
 // 许可归类（与站点规范一致）
 export function licenseClass(lic = "") {
@@ -97,6 +98,29 @@ for (const r of recs) {
 
 const bookList = [...books.values()].map((b) => ({ ...b, langs: [...b.langs].sort(), licenseClasses: [...b.licenseClasses].sort() }))
   .sort((a, b) => a.path.localeCompare(b.path, "zh"));
+
+// 经典年代覆盖表：目录默认按原典成书／写定年代排序（口径见 tools/era.d/README.md）
+const era = loadEraTable(path.join(ROOT, "tools", "era.d"));
+const eraProblems = [...era.problems];
+const knownPaths = new Set(bookList.map((b) => b.path));
+for (const p of era.map.keys()) if (!knownPaths.has(p)) eraProblems.push("年代覆盖表里的 bookPath 在目录中不存在：" + p);
+if (eraProblems.length) {
+  console.error("年代覆盖表有 " + eraProblems.length + " 处问题，已中止：");
+  for (const p of eraProblems.slice(0, 40)) console.error("  " + p);
+  if (eraProblems.length > 40) console.error("  ……另有 " + (eraProblems.length - 40) + " 处");
+  process.exit(1);
+}
+let eraCovered = 0;
+for (const b of bookList) {
+  const e = era.map.get(b.path);
+  b.year = e ? e.year : null;
+  b.yearText = e ? e.yearText : (b.era || "");
+  b.yearNote = e ? e.note : "";
+  b.yearConfidence = e ? e.confidence : "";
+  b.yearSource = e ? e.from : "";
+  if (e) eraCovered++;
+}
+const bookListByEra = [...bookList].sort(compareByEra);
 const streamList = [...streams.values()].map((s) => ({ id: s.id, title: s.title, books: s.books.size, texts: s.texts, chars: s.chars, words: s.words }))
   .sort((a, b) => a.id.localeCompare(b.id));
 const stats = {
@@ -110,15 +134,21 @@ fs.writeFileSync(path.join(ROOT, "catalog", "texts.json"), JSON.stringify(texts,
 fs.writeFileSync(path.join(ROOT, "catalog", "books.json"), JSON.stringify(bookList, null, 1));
 fs.writeFileSync(path.join(ROOT, "catalog", "streams.json"), JSON.stringify(streamList, null, 1));
 
-// 全局书目总表
-const bookRows = [["脉络", "书名", "作者", "时代", "文本数", "语种", "汉字数", "英文词数", "许可类别", "目录"]];
-for (const b of bookList) {
-  bookRows.push([b.stream, b.title, b.author, b.era, b.texts.length, b.langs.join("/"), b.chars, b.words, b.licenseClasses.join("/"), b.path]);
+// 全局书目总表（按经典年代升序；缺年代的排在后面）
+const bookRows = [["年代", "年代依据", "置信度", "脉络", "书名", "作者", "文本数", "语种", "汉字数", "英文词数", "许可类别", "目录"]];
+for (const b of bookListByEra) {
+  bookRows.push([
+    b.year == null ? (b.yearText ? "（" + b.yearText + "）" : "（未详）") : b.yearText,
+    b.yearNote, b.yearConfidence, b.stream, b.title, b.author,
+    b.texts.length, b.langs.join("/"), b.chars, b.words, b.licenseClasses.join("/"), b.path,
+  ]);
 }
 fs.writeFileSync(path.join(ROOT, "catalog", "全局书目总表.csv"), "\uFEFF" + toCSV(bookRows));
 const mdRows = bookRows.map((r) => "| " + r.join(" | ") + " |");
 fs.writeFileSync(path.join(ROOT, "catalog", "全局书目总表.md"),
-  "# 全局书目总表\n\n生成日期：" + today + "；共 " + bookList.length + " 部书、" + texts.length + " 种文本。\n\n" +
+  "# 全局书目总表（按经典年代排序）\n\n生成日期：" + today + "；共 " + bookList.length + " 部书、" + texts.length + " 种文本。\n\n" +
+  "排序口径：**原典成书／写定年代**，译本年代不影响位次；层累作品取最早一层或通行成书年；年代不可考者排在末尾。\n" +
+  '年代依据与置信度逐条记录在 `tools/era.d/*.csv`（口径见 `tools/era.d/README.md`）。\n\n' +
   "| " + bookRows[0].join(" | ") + " |\n|" + bookRows[0].map(() => "---").join("|") + "|\n" + mdRows.slice(1).join("\n") + "\n");
 
 // 许可清单
@@ -173,4 +203,14 @@ rep += "- 删除与替换全部逐条记录在 `reports/records/<textId>.json`�
 rep += "- 清洗是确定性的：同一源文件与同一配置重跑，产物一致。\n";
 fs.writeFileSync(path.join(ROOT, "reports", "清洗报告.md"), rep);
 
-console.log(JSON.stringify({ stats, badVerify, warnFiles, emendations: emendAll.length, opTotals }, null, 1));
+const eraStats = {
+  files: era.files.length, covered: eraCovered, missing: bookList.length - eraCovered,
+  withYear: bookList.filter((b) => b.year != null).length,
+  noYear: bookList.filter((b) => b.year == null).length,
+  confidence: bookList.reduce((a, b) => { if (b.yearConfidence) a[b.yearConfidence] = (a[b.yearConfidence] || 0) + 1; return a; }, {}),
+  range: (() => {
+    const ys = bookList.filter((b) => b.year != null).map((b) => b.year);
+    return ys.length ? [Math.min(...ys), Math.max(...ys)] : null;
+  })(),
+};
+console.log(JSON.stringify({ stats, badVerify, warnFiles, emendations: emendAll.length, era: eraStats, opTotals }, null, 1));

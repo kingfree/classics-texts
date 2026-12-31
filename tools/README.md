@@ -12,6 +12,8 @@
 | `clean.config.json` | 全局默认与按书关闭操作的配置 |
 | `config.d/*.json` | 分片配置（多人并行维护时各写各的） |
 | `校改表.csv`、`emend.d/*.csv` | 讹字校改规则（仅 `approved` + `high` 会自动应用） |
+| `lib/era.mjs` | 经典年代覆盖表的读取、校验与年代排序比较器 |
+| `era.d/*.csv` | 经典年代覆盖表（口径见 `era.d/README.md`；目录默认按原典成书年代排序） |
 
 ## 命令
 

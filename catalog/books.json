@@ -19,7 +19,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -300,
+  "yearText": "约前300年（战国末，最早层）",
+  "yearNote": "层累：屈原、宋玉等战国楚人作品为最早核心（约前3世纪）；西汉后期刘向辑成《楚辞》十六卷，东汉王逸《楚辞章句》为通行注本。按层累取最早层屈原作品系年，非汉辑本年代。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "bc5ddc28e4b",
@@ -41,7 +46,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1518,
+  "yearText": "1518年（正德十三年初刻）",
+  "yearNote": "上卷正德十三年（1518）薛侃刻于赣州；中卷嘉靖三年（1524）刻于绍兴；下卷嘉靖三十四年（1555）刻、次年（1556）删订；隆庆六年（1572）谢廷杰刻《王文成公全书》定为三卷通行本（据安徽纪检监察网读书文章）。取最初刻本1518年。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b03e917a21b",
@@ -62,7 +72,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -481,
+  "yearText": "约前481年（春秋末）",
+  "yearNote": "鲁国史官编年，记事起鲁隐公元年（前722）、迄鲁哀公十四年（前481）“西狩获麟”，相传孔子修订；通行以记事下限为成书系年（一说续至前479年）。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b6c04df694b",
@@ -84,7 +99,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -200,
+  "yearText": "约前200年（战国末—汉初）",
+  "yearNote": "非一人一时之作，战国末至汉初儒家训诂汇编，取层累成书区间中值；《汉书·艺文志》已著录，汉代立博士，晋郭璞注后通行。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b76af1eaa24",
@@ -107,7 +127,12 @@
   "licenseClasses": [
    "pd",
    "restricted"
-  ]
+  ],
+  "year": null,
+  "yearText": "杂集（西汉至当代）",
+  "yearNote": "Z盘杂集附录，非单一典籍：含《史记·三代世表》节录（西汉，约前1世纪）、清吴楚材等编《古文观止》（康熙三十三年，1694）、新清史·宣统皇帝本纪（当代）等，无统一成书年，故 year 留空。",
+  "yearConfidence": "low",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b977a832139",
@@ -128,7 +153,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -150,
+  "yearText": "约前150年（汉初著竹帛）",
+  "yearNote": "战国以来口耳相传（旧题公羊高），西汉景帝时胡毋生、董仲舒著于竹帛；取汉初著录年代约前2世纪中叶。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b844bf2fe1a",
@@ -149,7 +179,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -150,
+  "yearText": "约前150年（汉初著竹帛）",
+  "yearNote": "战国以来口传（旧题穀梁赤），西汉时著于竹帛，宣帝时立于学官；取汉初著录年代约前2世纪中叶。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b76762bd22d",
@@ -171,7 +206,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -233,
+  "yearText": "约前233年（战国末）",
+  "yearNote": "韩非（约前280—前233）著，大部为自著，少数为后人附益（如《初见秦》等）；取韩非卒年（前233）前后为通行成书系年。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "be52c6bc321",
@@ -195,7 +235,12 @@
   "licenseClasses": [
    "pd",
    "sa"
-  ]
+  ],
+  "year": 82,
+  "yearText": "82年（建初七年）",
+  "yearNote": "班固续其父班彪《史记后传》而撰，汉章帝建初七年（82）初步成书；班固卒后，八表及《天文志》由班昭、马续于汉和帝时续成（据百度百科）。",
+  "yearConfidence": "high",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b25050e8671",
@@ -221,7 +266,12 @@
   "licenseClasses": [
    "pd",
    "restricted"
-  ]
+  ],
+  "year": 1760,
+  "yearText": "约1760年（乾隆中叶，前80回）",
+  "yearNote": "曹雪芹“披阅十载，增删五次”，甲戌本（1754）、庚辰本（1760）存前80回，曹卒于1763/1764年；通行系年约1760—1761年（搜狗百科作1761左右）。120回程甲本由程伟元、高鹗于1791年刊行，后40回作者存疑。取前80回写定年。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "bb4fa87fe53",
@@ -246,7 +296,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -100,
+  "yearText": "约前100年（战国—汉层累）",
+  "yearNote": "非一时一人之作：《素问》《灵枢》各9卷81篇，主体成于战国至秦汉，西汉时编定；唐王冰补入“七篇大论”。取层累成书通行中值约前1世纪，置信低。",
+  "yearConfidence": "low",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "be1af34d78f",
@@ -293,7 +348,12 @@
   "licenseClasses": [
    "pd",
    "restricted"
-  ]
+  ],
+  "year": -400,
+  "yearText": "约前400年（战国中期）",
+  "yearNote": "通行本为王弼注本（81章）。郭店楚简（约前300年）已有今本约三分之一，马王堆帛书（前2世纪初）已近今本；现代通行说成书于战国中期（约前4世纪），传统老聃春秋末说存疑。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b0959d4ce2e",
@@ -316,7 +376,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -50,
+  "yearText": "约前50年（西汉戴圣编定）",
+  "yearNote": "戴圣（汉宣帝时博士）辑先秦至汉初儒家礼说为49篇；东汉郑玄注、唐孔颖达疏后通行，后列入五经。取戴圣活动年代约前1世纪中叶。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "bbbfb8fba32",
@@ -338,7 +403,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 80,
+  "yearText": "约80年（东汉）",
+  "yearNote": "王充始作于东汉明帝永平二年（59），至章帝元和、和帝永元间成书，历时三十余年（chinesebook.org；一说永元二年即90年完成）；通行系年约80年。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "ba3e5c9b3c4",
@@ -361,7 +431,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -500,
+  "yearText": "约前500年（春秋末，孔子在世）",
+  "yearNote": "取最早层：孔子（前551—前479）在世时语录，弟子及再传弟子战国初编定；西汉有齐、鲁、古三本，张禹合校为《张侯论》，郑玄注本后定于一。按 README 例取春秋末（孔子在世），不取汉代结集。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b46227f4c12",
@@ -381,7 +456,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1936,
+  "yearText": "1936年",
+  "yearNote": "老舍1936年9月起在《宇宙风》连载，1939年人间书屋初版单行本；取1936年成书。",
+  "yearConfidence": "high",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b8db333206d",
@@ -404,7 +484,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -300,
+  "yearText": "约前300年（战国中期）",
+  "yearNote": "孟子（约前372—前289）与弟子万章、公孙丑等编定，成书于战国中期（约前4世纪末至前3世纪初）；取约前300年。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b1196776f01",
@@ -424,7 +509,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1663,
+  "yearText": "1663年（康熙二年）",
+  "yearNote": "黄宗羲撰，自序署康熙二年（1663）；清初未刊行，清末始有刻本流传。",
+  "yearConfidence": "high",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "bf53f605def",
@@ -446,7 +536,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -350,
+  "yearText": "约前350年（战国中期）",
+  "yearNote": "非一人一时之作：墨子（约前468—前376）及墨家后学编成，原有71篇，今存53篇；《经》《经说》《大取》《小取》等为战国末期后学所著。取战国中期通行成书年。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b76fd1250b6",
@@ -467,7 +562,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1923,
+  "yearText": "1923年",
+  "yearNote": "收鲁迅1918—1922年小说15篇，1923年8月新潮社初版；取1923年结集出版。",
+  "yearConfidence": "high",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b0cf42ef22a",
@@ -487,7 +587,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1926,
+  "yearText": "1926年",
+  "yearNote": "收鲁迅1924—1925年小说11篇，1926年8月北新书局初版；取1926年结集出版。",
+  "yearConfidence": "high",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b38cb23063a",
@@ -507,7 +612,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1920,
+  "yearText": "1920年",
+  "yearNote": "梁启超1920年撰，原为蒋方震《欧洲文艺复兴史》序，后扩为独立论著（据百度百科）；取1920年成书。",
+  "yearConfidence": "high",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b1d2b4bdc08",
@@ -530,7 +640,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1670,
+  "yearText": "1670年（康熙九年初刻八卷）",
+  "yearNote": "顾炎武积三十余年所记，康熙九年（1670）初刻八卷并自序；足本32卷由其门人潘耒于康熙三十四年（1695）整理刊行（顾已卒）（据光明网文章）。取1670年初刻。",
+  "yearConfidence": "high",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "bd3c82d130f",
@@ -552,7 +667,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1350,
+  "yearText": "约1350年（元末明初）",
+  "yearNote": "罗贯中在陈寿《三国志》及民间话本、三国戏基础上编次，成书于元末明初（约14世纪中叶）；现存最早刊本为明嘉靖元年（1522）本，清毛宗岗评改本通行。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b86f119e212",
@@ -577,7 +697,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -1000,
+  "yearText": "约前1000年（西周初，最早层）",
+  "yearNote": "层累：今文29篇中《周书》诰命（大诰、康诰、酒诰、召诰、洛诰、多方、无逸等）为西周初最早层；《盘庚》等商书系后世追述，虞夏书成于战国；汉初伏生传今文29篇定型，另有古文尚书（后定为伪）。取最早层西周初。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "bfcd6ee5b6c",
@@ -600,7 +725,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -1000,
+  "yearText": "约前1000年（西周初，最早层）",
+  "yearNote": "层累：收诗305篇，最早为西周初年（约前11世纪）颂、雅，最晚为春秋中叶（前6世纪）《陈风·株林》等；相传孔子删诗，汉代定《毛诗》传本。取最早层西周初。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "bbba739e627",
@@ -628,7 +758,12 @@
   "licenseClasses": [
    "pd",
    "sa"
-  ]
+  ],
+  "year": -91,
+  "yearText": "约前91年（征和二年）",
+  "yearNote": "司马迁于太初元年（前104）始撰，约前91年（征和二年）基本成书，记事至汉武帝太初/天汉年间；传世本有后人补窜（褚少孙等）。",
+  "yearConfidence": "high",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b6d12f69f66",
@@ -650,7 +785,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1350,
+  "yearText": "约1350年（元末明初）",
+  "yearNote": "施耐庵（一说罗贯中）据南宋以来水浒故事、话本、元杂剧编次，成书于元末明初（约14世纪中叶）；现存最早百回全本为明万历容与堂刻本，明末金圣叹七十回评本通行。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b341eeae89d",
@@ -673,7 +813,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1190,
+  "yearText": "1190年（绍熙四年）",
+  "yearNote": "朱熹倾四十余年撰《大学章句》《中庸章句》《论语集注》《孟子集注》，光宗绍熙四年（1190）知漳州时合刊，“四书”之名由此确立（据中国孔子网）；元皇庆二年（1313）定为科举用书。",
+  "yearConfidence": "high",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b8db34ce5f7",
@@ -698,7 +843,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -500,
+  "yearText": "约前500年（春秋末）",
+  "yearNote": "旧题春秋末年孙武撰，13篇；1972年山东临沂银雀山汉墓出土西汉初抄本竹简，证实先秦已有其书，学界多认为成书于春秋末至战国初，附益部分或出后学。取约春秋末。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "bdd046442f8",
@@ -720,7 +870,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1771,
+  "yearText": "约1771年（乾隆三十六年始撰）",
+  "yearNote": "章学诚（1738—1801）始于乾隆三十六年（1771）撰，持续至晚年，篇章反复修改，生前未定稿、未刊行（据中国历史研究院文章；目录原作1772年）。取始撰年。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "be6ea55550e",
@@ -743,7 +898,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 501,
+  "yearText": "约501年（南齐末）",
+  "yearNote": "刘勰（约465—520）撰，成书于南齐和帝中兴元年—二年（501—502）（据镇江网文章）；入梁后刘勰任官，书始显。取501年。",
+  "yearConfidence": "high",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b43e43b0947",
@@ -763,7 +923,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1560,
+  "yearText": "约1560年（明中叶）",
+  "yearNote": "吴承恩（约1500—1582）在玄奘取经故事、话本、杂剧基础上撰，约16世纪中叶成书；现存最早刊本为明万历二十年（1592）金陵世德堂本。作者亦有丘处机等异说。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b5cb756743c",
@@ -787,7 +952,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -200,
+  "yearText": "约前200年（战国末—汉初）",
+  "yearNote": "层累：托名曾子，实为战国末至汉初儒家（或孔门后学）所撰，今文本18章；汉代立博士，有今文、古文异本。取通行成书区间中值。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b2c0ebc0317",
@@ -809,7 +979,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -240,
+  "yearText": "约前240年（战国末）",
+  "yearNote": "荀子（约前313—前238）及弟子编订，汉刘向校定为32篇，唐杨倞注；取战国末约前3世纪中叶。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b455d5a4e6b",
@@ -830,7 +1005,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -300,
+  "yearText": "约前300年（战国）",
+  "yearNote": "先秦礼制汇编，旧题周公作，实为战国时儒家编定，17篇；汉初高堂生传《士礼》，郑玄注后通行。取战国中期。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b9aab9a4559",
@@ -850,7 +1030,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1919,
+  "yearText": "1919年",
+  "yearNote": "胡适1919年2月由商务印书馆出版（北京大学丛书），中国现代哲学史开山之作；取1919年成书。",
+  "yearConfidence": "high",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b9dcb46b118",
@@ -872,7 +1057,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -250,
+  "yearText": "约前250年（战国末）",
+  "yearNote": "旧题周公旦撰，实为战国后期儒家所编（另有战国初、西汉说），分天、地、春、夏、秋、冬六官；汉初河间献王得之，王莽时立于学官。取战国末通行说。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "bc52c5817b5",
@@ -893,7 +1083,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -200,
+  "yearText": "约前200年（战国末—汉初）",
+  "yearNote": "层累：十翼非一人一时，《彖》《象》较早（战国中期），《系辞》《文言》《说卦》《序卦》《杂卦》成于战国末至汉初，约汉初写定并与经文合编。取成书区间中值。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "bd0b093c6b9",
@@ -916,7 +1111,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -900,
+  "yearText": "约前900年（西周中期）",
+  "yearNote": "层累：六十四卦卦爻辞由商周筮辞积累编纂，成于西周（约前11—前8世纪），非一人一时；马王堆帛书本、上博简等为辅证。取西周中值约前900年。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b0372b15aa0",
@@ -939,7 +1139,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -300,
+  "yearText": "约前300年（战国中期，内篇）",
+  "yearNote": "层累：今本33篇为西晋郭象删定；内篇7篇为庄子（约前369—前286）自著（战国中期），外、杂篇多出其弟子后学，成于战国末至汉初。取最早层内篇系年。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b1d5fcfc8d1",
@@ -963,7 +1168,12 @@
   "licenseClasses": [
    "pd",
    "sa"
-  ]
+  ],
+  "year": 1084,
+  "yearText": "1084年（元丰七年）",
+  "yearNote": "司马光奉宋英宗诏编（治平三年，1066始），至神宗元丰七年（1084）书成，历时19年，294卷；取1084年成书。",
+  "yearConfidence": "high",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "bf2ab167b6b",
@@ -984,7 +1194,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -350,
+  "yearText": "约前350年（战国中期）",
+  "yearNote": "旧题左丘明撰，学界通行认为成书于战国中期（约前4世纪中叶）；记事起鲁隐公元年（前722）至鲁哀公二十七年（前468）。取约前350年。",
+  "yearConfidence": "medium",
+  "yearSource": "01_华夏.csv"
  },
  {
   "id": "b9f28dd5b0c",
@@ -1027,7 +1242,12 @@
   "licenseClasses": [
    "nc",
    "pd"
-  ]
+  ],
+  "year": -750,
+  "yearText": "约前750年（前8世纪，最早层）",
+  "yearNote": "层累：现存百余种，主要早期奥义书（广林、歌者、泰帝利耶、爱达罗氏等）约成于前8—前6世纪，中期约前6—前3世纪，晚期至前2世纪；学界年代分歧大，取最早层前8世纪中值。",
+  "yearConfidence": "low",
+  "yearSource": "02_印度佛教.csv"
  },
  {
   "id": "bf85d3e3fce",
@@ -1054,7 +1274,12 @@
   "licenseClasses": [
    "nc",
    "pd"
-  ]
+  ],
+  "year": -350,
+  "yearText": "约前350年（前4世纪）",
+  "yearNote": "巴尼尼（Pāṇini）《八章书》（Aṣṭādhyāyī），梵语语法经典，约成书于前4世纪（英文维基百科给出约前600—前400年，另有前6—前5世纪说）；取通行前4世纪中值。",
+  "yearConfidence": "medium",
+  "yearSource": "02_印度佛教.csv"
  },
  {
   "id": "b5ac0c61050",
@@ -1111,7 +1336,12 @@
    "nc",
    "pd",
    "restricted"
-  ]
+  ],
+  "year": -89,
+  "yearText": "约前89年（前1世纪写定）",
+  "yearNote": "上座部巴利三藏（律、经、论）：佛陀灭后经数次结集（第一次王舍城结集约前5世纪，第三次阿育王时约前3世纪），长期口传；约前1世纪斯里兰卡瓦塔伽马尼王（Vattagamani，前89—前77年在位）时首次刻写于贝叶（据 EBSCO Valagamba 条），后存巴利语传本。",
+  "yearConfidence": "medium",
+  "yearSource": "02_印度佛教.csv"
  },
  {
   "id": "b70b005c998",
@@ -1138,7 +1368,12 @@
    "nc",
    "pd",
    "restricted"
-  ]
+  ],
+  "year": -350,
+  "yearText": "约前350年（前5—前2世纪）",
+  "yearNote": "嵌入《摩诃婆罗多》第六篇《毗湿摩篇》，700颂；学界推定成书约前5—前2世纪（四川人民出版社书介；一说约前2世纪），取区间中值前4世纪，置信低。",
+  "yearConfidence": "low",
+  "yearSource": "02_印度佛教.csv"
  },
  {
   "id": "bd5cca2c632",
@@ -1162,7 +1397,12 @@
   ],
   "licenseClasses": [
    "nc"
-  ]
+  ],
+  "year": 550,
+  "yearText": "约550年（6世纪，护法释）",
+  "yearNote": "原典为护法（Dharmapāla，约6世纪）等十师对世亲《唯识三十颂》的注释；汉译：玄奘于唐显庆四年（659）以护法释为主糅译十家成10卷（玄奘译编），印度原典不存。取原典约6世纪，汉译659年。",
+  "yearConfidence": "medium",
+  "yearSource": "02_印度佛教.csv"
  },
  {
   "id": "b5f1e1fbfc7",
@@ -1187,7 +1427,12 @@
   ],
   "licenseClasses": [
    "nc"
-  ]
+  ],
+  "year": 350,
+  "yearText": "约350年（3—4世纪）",
+  "yearNote": "原典为印度瑜伽行派根本经典，约成书于公元3—4世纪（百科）；汉译：求那跋陀罗《相续解脱经》（443）、菩提流支《深密解脱经》、真谛《解节经》等，玄奘于贞观二十一年（647）译为5卷，为通行本。",
+  "yearConfidence": "medium",
+  "yearSource": "02_印度佛教.csv"
  },
  {
   "id": "bbf5e99020a",
@@ -1227,7 +1472,12 @@
   ],
   "licenseClasses": [
    "nc"
-  ]
+  ],
+  "year": 150,
+  "yearText": "约150年（2世纪）",
+  "yearNote": "原典《金刚般若波罗蜜经》属大乘般若经系，学界推定约成书于公元2世纪（约前1—3世纪间）；汉译：鸠摩罗什于姚秦弘始三年/四年（401/402）译出，为通行本；异译有菩提流支、真谛、达摩笈多、玄奘（《大般若经》第九会，649）等。",
+  "yearConfidence": "medium",
+  "yearSource": "02_印度佛教.csv"
  },
  {
   "id": "bb9b6f15d81",
@@ -1252,7 +1502,12 @@
   "licenseClasses": [
    "nc",
    "pd"
-  ]
+  ],
+  "year": -1350,
+  "yearText": "约前1350年（前1500—前1200）",
+  "yearNote": "印度最古文献，10曼陀罗、1028颂，长期口传；成书约前1500—前1200年（另有前1900—前1200年说），取中值约前1350年。",
+  "yearConfidence": "medium",
+  "yearSource": "02_印度佛教.csv"
  },
  {
   "id": "b68718a81b4",
@@ -1273,7 +1528,12 @@
   ],
   "licenseClasses": [
    "nc"
-  ]
+  ],
+  "year": 780,
+  "yearText": "约780年（唐建中元年，敦煌本）",
+  "yearNote": "层累：惠能（638—713）说法，弟子法海集记；现存最早为敦煌本，约成书于780年（快懂百科），后有惠昕本（967）、契嵩本（1056）、宗宝本（1291）等增订，通行本为宗宝本。取最早敦煌本系年。",
+  "yearConfidence": "medium",
+  "yearSource": "02_印度佛教.csv"
  },
  {
   "id": "bbd0a71aac6",
@@ -1299,7 +1559,12 @@
   "licenseClasses": [
    "nc",
    "pd"
-  ]
+  ],
+  "year": -450,
+  "yearText": "约前450年（前5世纪，最早层）",
+  "yearNote": "层累：7卷约24000颂，旧题蚁垤（Valmiki）撰；核心约形成于前5—前3世纪，后世增益至公元3世纪；取最早层前5世纪中值，置信低。",
+  "yearConfidence": "low",
+  "yearSource": "02_印度佛教.csv"
  },
  {
   "id": "b8adea06c13",
@@ -1342,7 +1607,12 @@
   "licenseClasses": [
    "pd",
    "restricted"
-  ]
+  ],
+  "year": -400,
+  "yearText": "约前400年（前4世纪，最早层）",
+  "yearNote": "层累：约十万颂，旧题毗耶娑（Vyāsa）撰；核心约前4世纪—公元4世纪层累形成，取最早层约前400年（依 README 例）。",
+  "yearConfidence": "medium",
+  "yearSource": "02_印度佛教.csv"
  },
  {
   "id": "b9c51ef2f24",
@@ -1368,7 +1638,12 @@
   ],
   "licenseClasses": [
    "nc"
-  ]
+  ],
+  "year": 350,
+  "yearText": "约350年（4世纪）",
+  "yearNote": "原典：无著（Asaṅga，约4世纪）撰《摄大乘论》；汉译：佛陀扇多（北魏）、真谛（陈，563年）、玄奘（唐，约648—649年）三译，玄奘译3卷为通行本。取原典约4世纪，汉译约648年。",
+  "yearConfidence": "medium",
+  "yearSource": "02_印度佛教.csv"
  },
  {
   "id": "b50bda3142b",
@@ -1402,7 +1677,12 @@
   ],
   "licenseClasses": [
    "nc"
-  ]
+  ],
+  "year": 380,
+  "yearText": "约380年（4世纪后期）",
+  "yearNote": "原典：世亲（Vasubandhu，约4世纪）撰《唯识三十颂》30颂；汉译：玄奘译《唯识三十论颂》1卷（约648—649年）；护法等十师释后由玄奘糅为《成唯识论》（659）。取原典约4世纪后期。",
+  "yearConfidence": "medium",
+  "yearSource": "02_印度佛教.csv"
  },
  {
   "id": "b813ea71fc6",
@@ -1437,7 +1717,12 @@
   ],
   "licenseClasses": [
    "nc"
-  ]
+  ],
+  "year": 400,
+  "yearText": "约400年（4世纪，推定）",
+  "yearNote": "原典《般若波罗蜜多心经》为般若经系撮要，成书年代无定说，学界有约4世纪、约7世纪等说，亦有中国撰述说；汉译：鸠摩罗什（402）、玄奘（贞观二十三年，649）等，玄奘译本通行。取推定约4世纪，置信低。",
+  "yearConfidence": "low",
+  "yearSource": "02_印度佛教.csv"
  },
  {
   "id": "b0995369bea",
@@ -1466,7 +1751,12 @@
   ],
   "licenseClasses": [
    "nc"
-  ]
+  ],
+  "year": 550,
+  "yearText": "约550年（6世纪）",
+  "yearNote": "原典：商羯罗主（Śaṅkarasvāmin，陈那弟子，约6世纪）撰《因明入正理论》；汉译：玄奘于贞观二十一年（647）译1卷，弟子窥基作疏。取原典约6世纪。",
+  "yearConfidence": "medium",
+  "yearSource": "02_印度佛教.csv"
  },
  {
   "id": "b2d070c07f8",
@@ -1499,7 +1789,12 @@
   "licenseClasses": [
    "nc",
    "pd"
-  ]
+  ],
+  "year": 400,
+  "yearText": "约400年（3—5世纪）",
+  "yearNote": "原典《瑜伽师地论》题弥勒说、无著传出，学界认为系3—5世纪印度瑜伽行派论书层累集成（据 universalbuddhism.com，约4世纪）；汉译：玄奘于贞观二十一—二十二年（646—648）译100卷，真谛另有《决定藏论》等异译。",
+  "yearConfidence": "medium",
+  "yearSource": "02_印度佛教.csv"
  },
  {
   "id": "b2dc2a4e826",
@@ -1522,7 +1817,12 @@
   "licenseClasses": [
    "nc",
    "pd"
-  ]
+  ],
+  "year": -300,
+  "yearText": "约前300年（前4—前2世纪）",
+  "yearNote": "原典《政事论》题考底利耶（Kauṭilya，前4世纪）撰；学界认为传世本多层层累、约前2世纪—公元2—4世纪定型（New World Encyclopedia 引 Trautmann、Mabbett），1905年发现、1909年刊行。取前4—前2世纪中值，置信低。",
+  "yearConfidence": "low",
+  "yearSource": "02_印度佛教.csv"
  },
  {
   "id": "b9f5693f9df",
@@ -1547,7 +1847,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -250,
+  "yearText": "约前250年",
+  "yearNote": "阿基米德活动于前3世纪（约前287—前212年），主要著作约前250—前212年间成于叙拉古；取通行估计约前250年。",
+  "yearConfidence": "medium",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b2246271368",
@@ -1574,7 +1879,12 @@
   "licenseClasses": [
    "pd",
    "sa"
-  ]
+  ],
+  "year": -750,
+  "yearText": "约前750年",
+  "yearNote": "荷马史诗写定于前8世纪中后期（通说约前750—前700年），取约前750年。",
+  "yearConfidence": "medium",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b92f8d05dec",
@@ -1596,7 +1906,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -411,
+  "yearText": "约前411年",
+  "yearNote": "修昔底德自前431年起著述，叙事于前411年戛然而止，书未完成；取停笔/叙事终止年约前411年。",
+  "yearConfidence": "medium",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b22ede75584",
@@ -1620,7 +1935,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1883,
+  "yearText": "1883年",
+  "yearNote": "1883—1885年分四部写成并陆续出版，取起始年1883年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b3413501301",
@@ -1642,7 +1962,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 397,
+  "yearText": "397年",
+  "yearNote": "约397—400年间写成，取起始年397年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bfc91d90f2a",
@@ -1670,7 +1995,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1641,
+  "yearText": "1641年",
+  "yearNote": "1638—1640年写成，1641年拉丁文初版；取1641年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b50e9264bca",
@@ -1691,7 +2021,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 170,
+  "yearText": "约170年",
+  "yearNote": "马可·奥勒留（121—180年，在位161—180年）约170—180年间以希腊文写下札记，取起始年约170年。依据：百度百科《The Meditations》词条系于170—180年。",
+  "yearConfidence": "medium",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b604529cb56",
@@ -1713,7 +2048,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1922,
+  "yearText": "1922年",
+  "yearNote": "卡夫卡1922年写作，未完成；1926年由布罗德整理出版。按写定年取1922年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b4e714d3b5a",
@@ -1737,7 +2077,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1781,
+  "yearText": "1781年",
+  "yearNote": "第一版1781年，第二版1787年；取初版1781年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b933159960c",
@@ -1757,7 +2102,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1945,
+  "yearText": "1945年",
+  "yearNote": "1943年11月—1944年2月写成，1945年8月出版；取通行出版年1945年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b3a30f5ddee",
@@ -1778,7 +2128,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1790,
+  "yearText": "1790年",
+  "yearNote": "1790年11月出版。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "be3f943a404",
@@ -1804,7 +2159,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1808,
+  "yearText": "1808年",
+  "yearNote": "《浮士德》第一部1808年出版，第二部1832年出版；创作始于1770年代，取通行首部成书年1808年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b930ead45d8",
@@ -1827,7 +2187,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1776,
+  "yearText": "1776年",
+  "yearNote": "1776年3月出版。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b5a19307bf0",
@@ -1850,7 +2215,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -300,
+  "yearText": "约前300年",
+  "yearNote": "欧几里得活动于约前300年亚历山大里亚，学界通说《几何原本》约成于前300年前后。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b36d5b48424",
@@ -1873,7 +2243,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1807,
+  "yearText": "1807年",
+  "yearNote": "1807年出版。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b756343fd9d",
@@ -1896,7 +2271,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -900,
+  "yearText": "约前10世纪",
+  "yearNote": "希伯来圣经层累形成于前10—前2世纪（最晚如《但以理书》约前165年）；按口径取最早层约前10世纪，year取该世纪中值-900仅作排序估计，各卷成书年代争议大。",
+  "yearConfidence": "low",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bcfb6195411",
@@ -1916,7 +2296,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1936,
+  "yearText": "1936年",
+  "yearNote": "1936年出版。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b949a93b512",
@@ -1939,7 +2324,12 @@
   "licenseClasses": [
    "pd",
    "restricted"
-  ]
+  ],
+  "year": 1942,
+  "yearText": "1942年",
+  "yearNote": "1942年出版。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bc4ea400c0c",
@@ -1963,7 +2353,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1513,
+  "yearText": "1513年",
+  "yearNote": "1513年写成，1532年作者去世后出版；按写定年取1513年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b126a1e2a59",
@@ -1986,7 +2381,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1879,
+  "yearText": "1879年",
+  "yearNote": "1879—1880年连载，1880年单行本；取起始年1879年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "be59fbf48cf",
@@ -2011,7 +2411,12 @@
   "licenseClasses": [
    "pd",
    "sa"
-  ]
+  ],
+  "year": -380,
+  "yearText": "约前380年",
+  "yearNote": "学界通说约前380年写成（约前380—前375年间），取约前380年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bc7635ee613",
@@ -2034,7 +2439,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -430,
+  "yearText": "约前430年",
+  "yearNote": "希罗多德约前440—前430年间写定，通行系于约前430年。",
+  "yearConfidence": "medium",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b3c3e624309",
@@ -2058,7 +2468,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1651,
+  "yearText": "1651年",
+  "yearNote": "1651年出版。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b609b6c7383",
@@ -2080,7 +2495,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1675,
+  "yearText": "1675年",
+  "yearNote": "1661—1675年写成，1677年遗著出版；按写定年取1675年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bd55559c708",
@@ -2104,7 +2524,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1748,
+  "yearText": "1748年",
+  "yearNote": "1748年出版。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b2e37fca2d0",
@@ -2130,7 +2555,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1835,
+  "yearText": "1835年",
+  "yearNote": "第一卷1835年，第二卷1840年；取起始年1835年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "baaaa4c8692",
@@ -2153,7 +2583,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1859,
+  "yearText": "1859年",
+  "yearNote": "1859年出版。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bcc16b14738",
@@ -2180,7 +2615,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1776,
+  "yearText": "1776年",
+  "yearNote": "六卷1776—1788年陆续出版，取起始年1776年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b3078777da1",
@@ -2201,7 +2641,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1918,
+  "yearText": "1918年",
+  "yearNote": "1918年夏写定，1921年德文初版、1922年英译；按成书/写定年取1918年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b069c537423",
@@ -2225,7 +2670,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1900,
+  "yearText": "1900年",
+  "yearNote": "1899年11月初版但标注1900年；通行系于1900年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b16cc251ce7",
@@ -2249,7 +2699,12 @@
   "licenseClasses": [
    "pd",
    "sa"
-  ]
+  ],
+  "year": -330,
+  "yearText": "约前330年",
+  "yearNote": "亚里士多德讲稿，学界多系于其第二雅典时期（前335—前323年）；取约前330年。",
+  "yearConfidence": "medium",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bfabf49cda1",
@@ -2271,7 +2726,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1590,
+  "yearText": "约1590年",
+  "yearNote": "现存剧作约1590—1613年间写成，1623年第一对开本编定全集；按层累合集取最早作品约1590年。",
+  "yearConfidence": "medium",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bb11104ec7d",
@@ -2294,7 +2754,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 413,
+  "yearText": "413年",
+  "yearNote": "413—426年间陆续写成，取起始年413年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bc71097c1e5",
@@ -2317,7 +2782,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1762,
+  "yearText": "1762年",
+  "yearNote": "1762年出版。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b20f9612873",
@@ -2342,7 +2812,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1308,
+  "yearText": "1308年",
+  "yearNote": "约1308—1321年间写成，《地狱篇》《炼狱篇》约1315—1316年流传，《天国篇》1321年杀青；取起始年1308年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bfd604277ea",
@@ -2366,7 +2841,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1265,
+  "yearText": "1265年",
+  "yearNote": "约1265—1273年写作，1274年作者去世中止；取起始年1265年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bf5acd54458",
@@ -2390,7 +2870,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1915,
+  "yearText": "1915年",
+  "yearNote": "1914年8月—1915年1月写成，未完成；1925年布罗德整理出版；按写定年取1915年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b773998e05c",
@@ -2415,7 +2900,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1580,
+  "yearText": "1580年",
+  "yearNote": "初版两卷1580年，1588年增补第三卷，1595年遗著本；取初版年1580年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "be2c8734d6f",
@@ -2436,7 +2926,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 550,
+  "yearText": "约6世纪",
+  "yearNote": "巴比伦塔木德经阿摩拉时期（约200—500年）编纂、萨沃拉时期（约500—600年）定型，取6世纪中值550。依据：Wikipedia Savoraim 词条（约500—600年）。",
+  "yearConfidence": "medium",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bc92ed5de59",
@@ -2462,7 +2957,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1605,
+  "yearText": "1605年",
+  "yearNote": "第一部1605年，第二部1615年；取起始年1605年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "ba56fdfcf68",
@@ -2483,7 +2983,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1516,
+  "yearText": "1516年",
+  "yearNote": "1516年拉丁文初版。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b10ebb20778",
@@ -2510,7 +3015,12 @@
   "licenseClasses": [
    "pd",
    "sa"
-  ]
+  ],
+  "year": -55,
+  "yearText": "约前55年",
+  "yearNote": "卢克莱修约前99—前55年，作品约前1世纪中叶（前50年代）写成且未完成；取约前55年。",
+  "yearConfidence": "medium",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "be63275f501",
@@ -2537,7 +3047,12 @@
   "licenseClasses": [
    "pd",
    "sa"
-  ]
+  ],
+  "year": -400,
+  "yearText": "约前400年",
+  "yearNote": "约60篇非一人所作，各篇约前5—前4世纪写成，前3世纪于亚历山大里亚汇编成集；取通行年代范围中值约前400年。依据：Wikipedia Hippocratic Corpus 词条。",
+  "yearConfidence": "medium",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b727e2317cc",
@@ -2570,7 +3085,12 @@
   "licenseClasses": [
    "pd",
    "sa"
-  ]
+  ],
+  "year": -472,
+  "yearText": "约前472年",
+  "yearNote": "存世32部悲剧由埃斯库罗斯、索福克勒斯、欧里庇得斯作于约前472—前406年；取最早一部（前472年《波斯人》）排序。",
+  "yearConfidence": "medium",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b35b63fc8f9",
@@ -2597,7 +3117,12 @@
   "licenseClasses": [
    "pd",
    "sa"
-  ]
+  ],
+  "year": 100,
+  "yearText": "约100年",
+  "yearNote": "约96—120年间陆续写成，多数学者系于约100—120年；取通行约100年。",
+  "yearConfidence": "medium",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b18b4e61537",
@@ -2619,7 +3144,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1620,
+  "yearText": "1620年",
+  "yearNote": "1620年出版。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bdc6edbb301",
@@ -2639,7 +3169,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1905,
+  "yearText": "1905年",
+  "yearNote": "1904—1905年分两期发表，1905年成书；取1905年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bc81f11d579",
@@ -2663,7 +3198,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 50,
+  "yearText": "约50年",
+  "yearNote": "各卷约50—100年间写成（保罗最早书信约50年，部分卷或延至2世纪初），正典约4世纪确立；层累取最早层约50年。",
+  "yearConfidence": "medium",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b1037809033",
@@ -2683,7 +3223,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1949,
+  "yearText": "1949年",
+  "yearNote": "1948年写成，1949年6月出版；取通行1949年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b87df406afb",
@@ -2710,7 +3255,12 @@
   "licenseClasses": [
    "pd",
    "sa"
-  ]
+  ],
+  "year": -750,
+  "yearText": "约前750年",
+  "yearNote": "与《奥德赛》同为荷马史诗，写定于前8世纪中后期，通行取约前750年。",
+  "yearConfidence": "medium",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bca91878b76",
@@ -2732,7 +3282,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1922,
+  "yearText": "1922年",
+  "yearNote": "1914—1921年写作，1922年巴黎首版。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b808587b9c5",
@@ -2755,7 +3310,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1869,
+  "yearText": "1869年",
+  "yearNote": "1865—1869年连载，1869年首版单行本；取1869年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b6080023250",
@@ -2777,7 +3337,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 524,
+  "yearText": "524年",
+  "yearNote": "约523—524年在狱中写成，作者524/525年被处死；取524年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b0f507a0369",
@@ -2799,7 +3364,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1689,
+  "yearText": "1689年",
+  "yearNote": "约1680—1689年间写成，1689年匿名出版；取通行1689年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b3ccabfbc7a",
@@ -2823,7 +3393,12 @@
   "licenseClasses": [
    "pd",
    "sa"
-  ]
+  ],
+  "year": -330,
+  "yearText": "约前330年",
+  "yearNote": "亚里士多德讲稿，主体成于第二雅典时期（前335—前322年）；取约前330年。",
+  "yearConfidence": "medium",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "b86848081a4",
@@ -2864,7 +3439,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1913,
+  "yearText": "1913年",
+  "yearNote": "七卷1913—1927年陆续出版（后三卷遗著），取首卷1913年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bf7ee57febb",
@@ -2888,7 +3468,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1867,
+  "yearText": "1867年",
+  "yearNote": "1861—1867年写作，1867年9月出版。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bafcb822cc8",
@@ -2912,7 +3497,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1866,
+  "yearText": "1866年",
+  "yearNote": "1866年连载，1867年单行本；取1866年。",
+  "yearConfidence": "high",
+  "yearSource": "03_希腊罗马基督教.csv"
  },
  {
   "id": "bb7e94fa1b3",
@@ -2937,7 +3527,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 650,
+  "yearText": "约650年（7世纪，奥斯曼定本）",
+  "yearNote": "穆罕默德于610—632年接受启示，弟子口传记录；艾布·伯克尔时初辑，第三任哈里发奥斯曼（644—656在位）时于约650年定为标准本（奥斯曼定本），114章。取定本年代。",
+  "yearConfidence": "high",
+  "yearSource": "04_伊斯兰.csv"
  },
  {
   "id": "bea19915395",
@@ -2962,7 +3557,12 @@
   "licenseClasses": [
    "pd",
    "sa"
-  ]
+  ],
+  "year": 1377,
+  "yearText": "1377年",
+  "yearNote": "伊本·赫勒敦（1332—1406）《阿拉伯人、波斯人、柏柏尔人历史》第一编绪论（Muqaddimah），于1370年代后期（约1377年）完稿，通行系年1377年。",
+  "yearConfidence": "high",
+  "yearSource": "04_伊斯兰.csv"
  },
  {
   "id": "bb7329709cb",
@@ -2984,7 +3584,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1273,
+  "yearText": "1273年（13世纪，全书完成）",
+  "yearNote": "鲁米（1207—1273）口述，侯萨姆丁·切莱比笔录，六卷约于1258—1273年间陆续成书；取全书完成/鲁米卒年1273年。",
+  "yearConfidence": "medium",
+  "yearSource": "04_伊斯兰.csv"
  },
  {
   "id": "b2c91b6379c",
@@ -3006,7 +3611,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1100,
+  "yearText": "约1100年（11世纪末—12世纪初）",
+  "yearNote": "安萨里（1058—1111）撰《宗教科学的复苏》（Iḥyāʾ ʿulūm al-dīn），约成书于1095—1105年间（Codex of Faiths 年表；一说1096—1097）；取区间中值约1100年。",
+  "yearConfidence": "medium",
+  "yearSource": "04_伊斯兰.csv"
  },
  {
   "id": "b81f59a461b",
@@ -3026,7 +3636,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 846,
+  "yearText": "约846年（9世纪编定）",
+  "yearNote": "《布哈里圣训实录》：布哈里（810—870）辑，约于846年（回历232年）在布哈拉完稿；《穆斯林圣训实录》：穆斯林（约822—875）辑，约于865年（回历250年）完成（英文维基百科/维基数据）。二者合称两大确凿集，取布哈里完稿年。",
+  "yearConfidence": "high",
+  "yearSource": "04_伊斯兰.csv"
  },
  {
   "id": "b3ede2124e2",
@@ -3048,7 +3663,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 712,
+  "yearText": "712年（和铜五年）",
+  "yearNote": "天武天皇令稗田阿礼诵习，元明天皇时太安万侣撰录，和铜五年（712）献上，三卷；取712年。",
+  "yearConfidence": "high",
+  "yearSource": "05_日本.csv"
  },
  {
   "id": "b2a8c9adee4",
@@ -3068,7 +3688,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1956,
+  "yearText": "1956年",
+  "yearNote": "三岛由纪夫1956年于《新潮》连载，同年10月新潮社单行本出版；取1956年成书。",
+  "yearConfidence": "high",
+  "yearSource": "05_日本.csv"
  },
  {
   "id": "bca5949eb2b",
@@ -3093,7 +3718,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1210,
+  "yearText": "约1210年（13世纪初）",
+  "yearNote": "旧题信浓前司行长撰（作者不详），说唱文学、琵琶法师传唱；13卷本约于1201—1221年间初步成形，后不断增订，通行本为觉一本（据百度百科）。取13世纪初约1210年。",
+  "yearConfidence": "medium",
+  "yearSource": "05_日本.csv"
  },
  {
   "id": "b66fe82be44",
@@ -3113,7 +3743,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1948,
+  "yearText": "1948年",
+  "yearNote": "太宰治1948年于《展望》连载，同年6月筑摩书房出版单行本；取1948年成书。",
+  "yearConfidence": "high",
+  "yearSource": "05_日本.csv"
  },
  {
   "id": "b66dbe6db6f",
@@ -3137,7 +3772,12 @@
   "licenseClasses": [
    "pd",
    "sa"
-  ]
+  ],
+  "year": 720,
+  "yearText": "720年（养老四年）",
+  "yearNote": "舍人亲王等奉敕撰，养老四年（720）完成，三十卷；与《古事记》并称记纪。取720年。",
+  "yearConfidence": "high",
+  "yearSource": "05_日本.csv"
  },
  {
   "id": "b4d1eac92f5",
@@ -3158,7 +3798,12 @@
   ],
   "licenseClasses": [
    "sa"
-  ]
+  ],
+  "year": 775,
+  "yearText": "约775年（8世纪后半）",
+  "yearNote": "20卷，收歌约4516首，历经多人编篡，最后编者通行认为大伴家持；最晚可考歌作于759年，全稿约8世纪后半（760—780）编成（中文维基百科），取8世纪后半中值约775年。",
+  "yearConfidence": "medium",
+  "yearSource": "05_日本.csv"
  },
  {
   "id": "b9c45229f5c",
@@ -3178,7 +3823,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1914,
+  "yearText": "1914年",
+  "yearNote": "夏目漱石1914年于《朝日新闻》连载，同年9月岩波书店单行本；取1914年成书。",
+  "yearConfidence": "high",
+  "yearSource": "05_日本.csv"
  },
  {
   "id": "b8e19a51ef2",
@@ -3209,7 +3859,12 @@
   "licenseClasses": [
    "pd",
    "sa"
-  ]
+  ],
+  "year": 1008,
+  "yearText": "约1008年（11世纪初）",
+  "yearNote": "紫式部（约973—1014后）撰，约成书于1001—1008年间，54帖；紫式部1005年底入中宫彰子后宫（据人民日报客户端文章）。取通行成书下限约1008年。",
+  "yearConfidence": "medium",
+  "yearSource": "05_日本.csv"
  },
  {
   "id": "b3eb239eedc",
@@ -3230,7 +3885,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1936,
+  "yearText": "1936年",
+  "yearNote": "图灵1936年提交/宣读《On Computable Numbers, with an Application to the Entscheidungsproblem》，载《伦敦数学会报》1936—1937年；取1936年成文。",
+  "yearConfidence": "high",
+  "yearSource": "06_现代汇流.csv"
  },
  {
   "id": "ba74df3ebce",
@@ -3253,7 +3913,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -45,
+  "yearText": "约前45年",
+  "yearNote": "条目含《论友谊》《论老年》（均前44年）、《图斯库卢姆辩论》《学园派问题》《论至善与至恶》（均前45年）及演说辞卷四（演说辞跨前81—前43年）；取最早层前45年。库内为英译Loeb/Modern Library系统，译本年代不影响排序。",
+  "yearConfidence": "medium",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b71f7a0ff5c",
@@ -3275,7 +3940,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -19,
+  "yearText": "约前19年",
+  "yearNote": "库内为《埃涅阿斯纪》英译及拉丁原文（Aeneidos）：前29—前19年撰写，维吉尔前19年去世时未及定稿，死后刊行，取前19年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b78b04f509e",
@@ -3297,7 +3967,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -23,
+  "yearText": "前23年",
+  "yearNote": "库内文本为《颂歌》与《世纪之歌》：《颂歌》前三卷前23年刊行，第四卷前13年，《世纪之歌》前17年；条目另列《书简》前20年、《诗艺》约前19年，《长短句》约前30年。按首列《颂歌》通行成书年前23年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b7b6483f5ca",
@@ -3320,7 +3995,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -27,
+  "yearText": "约前27年",
+  "yearNote": "《罗马史》（Ab Urbe Condita）142卷，始撰于约前27年（一说前26年），陆续成书至公元17年李维去世，今存35卷；库内四册为卷一至卷末英译。取首卷成书年约前27年，后续卷成书跨度见注。",
+  "yearConfidence": "medium",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b3e8f74705f",
@@ -3341,7 +4021,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 8,
+  "yearText": "约8年",
+  "yearNote": "《变形记》15卷，约公元2—8年写成，公元8年奥维德被流放前基本完稿；库内为两册英译。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b49eeeea935",
@@ -3363,7 +4048,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 98,
+  "yearText": "98年",
+  "yearNote": "《阿古利可拉传》《日耳曼尼亚志》均成于公元98年；《历史》约100—110年，《编年史》约116—120年后。库内三册含《历史》卷一至二、《日耳曼尼亚志》《阿古利可拉传》及《编年史》前六卷节译。取最早成书年98年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b6318f50096",
@@ -3384,7 +4074,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 108,
+  "yearText": "约108年",
+  "yearNote": "《论说集》由弟子阿里安记录，学界通行系于约公元108年；《手册》为阿里安据《论说集》节编，约125年前后。取最早层约108年。",
+  "yearConfidence": "medium",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b91244beec1",
@@ -3405,7 +4100,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 175,
+  "yearText": "约175年",
+  "yearNote": "《真实的故事》通行系于约公元175年（琉善创作活跃期约150—180年，各篇年代多不可确考）；库内另有《琉善全集》卷一英译。",
+  "yearConfidence": "medium",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b366e524d29",
@@ -3425,7 +4125,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 165,
+  "yearText": "约165年",
+  "yearNote": "《论自然功能》三卷；盖伦约162年赴罗马，本篇通行系于165年前后，具体年代无定论（其著作整体跨约公元160—210年），取该区间中值，故降为低置信度。库内英译为Loeb古典丛书A. J. Brock译本。",
+  "yearConfidence": "low",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bf7253e5fdf",
@@ -3445,7 +4150,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1100,
+  "yearText": "约1100年",
+  "yearNote": "《罗兰之歌》约1100年前后成书（学界区间约1040—1115年）；现存最早抄本为牛津博德利图书馆Digby 23，约1125—1150年抄成；作者佚名，末行Turoldus身份不明。",
+  "yearConfidence": "medium",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b534e0fb1f2",
@@ -3467,7 +4177,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1200,
+  "yearText": "约1200年",
+  "yearNote": "中古高地德语史诗，约1200年写定（约1190—1210年）；题材层累自5—6世纪日耳曼英雄传说，源头远早于写定；作者佚名；最早抄本约13世纪。库内含德文原文。",
+  "yearConfidence": "medium",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b410d590f2c",
@@ -3487,7 +4202,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1280,
+  "yearText": "约1280年",
+  "yearNote": "冰岛家族萨迦，通行系于约1280年（约1270—1290年，年代有争议），述约960—1016年事；作者佚名。英译Dasent本1861年。",
+  "yearConfidence": "medium",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bca4491d2a0",
@@ -3508,7 +4228,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1385,
+  "yearText": "约1385年",
+  "yearNote": "《特洛伊罗斯与克瑞西达》约1382—1386年作；《坎特伯雷故事集》约1387年始作，至1400年乔叟去世未完成。按条目首列《特洛伊罗斯》取约1385年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bade693b45f",
@@ -3528,7 +4253,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": null,
+  "yearText": "15世纪末—16世纪初",
+  "yearNote": "《笔记》（Notebooks）非单一成书，是约1478—1519年间的札记手稿，经后世按主题编排（1883年起陆续刊行），无通行写定年，故year留空、按世纪给yearText。",
+  "yearConfidence": "low",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b4bc00c7a15",
@@ -3548,7 +4278,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1509,
+  "yearText": "1509年",
+  "yearNote": "《愚人颂》1509年写成（同年客居托马斯·莫尔家），1511年巴黎初版，其后多次增订。取写定年1509年，初版1511年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bee5ef39d2a",
@@ -3568,7 +4303,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1520,
+  "yearText": "1520年",
+  "yearNote": "条目名「三篇论文」指1520年路德三篇宗教改革纲领（《致德意志基督徒贵族书》《教会被掳于巴比伦》《论基督徒的自由》）；库内实际文本为《桌边谈》选，系学生1531—1546年间记录、1566年初版。取1520年为成书年。",
+  "yearConfidence": "medium",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b78aaf5fbca",
@@ -3588,7 +4328,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1532,
+  "yearText": "1532年",
+  "yearNote": "《巨人传》首卷《庞大固埃》1532年刊行；后续《高康大》1534、《第三卷》1546、《第四卷》1548/1552、《第五卷》1564身后刊行。条目为合刊英译，取首卷1532年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b1cb1ba46a6",
@@ -3609,7 +4354,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1536,
+  "yearText": "1536年",
+  "yearNote": "《基督教要义》1536年巴塞尔初版（6章），此后多次增订，1559年拉丁定本；库内为两卷英译。取初版年1536年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b3f4627b56c",
@@ -3629,7 +4379,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1600,
+  "yearText": "1600年",
+  "yearNote": "《论磁石》（De Magnete）1600年伦敦拉丁文初版。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b27fb8b7887",
@@ -3650,7 +4405,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1590,
+  "yearText": "1590年",
+  "yearNote": "《仙后》前三卷1590年刊行，卷四至六1596年，卷七残稿（Mutabilitie Cantos）1609年身后刊行；条目另列《祝婚歌》1595年。取首卷成书年1590年。库内为《仙后》两册。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bfcd9dd8665",
@@ -3670,7 +4430,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1610,
+  "yearText": "1610年",
+  "yearNote": "《星际信使》1610年威尼斯拉丁文初版；《两门新科学的对话》1638年莱顿出版。库内文本为《星际信使》；取最早1610年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b98a48e75c1",
@@ -3690,7 +4455,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1628,
+  "yearText": "1628年",
+  "yearNote": "《心血运动论》（De motu cordis）1628年法兰克福初版；《论血液循环》（答Riolan）1649年；《论动物的生殖》1651年。取1628年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b17cb745206",
@@ -3712,7 +4482,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1644,
+  "yearText": "1644年",
+  "yearNote": "条目含短诗（1629—1637）、《论出版自由》1644、《失乐园》1667（1674分十二卷）、《力士参孙》1671。取最早确年作品《论出版自由》1644年；若以代表作《失乐园》计则为1667年。库内文本为《失乐园》《论出版自由》《诗集》。",
+  "yearConfidence": "medium",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b8fe15e5087",
@@ -3734,7 +4509,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1662,
+  "yearText": "1662年",
+  "yearNote": "条目含《太太学堂》1662、《伪君子》1664首演（1669定本）、《厌世者》1666、《吝啬鬼》1668、《无病呻吟》1673。取最早《太太学堂》1662年。库内文本为《伪君子》《吝啬鬼》《无病呻吟》。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bc262fe80e0",
@@ -3755,7 +4535,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1656,
+  "yearText": "1656年",
+  "yearNote": "《致外省人信札》1656—1657年陆续刊行；《思想录》约1656—1662年撰写、1670年身后刊行；科学论文含1640年代真空与摆线研究。取最早刊行《致外省人信札》1656年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bfacaadb6e3",
@@ -3775,7 +4560,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1678,
+  "yearText": "1678年",
+  "yearNote": "《光论》（Traité de la lumière）1678年写成，1690年莱顿法文初版。取写定年1678年，初版1690年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b53d0ea93b0",
@@ -3795,7 +4585,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1667,
+  "yearText": "1667年",
+  "yearNote": "《昂朵马格》1667年首演；《费德尔》1677年首演。取最早《昂朵马格》1667年；库内文本为《费德尔》英译。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bf11285bdc2",
@@ -3818,7 +4613,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1687,
+  "yearText": "1687年",
+  "yearNote": "《自然哲学的数学原理》1687年拉丁文初版；《光学》1704年英文初版。库内含原理拉丁原文与英译、光学英译；取1687年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "baf8996de60",
@@ -3840,7 +4640,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1686,
+  "yearText": "1686年",
+  "yearNote": "条目列《形而上学谈》1686（1846刊行）、《人类理智新论》成稿1704（1765刊行）、《单子论》1714；库内实际文本为《神义论》1710与《单子论》1714法文。取最早《形而上学谈》1686年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b33b0367ce4",
@@ -3860,7 +4665,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1719,
+  "yearText": "1719年",
+  "yearNote": "《鲁滨逊漂流记》1719年4月伦敦初版，续集1719/1720年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b2488421200",
@@ -3883,7 +4693,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1704,
+  "yearText": "1704年",
+  "yearNote": "《木桶的故事》1704年；《格列佛游记》1726；《一个小小的建议》1729；《斯特拉日记》写于1710—1713年、1766年刊行。取最早1704年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b2ac958fa64",
@@ -3903,7 +4718,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1700,
+  "yearText": "1700年",
+  "yearNote": "《如此世道》1700年3月首演、同年刊行。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "baa4b6f8cc8",
@@ -3923,7 +4743,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1710,
+  "yearText": "1710年",
+  "yearNote": "《人类知识原理》1710年都柏林初版。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b2567ec586a",
@@ -3945,7 +4770,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1711,
+  "yearText": "1711年",
+  "yearNote": "《论批评》1711；《夺发记》1712初版（1714增订）；《人论》1733—1734。取最早1711年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b562d60b680",
@@ -3968,7 +4798,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1734,
+  "yearText": "1734年",
+  "yearNote": "《哲学通信》1733年伦敦英文版、1734年法文版；《老实人》1759；《哲学辞典》1764。取法文版通行系年1734年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b4878cd8330",
@@ -3990,7 +4825,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1742,
+  "yearText": "1742年",
+  "yearNote": "《约瑟夫·安德鲁斯》1742；《汤姆·琼斯》1749。取最早1742年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bf4eb357f36",
@@ -4013,7 +4853,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1749,
+  "yearText": "1749年",
+  "yearNote": "《人类愿望的虚妄》1749；《英语词典》1755；《拉塞拉斯》1759；《莎士比亚集序》1765；《诗人传》1779—1781。取最早1749年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bd27ba247a0",
@@ -4035,7 +4880,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1739,
+  "yearText": "1739年",
+  "yearNote": "《人性论》卷一、卷二1739、卷三1740；《道德与政治论文集》1741—1742；《人类理智研究》1748。取最早1739年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b1fd4aefac3",
@@ -4056,7 +4906,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1759,
+  "yearText": "1759年",
+  "yearNote": "《项狄传》1759—1767年分九卷刊行；《感伤之旅》1768。取首卷1759年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b481dafe0d5",
@@ -4076,7 +4931,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1791,
+  "yearText": "1791年",
+  "yearNote": "《约翰逊传》1791年初版（1793增订）；《伦敦日记》写于1762—1763年、1950年才刊行；《赫布里底群岛游记》1785。库内文本为《约翰逊传》；取1791年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b7406e0af0b",
@@ -4096,7 +4956,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1789,
+  "yearText": "1789年",
+  "yearNote": "《化学基础论》1789年巴黎初版。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bc6eb2e9f19",
@@ -4116,7 +4981,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1788,
+  "yearText": "1788年",
+  "yearNote": "《联邦党人文集》85篇，1787年10月—1788年8月刊于纽约报刊，1788年5月结集出版；附《独立宣言》1776、《邦联条例》1777（1781批准）、《美国宪法》1787。取结集年1788年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "be3bef7652d",
@@ -4137,7 +5007,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1798,
+  "yearText": "1798年",
+  "yearNote": "《抒情歌谣集》1798年首版；露西组诗约1799—1801年作；十四行诗多作于1800年代；《序曲》1798—1805年写成、1850年刊行。取最早1798年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "ba1dabbffaa",
@@ -4158,7 +5033,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1798,
+  "yearText": "1798年",
+  "yearNote": "《古舟子咏》1798年刊于《抒情歌谣集》；《忽必烈汗》1797年作、1816年刊行；《文学传记》1817。取最早1798年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "be8b670bd7d",
@@ -4179,7 +5059,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1813,
+  "yearText": "1813年",
+  "yearNote": "《傲慢与偏见》1813年1月初版（1797年初稿）；《爱玛》1815年12月（1816版权页）。取1813年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bc0a6630381",
@@ -4199,7 +5084,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1832,
+  "yearText": "1832年",
+  "yearNote": "《战争论》写于1818—1831年，作者1831年去世后由妻子整理，1832—1834年分卷刊行。取初版年1832年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b242034f638",
@@ -4222,7 +5112,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1822,
+  "yearText": "1822年",
+  "yearNote": "《论爱情》1822；《红与黑》1830；《巴马修道院》1839。取最早1822年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b4f2df70ccc",
@@ -4242,7 +5137,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1819,
+  "yearText": "1819年",
+  "yearNote": "《唐璜》十六章，1819—1824年分章陆续刊行，1824年拜伦去世时未完成（第十七章仅存残稿）。取首两章刊行年1819年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b021ac29a14",
@@ -4262,7 +5162,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1851,
+  "yearText": "1851年",
+  "yearNote": "《悲观论集》（Studies in Pessimism）系英译者T. Bailey Saunders从《附录与补遗》（1851）等文集中选编的英译选集（1891年首版），非叔本华自订著作；所收诸文原始成书以1851年为主。按最早源文本定年1851年。",
+  "yearConfidence": "medium",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b30c0685012",
@@ -4283,7 +5188,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1839,
+  "yearText": "1839年",
+  "yearNote": "《电学实验研究》三卷1839—1855年辑刊（首篇实验论文1831年）；《蜡烛的故事》为1848年圣诞讲座、1861年初版。取最早1839年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b825e34a608",
@@ -4303,7 +5213,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1830,
+  "yearText": "1830年",
+  "yearNote": "《地质学原理》三卷1830—1833年分卷刊行（卷一1830、卷二1832、卷三1833）。取首卷1830年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b01dc53b6da",
@@ -4328,7 +5243,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1830,
+  "yearText": "1830年",
+  "yearNote": "即《实证哲学教程》六卷（Cours de philosophie positive），1830—1842年分卷刊行。库内为六卷法文。取首卷1830年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "be0392e74e1",
@@ -4349,7 +5269,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1833,
+  "yearText": "1833年",
+  "yearNote": "《欧也妮·葛朗台》1833年刊行；《高老头》1834—1835年连载、1835年成书。取最早1833年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b863c7e2d64",
@@ -4371,7 +5296,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1841,
+  "yearText": "1841年",
+  "yearNote": "《随笔集》第一辑1841、第二辑1844；《代表人物》1850；日记写于1820—1875年（1909—1914年刊行）。取最早1841年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b71bec0052c",
@@ -4391,7 +5321,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1850,
+  "yearText": "1850年",
+  "yearNote": "《红字》1850年3月波士顿初版。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b70d7d2d097",
@@ -4413,7 +5348,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1859,
+  "yearText": "1859年",
+  "yearNote": "《物种起源》1859年11月初版；《人类的由来》1871；《自传》1876年写成、1887年刊行。取1859年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b7bf31d69bc",
@@ -4435,7 +5375,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1836,
+  "yearText": "1836年",
+  "yearNote": "《匹克威克外传》1836年4月—1837年11月分月连载；《大卫·科波菲尔》1849—1850；《艰难时世》1854。取最早1836年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b39634b7e7f",
@@ -4455,7 +5400,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1865,
+  "yearText": "1865年",
+  "yearNote": "《实验医学研究导论》1865年巴黎初版。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "ba936ec1c87",
@@ -4475,7 +5425,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1849,
+  "yearText": "1849年",
+  "yearNote": "《论公民的不服从》1849年刊行（1848年讲演）；《瓦尔登湖》1854年出版。取最早1849年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bc3a0cf18bd",
@@ -4496,7 +5451,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1859,
+  "yearText": "1859年",
+  "yearNote": "《亚当·比德》1859；《米德尔马契》1871—1872年连载成书。取最早1859年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b93f87cfacd",
@@ -4517,7 +5477,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1851,
+  "yearText": "1851年",
+  "yearNote": "《白鲸》1851年10月伦敦初版（同年纽约版）；《比利·巴德》1888—1891年写成、1924年遗稿刊行。取1851年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bd78d70d265",
@@ -4539,7 +5504,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1857,
+  "yearText": "1857年",
+  "yearNote": "《包法利夫人》1856年10—12月连载、1857年4月成书；《三故事》1877。库内文本为《包法利夫人》法文与英译；取成书年1857年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bd5f0595920",
@@ -4561,7 +5531,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1879,
+  "yearText": "1879年",
+  "yearNote": "《玩偶之家》1879；《野鸭》1884；《海达·高布乐》1890。取最早1879年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b40705fb891",
@@ -4582,7 +5557,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1885,
+  "yearText": "1885年",
+  "yearNote": "《哈克贝利·费恩历险记》1884年12月英国版、1885年2月美国版；《神秘的陌生人》有多种手稿本（约1897—1908年写），1916年刊行。取最早1885年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bb8d805ec16",
@@ -4606,7 +5586,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1890,
+  "yearText": "1890年",
+  "yearNote": "《心理学原理》1890；《宗教经验之种种》1902；《实用主义》1907；《彻底经验主义论文集》1912年身后刊行。取最早1890年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bb20d158bef",
@@ -4626,7 +5611,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1877,
+  "yearText": "1877年",
+  "yearNote": "《美国人》1877年连载成书；《使节》1903。取最早1877年；库内文本为《使节》英译。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b0876be48db",
@@ -4646,7 +5636,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1902,
+  "yearText": "1902年",
+  "yearNote": "《科学与假设》1902；《科学的价值》1905；《科学与方法》1908（库内为三书合编英译《科学的基础》）。取最早1902年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "bac6134c38f",
@@ -4670,7 +5665,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1898,
+  "yearText": "1898年",
+  "yearNote": "《凯撒和克莉奥佩特拉》1898年写成（1901年首演、出版）；《人与超人》1903首演/1905出版；《巴巴拉少校》1905；《卖花女》1913首演/1916出版；《圣女贞德》1923。取最早1898年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b9cd8655523",
@@ -4690,7 +5690,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1920,
+  "yearText": "1920年",
+  "yearNote": "《量子理论的起源与发展》为普朗克1920年6月2日诺贝尔物理学演讲，1922年由牛津Clarendon出版；《科学走向何方》1932、《科学自传》1949。取演讲年1920年。",
+  "yearConfidence": "medium",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b001f0677fc",
@@ -4711,7 +5716,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1889,
+  "yearText": "1889年",
+  "yearNote": "《时间与自由意志》1889；《物质与记忆》1896；《创造进化论》1907；《道德与宗教的两个来源》1932。取最早1889年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b6ec144c0dc",
@@ -4732,7 +5742,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1910,
+  "yearText": "1910年",
+  "yearNote": "《我们怎样思维》1910（1933修订）；《民主与教育》1916；《经验与自然》1925；《逻辑：探究的理论》1938。取最早1910年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b5d833bb502",
@@ -4753,7 +5768,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1911,
+  "yearText": "1911年",
+  "yearNote": "《数学导论》（An Introduction to Mathematics）1911；《科学与近代世界》1925；《教育的目的》1929；《观念的冒险》1933。库内实际文本为《科学与近代世界》两种；取最早1911年（若按库内文本则为1925年）。",
+  "yearConfidence": "medium",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b8fcf76deda",
@@ -4773,7 +5793,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1905,
+  "yearText": "1905年",
+  "yearNote": "《理性的生活》五卷1905—1906；《怀疑主义与动物信仰》1923；「人与地」当指自传《Persons and Places》（1944—1953），书名待核；库内文本为《理性的生活》。取最早1905年。",
+  "yearConfidence": "medium",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b735f64c34f",
@@ -4795,7 +5820,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1912,
+  "yearText": "1912年",
+  "yearNote": "《哲学问题》1912；《神秘主义与逻辑》1918；《心的分析》1921；《意义与真理的探究》1940；《人类的知识》1948。取最早1912年。库内文本为前三种。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b9a4348619f",
@@ -4816,7 +5846,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1924,
+  "yearText": "1924年",
+  "yearNote": "《魔山》1924年德文两卷初版；《约瑟和他的兄弟们》四部1933—1943。取1924年。",
+  "yearConfidence": "high",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b664a2e3063",
@@ -4837,7 +5872,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1922,
+  "yearText": "1922年",
+  "yearNote": "条目列《相对论的意义》（The Meaning of Relativity）1922（1921年普林斯顿讲演）；《理论物理学的方法》1933；《物理学的进化》1938。库内实际文本为《狭义与广义相对论浅说》（1916年初版）两种。取1922年。",
+  "yearConfidence": "medium",
+  "yearSource": "07_艾德勒书单.csv"
  },
  {
   "id": "b02438666ba",
@@ -4858,7 +5898,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -370,
+  "yearText": "约前370年",
+  "yearNote": "色诺芬《经济论》(Oeconomicus)约撰于前390—前355年间，一般系于前370年前后；《雅典的收入》(Poroi)约前355年。取最早主体《经济论》成书年。中译据英译本。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b53a9a3349a",
@@ -4878,7 +5923,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1630,
+  "yearText": "约1630年",
+  "yearNote": "托马斯·孟约1630年写成，1664年由其子首次刊行；按成书年取约1630，出版年1664。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b381027b04b",
@@ -4899,7 +5949,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1662,
+  "yearText": "1662年",
+  "yearNote": "选集含《赋税论》(1662)、《献给英明人士》(1665)、《政治算术》(约1676写成，1690出版)等；取最早代表作《赋税论》1662年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b9ed9c98ded",
@@ -4919,7 +5974,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1758,
+  "yearText": "1758年",
+  "yearNote": "选集含《百科全书》经济条目(1750年代)与《经济表》(1758)；取代表作《经济表》1758年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b57cbadb42f",
@@ -4939,7 +5999,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1766,
+  "yearText": "1766年",
+  "yearNote": "《关于财富的形成和分配的考察》1766年写成，1769—1770年在《公民历书》分期发表。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "ba9d994be82",
@@ -4960,7 +6025,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1819,
+  "yearText": "1819年",
+  "yearNote": "《政治经济学新原理》1819年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "bf4d475a9ad",
@@ -4980,7 +6050,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1825,
+  "yearText": "1825年",
+  "yearNote": "《政治经济学原理》1825年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b054e90e6d0",
@@ -5000,7 +6075,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1841,
+  "yearText": "1841年",
+  "yearNote": "《政治经济学的国民体系》1841年出版(德文)。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b95f71fe5d4",
@@ -5020,7 +6100,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1889,
+  "yearText": "1889年",
+  "yearNote": "《资本实证论》(《资本与资本利息》第二卷)1889年初版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "baa4304ee13",
@@ -5040,7 +6125,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1899,
+  "yearText": "1899年",
+  "yearNote": "《财富的分配》1899年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b6734ad6667",
@@ -5060,7 +6150,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1899,
+  "yearText": "1899年",
+  "yearNote": "《有闲阶级论》1899年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b18e805296f",
@@ -5080,7 +6175,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1890,
+  "yearText": "1890年",
+  "yearNote": "《经济学原理》1890年首版，后续修订至1920年第8版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b2ef7a66311",
@@ -5100,7 +6200,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -37,
+  "yearText": "约前37年",
+  "yearNote": "瓦罗《论农业》(De re rustica)约前37年写成。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "bfe129526c4",
@@ -5120,7 +6225,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1621,
+  "yearText": "1621年",
+  "yearNote": "本书含托马斯·孟《贸易论——论英国东印度贸易》(1621)、巴尔本《贸易论》(1690)、诺思《贸易论》(1691)；取最早一篇1621年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b5e04300024",
@@ -5140,7 +6250,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1691,
+  "yearText": "1691年",
+  "yearNote": "洛克《论降低利息和提高货币价值》1691年出版(写于1668年前后)。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b9863e44670",
@@ -5160,7 +6275,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1763,
+  "yearText": "约1763年",
+  "yearNote": "系坎南1896年据1762—1763年格拉斯哥讲课的学生笔记编订出版；按讲授/成稿年取约1763年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b3013c69ee1",
@@ -5180,7 +6300,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1803,
+  "yearText": "1803年",
+  "yearNote": "萨伊《政治经济学概论》1803年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b3a8a5e445b",
@@ -5200,7 +6325,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1889,
+  "yearText": "1889年",
+  "yearNote": "维塞尔《自然价值》1889年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "bb8def132ad",
@@ -5220,7 +6350,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1695,
+  "yearText": "1695年",
+  "yearNote": "布阿吉尔贝尔选集代表作《法国详情》1695年、《法兰西辩辞》1707年等；取最早代表作1695年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b68d71f0b68",
@@ -5240,7 +6375,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1836,
+  "yearText": "1836年",
+  "yearNote": "拉姆塞《论财富的分配》1836年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b79ed0cd682",
@@ -5261,7 +6401,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1928,
+  "yearText": "1928年",
+  "yearNote": "汤普逊《中世纪经济社会史》1928年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "ba357aa24f5",
@@ -5281,7 +6426,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1705,
+  "yearText": "1705年",
+  "yearNote": "约翰·罗《论货币和贸易》1705年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b96e2dcb977",
@@ -5301,7 +6451,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1730,
+  "yearText": "约1730年",
+  "yearNote": "坎蒂隆《商业性质概论》约1730年写成，1755年首次出版。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b0b2bcb5340",
@@ -5321,7 +6476,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1824,
+  "yearText": "1824年",
+  "yearNote": "威廉·汤普逊《最能促进人类幸福的财富分配原理》1824年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "bcad6ea2a8c",
@@ -5341,7 +6501,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1826,
+  "yearText": "1826年",
+  "yearNote": "杜能《孤立国》第一卷1826年出版，后续卷1850、1863年。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b2ee514f6c9",
@@ -5361,7 +6526,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1923,
+  "yearText": "1923年",
+  "yearNote": "马歇尔《货币、信用与商业》1923年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b8c6f24dcb6",
@@ -5381,7 +6551,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1926,
+  "yearText": "1926年",
+  "yearNote": "罗斯托夫采夫《罗马帝国社会经济史》1926年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b5089ebeca3",
@@ -5402,7 +6577,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1930,
+  "yearText": "1930年",
+  "yearNote": "凯恩斯《货币论》1930年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "bf2eba0fb6a",
@@ -5422,7 +6602,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1874,
+  "yearText": "1874年",
+  "yearNote": "瓦尔拉斯《纯粹经济学要义》1874年出版(完整本1877)。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b56c3820605",
@@ -5442,7 +6627,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1549,
+  "yearText": "约1549年",
+  "yearNote": "原名《略论英国政策》，1581年出版，署名S.W.；旧传系John Hales约1549年写成，1893年拉蒙德编校本。取成书年约1549，出版1581。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b6365a30b33",
@@ -5462,7 +6652,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1734,
+  "yearText": "1734年",
+  "yearNote": "范德林特《货币万能》1734年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b0320c6f031",
@@ -5482,7 +6677,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1817,
+  "yearText": "1817年",
+  "yearNote": "约翰·巴顿《论影响社会上劳动阶级状况的环境》1817年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "bef22ec0cc1",
@@ -5502,7 +6702,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1906,
+  "yearText": "1906年",
+  "yearNote": "保尔·芒图《十八世纪产业革命》1906年出版(法文)。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "be692a4d841",
@@ -5522,7 +6727,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1911,
+  "yearText": "1911年",
+  "yearNote": "熊彼特《经济发展理论》1911年德文初版；英译本1934年。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b411100aa1d",
@@ -5542,7 +6752,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1750,
+  "yearText": "1750年",
+  "yearNote": "约瑟夫·马西《论决定自然利息率的原因》1750年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b7cca8777c8",
@@ -5562,7 +6777,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1844,
+  "yearText": "1844年",
+  "yearNote": "图克《通货原理研究》1844年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b1e288c17c5",
@@ -5582,7 +6802,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1798,
+  "yearText": "1798年",
+  "yearNote": "马尔萨斯《人口原理》1798年匿名初版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "bab231faa01",
@@ -5602,7 +6827,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1838,
+  "yearText": "1838年",
+  "yearNote": "古诺《财富理论的数学原理的研究》1838年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "bbe6fbe8332",
@@ -5622,7 +6852,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1831,
+  "yearText": "1831年",
+  "yearNote": "理查德·琼斯《论财富的分配和赋税的来源》1831年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "bc30f486d2c",
@@ -5642,7 +6877,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1910,
+  "yearText": "1910年",
+  "yearNote": "希法亭《金融资本》1910年出版(德文)。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b72515aa4f6",
@@ -5662,7 +6902,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1850,
+  "yearText": "1850年",
+  "yearNote": "巴斯夏《经济和谐论》1850年出版(未完成)。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b96f4206811",
@@ -5682,7 +6927,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1919,
+  "yearText": "1919年",
+  "yearNote": "布哈林《食利者政治经济学》1919年出版(俄文，1914年动笔)。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "bb15d0baa72",
@@ -5702,7 +6952,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1920,
+  "yearText": "1920年",
+  "yearNote": "庇古《福利经济学》1920年出版(由1912年《财富与福利》扩展)。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b8e51f070ba",
@@ -5722,7 +6977,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1924,
+  "yearText": "1924年",
+  "yearNote": "康芒斯《资本主义的法律基础》1924年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b39907cb0b0",
@@ -5742,7 +7002,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1921,
+  "yearText": "1921年",
+  "yearNote": "奈特《风险、不确定性与利润》1921年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b961e2a984c",
@@ -5762,7 +7027,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1821,
+  "yearText": "1821年",
+  "yearNote": "詹姆斯·穆勒《政治经济学要义》1821年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b7569595e26",
@@ -5782,7 +7052,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1879,
+  "yearText": "1879年",
+  "yearNote": "亨利·乔治《进步与贫困》1879年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b5db6ad25e3",
@@ -5802,7 +7077,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1884,
+  "yearText": "1884年",
+  "yearNote": "庞巴维克《资本与利息》(即《资本与资本利息》第一卷《利息理论的历史与批判》)1884年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b4bc5ddb16a",
@@ -5822,7 +7102,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1924,
+  "yearText": "1924年",
+  "yearNote": "系门罗编《早期经济思想：亚当·斯密以前的经济文献选集》，1924年出版；选文上起亚里士多德、下至18世纪60年代，此处按选集本身成书年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "bd256135af6",
@@ -5842,7 +7127,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1904,
+  "yearText": "1904年",
+  "yearNote": "凡勃伦《企业论》1904年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b1ad37a693a",
@@ -5862,7 +7152,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1919,
+  "yearText": "1919年",
+  "yearNote": "凡勃伦《科学在现代文明中的地位》1919年出版(论文集)。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b24f686615a",
@@ -5882,7 +7177,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1927,
+  "yearText": "1927年",
+  "yearNote": "米契尔《商业循环问题及其调整》1927年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b8d4093b391",
@@ -5902,7 +7202,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1930,
+  "yearText": "1930年",
+  "yearNote": "欧文·费雪《利息理论》1930年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b5be0410d9f",
@@ -5922,7 +7227,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1844,
+  "yearText": "1844年",
+  "yearNote": "约翰·穆勒《论政治经济学的若干未定问题》1844年出版(写于1829—1830)。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b93fdc86b24",
@@ -5942,7 +7252,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1714,
+  "yearText": "1714年",
+  "yearNote": "曼德维尔《蜜蜂的寓言》1714年出版(诗体前身《抱怨的蜂巢》1705年)。取1714年。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "bdec20fc02b",
@@ -5962,7 +7277,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1911,
+  "yearText": "1911年",
+  "yearNote": "霍布森《财富的科学》1911年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "bf2ff6c5959",
@@ -5982,7 +7302,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1906,
+  "yearText": "1906年",
+  "yearNote": "欧文·费雪《资本和收入的性质》1906年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b4bd02c2adf",
@@ -6002,7 +7327,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 890,
+  "yearText": "约890年",
+  "yearNote": "约890年阿尔弗雷德时期首次汇编，后历代续修至1154年；取最早结集年约890。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b03fe02592c",
@@ -6022,7 +7352,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1530,
+  "yearText": "约1530年",
+  "yearNote": "巴布尔以察合台突厥文写成自传，记1494—1529年事，约1530年成书；波斯译本1590年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b97c62375dc",
@@ -6042,7 +7377,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 830,
+  "yearText": "约830年",
+  "yearNote": "艾因哈德《查理大帝传》约830年写成(约817—833年间)。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b2323e3070b",
@@ -6062,7 +7402,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -370,
+  "yearText": "约前370年",
+  "yearNote": "色诺芬《长征记》(Anabasis)约前370年代写成。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b7cbd7b91d3",
@@ -6082,7 +7427,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1895,
+  "yearText": "1895年",
+  "yearNote": "阿克顿1895—1899年剑桥讲稿，死后1910年由弟子整理出版；取讲稿始撰年1895。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b2da80d9f7e",
@@ -6102,7 +7452,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1824,
+  "yearText": "1824年",
+  "yearNote": "米涅《法国革命史》1824年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b96c959af7c",
@@ -6122,7 +7477,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 591,
+  "yearText": "591年",
+  "yearNote": "格雷戈里《法兰克人史》十卷，约573—591年陆续写成，591年完成。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b3848e450ae",
@@ -6142,7 +7502,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1525,
+  "yearText": "约1525年",
+  "yearNote": "马基雅维里《佛罗伦萨史》1520—1525年写成，1532年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "bfe764246dc",
@@ -6165,7 +7530,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -51,
+  "yearText": "约前51年",
+  "yearNote": "凯撒《高卢战记》八卷，前58—前50年陆续写成，通行系于约前51年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b47e8b09d7a",
@@ -6185,7 +7555,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 551,
+  "yearText": "551年",
+  "yearNote": "约达尼斯《哥特史》551年写成。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b5dcb05f51a",
@@ -6205,7 +7580,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -700,
+  "yearText": "约前700年",
+  "yearNote": "赫西俄德《工作与时日》《神谱》约成于前8世纪末至前7世纪初，一般系于约前700年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "bed5265bd2c",
@@ -6225,7 +7605,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1132,
+  "yearText": "约1132年",
+  "yearNote": "阿伯拉尔《劫余录》(Historia Calamitatum)约1132年或稍后写成。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b5e18d8e670",
@@ -6245,7 +7630,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1856,
+  "yearText": "1856年",
+  "yearNote": "托克维尔《旧制度与大革命》1856年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "ba40d34bcee",
@@ -6266,7 +7656,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -41,
+  "yearText": "约前41年",
+  "yearNote": "撒路斯提乌斯《喀提林阴谋》约前44—前41年、《朱古达战争》约前41年写成；取约前41年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b5af4dba1ca",
@@ -6287,7 +7682,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1751,
+  "yearText": "1751年",
+  "yearNote": "伏尔泰《路易十四时代》1751年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b8adbca9d0b",
@@ -6307,7 +7707,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1517,
+  "yearText": "约1517年",
+  "yearNote": "马基雅维里《论李维》约1513—1519年写成，1517年前后成稿，1531年出版。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b03fef19ec1",
@@ -6340,7 +7745,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 121,
+  "yearText": "约121年",
+  "yearNote": "苏维托尼乌斯《罗马十二帝王传》约119—122年间写成，一般系于约121年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b5430704e62",
@@ -6360,7 +7770,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1854,
+  "yearText": "1854年",
+  "yearNote": "蒙森《罗马史》前三卷1854—1856年出版，取首卷1854年。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "bf846960485",
@@ -6381,7 +7796,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1298,
+  "yearText": "约1298年",
+  "yearNote": "马可·波罗狱中口述、鲁斯蒂谦笔录，约1298年成书；中译系译本。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b97f904144b",
@@ -6401,7 +7821,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1847,
+  "yearText": "1847年",
+  "yearNote": "普雷斯科特《秘鲁征服史》1847年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b3fc23e9960",
@@ -6421,7 +7846,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1898,
+  "yearText": "1898年",
+  "yearNote": "霍华德1898年以《明日：一条通向真正改革的和平道路》出版，1902年改题《明日的田园城市》。取初版1898。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b171aa107b1",
@@ -6441,7 +7871,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -47,
+  "yearText": "约前47年",
+  "yearNote": "凯撒《内战记》三卷，约前47年写成。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b2f2aa2a18f",
@@ -6461,7 +7896,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1828,
+  "yearText": "1828年",
+  "yearNote": "基佐1828年在索邦讲授，1828—1832年整理出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b3cf052aa0e",
@@ -6481,7 +7921,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1791,
+  "yearText": "1791年",
+  "yearNote": "席勒《三十年战争史》1791—1793年出版，取首卷1791年。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b1260793006",
@@ -6501,7 +7946,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1913,
+  "yearText": "1913年",
+  "yearNote": "伯里《思想自由史》1913年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b2fa3d8e4ce",
@@ -6521,7 +7971,12 @@
   ],
   "licenseClasses": [
    "sa"
-  ]
+  ],
+  "year": 116,
+  "yearText": "约116年",
+  "yearNote": "塔西佗《编年史》约110—120年间写成，一般系于约116年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b82a08da90a",
@@ -6541,7 +7996,12 @@
   ],
   "licenseClasses": [
    "sa"
-  ]
+  ],
+  "year": 1113,
+  "yearText": "约1113年",
+  "yearNote": "基辅《往年纪事》约1113年编成(约1116年有第二修订本)，系于12世纪初。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b352c7169b0",
@@ -6561,7 +8021,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1552,
+  "yearText": "1552年",
+  "yearNote": "卡萨斯《西印度毁灭述略》1552年出版(写于1542年)。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b0d82a36e6a",
@@ -6581,7 +8046,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 150,
+  "yearText": "约150年",
+  "yearNote": "阿里安《亚历山大远征记》写于2世纪中叶，约150年代。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b60525d8462",
@@ -6601,7 +8071,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1860,
+  "yearText": "1860年",
+  "yearNote": "布克哈特《意大利文艺复兴时期的文化》1860年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b52aba4b4c1",
@@ -6621,7 +8096,12 @@
   ],
   "licenseClasses": [
    "sa"
-  ]
+  ],
+  "year": 1609,
+  "yearText": "1609年",
+  "yearNote": "加西拉索《印卡王室述评》第一部1609年(里斯本)出版，第二部1617年。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b3860d49330",
@@ -6641,7 +8121,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 731,
+  "yearText": "731年",
+  "yearNote": "比德《英吉利教会史》731年完成。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b51c32c85c6",
@@ -6663,7 +8148,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 550,
+  "yearText": "约550年",
+  "yearNote": "普罗柯比《战争史》约545—554年陆续写成，取通行约550年(第8卷约554年)。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b2d56d03cf4",
@@ -6685,7 +8175,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1568,
+  "yearText": "约1568年",
+  "yearNote": "迪亚斯回忆录约1568年动笔、约1579年完稿，1632年首次出版；取始撰/成书年约1568。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "bc679b2dd08",
@@ -6705,7 +8200,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1925,
+  "yearText": "1925年",
+  "yearNote": "皮雷纳1922年在美讲学，英文本《中世纪的城市》1925年出版，法文本《Les villes du Moyen Âge》1927年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b389565c659",
@@ -6725,7 +8225,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1923,
+  "yearText": "1923年",
+  "yearNote": "高本汉《Sound and Symbol in Chinese》1923年英文出版，系其1918年瑞典文《Ordet och pennan i Mittens Rike》之改编。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_a.csv"
  },
  {
   "id": "b2bb098137e",
@@ -6745,7 +8250,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1660,
+  "yearText": "1660年",
+  "yearNote": "《普遍唯理语法》(Grammaire générale et raisonnée)1660年巴黎出版，阿尔诺与朗斯洛合著。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b087f74dcb7",
@@ -6765,7 +8275,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1772,
+  "yearText": "1772年",
+  "yearNote": "赫尔德《论语言的起源》1772年出版（1770年柏林科学院获奖论文）。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b34783b6061",
@@ -6785,7 +8300,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1836,
+  "yearText": "1836年",
+  "yearNote": "洪堡特《论人类语言结构的差异及其对人类精神发展的影响》写于1827—1829年，1836年遗著出版；按首刊年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b9358b277cc",
@@ -6805,7 +8325,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1924,
+  "yearText": "1924年",
+  "yearNote": "叶斯柏森《语法哲学》1924年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b7656246e39",
@@ -6825,7 +8350,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1933,
+  "yearText": "1933年",
+  "yearNote": "布龙菲尔德《语言论》1933年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "bb114408498",
@@ -6845,7 +8375,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1916,
+  "yearText": "1916年",
+  "yearNote": "索绪尔《普通语言学教程》由学生据1906—1911年讲课笔记编成，1916年遗著出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b6d6fff5a09",
@@ -6865,7 +8400,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1921,
+  "yearText": "1921年",
+  "yearNote": "萨丕尔《语言论——言语研究导论》1921年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b431d996547",
@@ -6885,7 +8425,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1921,
+  "yearText": "1921年",
+  "yearNote": "房德里耶斯《语言：历史语言学导论》1921年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b93a8b7bee8",
@@ -6905,7 +8450,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1906,
+  "yearText": "1906年",
+  "yearNote": "帕西《比较语音学概要》(Petite phonétique comparée des principales langues européennes)1906年初版；库内为法文原文。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b66e08b5d7f",
@@ -6925,7 +8475,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -370,
+  "yearText": "约前370年",
+  "yearNote": "柏拉图《巴曼尼得斯篇》约前370年前后写成（学界系于前375—前360年间）；库内为Jowett英译。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b566518f629",
@@ -6947,7 +8502,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1872,
+  "yearText": "1872年",
+  "yearNote": "尼采《悲剧的诞生》1872年出版；库内收德文原文与英译。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b733737083b",
@@ -6967,7 +8527,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1793,
+  "yearText": "1793年",
+  "yearNote": "康德《单纯理性限度内的宗教》1793年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "be0f5120c53",
@@ -6987,7 +8552,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1785,
+  "yearText": "1785年",
+  "yearNote": "康德《道德形上学探本》(Grundlegung zur Metaphysik der Sitten)1785年出版；库内为英译。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b6396913fdd",
@@ -7007,7 +8577,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1751,
+  "yearText": "1751年",
+  "yearNote": "休谟《道德原则研究》1751年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b1ecbdd7f0a",
@@ -7027,7 +8602,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1888,
+  "yearText": "1888年",
+  "yearNote": "尼采《敌基督者》1888年写成，1895年遗著刊行；按成书年取1888。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b6df3ba79e0",
@@ -7047,7 +8627,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -340,
+  "yearText": "约前340年",
+  "yearNote": "亚里士多德《动物志》约前350—前330年间写成，取约前340年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b206f076554",
@@ -7067,7 +8652,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1909,
+  "yearText": "1909年",
+  "yearNote": "威廉·詹姆士《多元的宇宙》1909年出版（1908年牛津讲演）。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b6bcdf8071a",
@@ -7087,7 +8677,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1713,
+  "yearText": "1713年",
+  "yearNote": "贝克莱《海拉斯与斐洛诺斯对话三篇》1713年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b4313ea0dc1",
@@ -7107,7 +8702,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -370,
+  "yearText": "约前370年",
+  "yearNote": "色诺芬《回忆苏格拉底》约前370年代写成（学界多系于前380—前355年间）。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "bad217b6379",
@@ -7127,7 +8727,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1841,
+  "yearText": "1841年",
+  "yearNote": "费尔巴哈《基督教的本质》1841年出版；库内为George Eliot英译。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b6915985d36",
@@ -7147,7 +8752,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1772,
+  "yearText": "1772年",
+  "yearNote": "霍尔巴赫《健全的思想》(Bon Sens)1772年匿名出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "bfccda06797",
@@ -7167,7 +8777,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1896,
+  "yearText": "1896年",
+  "yearNote": "怀特《科学-神学论战史》1896年出版（两卷）。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b306381c701",
@@ -7187,7 +8802,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1766,
+  "yearText": "1766年",
+  "yearNote": "莱辛《拉奥孔》1766年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b909a19f9e4",
@@ -7207,7 +8827,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1841,
+  "yearText": "1841年",
+  "yearNote": "叔本华《伦理学的两个基本问题》1841年出版（含《论道德的基础》）。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b808229a73f",
@@ -7227,7 +8852,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1903,
+  "yearText": "1903年",
+  "yearNote": "摩尔《伦理学原理》(Principia Ethica)1903年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "beb679eea44",
@@ -7247,7 +8877,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1020,
+  "yearText": "约1020年",
+  "yearNote": "伊本·西那《论灵魂》(A Compendium on the Soul)为早年哲学短著，约成于1010—1020年代，具体年代不能确考；英译1906年，按约1020年取低置信。",
+  "yearConfidence": "low",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b86784b34ef",
@@ -7270,7 +8905,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1835,
+  "yearText": "1835年",
+  "yearNote": "黑格尔《美学》系1820年代讲演（1820/21、1823、1826、1828/29），霍托编订1835年首刊；按首刊年，库内为Osmaston英译四卷。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "bf55d03688b",
@@ -7290,7 +8930,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1902,
+  "yearText": "1902年",
+  "yearNote": "克罗齐《美学原理》(Estetica come scienza dell'espressione)1902年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b98598bb9d0",
@@ -7310,7 +8955,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1888,
+  "yearText": "1888年",
+  "yearNote": "尼采《偶像的黄昏》1888年写成，1889年1月刊行；按成书年取1888。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "be69bcf8b70",
@@ -7330,7 +8980,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1790,
+  "yearText": "1790年",
+  "yearNote": "康德《判断力批判》1790年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "be6c0281819",
@@ -7350,7 +9005,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1913,
+  "yearText": "1913年",
+  "yearNote": "泰戈尔《人生的亲证》(Sadhana)1913年出版（1912—1913年哈佛讲演）。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b0e9e55a7da",
@@ -7370,7 +9030,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1747,
+  "yearText": "1747年",
+  "yearNote": "拉美特利《人是机器》1747年写成，1748年在莱顿匿名出版；按成书年取1747。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "bca68e385ac",
@@ -7390,7 +9055,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1783,
+  "yearText": "1783年",
+  "yearNote": "康德《未来形而上学导论》1783年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "bc2bd813c48",
@@ -7410,7 +9080,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1710,
+  "yearText": "1710年",
+  "yearNote": "莱布尼茨《神正论》(Essais de Théodicée)1710年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "beb9795b5f1",
@@ -7430,7 +9105,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1788,
+  "yearText": "1788年",
+  "yearNote": "康德《实践理性批判》1788年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "bc25cfa7bbf",
@@ -7450,7 +9130,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1709,
+  "yearText": "1709年",
+  "yearNote": "贝克莱《视觉新论》1709年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "bbf66bf8da8",
@@ -7470,7 +9155,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1919,
+  "yearText": "1919年",
+  "yearNote": "罗素《数理哲学导论》1919年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "bd56e93572f",
@@ -7490,7 +9180,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1795,
+  "yearText": "1795年",
+  "yearNote": "亚当·斯密《哲学文集》含《天文学史》等，写于1750年代以后，1795年遗著出版；按首刊年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "baacc798616",
@@ -7510,7 +9205,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1920,
+  "yearText": "1920年",
+  "yearNote": "杜威《哲学的改造》1920年出版（1919年东京讲演）。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b99220965fa",
@@ -7532,7 +9232,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1833,
+  "yearText": "1833年",
+  "yearNote": "黑格尔《哲学史讲演录》系1805—1831年讲演，米希勒编订1833—1836年首刊；取首卷1833年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b7cb9595d50",
@@ -7552,7 +9257,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1661,
+  "yearText": "约1661年",
+  "yearNote": "斯宾诺莎《知性改进论》约1661—1662年写成，1677年遗著首刊；按成书年取约1661。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b9386a0a5de",
@@ -7573,7 +9283,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1770,
+  "yearText": "1770年",
+  "yearNote": "霍尔巴赫《自然的体系》1770年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b27101fca76",
@@ -7593,7 +9308,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1902,
+  "yearText": "1902年",
+  "yearNote": "奥斯特瓦尔德《自然哲学概论》1902年出版（1901年讲演）。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b71f5469992",
@@ -7613,7 +9333,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1776,
+  "yearText": "1776年",
+  "yearNote": "休谟《自然宗教对话录》约1751—1776年撰写，1779年遗著出版；按最终写定年取1776。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b366c663277",
@@ -7635,7 +9360,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1818,
+  "yearText": "1818年",
+  "yearNote": "叔本华《作为意志和表象的世界》1818年写成，1819年初版；按成书年取1818。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b615356fcf3",
@@ -7655,7 +9385,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1762,
+  "yearText": "1762年",
+  "yearNote": "卢梭《爱弥儿》1762年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b346f19d9e1",
@@ -7675,7 +9410,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1521,
+  "yearText": "1521年",
+  "yearNote": "马基雅维利《兵法》1521年出版（写于1519—1520年）；库内为1775年英译。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "bc65ebf412a",
@@ -7696,7 +9436,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1721,
+  "yearText": "1721年",
+  "yearNote": "孟德斯鸠《波斯人信札》1721年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b95eb1af2cf",
@@ -7726,7 +9471,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1782,
+  "yearText": "1782年",
+  "yearNote": "卢梭《忏悔录》写于1765—1770年，1782年首刊（前六卷）、1789年刊余卷；按首刊年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b8b2c3a9cd8",
@@ -7746,7 +9496,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1656,
+  "yearText": "1656年",
+  "yearNote": "哈林顿《大洋国》1656年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b2fb420952e",
@@ -7766,7 +9521,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1861,
+  "yearText": "1861年",
+  "yearNote": "密尔《代议制政府》1861年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b59427f732c",
@@ -7786,7 +9546,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1808,
+  "yearText": "1808年",
+  "yearNote": "费希特《对德意志民族的演讲》1807—1808年冬讲演，1808年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "baa2e876a64",
@@ -7806,7 +9571,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 533,
+  "yearText": "533年",
+  "yearNote": "查士丁尼《法学总论》(Institutes)533年颁行。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b1899bbc464",
@@ -7826,7 +9596,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1861,
+  "yearText": "1861年",
+  "yearNote": "梅因《古代法》1861年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "bf74d0d2042",
@@ -7846,7 +9621,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1899,
+  "yearText": "1899年",
+  "yearNote": "鲍桑葵《关于国家的哲学理论》1899年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b1e4f7c8dd1",
@@ -7866,7 +9646,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -51,
+  "yearText": "约前51年",
+  "yearNote": "西塞罗《国家篇》约前54—前51年写成，《法律篇》约前52年起草；取《国家篇》成书约前51年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "bcff3fe1bcc",
@@ -7886,7 +9671,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1890,
+  "yearText": "1890年",
+  "yearNote": "库内实际收录文本为马汉《海权对历史的影响(1660—1783)》(The Influence of Sea Power Upon History, 1890)；汉译名著题《海军战略》通常对应1911年Naval Strategy，与原作不符，按库内文本取1890，请复核。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b300389c504",
@@ -7906,7 +9696,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1902,
+  "yearText": "1902年",
+  "yearNote": "克鲁泡特金《互助论》1902年出版（1890—1896年分篇发表）。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b3759bec766",
@@ -7926,7 +9721,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1888,
+  "yearText": "1888年",
+  "yearNote": "贝拉米《回顾》(Looking Backward)1888年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "bb848b3510a",
@@ -7946,7 +9746,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1890,
+  "yearText": "1890年",
+  "yearNote": "弗雷泽《金枝》1890年初版（两卷），后屡经增订；库内为1922年节本。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b5337ee234e",
@@ -7966,7 +9771,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1764,
+  "yearText": "1764年",
+  "yearNote": "贝卡里亚《论犯罪与刑罚》1764年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "ba476e1b461",
@@ -7986,7 +9796,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1750,
+  "yearText": "1750年",
+  "yearNote": "卢梭《论科学与艺术》1750年出版（第戎学院征文）。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b8abe01d86a",
@@ -8008,7 +9823,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1755,
+  "yearText": "1755年",
+  "yearNote": "卢梭《论人与人之间不平等的起因》1755年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "ba52196b6ca",
@@ -8028,7 +9848,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1313,
+  "yearText": "约1313年",
+  "yearNote": "但丁《论世界帝国》(De Monarchia)约1312—1313年写成。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b94cda5d8c5",
@@ -8048,7 +9873,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1789,
+  "yearText": "1789年",
+  "yearNote": "西耶斯《第三等级是什么？》1789年出版（《论特权》1788年）；取最早代表作1789。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b8bc35e2a73",
@@ -8068,7 +9898,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1689,
+  "yearText": "1689年",
+  "yearNote": "洛克《论宗教宽容》1685年拉丁文写成，1689年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b63f7eebb43",
@@ -8088,7 +9923,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1734,
+  "yearText": "1734年",
+  "yearNote": "孟德斯鸠《罗马盛衰原因论》1734年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b1f94962dab",
@@ -8108,7 +9948,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1774,
+  "yearText": "1774年",
+  "yearNote": "柏克《美洲三书》含《论美洲税收》(1774)、《与美洲和解演说》(1775)、《致布里斯托尔长文》(1777)；取最早一篇1774年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b2f16009107",
@@ -8128,7 +9973,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1892,
+  "yearText": "1892年",
+  "yearNote": "克鲁泡特金《面包与自由》1892年法文出版（英译1906）。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b5ff2dbeed3",
@@ -8148,7 +9998,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1917,
+  "yearText": "1917年",
+  "yearNote": "泰戈尔《民族主义》1917年出版（1916年讲演）。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b3903081983",
@@ -8168,7 +10023,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1804,
+  "yearText": "1804年",
+  "yearNote": "《法国民法典》（拿破仑法典）1804年颁布。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b59c3415dfe",
@@ -8189,7 +10049,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1792,
+  "yearText": "1792年",
+  "yearNote": "沃斯通克拉夫特《女权辩护》1792年；密尔《妇女的屈从地位》1869年；取最早1792年。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b836884eb2c",
@@ -8210,7 +10075,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1776,
+  "yearText": "1776年",
+  "yearNote": "《潘恩选集》含《常识》1776年、《人的权利》1791—1792年；取最早1776年。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b0365b4fcb0",
@@ -8230,7 +10100,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1846,
+  "yearText": "1846年",
+  "yearNote": "蒲鲁东《贫困的哲学》1846年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b3c2a838dcb",
@@ -8250,7 +10125,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1891,
+  "yearText": "1891年",
+  "yearNote": "韦斯特马克《人类婚姻史》1891年初版（1921年扩为三卷本）。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b6358b92643",
@@ -8270,7 +10150,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1764,
+  "yearText": "1764年",
+  "yearNote": "卢梭《山中来信》1764年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b16cd6434f4",
@@ -8290,7 +10175,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1895,
+  "yearText": "1895年",
+  "yearNote": "迪尔凯姆《社会学方法的准则》1895年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b5c21fbe637",
@@ -8310,7 +10200,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1840,
+  "yearText": "1840年",
+  "yearNote": "蒲鲁东《什么是所有权》1840年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "bfe2fa94ea0",
@@ -8333,7 +10228,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1670,
+  "yearText": "1670年",
+  "yearNote": "斯宾诺莎《神学政治论》1670年匿名出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b08fc2dc1ec",
@@ -8353,7 +10253,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1602,
+  "yearText": "1602年",
+  "yearNote": "康帕内拉《太阳城》1602年意大利文写成，1623年拉丁文出版。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b8a6ddcccb4",
@@ -8373,7 +10278,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1850,
+  "yearText": "约1850年",
+  "yearNote": "托克维尔《回忆录》1850—1851年写成，1893年遗著出版；按成书年取约1850。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "bcda2c9c719",
@@ -8393,7 +10303,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1890,
+  "yearText": "1890年",
+  "yearNote": "莫里斯《乌有乡消息》1890年出版（同年连载）。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b624a79e2e0",
@@ -8413,7 +10328,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1900,
+  "yearText": "1900年",
+  "yearNote": "新渡户稻造《武士道》1900年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b9ed844e980",
@@ -8433,7 +10353,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1761,
+  "yearText": "1761年",
+  "yearNote": "卢梭《新爱洛漪丝》1761年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "bf6d720355e",
@@ -8453,7 +10378,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1627,
+  "yearText": "1627年",
+  "yearNote": "培根《新大西岛》约1623—1624年写成，1627年遗著出版；按首刊年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "ba4b75a27b0",
@@ -8473,7 +10403,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": -330,
+  "yearText": "约前330年",
+  "yearNote": "亚里士多德（或其学派）《雅典政制》约前350—前320年间写成，取约前330年。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b465f4a05cc",
@@ -8493,7 +10428,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1778,
+  "yearText": "1778年",
+  "yearNote": "卢梭《一个孤独的散步者的梦》1776—1778年写成（绝笔），1782年出版；按写定年取1778。",
+  "yearConfidence": "medium",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "baf7f7a7de8",
@@ -8513,7 +10453,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1867,
+  "yearText": "1867年",
+  "yearNote": "白芝浩《英国宪法》1867年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b637be857a1",
@@ -8533,7 +10478,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1776,
+  "yearText": "1776年",
+  "yearNote": "边沁《政府片论》1776年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b3dc49a0ec0",
@@ -8553,7 +10503,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1755,
+  "yearText": "1755年",
+  "yearNote": "卢梭《政治经济学》1754年写成，1755年刊于《百科全书》第五卷。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "bdc43189a81",
@@ -8573,7 +10528,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1897,
+  "yearText": "1897年",
+  "yearNote": "迪尔凯姆《自杀论》1897年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b68298c455c",
@@ -8593,7 +10553,12 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1911,
+  "yearText": "1911年",
+  "yearNote": "霍布豪斯《自由主义》1911年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  },
  {
   "id": "b695bf52dfe",
@@ -8613,6 +10578,11 @@
   ],
   "licenseClasses": [
    "pd"
-  ]
+  ],
+  "year": 1912,
+  "yearText": "1912年",
+  "yearNote": "迪尔凯姆《宗教生活的基本形式》1912年出版。",
+  "yearConfidence": "high",
+  "yearSource": "08_汉译名著_b.csv"
  }
 ]
