@@ -15230,6 +15230,31 @@
   "warnings": []
  },
  {
+  "id": "tbef62ed09d",
+  "bookId": "bb7e94fa1b3",
+  "stream": "04_伊斯兰",
+  "book": "古兰经",
+  "bookPath": "04_伊斯兰/古兰经",
+  "file": "07_漢譯古蘭經_114章.md",
+  "path": "04_伊斯兰/古兰经/text/07_漢譯古蘭經_114章.md",
+  "title": "漢譯古蘭經（全 114 章）",
+  "author": "姬覺彌 等譯；歐司愛哈同、羅迦陵夫人 審定",
+  "edition": "上海愛儷園廣倉學宭 1931 年刊",
+  "source": "維基文庫（37 章）；1931 年刊掃描本 OCR（77 章）",
+  "url": "https://zh.wikisource.org/wiki/%E6%BC%A2%E8%AD%AF%E5%8F%A4%E8%98%AD%E7%B6%93",
+  "license": "公有領域",
+  "licenseClass": "pd",
+  "lang": "zh",
+  "chars": 133426,
+  "words": 77,
+  "bytes": 418582,
+  "sha256": "7bd64c4e99382b3a3273278f0b3ad105efa6c6ce5999ecc422807236fc95380a",
+  "ops": [],
+  "warnings": [
+   "近乎无标点，保留原硬换行"
+  ]
+ },
+ {
   "id": "t700ee07f41",
   "bookId": "bea19915395",
   "stream": "04_伊斯兰",
