@@ -171,7 +171,7 @@ src_sha256: "67db892f957c6101848f895ee99f17da3edc9e033aeac931f57ebae12505acc2"
 
 2. 因他们行为不端而将其撤职。
 
-3. 为我们自己制定一个政府。」
+3. 为我们自己制定一个政府。
 
 普莱斯博士并未说，做这些事的权利存在于这个或那个人身上，或存在于这一类或那一类人身上，而是说它存在于全体之中；它是寄居于民族之中的一项权利。伯克先生却相反，他否认这种权利存在于民族之中，无论是全体还是部分，也否认它存在于任何地方；而且更奇怪、更不可思议的是，他说：「英格兰人民完全否认有这样的权利，并且他们将以自己的生命与财产去抵抗对这项权利的实际主张。」人们竟然拿起武器、耗尽生命与财产，不是为了维护自己的权利，而是为了维护自己并无权利——这是一种全新的发现，恰合于伯克先生那种悖论的才性。
 
@@ -896,11 +896,11 @@ Seventeen: The Right to Property being inviolable and sacred, no one ought to be
 
 从前所谓的革命，不过是换一批人，或者改变一下地方情势。它们像理所当然的事物那样兴起又衰落，在它们的存在或命运中，没有任何东西能影响到产生它们的那块地方之外。但我们如今从美洲与法国的革命在世界上所看到的，是事物自然秩序的一次更新，是一套像真理与人的存在一样普遍的原则体系，它把道德的幸福与政治的幸福、民族的繁荣结合在一起。
 
-"I. Men are born, and always continue, free and equal in respect of their rights. Civil distinctions, therefore, can be founded only on public utility.
+「I. Men are born, and always continue, free and equal in respect of their rights. Civil distinctions, therefore, can be founded only on public utility.」
 
-"II. The end of all political associations is the preservation of the natural and imprescriptible rights of man; and these rights are liberty, property, security, and resistance of oppression.
+「II. The end of all political associations is the preservation of the natural and imprescriptible rights of man; and these rights are liberty, property, security, and resistance of oppression.」
 
-"III. The nation is essentially the source of all sovereignty; nor can any Individual, or Any Body Of Men, be entitled to any authority which is not expressly derived from it."
+「III. The nation is essentially the source of all sovereignty; nor can any Individual, or Any Body Of Men, be entitled to any authority which is not expressly derived from it.」
 
 在这些原则里，没有任何东西会通过煽动野心而把一个民族投入混乱。它们旨在唤起智慧与能力，并把这些智慧与能力用于公共的善，而不是用于某些特定类别的人或家族的报酬与扩张。君主制的主权——人类的敌人、苦难的总源头——被废除了；而主权本身则被恢复到它自然且原初的位置，即民族。倘若全欧洲都是如此，战争的起因就会被消除。
 
@@ -2257,13 +2257,13 @@ Seventeen: The Right to Property being inviolable and sacred, no one ought to be
 
 战争结束后，我从费城前往特拉华河东岸的博登敦（Borden-Town），我在那里有一处小地方。国会当时在十五英里外的普林斯顿（Prince-Town），而华盛顿将军把他的司令部设在国会附近的落基山（Rocky Hill），为的是交还他的军职（他接受这一军职的目的已经完成），并退隐私人生活。当他办这件事的时候，他给我写了这封我在此附上的信：
 
-「落基山，一七八三年九月十日。
+「落基山，一七八三年九月十日。」
 
-「我到此地之后得知你在博登敦。是为了隐居还是为了节俭，我不知道。无论是为其中之一、为两者，还是为别的什么，如果你愿意到这里来与我同住，我将非常高兴在这里见到你。
+「我到此地之后得知你在博登敦。是为了隐居还是为了节俭，我不知道。无论是为其中之一、为两者，还是为别的什么，如果你愿意到这里来与我同住，我将非常高兴在这里见到你。」
 
-「你的到来或许会提醒国会你过去为这个国家所作的贡献；如果我有能力使他们留下深刻印象，请尽管吩咐我尽最大努力，因为一个深切感到你著作之重要性的人会欣然去做这件事；我十分高兴地自称为，你真诚的朋友，
+「你的到来或许会提醒国会你过去为这个国家所作的贡献；如果我有能力使他们留下深刻印象，请尽管吩咐我尽最大努力，因为一个深切感到你著作之重要性的人会欣然去做这件事；我十分高兴地自称为，你真诚的朋友，」
 
-G. 华盛顿。」
+「G. 华盛顿。」
 
 战争期间，在一七八〇年年底，我为自己形成了一个前往英格兰的计划，并把它告知了格林将军（General Greene），他当时正途经费城南下；那时华盛顿将军离得太远，无法立即与他联系。我强烈地感到：如果我能在不被认出的情况下到英格兰去，并且只要能安全地待到我把一份出版物发出去，我就能使这个国家看清其政府的疯狂与愚蠢。我看到议会中的各党派已经把彼此能做的都做尽了，谁也无法再给对方留下新的印象。格林将军完全理解我的想法，但阿诺德与安德烈的事件恰好在随后发生，他出于对我安全的强烈担忧而改变了主意，从马里兰的安纳波利斯（Annapolis）非常恳切地写信给我，要我放弃这个计划；我带着几分勉强照办了。此后不久，我陪同劳伦斯先生（Mr. Lawrens）之子劳伦斯上校（Colonel Lawrens）——他父亲当时被关在伦敦塔里——因国会的事务前往法兰西。我们在洛里昂（L'orient）上岸；我在那里逗留期间，他先行离开，这时发生了一件事，重新唤起了我从前的计划。一艘从法尔茅斯（Falmouth）驶往纽约、载有政府公文的英格兰邮船被带进了洛里昂。捕获一艘邮船并不稀奇，但连同公文一起被捕获却几乎难以置信，因为公文总是装在一个袋子里，挂在船长舱的窗口，袋里还装着炮弹，随时准备沉入海中。然而事实正如我所陈述的那样，因为那些公文到了我手里，我读了它们。据我所知，这次捕获是靠下面这个计策成功的：私掠船「夫人号」（the Madame）的船长会说英语，在追上那艘邮船时，他冒充自己是一艘英格兰护卫舰的舰长，并邀请邮船船长上船；等对方上船后，他就派自己的一些人手回去，把邮件夺了下来。不过无论捕获的经过如何，关于政府公文这件事我说得有把握。那些公文被送往巴黎交给韦尔热讷伯爵（Count Vergennes）；而当劳伦斯上校和我返回美洲时，我们把原件带给了国会。
 
