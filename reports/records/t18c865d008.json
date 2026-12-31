@@ -1,0 +1,37 @@
+{
+ "id": "t18c865d008",
+ "path": "08_汉译名著/经济/001_经济论 雅典的收入/text/04_色诺芬：雅典的收入（中译）.md",
+ "src": "08_汉译名著/经济/001_经济论 雅典的收入/text/02_色诺芬：雅典的收入（Poroi，英译_On_Revenues）.md",
+ "srcSha256": "6e36da073bb9f14d971b495729ebcfcbc9d38f96319a8cb889fbbd39da8c63eb",
+ "outSha256": "3572ebfe637ed81b47c84d9a9695db6ff392fc0d9bcd2b229962f93793444258",
+ "bytes": 46191,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 t4a1f30b93f"
+ ],
+ "translatedFrom": "t4a1f30b93f",
+ "fm": {
+  "title": "色诺芬：雅典的收入（Poroi，中译）",
+  "author": "色诺芬",
+  "edition": "本库中译（据 英译 H. G. Dakyns（19 世纪 90 年代） 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/1179",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 Project Gutenberg #1179（H. G. Dakyns 英译）逐段译出",
+  "translated_from": "t4a1f30b93f",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "6e36da073bb9f14d971b495729ebcfcbc9d38f96319a8cb889fbbd39da8c63eb"
+ }
+}

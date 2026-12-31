@@ -5904,14 +5904,18 @@
   "streamTitle": "汉译世界学术名著丛书·经济类（130 种）",
   "texts": [
    "t2a22c58af9",
-   "t4a1f30b93f"
+   "t4a1f30b93f",
+   "ta0560ce18b",
+   "t18c865d008"
   ],
-  "chars": 18,
-  "words": 45818,
+  "chars": 64198,
+  "words": 47025,
   "langs": [
-   "en"
+   "en",
+   "zh"
   ],
   "licenseClasses": [
+   "nc",
    "pd"
   ],
   "year": -370,
