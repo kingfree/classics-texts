@@ -1,0 +1,37 @@
+{
+ "id": "t8241792885",
+ "path": "07_艾德勒书单/027_琉善_著作论撰史·真实的故事·出售哲学/text/05_琉善：真实的故事（中译）.md",
+ "src": "07_艾德勒书单/027_琉善_著作论撰史·真实的故事·出售哲学/text/01_琉善：真实的故事（Lucian's_True_History）.md",
+ "srcSha256": "a0d12f702bca03a68afa48ea21dc86076fb3b7ea65dde39a80c86c1dfeb4800a",
+ "outSha256": "7c27a055fe954a955fd229c220ad7bb85493a5b70611296ae196bd1cea2f20a0",
+ "bytes": 95924,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 tf974c34aae"
+ ],
+ "translatedFrom": "tf974c34aae",
+ "fm": {
+  "title": "琉善：真实的故事（Lucian's True History）",
+  "author": "琉善",
+  "edition": "本库中译（据 Project Gutenberg #45858 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/45858",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 Project Gutenberg #45858（Francis Hickes 英译，1894 年初版）译出",
+  "translated_from": "tf974c34aae",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "a0d12f702bca03a68afa48ea21dc86076fb3b7ea65dde39a80c86c1dfeb4800a"
+ }
+}

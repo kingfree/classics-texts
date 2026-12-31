@@ -4096,14 +4096,17 @@
   "streamTitle": "艾德勒书单（137 部）",
   "texts": [
    "tf974c34aae",
-   "tdd2ae4c8de"
+   "tdd2ae4c8de",
+   "t8241792885"
   ],
-  "chars": 13,
-  "words": 108647,
+  "chars": 27095,
+  "words": 108918,
   "langs": [
-   "en"
+   "en",
+   "zh"
   ],
   "licenseClasses": [
+   "nc",
    "pd"
   ],
   "year": 175,
