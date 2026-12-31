@@ -2122,14 +2122,17 @@
   "streamTitle": "希腊 — 罗马 — 基督教脉络",
   "texts": [
    "t94672d8b81",
-   "t8f69399084"
+   "t8f69399084",
+   "t733190ef70"
   ],
-  "chars": 30,
-  "words": 195224,
+  "chars": 155564,
+  "words": 197537,
   "langs": [
-   "en"
+   "en",
+   "zh"
   ],
   "licenseClasses": [
+   "nc",
    "pd"
   ],
   "year": 1790,
