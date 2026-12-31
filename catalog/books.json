@@ -5331,14 +5331,18 @@
   "texts": [
    "t17ff948aba",
    "t2d9bb4f249",
-   "tce90e180cf"
+   "tce90e180cf",
+   "tc1861082ff",
+   "t78453799db"
   ],
-  "chars": 25,
-  "words": 192220,
+  "chars": 184187,
+  "words": 193847,
   "langs": [
-   "en"
+   "en",
+   "zh"
   ],
   "licenseClasses": [
+   "nc",
    "pd"
   ],
   "year": 1841,
@@ -9329,14 +9333,17 @@
   "streamTitle": "汉译世界学术名著丛书·哲学类（255 种）",
   "texts": [
    "t209ed41395",
-   "ta25aeaa666"
+   "ta25aeaa666",
+   "tf38378ae8b"
   ],
-  "chars": 24,
-  "words": 259488,
+  "chars": 186409,
+  "words": 259991,
   "langs": [
-   "en"
+   "en",
+   "zh"
   ],
   "licenseClasses": [
+   "nc",
    "pd"
   ],
   "year": 1770,
