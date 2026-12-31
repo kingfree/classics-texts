@@ -4013,10 +4013,10 @@
   "license": "公有領域",
   "licenseClass": "pd",
   "lang": "zh",
-  "chars": 1031090,
-  "words": 0,
-  "bytes": 4304942,
-  "sha256": "974416add49c7424c65b37fc0e580c43b59b66c1b458e579be2830e241c0f929",
+  "chars": 1206518,
+  "words": 5,
+  "bytes": 5013535,
+  "sha256": "430afc50ae5277041a4451c94ec84ca34d32b96be9bdb549d8c9af434da7dea9",
   "ops": [],
   "warnings": []
  },
@@ -15168,17 +15168,14 @@
   "edition": "上海愛儷園廣倉學宭 1931 年刊（維基文庫）",
   "source": "維基文庫",
   "url": "https://zh.wikisource.org/wiki/%E6%BC%A2%E8%AD%AF%E5%8F%A4%E8%98%AD%E7%B6%93",
-  "license": "公有領域",
-  "licenseClass": "pd",
+  "license": "公有領域（1931 年刊）；維基文庫現代注者所加「阿文原文／中文音譯／小兒錦音譯對照表／註釋」四節為 CC BY-SA",
+  "licenseClass": "sa",
   "lang": "zh",
-  "chars": 20156,
+  "chars": 29988,
   "words": 855,
-  "bytes": 93777,
-  "sha256": "a9efcd3f78761e8d9b2a7282f1387eee3ce73e685a1002949729a3697ca718ba",
-  "ops": [
-   "dupHeading",
-   "blankCollapse"
-  ],
+  "bytes": 141994,
+  "sha256": "aeedd05ce4899d7ccf599c5a89ffb0c0f357840bb04aa0da96a4545bcb6b383d",
+  "ops": [],
   "warnings": [
    "近乎无标点，保留原硬换行"
   ]

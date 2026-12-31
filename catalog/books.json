@@ -1187,8 +1187,8 @@
    "t50ca896878",
    "t169638f9a5"
   ],
-  "chars": 1227189,
-  "words": 70,
+  "chars": 1402617,
+  "words": 75,
   "langs": [
    "zh"
   ],
@@ -3519,14 +3519,15 @@
    "t1f882ab743",
    "td810c4782d"
   ],
-  "chars": 35232,
+  "chars": 45064,
   "words": 620188,
   "langs": [
    "en",
    "zh"
   ],
   "licenseClasses": [
-   "pd"
+   "pd",
+   "sa"
   ],
   "year": 650,
   "yearText": "约650年（7世纪，奥斯曼定本）",
