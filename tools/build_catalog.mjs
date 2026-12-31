@@ -19,7 +19,7 @@ import { loadEraTable, compareByEra } from "./lib/era.mjs";
 export function licenseClass(lic = "") {
   const s = lic.toLowerCase();
   if (/保留权利|許可存疑|许可存疑|仅供学术参考|版權與使用條款|版权与使用条款|bhandarkar|bori/.test(s)) return "restricted";
-  if (/非營利|非营利|non-?commercial|by-nc|cbeta/.test(s)) return "nc";
+  if (/非營利|非营利|非商业|非商業|non-?commercial|by-nc|cbeta|mit-nc/.test(s)) return "nc";
   if (/by-sa|相同方式共享|share-?alike/.test(s)) return "sa";
   if (/公有领域|公有領域|public domain|gutenberg|archive\.org|青空文庫|著作権消滅|cc0|公有/.test(s)) return "pd";
   return "restricted";
