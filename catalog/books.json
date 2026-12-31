@@ -5556,14 +5556,17 @@
   "texts": [
    "t3a7b073311",
    "t4311ea2d6c",
-   "ta5767cfbb4"
+   "ta5767cfbb4",
+   "t307fc45ab2"
   ],
-  "chars": 20,
-  "words": 91251,
+  "chars": 38667,
+  "words": 91300,
   "langs": [
-   "en"
+   "en",
+   "zh"
   ],
   "licenseClasses": [
+   "nc",
    "pd"
   ],
   "year": 1879,
