@@ -1,0 +1,37 @@
+{
+ "id": "t516e3b7341",
+ "path": "03_希腊罗马基督教/哲学的慰藉/text/04_波爱修斯：哲学的慰藉（H._R._James_英译，中译）.md",
+ "src": "03_希腊罗马基督教/哲学的慰藉/text/01_哲学的慰藉（The_Consolation_of_Philosophy，H._R._James_英译）.md",
+ "srcSha256": "a388f80476f3dadc09bf494dc69c3b21038522c29fbe51ff6f6d2e7aa55090d9",
+ "outSha256": "ca03cf457a86590d1b70aa770a6f24fe4d9019b12d1ecb46ef1b7d2f41df5cd8",
+ "bytes": 225967,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 te195ea7269"
+ ],
+ "translatedFrom": "te195ea7269",
+ "fm": {
+  "title": "波爱修斯：哲学的慰藉（The Consolation of Philosophy，H. R. James 英译，中译）",
+  "author": "波爱修斯",
+  "edition": "本库中译（据 Project Gutenberg #14328 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/14328",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 H. R. James 英译本（Project Gutenberg #14328）逐段译出；卷首拉丁铭文与拉丁箴言保留原文并附汉译；韵文逐行对应",
+  "translated_from": "te195ea7269",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "a388f80476f3dadc09bf494dc69c3b21038522c29fbe51ff6f6d2e7aa55090d9"
+ }
+}

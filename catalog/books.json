@@ -3331,14 +3331,17 @@
   "texts": [
    "te195ea7269",
    "t13ad8c576e",
-   "t654692da12"
+   "t654692da12",
+   "t516e3b7341"
   ],
-  "chars": 39,
-  "words": 319617,
+  "chars": 64541,
+  "words": 320027,
   "langs": [
-   "en"
+   "en",
+   "zh"
   ],
   "licenseClasses": [
+   "nc",
    "pd"
   ],
   "year": 524,
@@ -10088,14 +10091,17 @@
   "streamTitle": "",
   "texts": [
    "te919c017c1",
-   "ta4077bc79e"
+   "ta4077bc79e",
+   "tc5d1895533"
   ],
-  "chars": 59,
-  "words": 131027,
+  "chars": 68632,
+  "words": 131254,
   "langs": [
-   "en"
+   "en",
+   "zh"
   ],
   "licenseClasses": [
+   "nc",
    "pd"
   ],
   "year": 1792,
