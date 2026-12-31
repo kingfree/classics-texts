@@ -1,0 +1,37 @@
+{
+ "id": "t6f70adc518",
+ "path": "03_希腊罗马基督教/沉思录/text/03_沉思录（Long 英译，中译）.md",
+ "src": "03_希腊罗马基督教/沉思录/text/01_沉思录（George_Long_译本）.md",
+ "srcSha256": "ccf851d73ec026a545964aae1d915a39ef8d8fd8d96074e8e496ce0171215535",
+ "outSha256": "857b7e3ee41c67dbe50183c8be174a7f4519266a81d7e0f5808cc7a382547f8e",
+ "bytes": 360149,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 t6166eaf05d"
+ ],
+ "translatedFrom": "t6166eaf05d",
+ "fm": {
+  "title": "沉思录（Long 英译，中译）",
+  "author": "马可·奥勒留",
+  "edition": "本库中译（据 Project Gutenberg #2680 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/2680",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 Project Gutenberg #2680 英译本（George Long 译）译出",
+  "translated_from": "t6166eaf05d",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "ccf851d73ec026a545964aae1d915a39ef8d8fd8d96074e8e496ce0171215535"
+ }
+}

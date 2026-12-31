@@ -1,0 +1,37 @@
+{
+ "id": "t98e5c7c22c",
+ "path": "06_现代汇流/论可计算数/text/03_图灵：论可计算数（中译）.md",
+ "src": "06_现代汇流/论可计算数/text/01_On_Computable_Numbers_IA_LMS42.md",
+ "srcSha256": "2c852f78f320a83deb565eaf43254a00dfd79a81f7b2f1434cc06e9aee99caec",
+ "outSha256": "10f89cfd6b0281a61eafcbfbafd79b31157426e2ecd23b01f04b5d667081c14d",
+ "bytes": 64595,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 t901046f728"
+ ],
+ "translatedFrom": "t901046f728",
+ "fm": {
+  "title": "图灵：论可计算数（On Computable Numbers，中译）",
+  "author": "图灵",
+  "edition": "本库中译（据 Proceedings of the London Mathematical Society, Series 2, Vol. 42 (1936–37), pp. 230–265；archive.org 扫描本 OCR 译出）",
+  "source": "本库中译",
+  "url": "https://archive.org/details/london-mathematical-society-proceedings_1937_42",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据本库英文原文（archive.org 扫描本）逐块译出，符号与公式原样保留",
+  "translated_from": "t901046f728",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "2c852f78f320a83deb565eaf43254a00dfd79a81f7b2f1434cc06e9aee99caec"
+ }
+}

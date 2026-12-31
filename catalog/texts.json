@@ -9610,6 +9610,29 @@
   "warnings": []
  },
  {
+  "id": "t6f70adc518",
+  "bookId": "b50e9264bca",
+  "stream": "03_希腊罗马基督教",
+  "book": "沉思录",
+  "bookPath": "03_希腊罗马基督教/沉思录",
+  "file": "03_沉思录（Long 英译，中译）.md",
+  "path": "03_希腊罗马基督教/沉思录/text/03_沉思录（Long 英译，中译）.md",
+  "title": "沉思录（Long 英译，中译）",
+  "author": "马可·奥勒留",
+  "edition": "本库中译（据 Project Gutenberg #2680 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/2680",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "licenseClass": "nc",
+  "lang": "zh",
+  "chars": 103406,
+  "words": 771,
+  "bytes": 360149,
+  "sha256": "857b7e3ee41c67dbe50183c8be174a7f4519266a81d7e0f5808cc7a382547f8e",
+  "ops": [],
+  "warnings": []
+ },
+ {
   "id": "t571fac0e2d",
   "bookId": "b604529cb56",
   "stream": "03_希腊罗马基督教",
@@ -16255,6 +16278,29 @@
   "warnings": [
    "含无法修复的替换字符 U+FFFD：106 处"
   ]
+ },
+ {
+  "id": "t98e5c7c22c",
+  "bookId": "b3eb239eedc",
+  "stream": "06_现代汇流",
+  "book": "论可计算数",
+  "bookPath": "06_现代汇流/论可计算数",
+  "file": "03_图灵：论可计算数（中译）.md",
+  "path": "06_现代汇流/论可计算数/text/03_图灵：论可计算数（中译）.md",
+  "title": "图灵：论可计算数（On Computable Numbers，中译）",
+  "author": "图灵",
+  "edition": "本库中译（据 Proceedings of the London Mathematical Society, Series 2, Vol. 42 (1936–37), pp. 230–265；archive.org 扫描本 OCR 译出）",
+  "source": "本库中译",
+  "url": "https://archive.org/details/london-mathematical-society-proceedings_1937_42",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "licenseClass": "nc",
+  "lang": "zh",
+  "chars": 14596,
+  "words": 2546,
+  "bytes": 64595,
+  "sha256": "10f89cfd6b0281a61eafcbfbafd79b31157426e2ecd23b01f04b5d667081c14d",
+  "ops": [],
+  "warnings": []
  },
  {
   "id": "t243429e069",

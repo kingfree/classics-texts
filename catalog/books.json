@@ -2012,14 +2012,17 @@
   "streamTitle": "希腊 — 罗马 — 基督教脉络",
   "texts": [
    "t6166eaf05d",
-   "tf410b772c9"
+   "tf410b772c9",
+   "t6f70adc518"
   ],
-  "chars": 12,
-  "words": 113039,
+  "chars": 103418,
+  "words": 113810,
   "langs": [
-   "en"
+   "en",
+   "zh"
   ],
   "licenseClasses": [
+   "nc",
    "pd"
   ],
   "year": 170,
@@ -3881,14 +3884,17 @@
   "streamTitle": "现代汇流",
   "texts": [
    "t901046f728",
-   "t49eba5479c"
+   "t49eba5479c",
+   "t98e5c7c22c"
   ],
-  "chars": 7,
-  "words": 25132,
+  "chars": 14603,
+  "words": 27678,
   "langs": [
-   "en"
+   "en",
+   "zh"
   ],
   "licenseClasses": [
+   "nc",
    "pd"
   ],
   "year": 1936,
