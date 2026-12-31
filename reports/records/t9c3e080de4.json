@@ -1,0 +1,37 @@
+{
+ "id": "t9c3e080de4",
+ "path": "08_汉译名著/政治法律社会学/064_论人与人之间不平等的起因/text/03_卢梭：论人与人之间不平等的起因（中译）.md",
+ "src": "08_汉译名著/政治法律社会学/064_论人与人之间不平等的起因/text/02_卢梭：论人与人之间不平等的起因（法文原文）.md",
+ "srcSha256": "98892b17a797cde61b6820f452fe786f67f1204843e88ea86d6ac56cf31086a3",
+ "outSha256": "c19bb5229f364c6ec8751518185d9f374eb2a879cd39bcd774561fa17c0f642d",
+ "bytes": 196821,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 t66559d5b15"
+ ],
+ "translatedFrom": "t66559d5b15",
+ "fm": {
+  "title": "卢梭：论人与人之间不平等的起因（法文原文，中译）",
+  "author": "卢梭",
+  "edition": "本库中译（据 法文原文，维基文库校本 译出）",
+  "source": "本库中译",
+  "url": "https://fr.wikisource.org/wiki/Discours%20sur%20l%E2%80%99origine%20et%20les%20fondements%20de%20l%E2%80%99in%C3%A9galit%C3%A9%20parmi%20les%20hommes",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据本库法文原文（t66559d5b15，公有领域）逐块译出；同书另存英译本（te87c55ab86），本译本未据以转译",
+  "translated_from": "t66559d5b15",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "98892b17a797cde61b6820f452fe786f67f1204843e88ea86d6ac56cf31086a3"
+ }
+}

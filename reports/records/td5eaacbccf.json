@@ -1,0 +1,37 @@
+{
+ "id": "td5eaacbccf",
+ "path": "07_艾德勒书单/025_爱比克泰德_论说集·手册/text/03_爱比克泰德：论说集选与手册（中译）.md",
+ "src": "07_艾德勒书单/025_爱比克泰德_论说集·手册/text/02_爱比克泰德：论说集选与手册（A_Selection_from_the_Discourses_of_Epictetus_with_the_Encheiridion）.md",
+ "srcSha256": "d96c7d4d02fb4e1618e59604fcabbf625dcda160f0caa94f391858ffcea5e2cc",
+ "outSha256": "f46425e4be6965bb4a3f9aa35608485fb3ae1184235002218f65483d04b665a1",
+ "bytes": 308141,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 t9aaba4352f"
+ ],
+ "translatedFrom": "t9aaba4352f",
+ "fm": {
+  "title": "爱比克泰德：论说集选与手册（Long 英译，中译）",
+  "author": "爱比克泰德",
+  "edition": "本库中译（据 Project Gutenberg #10661 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/10661",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 Project Gutenberg #10661 乔治·朗（George Long）英译本（sourceTextId t9aaba4352f）逐段译出，含《论说集》选译与《手册》五十二章",
+  "translated_from": "t9aaba4352f",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "d96c7d4d02fb4e1618e59604fcabbf625dcda160f0caa94f391858ffcea5e2cc"
+ }
+}

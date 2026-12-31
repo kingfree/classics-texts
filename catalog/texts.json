@@ -16778,6 +16778,29 @@
   "warnings": []
  },
  {
+  "id": "td5eaacbccf",
+  "bookId": "b6318f50096",
+  "stream": "07_艾德勒书单",
+  "book": "025_爱比克泰德_论说集·手册",
+  "bookPath": "07_艾德勒书单/025_爱比克泰德_论说集·手册",
+  "file": "03_爱比克泰德：论说集选与手册（中译）.md",
+  "path": "07_艾德勒书单/025_爱比克泰德_论说集·手册/text/03_爱比克泰德：论说集选与手册（中译）.md",
+  "title": "爱比克泰德：论说集选与手册（Long 英译，中译）",
+  "author": "爱比克泰德",
+  "edition": "本库中译（据 Project Gutenberg #10661 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/10661",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "licenseClass": "nc",
+  "lang": "zh",
+  "chars": 89894,
+  "words": 261,
+  "bytes": 308141,
+  "sha256": "f46425e4be6965bb4a3f9aa35608485fb3ae1184235002218f65483d04b665a1",
+  "ops": [],
+  "warnings": []
+ },
+ {
   "id": "tf974c34aae",
   "bookId": "b91244beec1",
   "stream": "07_艾德勒书单",
@@ -25908,6 +25931,29 @@
   "ops": [
    "nbsp"
   ],
+  "warnings": []
+ },
+ {
+  "id": "t9c3e080de4",
+  "bookId": "b8abe01d86a",
+  "stream": "08_汉译名著",
+  "book": "064_论人与人之间不平等的起因",
+  "bookPath": "08_汉译名著/政治法律社会学/064_论人与人之间不平等的起因",
+  "file": "03_卢梭：论人与人之间不平等的起因（中译）.md",
+  "path": "08_汉译名著/政治法律社会学/064_论人与人之间不平等的起因/text/03_卢梭：论人与人之间不平等的起因（中译）.md",
+  "title": "卢梭：论人与人之间不平等的起因（法文原文，中译）",
+  "author": "卢梭",
+  "edition": "本库中译（据 法文原文，维基文库校本 译出）",
+  "source": "本库中译",
+  "url": "https://fr.wikisource.org/wiki/Discours%20sur%20l%E2%80%99origine%20et%20les%20fondements%20de%20l%E2%80%99in%C3%A9galit%C3%A9%20parmi%20les%20hommes",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "licenseClass": "nc",
+  "lang": "zh",
+  "chars": 59015,
+  "words": 304,
+  "bytes": 196821,
+  "sha256": "c19bb5229f364c6ec8751518185d9f374eb2a879cd39bcd774561fa17c0f642d",
+  "ops": [],
   "warnings": []
  },
  {
