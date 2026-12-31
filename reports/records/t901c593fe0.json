@@ -1,0 +1,37 @@
+{
+ "id": "t901c593fe0",
+ "path": "07_艾德勒书单/071_蒲柏_论批评·夺发记·人论/text/05_蒲柏：论批评（中译）.md",
+ "src": "07_艾德勒书单/071_蒲柏_论批评·夺发记·人论/text/01_蒲柏：论批评（An_Essay_on_Criticism）.md",
+ "srcSha256": "7b1ce204753264e54c52c9d5a2fa2dc13ba7eb9212a48944e0a9c89b48818f02",
+ "outSha256": "d3d10eac17f46543f4561b069ad225de2e5d7bb64bf7b5a321defa8f244f47cc",
+ "bytes": 58846,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 t44dc693b06"
+ ],
+ "translatedFrom": "t44dc693b06",
+ "fm": {
+  "title": "蒲柏：论批评（An Essay on Criticism）",
+  "author": "蒲柏",
+  "edition": "本库中译（据 Project Gutenberg #7409 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/7409",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 Project Gutenberg 英文本逐行译出",
+  "translated_from": "t44dc693b06",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "7b1ce204753264e54c52c9d5a2fa2dc13ba7eb9212a48944e0a9c89b48818f02"
+ }
+}
