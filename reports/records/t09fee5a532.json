@@ -1,0 +1,37 @@
+{
+ "id": "t09fee5a532",
+ "path": "07_艾德勒书单/113_易卜生_戏剧海达·高布乐·玩偶之家·野鸭/text/05_易卜生：海达·高布乐（中译）.md",
+ "src": "07_艾德勒书单/113_易卜生_戏剧海达·高布乐·玩偶之家·野鸭/text/02_易卜生：海达·高布乐（Hedda_Gabler）.md",
+ "srcSha256": "d0ddaf1441a3ae3b49fe6fd88ec553d943f092763c737a005f1c4e63e10f2708",
+ "outSha256": "69c22337751bd2cb385794b502f606f7284bb62a8b3c8fbc0fa315f7928b5242",
+ "bytes": 184083,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 t4311ea2d6c"
+ ],
+ "translatedFrom": "t4311ea2d6c",
+ "fm": {
+  "title": "易卜生：海达·高布乐（中译）",
+  "author": "易卜生",
+  "edition": "本库中译（据 Project Gutenberg #4093 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/4093",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据本库英文原著文本逐块译出（3408 块）",
+  "translated_from": "t4311ea2d6c",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "d0ddaf1441a3ae3b49fe6fd88ec553d943f092763c737a005f1c4e63e10f2708"
+ }
+}
