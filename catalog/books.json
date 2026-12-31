@@ -3654,14 +3654,17 @@
   "texts": [
    "tcd28afba82",
    "t6faebec500",
-   "t8d4f7a00a0"
+   "t8d4f7a00a0",
+   "t7261871c96"
   ],
-  "chars": 75999,
+  "chars": 122473,
   "words": 16,
   "langs": [
-   "ja"
+   "ja",
+   "zh"
   ],
   "licenseClasses": [
+   "nc",
    "pd"
   ],
   "year": 712,
