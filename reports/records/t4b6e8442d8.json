@@ -1,0 +1,37 @@
+{
+ "id": "t4b6e8442d8",
+ "path": "07_艾德勒书单/100_爱默生_代表人物·随笔集日记/text/04_爱默生：随笔集_第一辑（Essays_—_First_Series，中译）.md",
+ "src": "07_艾德勒书单/100_爱默生_代表人物·随笔集日记/text/01_爱默生：随笔集_第一辑（Essays_—_First_Series）.md",
+ "srcSha256": "6de24204f113dfcdbae1cd20521d9ec64dcbf18373a5e03e9c9b469033dc14eb",
+ "outSha256": "3ad306085f823bd435e0e8e3a358ed90af6fbcb61ff7ab23120785df60da9fc1",
+ "bytes": 399109,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 t17ff948aba"
+ ],
+ "translatedFrom": "t17ff948aba",
+ "fm": {
+  "title": "爱默生：随笔集 第一辑（Essays — First Series，中译）",
+  "author": "[美] 拉尔夫·沃尔多·爱默生",
+  "edition": "本库中译（据 Project Gutenberg #2944 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/2944",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 Project Gutenberg #2944 英文原本逐块译出",
+  "translated_from": "t17ff948aba",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "6de24204f113dfcdbae1cd20521d9ec64dcbf18373a5e03e9c9b469033dc14eb"
+ }
+}
