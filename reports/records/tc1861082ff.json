@@ -1,0 +1,37 @@
+{
+ "id": "tc1861082ff",
+ "path": "07_艾德勒书单/100_爱默生_代表人物·随笔集日记/text/05_爱默生：随笔集_第二辑（Essays_—_Second_Series，中译）.md",
+ "src": "07_艾德勒书单/100_爱默生_代表人物·随笔集日记/text/02_爱默生：随笔集_第二辑（Essays_—_Second_Series）.md",
+ "srcSha256": "72778de3aa894b1151c28feae5bf87a99f55956211919ea9dabc4be946688faf",
+ "outSha256": "aa572b90f8dae4abc1b2fdb984bf69a1eacb20e0c95191713f44263dd51f1b9d",
+ "bytes": 313574,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 t2d9bb4f249"
+ ],
+ "translatedFrom": "t2d9bb4f249",
+ "fm": {
+  "title": "爱默生：随笔集 第二辑（Essays — Second Series，中译）",
+  "author": "[美] 拉尔夫·沃尔多·爱默生",
+  "edition": "本库中译（据 Project Gutenberg #2945 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/2945",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 Project Gutenberg #2945 英文原本逐块译出",
+  "translated_from": "t2d9bb4f249",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "72778de3aa894b1151c28feae5bf87a99f55956211919ea9dabc4be946688faf"
+ }
+}

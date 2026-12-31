@@ -1,0 +1,37 @@
+{
+ "id": "t78453799db",
+ "path": "07_艾德勒书单/100_爱默生_代表人物·随笔集日记/text/06_爱默生：代表人物（Representative_Men__Seven_Lectures，中译）.md",
+ "src": "07_艾德勒书单/100_爱默生_代表人物·随笔集日记/text/03_爱默生：代表人物（Representative_Men__Seven_Lectures）.md",
+ "srcSha256": "5ca1d5da5f0b74d80b52c7b25b333eaf03026d4f2799e47305a0d1eda72f6b12",
+ "outSha256": "658f0fe70b1e53ab2b815dfefca4b2bcd44bb59d0c6ef67a30110aba2f2361ef",
+ "bytes": 322247,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "本库中译，译自 tce90e180cf"
+ ],
+ "translatedFrom": "tce90e180cf",
+ "fm": {
+  "title": "爱默生：代表人物（Representative Men: Seven Lectures，中译）",
+  "author": "[美] 拉尔夫·沃尔多·爱默生",
+  "edition": "本库中译（据 Project Gutenberg #6312 译出）",
+  "source": "本库中译",
+  "url": "https://www.gutenberg.org/ebooks/6312",
+  "license": "MIT-NC 1.0（本库译本，仅限非商业用途）",
+  "retrieved": "2026-12-31",
+  "converter": "tools/add-translation.mjs",
+  "note": "中文；据 Project Gutenberg #6312 英文原本逐块译出",
+  "translated_from": "tce90e180cf",
+  "translator": "本库（AI 译本）",
+  "cleaned": "2026-12-31",
+  "clean_ops": "",
+  "src_sha256": "5ca1d5da5f0b74d80b52c7b25b333eaf03026d4f2799e47305a0d1eda72f6b12"
+ }
+}
