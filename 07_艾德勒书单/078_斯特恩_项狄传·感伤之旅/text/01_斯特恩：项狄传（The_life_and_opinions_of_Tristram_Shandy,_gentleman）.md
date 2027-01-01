@@ -1219,89 +1219,89 @@ EXCOMMUNICATIO.[6]
 EX auctoritate Dei omnipotentis, Patris, et Filij, et Spiritus Sancti, et sanctorum canonum, sanctæque et entemeratæ Virginis Dei genetricis Mariae,—
 
 ——Atque omnium cœlestium virtutum, angelorum, archangelorum, thronorum, dominationum, potestatuum, cherubin ac seraphin, & sanctorum patriarchum, prophetarum, & omnium apolstolorum & evangelistarum, & sanctorum innocentum, qui in conspectu Agni soli digni inventi sunt canticum cantare novum, et sanctorum martyrum et sanctorum confessorum, et sanctarum virginum, atque omnium simul sanctorum et electorum Dei,——Excommunicamus, et
-       _vel_  os    s  _vel_ os
+       _vel_  os    s  _vel_ os
 anathematizamus hunc furem, vel hunc
-      s
+      s
 malefactorem, N.N. et a liminibus sanctæ Dei ecclesiæ sequestramus, et æternis
-    _vel_ i     n
+    _vel_ i     n
 suppliciis excruciandus, mancipetur, cum Dathan et Abiram, et cum his qui dixerunt Domino Deo, Recede à nobis, scientiam viarum tuarum nolumus: et ficut aquâ ignis extinguatur lu-
-  _vel_ eorum cerna ejus in secula seculorum nisi resquen                  n
+  _vel_ eorum cerna ejus in secula seculorum nisi resquen                  n
 rit, et ad satisfactionem venerit.   Amen.
-      os
+      os
 Maledicat illum Deus Pater qui homi-
-            os
+            os
 
 nem creavit. Maledicat illum Dei Filius qui pro homine passus est.
 Maledicat
- os
+ os
 illum Spiritus Sanctus qui in baptismo ef-
-            os
+            os
 
 fusus est. Maledicat illum sancta crux, quam Christus pro nostrâ salute hostem triumphans ascendit.
-        os
+        os
 
 Maledicat illum sancta Dei genetrix et
-                     os
+                     os
 perpetua Virgo Maria. Maledicat illum sanctus Michael, animarum susceptor sa-
-            os
+            os
 
 crarum. Maledicant illum omnes angeli et archangeli, principatus et potestates, omnisque militia cœlestis.
 
-       os
+       os
 
 Maledicat illum patriarcharum et prophetarum laudabilis numerus.
 Maledicat
-  os
+  os
 illum sanctus Johannes Præcursor et Baptista Christi, et sanctus Petrus, et sanctus Paulus, atque sanctus Andreas, omnesque Christi apostoli, simul et cæteri discipuli, quatuor quoque evangelistæ, qui sua prædicatione mundum universum converte-
-           os
+           os
 
 runt. Maledicat illum cuneus martyrum et confessorum mirificus, qui Deo bonis operibus placitus inventus est.
 
-      os
+      os
 
 Maledicant illum sacrarum virginum chori, quæ mundi vana causa honoris Christi respuenda contempserunt. Male-
-     os
+     os
 dicant illum omnes sancti qui ab initio mundi usque in finem seculi Deo dilecti inveniuntur.
 
-        os
+        os
 
 Maledicant illum cœli et terra, et omnia sancta in eis manentia.
 
-     i  n          n
+     i  n          n
 
 Maledictus sit ubicunque, fuerit, sive in domo, sive in agro, sive in viâ, sive in semitâ, sive in silvâ, sive in aquâ, sive in ecclesiâ.
 
-     i  n
+     i  n
 
 Maledictus sit vivendo, moriendo,——
-———      ———      ———
-———      ———      ———
-———      ———      ———
-———      ———      ———
-———      ———      ———
-———      ———      ———
-———      ———      ———
+———      ———      ———
+———      ———      ———
+———      ———      ———
+———      ———      ———
+———      ———      ———
+———      ———      ———
+———      ———      ———
 manducando, bibendo, esuriendo, sitiendo, jejunando, dormitando,
 dormiendo, vigilando, ambulando, stando, sedendo, jacendo, operando,
 quiescendo, mingendo, cacando, flebotomando.
 
-      i  n
+      i  n
 
 Maledictus sit in totis viribus corporis.
-      i  n
+      i  n
 
 Maledictus sit intus et exterius.
-      i  n           i
+      i  n           i
 
-Maledictus sit in capillis; maledictus n              i  n sit in cerebro. Maledictus sit in vertice, in temporibus, in fronte, in auriculis, in superciliis, in oculis, in genis, in maxillis, in naribus, in dentibus, mordacibus, in labris sive molibus, in labiis, in guttere, in humeris, in harnis, in brachiis, in manubus, in digitis, in pectore, in corde, et in omnibus interioribus stomacho tenus, in renibus, in inguinibus, in femore, in genitalibus, in coxis, in genubus, in cruribus, in pedibus, et in unguibus.
+Maledictus sit in capillis; maledictus n              i  n sit in cerebro. Maledictus sit in vertice, in temporibus, in fronte, in auriculis, in superciliis, in oculis, in genis, in maxillis, in naribus, in dentibus, mordacibus, in labris sive molibus, in labiis, in guttere, in humeris, in harnis, in brachiis, in manubus, in digitis, in pectore, in corde, et in omnibus interioribus stomacho tenus, in renibus, in inguinibus, in femore, in genitalibus, in coxis, in genubus, in cruribus, in pedibus, et in unguibus.
 
 Maledictus sit in totis compagibus membrorum, a vertice capitis, usque ad plantam pedis—non sit in eo sanitas.
 
 Maledicat illum Christus Filius Dei vivi toto suæ majestatis imperio——
 
-—et insurgat adversus illum cœlum cum omnibus virtutibus quæ in eo moventur ad _damnandum_ eum, nisi penituerit et ad satisfactionem venerit.  Amen.
+—et insurgat adversus illum cœlum cum omnibus virtutibus quæ in eo moventur ad _damnandum_ eum, nisi penituerit et ad satisfactionem venerit.  Amen.
 
-Fiat, fiat.  Amen.
+Fiat, fiat.  Amen.
 
  [6] As the geniuneness of the consultation of the Sorbonne upon the question of baptism, was doubted by some, and denied by others——’twas thought proper to print the original of this excommunication; for the copy of which Mr. _Shandy_ returns thanks to the chapter clerk of the dean and chapter of _Rochester._
 
@@ -1509,7 +1509,7 @@ I need not tell your worships, that this was done with so much cunning and artif
 
 This has been made the _Magna Charta_ of stupidity ever since——but your reverences plainly see, it has been obtained in such a manner, that the title to it is not worth a groat:——which by-the-bye is one of the many and vile impositions which gravity and grave folks have to answer for hereafter.
 
-As for great wigs, upon which I may be thought to have spoken my mind too freely——I beg leave to qualify whatever has been unguardedly said to their dispraise or prejudice, by one general declaration —That I have no abhorrence whatever, nor do I detest and abjure either great wigs or long beards, any farther than when I see they are bespoke and let grow on purpose to carry on this self-same imposture—for any purpose——peace be with them!— =>mark only——I write not for them.
+As for great wigs, upon which I may be thought to have spoken my mind too freely——I beg leave to qualify whatever has been unguardedly said to their dispraise or prejudice, by one general declaration —That I have no abhorrence whatever, nor do I detest and abjure either great wigs or long beards, any farther than when I see they are bespoke and let grow on purpose to carry on this self-same imposture—for any purpose——peace be with them!— =>mark only——I write not for them.
 
 C H A P. XIV
 
@@ -2171,7 +2171,7 @@ _Whose dulcet movement charms the heart_,
 
 _And governs all the man with sympathetick sway._
 
-         2d.
+         2d.
 
 _O_ Julia!
 
@@ -2745,12 +2745,12 @@ Volume the Third
 ———
 
 Dixero si quid fortè jocosius, hoc mihi juris
-Cum venia dabis.——                  HOR.
+Cum venia dabis.——                  HOR.
 
-—Si quis calumnietur levius esse quam decet theologum, aut mordacius quam deceat Christianum—non Ego, sed Democritus dixit.—               
- ERASMUS.
+—Si quis calumnietur levius esse quam decet theologum, aut mordacius quam deceat Christianum—non Ego, sed Democritus dixit.—               
+ ERASMUS.
 
-Si quis Clericus, aut Monachus, verba joculatoria, risum moventia, sciebat, anathema esto.                 Second Council of CARTHAGE.
+Si quis Clericus, aut Monachus, verba joculatoria, risum moventia, sciebat, anathema esto.                 Second Council of CARTHAGE.
 
 TO THE
 RIGHT HONOURABLE
@@ -4038,7 +4038,7 @@ I told the reader, this time two years, that my uncle _Toby_ was not eloquent; a
 
 My father was so highly pleased with one of these apologetical orations of my uncle _Toby_’s, which he had delivered one evening before him and _Yorick_, that he wrote it down before he went to bed.
 
-I have had the good fortune to meet with it amongst my father’s papers, with here and there an insertion of his own, betwixt two crooks, thus [  ], and is endorsed,
+I have had the good fortune to meet with it amongst my father’s papers, with here and there an insertion of his own, betwixt two crooks, thus [  ], and is endorsed,
 MY BROTHER TOBY’S JUSTIFICATION OF HIS OWN PRINCIPLES AND CONDUCT IN WISHING TO CONTINUE THE WAR.
 
 I may safely say, I have read over this apologetical oration of my uncle _Toby_’s a hundred times, and think it so fine a model of defence,—and shews so sweet a temperament of gallantry and good principles in him, that I give it the world, word for word
@@ -4681,13 +4681,13 @@ ALL sins whatever, quoth the abbess, turning casuist in the distress they were u
 
 Now I see no sin in saying, _bou, bou, bou, bou, bou_, a hundred times together; nor is there any turpitude in pronouncing the syllable _ger, ger, ger, ger, ger_, were it from our matins to our vespers: Therefore, my dear daughter, continued the abbess of _Andoüillets_—I will say _bou_, and thou shalt say _ger;_ and then alternately, as there is no more sin in _fou_ than in _bou_—Thou shalt say _fou_—and I will come in (like fa, sol, la, re, mi, ut, at our complines) with _ter._ And accordingly the abbess, giving the pitch note, set off thus:
 
-Abbess, )  Bou - - bou - - bou - - _Margarita_,) ——ger, - - ger, - - ger. _Margarita_,)  Fou...fou...fou..
-Abbess, ) —ter, - - ter, - - ter.
+Abbess, )  Bou - - bou - - bou - - _Margarita_,) ——ger, - - ger, - - ger. _Margarita_,)  Fou...fou...fou..
+Abbess, ) —ter, - - ter, - - ter.
 
 The two mules acknowledged the notes by a mutual lash of their tails; but it went no further——’Twill answer by an’ by, said the novice.
 
-Abbess, )  Bou. bou. bou. bou. bou. bou.
-Margarita,) —ger, ger, ger, ger, ger, ger.
+Abbess, )  Bou. bou. bou. bou. bou. bou.
+Margarita,) —ger, ger, ger, ger, ger, ger.
 
 Quicker still, cried _Margarita._
 
@@ -4812,12 +4812,12 @@ C H A P. XII
 
 O! THERE is a sweet æra in the life of man, when (the brain being tender and fibrillous, and more like pap than any thing else)——a story read of two fond lovers, separated from each other by cruel parents, and by still more cruel destiny——
 
-     _Amandus_——He
-     _Amanda_——She——
+     _Amandus_——He
+     _Amanda_——She——
 
 each ignorant of the other’s course,
-     He——east
-     She——west
+     He——east
+     She——west
 _Amandus_ taken captive by the _Turks_, and carried to the emperor of _Morocco_’s court, where the princess of _Morocco_ falling in love with him, keeps him twenty years in prison for the love of his _Amanda._——
 
 She—(_Amanda_) all the time wandering barefoot, and with dishevell’d hair, o’er rocks and mountains, enquiring for _Amandus!——Amandus!
@@ -4992,8 +4992,8 @@ _Sancho Pança_, when he lost his ass’s FURNITURE, did not exclaim more bitter
 
 C H A P. XVIII
 
-WHEN the first transport was over, and the registers of the brain were beginning to get a little out of the confusion into which this jumble of cross accidents had cast them—it then presently occurr’d to me, that I had left my remarks in the pocket of the chaise—and that in selling my chaise, I had sold my remarks along with it, to the chaise-vamper.  
-      I leave this void space that the reader may swear into it any
+WHEN the first transport was over, and the registers of the brain were beginning to get a little out of the confusion into which this jumble of cross accidents had cast them—it then presently occurr’d to me, that I had left my remarks in the pocket of the chaise—and that in selling my chaise, I had sold my remarks along with it, to the chaise-vamper.  
+      I leave this void space that the reader may swear into it any
 oath that he is most accustomed to——For my own part, if ever I swore a _whole_ oath into a vacancy in my life, I think it was into that—— * *
 * * * * * * *, said I—and so my remarks through _France_, which were as
 full of wit, as an egg is full of meat, and as well worth four hundred guineas, as the said egg is worth a penny—have I been selling here to a chaise-vamper—for four _Louis d’Ors_—and giving him a post-chaise (by heaven) worth six into the bargain; had it been to _Dodsley_, or _Becket_, or any creditable bookseller, who was either leaving off business, and wanted a post-chaise—or who was beginning it—and wanted my remarks, and two or three guineas along with them—I could have borne it——but to a chaise-vamper!—shew me to him this moment, _François_,—said I—The valet de place put on his hat, and led the way—and I pull’d off mine, as I pass’d the commissary, and followed him.
@@ -5099,7 +5099,7 @@ _Nannette_ cared not for it.
 
 We could not have done without you, said she, letting go one hand, with self-taught politeness, leading me up with the other.
 
-A lame youth, whom _Apollo_ had recompensed with a pipe, and to which he had added a tabourin of his own accord, ran sweetly over the prelude, as he sat upon the bank——Tie me up this tress instantly, said _Nannette_, putting a piece of string into my hand—It taught me to forget I was a stranger—— The whole knot fell down——We had been seven years acquainted.
+A lame youth, whom _Apollo_ had recompensed with a pipe, and to which he had added a tabourin of his own accord, ran sweetly over the prelude, as he sat upon the bank——Tie me up this tress instantly, said _Nannette_, putting a piece of string into my hand—It taught me to forget I was a stranger—— The whole knot fell down——We had been seven years acquainted.
 
 The youth struck the note upon the tabourin—his pipe followed, and off we bounded——“the duce take that slit!”
 
@@ -5303,10 +5303,10 @@ Inside and out
 Top and bottom——I detest it, I hate it, I repudiate it——I’m sick at the sight of it——
 
 ’Tis all pepper,
-     garlick,
-     speak-punctuation:,
-     salt, and
-     devil’s dung——by the great arch-cooks of cooks, who does nothing,
+     garlick,
+     speak-punctuation:,
+     salt, and
+     devil’s dung——by the great arch-cooks of cooks, who does nothing,
 I think, from morning to night, but sit down by the fire-side and invent inflammatory dishes for us, I would not touch it for the world——
 
 ——_O Tristram! Tristram!_ cried _Jenny._

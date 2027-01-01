@@ -1,1 +1,46 @@
-{"id":"tb23eaf4001","path":"01_华夏/尚书/text/01_尚書（白文·全本）.md","src":"01_华夏/尚书/text/01_尚書（白文·全本）.md","srcSha256":"6942ca6becc3df67c05efedfc8d8fd5f46771a2de5d04397c55f26db51b8d7b6","outSha256":"e185f3e8986a26d8c9644cf4cd7721e1f35da0a28b7877c04b10ac12a73f4341","bytes":137060,"lang":"zh","family":"cjk","force":[],"ops":{"dupHeading":1,"blankCollapse":1},"verify":[],"removedTotal":0,"removed":[],"emendations":[],"warnings":[],"notes":["维基文库白文一句一行（每条「帝曰：…」独立成行），reflow 19 处把相邻句/对话并成 233~845 字长行（如大禹謨），属把不同段落连成一行；关掉 reflow。"],"fm":{"title":"尚書（白文·全本）","author":"舊題孔子編次","edition":"維基文庫校本（含今文、古文與清華簡）","source":"維基文庫","url":"https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8","license":"公有領域（先秦）","retrieved":"2026-12-30","converter":"build.mjs/wikisource-batch","note":"依維基文庫尚書篇次：書序、虞夏商周四書各篇；兼收偽古文及清華簡諸篇"}}
+{
+ "id": "tb23eaf4001",
+ "path": "01_华夏/尚书/text/01_尚書（白文·全本）.md",
+ "src": "01_华夏/尚书/text/01_尚書（白文·全本）.md",
+ "srcSha256": "6942ca6becc3df67c05efedfc8d8fd5f46771a2de5d04397c55f26db51b8d7b6",
+ "outSha256": "07cdca03fd7ba9a7605c5c02653875ebd3269e1a475519726306f140b0a2d10a",
+ "bytes": 137057,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {
+  "dupHeading": 1,
+  "blankCollapse": 1
+ },
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [
+  "维基文库白文一句一行（每条「帝曰：…」独立成行），reflow 19 处把相邻句/对话并成 233~845 字长行（如大禹謨），属把不同段落连成一行；关掉 reflow。"
+ ],
+ "fm": {
+  "title": "尚書（白文·全本）",
+  "author": "舊題孔子編次",
+  "edition": "維基文庫校本（含今文、古文與清華簡）",
+  "source": "維基文庫",
+  "url": "https://zh.wikisource.org/wiki/%E5%B0%9A%E6%9B%B8",
+  "license": "公有領域（先秦）",
+  "retrieved": "2026-12-30",
+  "converter": "build.mjs/wikisource-batch",
+  "note": "依維基文庫尚書篇次：書序、虞夏商周四書各篇；兼收偽古文及清華簡諸篇"
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "clean_a1/a2/a4",
+     "kind": "clean",
+     "note": "clean_a4: 删掉重复标点中多余的一个（保留一个）→ 1 处；逐处核对上下文，删后语句完整、块结构不变。"
+    }
+   ]
+  }
+ ]
+}

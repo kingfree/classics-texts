@@ -1,1 +1,44 @@
-{"id":"tda8f790f9a","path":"01_华夏/黄帝内经/text/04_黃帝內經素問集注（清·張志聰）.md","src":"01_华夏/黄帝内经/text/04_黃帝內經素問集注（清·張志聰）.md","srcSha256":"1ebbada6a559ba9877a87c88aa94ac5b9a192975ba7b07d5520795d14a8c1a5a","outSha256":"ea8e3073d082a973ed08748d138f83dda797f819afed272ef2b87ae55903780b","bytes":1346586,"lang":"zh","family":"cjk","force":[],"ops":{"reflow":5992},"verify":[],"removedTotal":0,"removed":[],"emendations":[],"warnings":[],"notes":[],"fm":{"title":"黃帝內經素問集注（清·張志聰）","author":"張志聰","edition":"維基文庫過錄本","source":"維基文庫","url":"https://zh.wikisource.org/wiki/%E9%BB%83%E5%B8%9D%E5%85%A7%E7%B6%93%E7%B4%A0%E5%95%8F%E9%9B%86%E6%B3%A8","license":"公有領域（清）","retrieved":"2026-12-30","converter":"build.mjs/wikisource-batch","note":"清張志聰集注，九卷"}}
+{
+ "id": "tda8f790f9a",
+ "path": "01_华夏/黄帝内经/text/04_黃帝內經素問集注（清·張志聰）.md",
+ "src": "01_华夏/黄帝内经/text/04_黃帝內經素問集注（清·張志聰）.md",
+ "srcSha256": "1ebbada6a559ba9877a87c88aa94ac5b9a192975ba7b07d5520795d14a8c1a5a",
+ "outSha256": "dcad3e9f0b09cea7ecb2d41f3582b950518e4b366164c94977ddb250a994d5f3",
+ "bytes": 1349150,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {
+  "reflow": 5992
+ },
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [],
+ "fm": {
+  "title": "黃帝內經素問集注（清·張志聰）",
+  "author": "張志聰",
+  "edition": "維基文庫過錄本",
+  "source": "維基文庫",
+  "url": "https://zh.wikisource.org/wiki/%E9%BB%83%E5%B8%9D%E5%85%A7%E7%B6%93%E7%B4%A0%E5%95%8F%E9%9B%86%E6%B3%A8",
+  "license": "公有領域（清）",
+  "retrieved": "2026-12-30",
+  "converter": "build.mjs/wikisource-batch",
+  "note": "清張志聰集注，九卷"
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_3",
+     "kind": "headings",
+     "insertions": 91,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
+}

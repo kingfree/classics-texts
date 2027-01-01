@@ -3,8 +3,8 @@
  "path": "07_艾德勒书单/058_弥尔顿_著作短诗、论出版自由·失乐园·力士参孙/text/02_弥尔顿：论出版自由（Areopagitica，中译）.md",
  "src": "07_艾德勒书单/058_弥尔顿_著作短诗、论出版自由·失乐园·力士参孙/text/02_弥尔顿：论出版自由（Areopagitica）.md",
  "srcSha256": "cad3f41bcb4aec3805a372370247ce935050c54ac4e30d431d26df8e030fb76b",
- "outSha256": "688a8b772af9f48f64dd8f82bc50cd68cc5c8ee5d920c83dc922a154aa8d1313",
- "bytes": 103428,
+ "outSha256": "60a2cbc91c55f0ae4476fd2c35670d97e5d1013d2644670bf56a278ebdf23072",
+ "bytes": 103667,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "cad3f41bcb4aec3805a372370247ce935050c54ac4e30d431d26df8e030fb76b"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_4",
+     "kind": "headings",
+     "insertions": 8,
+     "synthesized": 8
+    }
+   ]
+  }
+ ]
 }

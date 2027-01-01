@@ -19269,7 +19269,7 @@ of our Lord. Most interesting is it to consider the effect when the
 feelings are wrought above the natural pitch by the belief of something
 mysterious, while all the images are purely natural. Then it is that
 religion and poetry strike deepest. _Biog. Lit._, 1817, i.
-203-4.[306:1]]
+203-4.[306:1]
 
   She gave with joy her virgin breast;
   She hid it not, she bared the breast
@@ -53297,7 +53297,7 @@ him in his arms._' After Ordonio's dying speech [ll. 304-307], there are
 
 Edition 1 (c) (?).
 
-[For MS. version of this variant see note on p. 597.]]
+[For MS. version of this variant see note on p. 597.]
 
 [257] But go!] Yet, yet MS. H.
 

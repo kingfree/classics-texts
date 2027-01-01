@@ -1,1 +1,45 @@
-{"id":"t676b3ec67a","path":"01_华夏/尔雅/text/02_爾雅註疏（郭璞注·邢昺疏）.md","src":"01_华夏/尔雅/text/02_爾雅註疏（郭璞注·邢昺疏）.md","srcSha256":"a7601122fca3215bc78f43c2895ae9bfa774c4c87bf81882ea6ad120c6247b72","outSha256":"ae9a948666b86ddd8d4b8b917af82aead6583d975a566f59cd7eb19bbc32ed25","bytes":731358,"lang":"zh","family":"cjk","force":[],"ops":{"trailingWs":40,"dupHeading":1,"blankCollapse":1},"verify":[],"removedTotal":0,"removed":[],"emendations":[],"warnings":[],"notes":[],"fm":{"title":"爾雅註疏（郭璞注·邢昺疏）","author":"郭璞 注；邢昺 疏","edition":"十三經注疏（維基文庫錄本，底本不詳）","source":"維基文庫","url":"https://zh.wikisource.org/wiki/%E7%88%BE%E9%9B%85%E8%A8%BB%E7%96%8F%20(%E5%BA%95%E6%9C%AC%E4%B8%8D%E8%A9%B3)","license":"公有領域","retrieved":"2026-12-30","converter":"build.mjs/wikisource-batch","note":"十卷"}}
+{
+ "id": "t676b3ec67a",
+ "path": "01_华夏/尔雅/text/02_爾雅註疏（郭璞注·邢昺疏）.md",
+ "src": "01_华夏/尔雅/text/02_爾雅註疏（郭璞注·邢昺疏）.md",
+ "srcSha256": "a7601122fca3215bc78f43c2895ae9bfa774c4c87bf81882ea6ad120c6247b72",
+ "outSha256": "33793857305bd22ef46f33ce408c6e73a1a1d623ba6326efa2f58ac8ea69d294",
+ "bytes": 731355,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {
+  "trailingWs": 40,
+  "dupHeading": 1,
+  "blankCollapse": 1
+ },
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [],
+ "fm": {
+  "title": "爾雅註疏（郭璞注·邢昺疏）",
+  "author": "郭璞 注；邢昺 疏",
+  "edition": "十三經注疏（維基文庫錄本，底本不詳）",
+  "source": "維基文庫",
+  "url": "https://zh.wikisource.org/wiki/%E7%88%BE%E9%9B%85%E8%A8%BB%E7%96%8F%20(%E5%BA%95%E6%9C%AC%E4%B8%8D%E8%A9%B3)",
+  "license": "公有領域",
+  "retrieved": "2026-12-30",
+  "converter": "build.mjs/wikisource-batch",
+  "note": "十卷"
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "clean_a1/a2/a4",
+     "kind": "clean",
+     "note": "clean_a4: 删掉重复标点中多余的一个（保留一个）→ 1 处；逐处核对上下文，删后语句完整、块结构不变。"
+    }
+   ]
+  }
+ ]
+}

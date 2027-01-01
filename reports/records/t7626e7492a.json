@@ -1,1 +1,41 @@
-{"id":"t7626e7492a","path":"01_华夏/汉书/text/03_漢書補注（王先謙）.md","src":"01_华夏/汉书/text/03_漢書補注（王先謙）.md","srcSha256":"2dcac50f77296d3c60d82e2e29b8c828c3efed255f06e3b34e238e134ea3ca69","outSha256":"fcd357e759c3e5a81f53ed9cc81ba0c375885bcc28718252c29c9cf816f987f1","bytes":2181631,"lang":"zh","family":"cjk","force":[],"ops":{},"verify":[],"removedTotal":0,"removed":[],"emendations":[],"warnings":[],"notes":[],"fm":{"title":"漢書補注（王先謙）","author":"王先謙","edition":"清光緒二十六年長沙王氏虛受堂刻本（維基文庫轉錄）","source":"維基文庫","url":"https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8%E8%A3%9C%E6%B3%A8","license":"公有領域（清）","retrieved":"2026-12-30","converter":"build_ws.mjs/wikisource-batch","note":"維基文庫僅轉錄25頁：卷一上–卷十二、卷二十二–卷二十七下之下；其餘卷未轉錄（25 页，实得 25）"}}
+{
+ "id": "t7626e7492a",
+ "path": "01_华夏/汉书/text/03_漢書補注（王先謙）.md",
+ "src": "01_华夏/汉书/text/03_漢書補注（王先謙）.md",
+ "srcSha256": "2dcac50f77296d3c60d82e2e29b8c828c3efed255f06e3b34e238e134ea3ca69",
+ "outSha256": "2a8f14bc2a53013bb8e492888882f0f1850fbc3044b89420c72b33c0ca7f92fc",
+ "bytes": 2181628,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [],
+ "fm": {
+  "title": "漢書補注（王先謙）",
+  "author": "王先謙",
+  "edition": "清光緒二十六年長沙王氏虛受堂刻本（維基文庫轉錄）",
+  "source": "維基文庫",
+  "url": "https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8%E8%A3%9C%E6%B3%A8",
+  "license": "公有領域（清）",
+  "retrieved": "2026-12-30",
+  "converter": "build_ws.mjs/wikisource-batch",
+  "note": "維基文庫僅轉錄25頁：卷一上–卷十二、卷二十二–卷二十七下之下；其餘卷未轉錄（25 页，实得 25）"
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "clean_a1/a2/a4",
+     "kind": "clean",
+     "note": "clean_a4: 删掉重复标点中多余的一个（保留一个）→ 1 处；逐处核对上下文，删后语句完整、块结构不变。"
+    }
+   ]
+  }
+ ]
+}

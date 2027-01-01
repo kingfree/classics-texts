@@ -3,8 +3,8 @@
  "path": "07_艾德勒书单/059_莫里哀_喜剧吝啬鬼·太太学堂·厌世者·无病呻吟·伪君子/text/04_莫里哀：伪君子（中译）.md",
  "src": "07_艾德勒书单/059_莫里哀_喜剧吝啬鬼·太太学堂·厌世者·无病呻吟·伪君子/text/01_莫里哀：伪君子（Tartuffe;_Or,_The_Hypocrite）.md",
  "srcSha256": "640244133688425ee683fe6ca3c3133368424abd977e36173f93014481e651ef",
- "outSha256": "214428407ae089050d5d44f1fd468308071d68b0299139c36ae27dc90d5da766",
- "bytes": 105234,
+ "outSha256": "5f54582849bf4841620ff803d0a0f0fdebb890f33081a3adad2423e2829c083a",
+ "bytes": 105304,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "640244133688425ee683fe6ca3c3133368424abd977e36173f93014481e651ef"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_1",
+     "kind": "headings",
+     "insertions": 5,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }

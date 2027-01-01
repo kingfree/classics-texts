@@ -29087,7 +29087,7 @@ I must not omit to tell you of the orderly way in which the Kaan’s Barons and 
                              END OF VOL I.
 
 [Illustration: Archway erected under the Mongol Dynasty, at Kiu Yung
-  Kwan, N.W. of Peking.[1]]
+  Kwan, N.W. of Peking.[1]
 
 [Illustration: MARCO POLO’S ITINERARIES Nᵒ. IV. (Book I, Chapter 36 to
   end & chief part of Book II.)

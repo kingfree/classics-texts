@@ -1,1 +1,43 @@
-{"id":"ted15e1de20","path":"01_华夏/三国演义/text/02_嘉靖本三國志通俗演義（二百四十回）.md","src":"01_华夏/三国演义/text/02_嘉靖本三國志通俗演義（二百四十回）.md","srcSha256":"86952a01c587f35b94c11b804f4822efaad8d8f71daa0042e7e3f879c2b43c98","outSha256":"95f962233e2a51269185825e6a63d160db9c049e85af879803e1c0a0f48c7eff","bytes":2156879,"lang":"zh","family":"cjk","force":[],"ops":{"trailingWs":1},"verify":[],"removedTotal":0,"removed":[],"emendations":[],"warnings":[],"notes":[],"fm":{"title":"嘉靖本三國志通俗演義（二百四十回）","author":"羅貫中","edition":"嘉靖壬午本（維基文庫校錄）","source":"維基文庫","url":"https://zh.wikisource.org/wiki/%E5%98%89%E9%9D%96%E6%9C%AC%E4%B8%89%E5%9C%8B%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E7%BE%A9","license":"公有領域（明嘉靖）","retrieved":"2026-12-30","converter":"build3.mjs/wikisource-batch","note":"二十四卷二百四十回，嘉靖壬午（1522）刊本系统；卷首附序、引、三國志宗僚"}}
+{
+ "id": "ted15e1de20",
+ "path": "01_华夏/三国演义/text/02_嘉靖本三國志通俗演義（二百四十回）.md",
+ "src": "01_华夏/三国演义/text/02_嘉靖本三國志通俗演義（二百四十回）.md",
+ "srcSha256": "86952a01c587f35b94c11b804f4822efaad8d8f71daa0042e7e3f879c2b43c98",
+ "outSha256": "9289e9c26e1d1cacfcc07a8ca2f3d997d5b5ba0ee93be57087cefdb930d719b3",
+ "bytes": 2156873,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {
+  "trailingWs": 1
+ },
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [],
+ "fm": {
+  "title": "嘉靖本三國志通俗演義（二百四十回）",
+  "author": "羅貫中",
+  "edition": "嘉靖壬午本（維基文庫校錄）",
+  "source": "維基文庫",
+  "url": "https://zh.wikisource.org/wiki/%E5%98%89%E9%9D%96%E6%9C%AC%E4%B8%89%E5%9C%8B%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E7%BE%A9",
+  "license": "公有領域（明嘉靖）",
+  "retrieved": "2026-12-30",
+  "converter": "build3.mjs/wikisource-batch",
+  "note": "二十四卷二百四十回，嘉靖壬午（1522）刊本系统；卷首附序、引、三國志宗僚"
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "clean_a1/a2/a4",
+     "kind": "clean",
+     "note": "clean_a4: 删掉重复标点中多余的一个（保留一个）→ 2 处；逐处核对上下文，删后语句完整、块结构不变。"
+    }
+   ]
+  }
+ ]
+}

@@ -27,7 +27,7 @@ Vajracchedika Prajñāpāramitā
 ## Date of this version: 2020-07-31
 
 ## Source:
-   - Paul Harrison and Shogo Watanabe in: Buddhist Manuscripts, vol. 3, ed. by Jens Braarvig, Oslo 2006 (Manuscripts in the Sch&oslash;yen Collection), pp. 89-132. = Vaj.
+   - Paul Harrison and Shogo Watanabe in: Buddhist Manuscripts, vol. 3, ed. by Jens Braarvig, Oslo 2006 (Manuscripts in the Schøyen Collection), pp. 89-132. = Vaj.
 
 ## Publisher: Göttingen Register of Electronic Texts in Indian Languages (GRETIL), SUB Göttingen
 
@@ -46,7 +46,7 @@ Vajracchedika Prajñāpāramitā
 
 	 Vajracchedika Prajnaparamita
 Based on the edition by Paul Harrison and Shogo Watanabe in: Buddhist Manuscripts, vol. 3,
-ed. by Jens Braarvig, Oslo 2006 (Manuscripts in the Sch&oslash;yen Collection), pp. 89-132. = Vaj
+ed. by Jens Braarvig, Oslo 2006 (Manuscripts in the Schøyen Collection), pp. 89-132. = Vaj
 Cz = ed. Conze
 G = ed. Schopen
 P = ed. Pargiter

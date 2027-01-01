@@ -1,1 +1,42 @@
-{"id":"t268981dc41","path":"01_华夏/文史通义/text/03_章實齋先生年譜（胡適·附）.md","src":"01_华夏/文史通义/text/03_章實齋先生年譜（胡適·附）.md","srcSha256":"b8dd9506257a2d6089129121e867f37858a0b062111a05000cd89e515cc7ea05","outSha256":"e35c72e90a3e8e54bc64d344272f73d0e6fe9c3d2466a4e1866855243ec6c31e","bytes":196318,"lang":"zh","family":"cjk","force":[],"ops":{},"verify":[],"removedTotal":0,"removed":[],"emendations":[],"warnings":[],"notes":[],"fm":{"title":"章實齋先生年譜（胡適·附）","author":"胡適","edition":"維基文庫校本（1922年商務印書館初版系統）","source":"維基文庫","url":"https://zh.wikisource.org/wiki/%E7%AB%A0%E5%AF%A6%E9%BD%8B%E5%85%88%E7%94%9F%E5%B9%B4%E8%AD%9C","license":"公有領域（胡適1962年卒，中國口徑50年屆滿；1922年出版，美國口徑95年屆滿）","retrieved":"2026-12-30","converter":"build.mjs/wikisource-batch","note":"胡適著年譜附胡序；作為《文史通義》作者研究附錄"}}
+{
+ "id": "t268981dc41",
+ "path": "01_华夏/文史通义/text/03_章實齋先生年譜（胡適·附）.md",
+ "src": "01_华夏/文史通义/text/03_章實齋先生年譜（胡適·附）.md",
+ "srcSha256": "b8dd9506257a2d6089129121e867f37858a0b062111a05000cd89e515cc7ea05",
+ "outSha256": "ddc1ad8fd80db7917ab87eb5f1365b090e43adc63432ecfba8b1b86b5a11356a",
+ "bytes": 198154,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [],
+ "fm": {
+  "title": "章實齋先生年譜（胡適·附）",
+  "author": "胡適",
+  "edition": "維基文庫校本（1922年商務印書館初版系統）",
+  "source": "維基文庫",
+  "url": "https://zh.wikisource.org/wiki/%E7%AB%A0%E5%AF%A6%E9%BD%8B%E5%85%88%E7%94%9F%E5%B9%B4%E8%AD%9C",
+  "license": "公有領域（胡適1962年卒，中國口徑50年屆滿；1922年出版，美國口徑95年屆滿）",
+  "retrieved": "2026-12-30",
+  "converter": "build.mjs/wikisource-batch",
+  "note": "胡適著年譜附胡序；作為《文史通義》作者研究附錄"
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_4",
+     "kind": "headings",
+     "insertions": 57,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
+}

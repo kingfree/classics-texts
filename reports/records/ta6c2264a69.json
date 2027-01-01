@@ -1,1 +1,54 @@
-{"id":"ta6c2264a69","path":"01_华夏/日知录/text/01_日知錄（維基文庫點校本）.md","src":"01_华夏/日知录/text/01_日知錄（維基文庫點校本）.md","srcSha256":"e894eb6565cee37f8fddf7c009d502024c69f9d6e12b841b740fa52060b40751","outSha256":"481289a432d6d4fd0e03e25f2a6aff6dd1174083079e73f48aed2d1f9c6a311b","bytes":1472075,"lang":"zh","family":"cjk","force":[],"ops":{"ctrl":81,"emend":1},"verify":[],"removedTotal":0,"removed":[],"emendations":[{"id":"rz-jinteng-01","from":"/《書·金\\uFFFD》/g","to":"《書·金縢》","count":1,"reason":"《尚書·金縢》篇名在點校本中脫一字","evidence":"傳世本《尚書·金縢》首句「既克商二年，王有疾，弗豫」，與本處下文引文一致；見 https://www.chinanews.com.cn/cul/2012/09-17/4188811.shtml","context":"\\n□周□合生子，名之日元。皆是追紀。又如《書·金縢》：「既克商二年，王有\\n疾，弗豫。」亦追紀也。\\n\\n## 史家月日不必順"}],"warnings":[],"notes":[],"fm":{"title":"日知錄（維基文庫點校本）","author":"顧炎武","edition":"維基文庫點校本（新式標點）","source":"維基文庫","url":"https://zh.wikisource.org/wiki/%E6%97%A5%E7%9F%A5%E9%8C%84%20(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)","license":"公有領域（清，1670年；作者1682年卒，逾300年）","retrieved":"2026-12-30","converter":"build.mjs/wikisource-batch","note":"三十二卷，附初刻自序；卷一至七論經義，八至十二論政事，十三論世風，十四至十五論禮制，十六至十七論科舉，十八至二十一論藝文，二十二至二十四雜論名義，二十五論古事真妄，二十六論史法，二十七論註書，二十八論雜事，二十九論兵及外國事，三十論天象術數，三十一論地理，三十二為雜考證"}}
+{
+ "id": "ta6c2264a69",
+ "path": "01_华夏/日知录/text/01_日知錄（維基文庫點校本）.md",
+ "src": "01_华夏/日知录/text/01_日知錄（維基文庫點校本）.md",
+ "srcSha256": "e894eb6565cee37f8fddf7c009d502024c69f9d6e12b841b740fa52060b40751",
+ "outSha256": "2efb2014bbff3aa3f2d8833fcf416cfba7f69d2298a56ba08f370ef9cc1319bc",
+ "bytes": 1472067,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {
+  "ctrl": 81,
+  "emend": 1
+ },
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [
+  {
+   "id": "rz-jinteng-01",
+   "from": "/《書·金\\uFFFD》/g",
+   "to": "《書·金縢》",
+   "count": 1,
+   "reason": "《尚書·金縢》篇名在點校本中脫一字",
+   "evidence": "傳世本《尚書·金縢》首句「既克商二年，王有疾，弗豫」，與本處下文引文一致；見 https://www.chinanews.com.cn/cul/2012/09-17/4188811.shtml",
+   "context": "\\n□周□合生子，名之日元。皆是追紀。又如《書·金縢》：「既克商二年，王有\\n疾，弗豫。」亦追紀也。\\n\\n## 史家月日不必順"
+  }
+ ],
+ "warnings": [],
+ "notes": [],
+ "fm": {
+  "title": "日知錄（維基文庫點校本）",
+  "author": "顧炎武",
+  "edition": "維基文庫點校本（新式標點）",
+  "source": "維基文庫",
+  "url": "https://zh.wikisource.org/wiki/%E6%97%A5%E7%9F%A5%E9%8C%84%20(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)",
+  "license": "公有領域（清，1670年；作者1682年卒，逾300年）",
+  "retrieved": "2026-12-30",
+  "converter": "build.mjs/wikisource-batch",
+  "note": "三十二卷，附初刻自序；卷一至七論經義，八至十二論政事，十三論世風，十四至十五論禮制，十六至十七論科舉，十八至二十一論藝文，二十二至二十四雜論名義，二十五論古事真妄，二十六論史法，二十七論註書，二十八論雜事，二十九論兵及外國事，三十論天象術數，三十一論地理，三十二為雜考證"
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "clean_a1/a2/a4",
+     "kind": "clean",
+     "note": "合并自 clean_a2 + clean_a4"
+    }
+   ]
+  }
+ ]
+}

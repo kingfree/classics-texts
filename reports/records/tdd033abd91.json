@@ -1,1 +1,44 @@
-{"id":"tdd033abd91","path":"07_艾德勒书单/091_简·奥斯汀_傲慢与偏见·爱玛/text/01_奥斯汀：傲慢与偏见（Pride_and_Prejudice）.md","src":"07_艾德勒书单/091_简·奥斯汀_傲慢与偏见·爱玛/text/01_奥斯汀：傲慢与偏见（Pride_and_Prejudice）.md","srcSha256":"a12a9736a73d0447b696ec99245042c8b47eba91b88e3582f260d6362626109a","outSha256":"115760811ef0bf742d4b231a78bd6bf45d64e73e376f1c3aa59d4ff92e0c6764","bytes":738116,"lang":"en","family":"latin","force":[],"ops":{"blankCollapse":193,"reflow":8372},"verify":[],"removedTotal":0,"removed":[],"emendations":[],"warnings":[],"notes":[],"fm":{"title":"奥斯汀：傲慢与偏见（Pride and Prejudice）","author":"简·奥斯汀","edition":"Project Gutenberg #1342","source":"Project Gutenberg","url":"https://www.gutenberg.org/ebooks/1342","license":"公有领域（Project Gutenberg #1342；作者 1817 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）","retrieved":"2026-12-30","converter":"build.mjs/gutenberg","note":"英文"}}
+{
+ "id": "tdd033abd91",
+ "path": "07_艾德勒书单/091_简·奥斯汀_傲慢与偏见·爱玛/text/01_奥斯汀：傲慢与偏见（Pride_and_Prejudice）.md",
+ "src": "07_艾德勒书单/091_简·奥斯汀_傲慢与偏见·爱玛/text/01_奥斯汀：傲慢与偏见（Pride_and_Prejudice）.md",
+ "srcSha256": "a12a9736a73d0447b696ec99245042c8b47eba91b88e3582f260d6362626109a",
+ "outSha256": "42816966d3300d4de3ecee4ca1165d92dd010ee9dc500dcd9f723eb48f779f53",
+ "bytes": 738083,
+ "lang": "en",
+ "family": "latin",
+ "force": [],
+ "ops": {
+  "blankCollapse": 193,
+  "reflow": 8372
+ },
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [],
+ "fm": {
+  "title": "奥斯汀：傲慢与偏见（Pride and Prejudice）",
+  "author": "简·奥斯汀",
+  "edition": "Project Gutenberg #1342",
+  "source": "Project Gutenberg",
+  "url": "https://www.gutenberg.org/ebooks/1342",
+  "license": "公有领域（Project Gutenberg #1342；作者 1817 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+  "retrieved": "2026-12-30",
+  "converter": "build.mjs/gutenberg",
+  "note": "英文"
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "clean_a1/a2/a4",
+     "kind": "clean",
+     "note": "clean_a2: [..]] 重复闭合括号→删多余 ]；（共 33 行）"
+    }
+   ]
+  }
+ ]
+}

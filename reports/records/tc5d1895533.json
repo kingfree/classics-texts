@@ -3,8 +3,8 @@
  "path": "08_汉译名著/政治法律社会学/080_女权辩护 妇女的屈从地位/text/04_密尔：妇女的屈从地位（中译）.md",
  "src": "08_汉译名著/政治法律社会学/080_女权辩护 妇女的屈从地位/text/02_沃斯通克拉夫特：女权辩护・密尔：妇女的屈从地位（英文原文）_·_妇女的屈从地位.md",
  "srcSha256": "c3903b5c34504ebf22f0f152861b2707a18a3a50ea3d84e6f90c3d49f99765be",
- "outSha256": "1fe26a9649d3bab83508af6c2bc4051078c31ffdb17b391c7ce96a2fc7e4ecca",
- "bytes": 226713,
+ "outSha256": "bc3444abb29433a62563518450b0885c85bddaef56727ac6312cc999308f6f01",
+ "bytes": 226769,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "c3903b5c34504ebf22f0f152861b2707a18a3a50ea3d84e6f90c3d49f99765be"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_3",
+     "kind": "headings",
+     "insertions": 4,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }

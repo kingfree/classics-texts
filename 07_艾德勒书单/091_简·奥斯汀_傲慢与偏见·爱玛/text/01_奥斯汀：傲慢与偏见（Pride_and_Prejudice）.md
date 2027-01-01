@@ -343,7 +343,7 @@ Mr. Bennet made no answer.
 
 “He came down to see the place”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 This was invitation enough.
 
@@ -399,13 +399,13 @@ Mr. Bennet was so odd a mixture of quick parts, sarcastic humour, reserve, and c
 
 [Illustration: M^{r.} & M^{rs.} Bennet
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 [Illustration:
 
 “I hope Mr. Bingley will like it”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 CHAPTER II.
 
@@ -490,7 +490,7 @@ An invitation to dinner was soon afterwards despatched; and already had Mrs. Ben
 
      “When the Party entered”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 being gone to London only to get a large party for the ball; and a report soon followed that Mr. Bingley was to bring twelve ladies and seven gentlemen with him to the assembly. The girls grieved over such a number of ladies; but were comforted the day before the ball by hearing that, instead of twelve, he had brought only six with him from London, his five sisters and a cousin. And when the party entered the assembly-room, it consisted of only five altogether: Mr. Bingley, his two sisters, the husband of the eldest, and another young man.
 
@@ -517,7 +517,7 @@ Darcy, looking at the eldest Miss Bennet.
 
 “She is tolerable”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 “Which do you mean?” and turning round, he looked for a moment at Elizabeth, till, catching her eye, he withdrew his own, and coldly said, “She is tolerable: but not handsome enough to tempt _me_; and I am in no humour at present to give consequence to young ladies who are slighted by other men. You had better return to your partner and enjoy her smiles, for you are wasting your time with me.”
 
@@ -605,7 +605,7 @@ That the Miss Lucases and the Miss Bennets should meet to talk over a ball was a
 
 [Illustration: “Without once opening his lips”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 “Are you quite sure, ma’am? Is not there a little mistake?” said Jane.
 “I certainly saw Mr. Darcy speaking to her.”
@@ -760,7 +760,7 @@ He listened to her with perfect indifference, while she chose to entertain herse
 
      “A note for Miss Bennet”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 CHAPTER VII.
 
@@ -1020,7 +1020,7 @@ Elizabeth joined them again only to say that her sister was worse, and that she 
 
 M^{rs} Bennet and her two youngest girls
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 CHAPTER IX.
 
@@ -1230,7 +1230,7 @@ She often tried to provoke Darcy into disliking her guest, by talking of their s
 
      “No, no; stay where you are”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 “Have you anything else to propose for my domestic felicity?”
 
@@ -1258,7 +1258,7 @@ She then ran gaily off, rejoicing, as she rambled about, in the hope of being at
 
      “Piling up the fire”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 CHAPTER XI.
 
@@ -1574,7 +1574,7 @@ The gentlemen did approach: and when Mr. Wickham walked into the room, Elizabeth
 
 “The officers of the ----shire”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 Mr. Wickham was the happy man towards whom almost every female eye was turned, and Elizabeth was the happy woman by whom he finally seated himself; and the agreeable manner in which he immediately fell into conversation, though it was only on its being a wet night, and on the probability of a rainy season, made her feel that the commonest, dullest, most threadbare topic might be rendered interesting by the skill of the speaker.
 
@@ -1804,7 +1804,7 @@ You will not thank me for detaining you from the bewitching converse of that you
 
 “Such very superior dancing is not often seen.”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 The latter part of this address was scarcely heard by Darcy; but Sir William’s allusion to his friend seemed to strike him forcibly, and his eyes were directed, with a very serious expression, towards Bingley and Jane, who were dancing together. Recovering himself, however, shortly, he turned to his partner, and said,--
 
@@ -2100,7 +2100,7 @@ His accompanying them was a double advantage: she felt all the compliment it off
 
 [Illustration: “Walked back with them”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 Soon after their return, a letter was delivered to Miss Bennet; it came from Netherfield, and was opened immediately. The envelope contained a sheet of elegant, little, hot-pressed paper, well covered with a lady’s fair, flowing hand; and Elizabeth saw her sister’s countenance change as she read it, and saw her dwelling intently on some particular passages.
 Jane recollected herself soon; and putting the letter away, tried to join, with her usual cheerfulness, in the general conversation: but Elizabeth felt an anxiety on the subject which drew off her attention even from Wickham; and no sooner had he and his companion taken leave, than a glance from Jane invited her to follow her upstairs. When they had gained their own room, Jane, taking out her letter, said, “This is from Caroline Bingley: what it contains has surprised me a good deal.
@@ -2175,7 +2175,7 @@ Sir William and Lady Lucas were speedily applied to for their consent; and it wa
 
      “So much love and eloquence”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 excited before, how many years longer Mr. Bennet was likely to live; and Sir William gave it as his decided opinion, that whenever Mr. Collins should be in possession of the Longbourn estate, it would be highly expedient that both he and his wife should make their appearance at St.
 James’s. The whole family in short were properly overjoyed on the occasion. The younger girls formed hopes of _coming out_ a year or two sooner than they might otherwise have done; and the boys were relieved from their apprehension of Charlotte’s dying an old maid. Charlotte herself was tolerably composed. She had gained her point, and had time to consider of it. Her reflections were in general satisfactory. Mr.
@@ -2217,7 +2217,7 @@ Elizabeth quietly answered “undoubtedly;” and, after an awkward pause, they 
 
      “Protested he must be entirely mistaken.”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 CHAPTER XXIII.
 
@@ -2376,7 +2376,7 @@ When alone with Elizabeth afterwards, she spoke more on the subject.
 
      “Offended two or three young ladies”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 “An excellent consolation in its way,” said Elizabeth; “but it will not do for _us_. We do not suffer by accident. It does not often happen that the interference of friends will persuade a young man of independent fortune to think no more of a girl whom he was violently in love with only a few days before.”
 
@@ -2616,7 +2616,7 @@ About the middle of the next day, as she was in her room getting ready for a wal
 
      “In Conversation with the ladies”
 
-[Copyright 1894 by George Allen.]]
+[Copyright 1894 by George Allen.]
 
 “Oh, my dear Eliza! pray make haste and come into the dining-room, for there is such a sight to be seen! I will not tell you what it is. Make haste, and come down this moment.”
 
@@ -2641,7 +2641,7 @@ At length there was nothing more to be said; the ladies drove on, and the others
 
      ‘Lady Catherine, said she, you have given me a treasure.’
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 CHAPTER XXIX.
 
@@ -2769,7 +2769,7 @@ His arrival was soon known at the Parsonage; for Mr. Collins was walking the who
 
 “The gentlemen accompanied him.”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 the earliest assurance of it; and, after making his bow as the carriage turned into the park, hurried home with the great intelligence. On the following morning he hastened to Rosings to pay his respects. There were two nephews of Lady Catherine to require them, for Mr. Darcy had brought with him a Colonel Fitzwilliam, the younger son of his uncle, Lord ----; and, to the great surprise of all the party, when Mr. Collins returned, the gentlemen accompanied him. Charlotte had seen them from her husband’s room, crossing the road, and immediately running into the other, told the girls what an honour they might expect, adding,--
 
@@ -2923,7 +2923,7 @@ A short dialogue on the subject of the country ensued, on either side calm and c
 
 [Illustration: “Accompanied by their aunt”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 “What can be the meaning of this?” said Charlotte, as soon as he was gone. “My dear Eliza, he must be in love with you, or he would never have called on us in this familiar way.”
 
@@ -3155,7 +3155,7 @@ The extravagance and general profligacy which he scrupled not to lay to Mr. Wick
 
      “Meeting accidentally in Town”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 himself. As to his real character, had information been in her power, she had never felt a wish of inquiring. His countenance, voice, and manner, had established him at once in the possession of every virtue.
 She tried to recollect some instance of goodness, some distinguished trait of integrity or benevolence, that might rescue him from the attacks of Mr. Darcy; or at least, by the predominance of virtue, atone for those casual errors, under which she would endeavour to class what Mr. Darcy had described as the idleness and vice of many years’ continuance. But no such recollection befriended her. She could see him instantly before her, in every charm of air and address, but she could remember no more substantial good than the general approbation of the neighbourhood, and the regard which his social powers had gained him in the mess. After pausing on this point a considerable while, she once more continued to read. But, alas! the story which followed, of his designs on Miss Darcy, received some confirmation from what had passed between Colonel Fitzwilliam and herself only the morning before; and at last she was referred for the truth of every particular to Colonel Fitzwilliam himself--from whom she had previously received the information of his near concern in all his cousin’s affairs and whose character she had no reason to question. At one time she had almost resolved on applying to him, but the idea was checked by the awkwardness of the application, and at length wholly banished by the conviction that Mr. Darcy would never have hazarded such a proposal, if he had not been well assured of his cousin’s corroboration.
@@ -3212,7 +3212,7 @@ Lady Catherine observed, after dinner, that Miss Bennet seemed out of spirits; a
 
 “Dawson”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 “Oh, your father, of course, may spare you, if your mother can.
 Daughters are never of so much consequence to a father. And if you will stay another _month_ complete, it will be in my power to take one of you as far as London, for I am going there early in June, for a week; and as Dawson does not object to the barouche-box, there will be very good room for one of you--and, indeed, if the weather should happen to be cool, I should not object to taking you both, as you are neither of you large.”
@@ -3450,7 +3450,7 @@ But as Elizabeth could not receive comfort from any such expectation she made no
 
 “When Colonel Miller’s regiment went away”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 CHAPTER XLI.
 
@@ -3506,7 +3506,7 @@ She saw herself the object of attention to tens and to scores of them at present
 
 “Tenderly flirting”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 Had she known that her sister sought to tear her from such prospects and such realities as these, what would have been her sensations? They could have been understood only by her mother, who might have felt nearly the same. Lydia’s going to Brighton was all that consoled her for the melancholy conviction of her husband’s never intending to go there himself.
 
@@ -3796,7 +3796,7 @@ Bingley was ready, Georgiana was eager, and Darcy determined, to be pleased.
 
      “To make herself agreeable to all”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 In seeing Bingley, her thoughts naturally flew to her sister; and oh! how ardently did she long to know whether any of his were directed in a like manner. Sometimes she could fancy that he talked less than on former occasions, and once or twice pleased herself with the notion that, as he looked at her, he was trying to trace a resemblance. But, though this might be imaginary, she could not be deceived as to his behaviour to Miss Darcy, who had been set up as a rival to Jane. No look appeared on either side that spoke particular regard. Nothing occurred between them that could justify the hopes of his sister. On this point she was soon satisfied; and two or three little circumstances occurred ere they parted, which, in her anxious interpretation, denoted a recollection of Jane, not untinctured by tenderness, and a wish of saying more that might lead to the mention of her, had he dared. He observed to her, at a moment when the others were talking together, and in a tone which had something of real regret, that it “was a very long time since he had had the pleasure of seeing her;” and, before she could reply, he added, “It is above eight months. We have not met since the 26th of November, when we were all dancing together at Netherfield.”
 
@@ -4195,7 +4195,7 @@ But before they heard again from Mr. Gardiner, a letter arrived for their father
 
 “To whom I have related the affair”
 
-     [_Copyright 1894 by George Allen._]]
+     [_Copyright 1894 by George Allen._]
 
      daughter has proceeded from a faulty degree of indulgence; though,
      at the same time, for the consolation of yourself and Mrs. Bennet,
@@ -4312,7 +4312,7 @@ Elizabeth impatiently caught it from his hand. Jane now came up.
 
 “But perhaps you would like to read it”
 
-     [_Copyright 1894 by George Allen._]]
+     [_Copyright 1894 by George Allen._]
 
      “Then it is as I always hoped,” cried Jane: “they are married!”
 
@@ -4425,7 +4425,7 @@ Mrs. Hill began instantly to express her joy. Elizabeth received her congratulat
 
 “The spiteful old ladies”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 CHAPTER L.
 
@@ -4484,7 +4484,7 @@ His daughter’s request, for such it might be considered, of being admitted int
 
 “With an affectionate smile”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 CHAPTER LI.
 
@@ -5206,7 +5206,7 @@ Her carriage remained at the door, and Elizabeth saw that her waiting-woman was 
 
 “After a short survey”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 “How could I ever think her like her nephew?” said she, as she looked in her face.
 
@@ -5383,7 +5383,7 @@ To this question his daughter replied only with a laugh; and as it had been aske
 
 “The efforts of his aunt”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 CHAPTER LVIII.
 
@@ -5487,7 +5487,7 @@ Elizabeth longed to observe that Mr. Bingley had been a most delightful friend; 
 
      “Unable to utter a syllable”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 CHAPTER LIX.
 
@@ -5601,7 +5601,7 @@ Elizabeth had the satisfaction of seeing her father taking pains to get acquaint
 
 “The obsequious civility.”
 
-[_Copyright 1894 by George Allen._]]
+[_Copyright 1894 by George Allen._]
 
 CHAPTER LX.
 

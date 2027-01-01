@@ -3,8 +3,8 @@
  "path": "08_汉译名著/政治法律社会学/080_女权辩护 妇女的屈从地位/text/03_沃斯通克拉夫特：女权辩护（中译）.md",
  "src": "08_汉译名著/政治法律社会学/080_女权辩护 妇女的屈从地位/text/01_沃斯通克拉夫特：女权辩护・密尔：妇女的屈从地位（英文原文）_·_女权辩护.md",
  "srcSha256": "dec0323400598f5876b76b5b15297d5a9851ed397f30be0cb037623a29d197a6",
- "outSha256": "98ec6a9ee64106066c2c5b2bc5b2d3cff6c9d31a75e3c2424533dcaf0f057d90",
- "bytes": 470357,
+ "outSha256": "f2a23c2d357ea9311c5f91460dfc71d1095574ed74daac34e27559e464208f66",
+ "bytes": 471364,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "dec0323400598f5876b76b5b15297d5a9851ed397f30be0cb037623a29d197a6"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_3",
+     "kind": "headings",
+     "insertions": 17,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }

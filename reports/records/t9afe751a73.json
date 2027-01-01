@@ -1,1 +1,40 @@
-{"id":"t9afe751a73","path":"01_华夏/老子/text/25_道德真經廣聖義_杜光庭_道藏本.md","src":"老子/text/25_道德真經廣聖義_杜光庭_道藏本.md","srcSha256":"e8b03c698c1b518431af375b694a12b6e25bb720c070a19d53737940390b6c00","outSha256":"21cb18730162bcf7ce177e6017e86265fc461c1ac59b4172fa09412300cbf637","bytes":815210,"lang":"zh","family":"cjk","force":[],"ops":{},"verify":[],"removedTotal":0,"removed":[],"emendations":[],"warnings":[],"notes":[],"fm":{"title":"道德真經廣聖義","author":"杜光庭","edition":"正統道藏洞神部玉訣類（五十卷）","source":"道藏文本整理（DaimaRuge/daozang-text）","url":"https://github.com/DaimaRuge/daozang-text","license":"公有領域（原書）；整理文本取自公開倉庫","retrieved":"2026-12-30","converter":"dz2md（正規化換行與卷標）"}}
+{
+ "id": "t9afe751a73",
+ "path": "01_华夏/老子/text/25_道德真經廣聖義_杜光庭_道藏本.md",
+ "src": "老子/text/25_道德真經廣聖義_杜光庭_道藏本.md",
+ "srcSha256": "e8b03c698c1b518431af375b694a12b6e25bb720c070a19d53737940390b6c00",
+ "outSha256": "4a2c7905514f903747ddedf88e7b66e9d39b0ebf5f1b966ac6548c7504e319ef",
+ "bytes": 815198,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [],
+ "fm": {
+  "title": "道德真經廣聖義",
+  "author": "杜光庭",
+  "edition": "正統道藏洞神部玉訣類（五十卷）",
+  "source": "道藏文本整理（DaimaRuge/daozang-text）",
+  "url": "https://github.com/DaimaRuge/daozang-text",
+  "license": "公有領域（原書）；整理文本取自公開倉庫",
+  "retrieved": "2026-12-30",
+  "converter": "dz2md（正規化換行與卷標）"
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "clean_a1/a2/a4",
+     "kind": "clean",
+     "note": "clean_a4: 删掉重复标点中多余的一个（保留一个）→ 4 处；逐处核对上下文，删后语句完整、块结构不变。"
+    }
+   ]
+  }
+ ]
+}

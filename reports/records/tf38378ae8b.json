@@ -3,8 +3,8 @@
  "path": "08_汉译名著/哲学/241_自然的体系(上下卷)/text/03_霍尔巴赫：自然的体系_卷一（The_System_of_Nature,_vol._1，中译）.md",
  "src": "08_汉译名著/哲学/241_自然的体系(上下卷)/text/01_霍尔巴赫：自然的体系_卷一（The_System_of_Nature,_vol._1，英译）.md",
  "srcSha256": "e4da517fc43f24a8ec21b2ad2ac4a2754add926e569d1874d4bb597cf0cf4fcc",
- "outSha256": "6bf893f5ed51b409348310ec4fcb2868ddbab732ca4efacab6535c05757010db",
- "bytes": 623020,
+ "outSha256": "1f1e67778cedddaffa3d6e2d815f11af6d7b10581460b403e4dc426a7e1e655f",
+ "bytes": 624589,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "e4da517fc43f24a8ec21b2ad2ac4a2754add926e569d1874d4bb597cf0cf4fcc"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_4",
+     "kind": "headings",
+     "insertions": 21,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }

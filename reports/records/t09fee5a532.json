@@ -3,8 +3,8 @@
  "path": "07_艾德勒书单/113_易卜生_戏剧海达·高布乐·玩偶之家·野鸭/text/05_易卜生：海达·高布乐（中译）.md",
  "src": "07_艾德勒书单/113_易卜生_戏剧海达·高布乐·玩偶之家·野鸭/text/02_易卜生：海达·高布乐（Hedda_Gabler）.md",
  "srcSha256": "d0ddaf1441a3ae3b49fe6fd88ec553d943f092763c737a005f1c4e63e10f2708",
- "outSha256": "07958004b9623a35867cde14ec5a427b8d33f3c9ad50caf8aa1108ff67a05464",
- "bytes": 184080,
+ "outSha256": "a0269158c2e065edb1885104f1cd93f68b7d83a6225038fcf62e5ba170146f37",
+ "bytes": 184136,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "d0ddaf1441a3ae3b49fe6fd88ec553d943f092763c737a005f1c4e63e10f2708"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_1",
+     "kind": "headings",
+     "insertions": 4,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }

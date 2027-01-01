@@ -3613,7 +3613,7 @@ the note was "ghyll."--Ed.]
   Stood motionless, and in the peaceful floods
   Inverted hung.
 
-and see note A to page 31.--Ed. [Footnote U of this poem]]
+and see note A to page 31.--Ed. [Footnote U of this poem]
 
 [Footnote H: This line was first inserted in the edition of 1845. In the
 following line, the edition of 1793 has
@@ -6544,7 +6544,7 @@ Chamouni':
 Compare also Shelley's 'Mont Blanc'.--Ed.]
 
 [Footnote Ff: See note on Coleridge's 'Hymn before Sun-rise' on previous
-page.--Ed.[in Footnote Ff directly above]]
+page.--Ed.[in Footnote Ff directly above]
 
 [Footnote Gg: An insect so called, which emits a short, melancholy cry,
 heard, at the close of the summer evenings, on the banks of the
@@ -8380,7 +8380,7 @@ VARIANTS ON THE TEXT
     The stone-chat, or the sand-lark, restless Bird
     Piping along the margin of the lake;              1815.
 
-    The text of 1820 returned to that of 1798. [i]]
+    The text of 1820 returned to that of 1798. [i]
 
 [Variant 6:
 
@@ -12426,7 +12426,7 @@ subsequent ones:
     Poor Outcast! return--to receive thee once more
     The house of thy Father will open its door,
     And thou once again, in thy plain russet gown,
-    May'st hear the thrush sing from a tree of its own. [i]]
+    May'st hear the thrush sing from a tree of its own. [i]
 
        *       *       *       *       *
 

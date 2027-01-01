@@ -1630,7 +1630,7 @@ Compound  primary  phonemes
 [ " ],  placed  before  primary  symbols,  loudest  stress:  Thai’s  mine!
 [Set  s "majn!].
 
-['],  placed  before  primary  s3mibols,  ordinary  stress:  forgiving [for'givii]];  I’ve  seen  it  [aj  v 'sijn  it].
+['],  placed  before  primary  s3mibols,  ordinary  stress:  forgiving [for'givii];  I’ve  seen  it  [aj  v 'sijn  it].
 
 92
 
@@ -2288,7 +2288,7 @@ MODIFICATIONS
 
 mined  by  the  surrounding  phonemes  (or  silence),  the  distribution is  natural.  Thus,  in  standard  German,  the  phonemes  [i,  u]  are non-syllabic  when  they  precede  or  follow  a vowel,  and  in  all  other positions  they  are  syllabic.  Non-syllabic  [u]  occurs  only  after [a],  as  in  Haus  [haws]  ^ housed*  non-syllabic  [i]  occurs  after  [a], as  in  Ei  [aj]  ‘egg,'  after  [o]  (or  [0]),  as  in  neu  [noj,  npj]  ^new/ and  before  vowels  and  [u],  as  in  ja  [ja:]  jung  [jug]  ‘young.^ The  variants  after  a vowel  are  decidedly  lowered,  and  the  nonsyllabic  [i]  before  syllabics  is  spoken  with  close  contact,  so  as  to give  a decided  friction-sound,  but  these  differences  are  not  distinctive; traditionally,  transcribers  use  the  symbols  [i,  u]  for  the former  t}^,  but  [j]  for  the  latter.
 
-Where  the  syllabic  or  non-syllabic  function  of  sonants  is  not determined  by  the  surrounding  phonemes,  the  difference  is  phonemic. Some  languages  use  a slight  increase  of  stress  to  make a sonant  syllabic.  In  English  this  syllabic-stress  acts  as  a secondary phoneme.  In  Central- Western  American  English,  syllabic-stress makes  an  [r]  syllabic  in  stressed  syllables  in  cases  like  stirring [’sti-iq],  in  contrast  with  string  [striq],  or  erring  ['^rii]]  in  contrast with  ring  [riq].  In  unstressed  syllables,  the  sonants  [r,  1,  m,  n] are  often  syllabic  by  natural  distribution,  as  in  butter  ['botfj, bottle  [‘bat}],  bottom  ['batm],  button  ['botn],  but  in  other  cases their  syllabic  value  is  determined  by  the  use  of  syllabic-stress.
+Where  the  syllabic  or  non-syllabic  function  of  sonants  is  not determined  by  the  surrounding  phonemes,  the  difference  is  phonemic. Some  languages  use  a slight  increase  of  stress  to  make a sonant  syllabic.  In  English  this  syllabic-stress  acts  as  a secondary phoneme.  In  Central- Western  American  English,  syllabic-stress makes  an  [r]  syllabic  in  stressed  syllables  in  cases  like  stirring [’sti-iq],  in  contrast  with  string  [striq],  or  erring  ['^rii]  in  contrast with  ring  [riq].  In  unstressed  syllables,  the  sonants  [r,  1,  m,  n] are  often  syllabic  by  natural  distribution,  as  in  butter  ['botfj, bottle  [‘bat}],  bottom  ['batm],  button  ['botn],  but  in  other  cases their  syllabic  value  is  determined  by  the  use  of  syllabic-stress.
 Thus,  syllabic-stress  marks  off  an  [r]  from  a preceding  [r],  as  in error  ['err]  hearer  [’bejrr],  or  from  a preceding  [r],  as  in  stirrer ['strr],  and  it  often  determines  which  of  successive  sonants  is syllabic:
 
 apron  ['ejprn]
@@ -2338,7 +2338,7 @@ saying  ['sejiq]
 
 huy  [baj]
 
-buying  ['bajii]]
+buying  ['bajii]
 
 boy  [boj]
 
@@ -2350,7 +2350,7 @@ doing  ['duwiq]
 
 go  [gow]
 
-going  ['gowii]]
+going  ['gowii]
 
 bow  [baw]
 
@@ -3190,7 +3190,7 @@ In  other  cases,  we  may  wait  in  vain  for  the  isolated  form.  Knowing t
 
 GRAMMATICAL  FORMS
 
-forms,  since  they  are  phonetic  forms,  such  as  [ij]  or  [ii]],  with  constant meanings.  A linguistic  form  which  is  never  spoken  alone  is a hound  form:  all  others  (as,  for  instance,  John  ran  ov  JoJm  or  run or  rurini}.g.  are  free  forms.
+forms,  since  they  are  phonetic  forms,  such  as  [ij]  or  [ii],  with  constant meanings.  A linguistic  form  which  is  never  spoken  alone  is a hound  form:  all  others  (as,  for  instance,  John  ran  ov  JoJm  or  run or  rurini}.g.  are  free  forms.
 
 In  other  cases  we  wait  in  vain  for  the  occurrence  of  a form  even as  part  of  some  other  form.  For  instance,  having  heard  the  form cm^iherru,  we  soon  recognize  the  component  berry  in  other  forms, such  as  blackberry,  and  may  even  hear  it  spoken  alone,  but  with the  other  component  of  cranbe$ry  we  shall  have  no  such  luck.
 Xot  only  do  we  wait  in  vain  to  hear  an  isolated  but,  listen
@@ -4420,7 +4420,7 @@ Suffix  [-an]^  has  presuffixal  stress  when  the  underlying  word  is stress
 
 (a)  [’sargiq]  'banana'  : [sa'girqan]  'banana-grove'
 
-[ku'lui]]  'enclose'  : [kulu'^an]  'cage,  crate'
+[ku'lui]  'enclose'  : [kulu'^an]  'cage,  crate'
 
 (b)  ['purtul] 'cut'  : [pu'turlan] 'that  which  may  be  cut  from'
 
@@ -8176,7 +8176,7 @@ For  a long  time  students  believed  that  the  Indo-Iranian  languages had  h
 TYPES  OF  PHONETIC  CHANGE  379
 
 and  that  the  diverse  vowels  of  the  European  languages  were  due to  later  change,  made  during  a common  pre-European  period.
-Before  the  [a]  of  the  Indo-Iranian  languages,  Primitive  Indo-European,  velars  [k,  g]  appeared  sometimes  unchanged  and  sometimes as  [c,  ]].  In  the  1870’s  several  students  independently  saw that  these  latter  reflexes  are  probably  due  to  palatalization,  and, in  fact,  correlate  fairty  well  with  the  cases  where  the  European languages  have  [e].  Thus  we  find,  with  back  vowels  in  the  languages of  Europe  and  velar  stops  in  Indo-Iranian,  correspondences Uke
+Before  the  [a]  of  the  Indo-Iranian  languages,  Primitive  Indo-European,  velars  [k,  g]  appeared  sometimes  unchanged  and  sometimes as  [c,  ].  In  the  1870’s  several  students  independently  saw that  these  latter  reflexes  are  probably  due  to  palatalization,  and, in  fact,  correlate  fairty  well  with  the  cases  where  the  European languages  have  [e].  Thus  we  find,  with  back  vowels  in  the  languages of  Europe  and  velar  stops  in  Indo-Iranian,  correspondences Uke
 
 Primitive  Indo-European  *[k'^od],  Latin  quod  [kwod]  'what’;
 Sanslorit  kat-  (as  first  member  in  compounds) ;

@@ -1377,11 +1377,11 @@ These bipeds have left marks of their footsteps on strata of an age decidedly in
 
 _Natural Size_.
 
-Thylacotherium Prevostii (_Valenciennes_). Amphitherium (_Owen_). Lower jaw, from the slate of Stonesfield, near Oxford.[218]]
+Thylacotherium Prevostii (_Valenciennes_). Amphitherium (_Owen_). Lower jaw, from the slate of Stonesfield, near Oxford.[218]
 
 [Illustration: Fig. 9.
 
-Myrmecobius fasciatus (_Waterhouse_). Recent from Swan River. Lower jaw of the natural size.[219]]
+Myrmecobius fasciatus (_Waterhouse_). Recent from Swan River. Lower jaw of the natural size.[219]
 
 The examples of mammalia, above alluded to, are confined to the Trias and the Oolite. In the former, the evidence is as yet limited to two small molar teeth, described by Professor Plieninger in 1847, under the generic name of Microlestes. They were found near Stuttgart, and possess the double fangs so characteristic of mammalia.[217] The other fossil remains of the same class were derived from one of the inferior members of the oolitic series in Oxfordshire, and afford more full and satisfactory evidence, consisting of the lower jaws of three species of small quadrupeds about the size of a mole. Cuvier, when he saw one of them (during a visit to Oxford in 1818), referred it to the marsupial order, stating, however, that it differed from all known carnivora in having ten molar teeth in a row. Professor Owen afterwards pointed out that the jaw belonged to an extinct genus, having considerable affinity to a newly discovered Australian mammifer, the _Myrmecobius_ of Waterhouse, which has nine molar teeth in the lower jaw. (Fig. 9.) A more perfect specimen enabled Mr. Owen in 1846 to prove that the inflection of the angular process of the lower jaw was not sufficiently marked to entitle the osteologist to infer that this quadruped was marsupial, as the process is not bent inwards in a greater degree than in the mole or hedgehog. Hence the genus amphitherium, of which there are two species from Stonesfield, must be referred to the ordinary or placental type of insectivorous mammals, although it approximates in some points of structure to the myrmecobius and allied marsupials of Australia. The other contemporary genus, called phascolotherium, agrees much more nearly in osteological character and precisely in the number of the teeth with the opossums; and is believed to have been truly marsupial. (Fig. 10.)
 
@@ -3195,7 +3195,7 @@ _a._ Monte Epomeo or San Niccola.
 
 _b._ Monte Vico.
 
-_c._ Another of the minor cones with a crater.[492]]
+_c._ Another of the minor cones with a crater.[492]
 
 From the date of the great eruption last alluded to, down to our own time, Ischia has enjoyed tranquillity, with the exception of one emission of lava hereafter to be described, which, although it occasioned much local damage, does not appear to have devastated the whole country, in the manner of more ancient explosions. There are, upon the whole, on different parts of Epomeo, or scattered through the lower tracts of Ischia, twelve considerable volcanic cones which have been thrown up since the island was raised above the surface of the deep; and many streams of lava may have flowed, like that of "Arso" in 1302, without cones having been produced; so that this island may, for ages before the period of the remotest traditions, have served as a safety-valve to the whole Terra di Lavoro, while the fires of Vesuvius were dormant.
 
@@ -3514,7 +3514,7 @@ In these and the seven verses which follow, a graphic description is given of Et
 
 Minor cones on the flanks of Etna.
 
-1. Monti Rossi, near Nicolosi, formed in 1669. 2. Vampeluso?[562]]
+1. Monti Rossi, near Nicolosi, formed in 1669. 2. Vampeluso?[562]
 
 _Eruption of 1669--Monti Rossi formed._--The great eruption which happened in the year 1669 is the first which claims particular attention. An earthquake had levelled to the ground all the houses in Nicolosi, a town situated near the lower margin of the woody region, about twenty miles from the summit of Etna, and ten from the sea at Catania. Two gulfs then opened near that town, from whence sand and scoriae were thrown up in such quantity, that in the course of three or four months a double cone was formed, called Monti Rossi, about 450 feet high. But the most extraordinary phenomenon occurred at the commencement of the convulsion in the plain of S. Lio. A fissure six feet broad, and of unknown depth, opened with a loud crash, and ran in a somewhat tortuous course to within a mile of the summit of Etna. Its direction was from north to south, and its length twelve miles. It emitted a most vivid light. Five other parallel fissures of considerable length afterwards opened, one after the other, and emitted smoke, and gave out bellowing sounds which were heard at the distance of forty miles. This case seems to present the geologist with an illustration of the manner in which those continuous dikes of vertical porphyry were formed, which are seen to traverse some of the older lavas of Etna; for the light emitted from the great rent of S. Lio appears to indicate that the fissure was filled to a certain height with incandescent lava, probably to the height of an orifice not far distant from Monti Rossi, which at that time opened and poured out a lava current. When the melted matter in such a rent has cooled, it must become a solid wall or dike, intersecting the older rocks of which the mountain is composed; similar rents have been observed during subsequent eruptions, as in 1832, when they ran in all directions from the centre of the volcano. It has been justly remarked by M. Elie de Beaumont, that such star-shaped fractures may indicate a slight upheaval of the whole of Etna. They may be the signs of the stretching of the mass, which may thus be raised gradually by a force from below.[563]
 
@@ -3716,7 +3716,7 @@ _Eruption of 1819._--In 1819 three large mouths or caverns opened very near thos
 
 [Illustration: Fig. 52.
 
-View from the summit of Etna into the Val del Bove.[569]]
+View from the summit of Etna into the Val del Bove.[569]
 
 _Mode of advance of the lava._--Of the cones thrown up during this eruption, not more than two are of sufficient magnitude to be numbered among those eighty which were before described as adorning the flanks of Etna. The surface of the lava which deluged the "Val del Bove," consists of rocky and _angular blocks_, tossed together in the utmost disorder.
 Nothing can be more rugged, or more unlike the smooth and even superficies, which those who are unacquainted with volcanic countries may have pictured to themselves, in a mass of matter which had consolidated from a liquid state. Mr. Scrope observed this current in the year 1819, slowly advancing down a considerable slope, at the rate of about a yard an hour, nine months after its emission. The lower stratum being arrested by the resistance of the ground, the upper or central part gradually protruded itself, and, being unsupported, fell down. This in its turn was covered by a mass of more liquid lava, which swelled over it from above. The current had all the appearance of a huge heap of rough and large cinders rolling over and over upon itself by the effect of an extremely slow propulsion from behind. The contraction of the crust as it solidified, and the friction of the scoriform cakes against one another, produced a crackling sound. Within the crevices a dull red heat might be seen by night, and vapor issuing in considerable quantity was visible by day.[570]
@@ -5009,7 +5009,7 @@ After playing for a time like an artificial fountain, and giving off great cloud
 
 [Illustration: Fig. 94.
 
-View of the Crater of the Great Geyser in Iceland.[775]]
+View of the Crater of the Great Geyser in Iceland.[775]
 
 If stones are thrown into the crater, they are instantly ejected; and such is the explosive force, that very hard rocks are sometimes shivered by it into small pieces. Henderson found that by throwing a great quantity of large stones into the pipe of Strockr, one of the Geysers, he could bring on an eruption in a few minutes.[776] The fragments of stone, as well as the boiling water, were thrown in that case to a much greater height than usual. After the water had been ejected, a column of steam continued to rush up with a deafening roar for nearly an hour; but the Geyser, as if exhausted by this effort, did not send out a fresh eruption when its usual interval of rest had elapsed. The account given by Sir George Mackenzie of a Geyser which he saw in eruption in 1810 (see fig. 95), agrees perfectly with the above description by Henderson.
 The steam and water rose for half an hour to the height of 70 feet, and the white column remained perpendicular notwithstanding a brisk gale of wind which was blowing against it. Stones thrown into the pipe were projected to a greater height than the water. To leeward of the vapor a heavy shower of rain was seen to fall.[777]
@@ -5022,7 +5022,7 @@ Among the different theories proposed to account for these phenomena, I shall fi
 
 [Illustration: Fig. 96.
 
-Supposed reservoir and pipe of a Geyser in Iceland.[779]]
+Supposed reservoir and pipe of a Geyser in Iceland.[779]
 
 There is, however, another mode of explaining the action of the Geyser, perhaps more probable than that above described. Suppose water percolating from the surface of the earth to penetrate into the subterranean cavity A D (fig. 96) by the fissures F F, while, at the same time, steam at an extremely high temperature, such as is commonly given out from the rents of lava currents during congelation, emanates from the fissures C. A portion of the steam is at first condensed into water, while the temperature of the water is raised by the latent heat thus evolved, till, at last, the lower part of the cavity is filled with boiling water and the upper with steam under high pressure. The expansive force of the steam becomes, at length, so great, that the water is forced up the fissure or pipe E B, and runs over the rim of the basin. When the pressure is thus diminished, the steam in the upper part of the cavity A expands, until all the water D is driven into the pipe; and when this happens, the steam, being the lighter of the two fluids, rushes up through the water with great velocity. If the pipe be choked up artificially, even for a few minutes, a great increase of heat must take place; for it is prevented from escaping in a latent form in steam; so that the water is made to boil more violently, and this brings on an eruption.
 
@@ -7088,7 +7088,7 @@ Although extremely minute, they are visible to the naked eye, and may be observe
 
 [Illustration: Fig. 105.]
 
-_Cypris vidua_, a living species, greatly magnified.[1100]]
+_Cypris vidua_, a living species, greatly magnified.[1100]
 
 The recent strata of lacustrine origin above alluded to are of very small extent, but analogous deposits on the grandest scale are forming in the great Canadian lakes, as in Lakes Superior and Huron, where beds of sand and clay are seen inclosing shells of existing species.[1101] The Chara also plays the same part in the subaqueous vegetation of North America as in Europe. I observed along the borders of several freshwater lakes in the state of New York a luxuriant crop of this plant in clear water of moderate depth, rendering the bottom as verdant as a grassy meadow. Here, therefore, we may expect some of the tough seed vessels to be preserved in mud, just as we detect them fossil in the Eocene strata of Hampshire, or in the neighborhood of Paris, and many other countries.
 
@@ -7121,7 +7121,7 @@ Other fossil remains of this class have also been found in estuaries known to ha
 
 [Illustration: Fig. 106.
 
-Fossil eggs of turtles from the Island of Ascension.[1109]]
+Fossil eggs of turtles from the Island of Ascension.[1109]
 
 _Marine reptiles._--Some singular fossils have lately been discovered in the Island of Ascension, in a stone said to be continually forming on the beach, where the waves threw up small rounded fragments of shells and corals, which, in the course of time, become firmly agglutinated together, and constitute a stone used largely for building and making lime. In a quarry on the N. W. side of the island, about 100 yards from the sea, some fossil eggs of turtles have been discovered in the hard rock thus formed. The eggs must have been nearly hatched at the time when they perished; for the bones of the young turtle are seen in the interior, with their shape fully developed, the interstices between the bones being entirely filled with grains of sand, which are cemented together, so that when the egg-shells are removed perfect casts of their form remain in stone. In the single specimen here figured (fig. 106), which is only five inches in its longest diameter, no less than seven eggs are preserved.[1110]
 
@@ -7234,7 +7234,7 @@ In the annexed cut (fig. 114), one of these circular islands is represented, jus
 
 [Illustration: Fig. 114.
 
-View of Whitsunday Island. (Capt. Beechey.)[1116]]
+View of Whitsunday Island. (Capt. Beechey.)[1116]
 
 The accompanying section will enable the reader to comprehend the usual form of such islands. (Fig. 115.)
 

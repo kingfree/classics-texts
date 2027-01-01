@@ -3,8 +3,8 @@
  "path": "07_艾德勒书单/100_爱默生_代表人物·随笔集日记/text/06_爱默生：代表人物（Representative_Men__Seven_Lectures，中译）.md",
  "src": "07_艾德勒书单/100_爱默生_代表人物·随笔集日记/text/03_爱默生：代表人物（Representative_Men__Seven_Lectures）.md",
  "srcSha256": "5ca1d5da5f0b74d80b52c7b25b333eaf03026d4f2799e47305a0d1eda72f6b12",
- "outSha256": "658f0fe70b1e53ab2b815dfefca4b2bcd44bb59d0c6ef67a30110aba2f2361ef",
- "bytes": 322247,
+ "outSha256": "5326f8158e56344a2b64b5df38c63432b8062402b0cee6622d5e1cd0b08d6028",
+ "bytes": 322465,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "5ca1d5da5f0b74d80b52c7b25b333eaf03026d4f2799e47305a0d1eda72f6b12"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_4",
+     "kind": "headings",
+     "insertions": 7,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }

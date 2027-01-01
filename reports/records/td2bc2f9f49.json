@@ -1,1 +1,44 @@
-{"id":"td2bc2f9f49","path":"01_华夏/诗经/text/03_毛詩正義（毛亨傳·鄭玄箋·孔穎達疏）.md","src":"01_华夏/诗经/text/03_毛詩正義（毛亨傳·鄭玄箋·孔穎達疏）.md","srcSha256":"26837d7b04f20ec1779d84e2fee429250a67ea602ac302f328d683eb97b1b8eb","outSha256":"d6eb7332fbe2b44a96efe17570ae38bd73a132e3fd618a461d42b17ee42e3824","bytes":4098220,"lang":"zh","family":"cjk","force":[],"ops":{"trailingWs":26,"blankCollapse":1},"verify":[],"removedTotal":0,"removed":[],"emendations":[],"warnings":[],"notes":[],"fm":{"title":"毛詩正義（毛亨傳·鄭玄箋·孔穎達疏）","author":"毛亨 傳；鄭玄 箋；孔穎達 疏","edition":"維基文庫校本（十三經注疏）","source":"維基文庫","url":"https://zh.wikisource.org/wiki/%E6%AF%9B%E8%A9%A9%E6%AD%A3%E7%BE%A9","license":"公有領域","retrieved":"2026-12-30","converter":"build.mjs/wikisource-batch","note":"序及二十卷"}}
+{
+ "id": "td2bc2f9f49",
+ "path": "01_华夏/诗经/text/03_毛詩正義（毛亨傳·鄭玄箋·孔穎達疏）.md",
+ "src": "01_华夏/诗经/text/03_毛詩正義（毛亨傳·鄭玄箋·孔穎達疏）.md",
+ "srcSha256": "26837d7b04f20ec1779d84e2fee429250a67ea602ac302f328d683eb97b1b8eb",
+ "outSha256": "c42c85325dccd16d5d4c4afd36243c09628fd8d9e984f833db7e0deb5577e014",
+ "bytes": 4098214,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {
+  "trailingWs": 26,
+  "blankCollapse": 1
+ },
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [],
+ "fm": {
+  "title": "毛詩正義（毛亨傳·鄭玄箋·孔穎達疏）",
+  "author": "毛亨 傳；鄭玄 箋；孔穎達 疏",
+  "edition": "維基文庫校本（十三經注疏）",
+  "source": "維基文庫",
+  "url": "https://zh.wikisource.org/wiki/%E6%AF%9B%E8%A9%A9%E6%AD%A3%E7%BE%A9",
+  "license": "公有領域",
+  "retrieved": "2026-12-30",
+  "converter": "build.mjs/wikisource-batch",
+  "note": "序及二十卷"
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "clean_a1/a2/a4",
+     "kind": "clean",
+     "note": "clean_a4: 删掉重复标点中多余的一个（保留一个）→ 2 处；逐处核对上下文，删后语句完整、块结构不变。"
+    }
+   ]
+  }
+ ]
+}

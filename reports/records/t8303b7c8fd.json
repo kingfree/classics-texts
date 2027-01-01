@@ -3,8 +3,8 @@
  "path": "08_汉译名著/经济/003_配第经济著作选集/text/03_配第：课税与捐献论（中译）.md",
  "src": "08_汉译名著/经济/003_配第经济著作选集/text/01_配第：课税与捐献论（A_Treatise_of_Taxes_and_Contributions，英文原著）.md",
  "srcSha256": "bf147dafa9ca861355cb31c27734e80b4928176f9b78609fcb738e0abe015952",
- "outSha256": "1ccb4d8e13fc693a771e6b7e2e7803b8bd90228951e468de416cc9c91449592b",
- "bytes": 161066,
+ "outSha256": "74f97f1ec18cfcd3ae9b8f9fdadcbd7a2ccd30445ebf1f44453cf6ba92de536b",
+ "bytes": 161724,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "bf147dafa9ca861355cb31c27734e80b4928176f9b78609fcb738e0abe015952"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_2",
+     "kind": "headings",
+     "insertions": 20,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }

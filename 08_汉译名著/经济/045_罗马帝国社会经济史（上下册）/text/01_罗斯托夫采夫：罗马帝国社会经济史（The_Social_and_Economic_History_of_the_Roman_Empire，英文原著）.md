@@ -9355,7 +9355,7 @@ IV.  Freedman  favourites  of  the  emperors:  (26)  Narcissus,  P.  Ryl,  vol. 
 (27)  M.  Antonius  Pallas,  P.  Br.  Mus.,  vol  ii,  no.  195,  p.  127;  P Ryl,  vol  ii,  p.  255.
 K.  Thunell,  Sitologen- Papyri,  no.  i V.  iv,  8f.  Ti.  Claudius  Doryphorus,
 
-P.  Ryl,  vol.  ii,  I71,  I (a*D,  56/7):  Bvo'xbM'OPL  o\i]KOv6fjL0L  rrjs  iv  ^ ApcnvoLTTjiL  [Tifiepiov]] K\avdtov  Aopv(p6pov  wporepou  Nap/ctcrcrtav^s  ovcrias.
+P.  Ryl,  vol.  ii,  I71,  I (a*D,  56/7):  Bvo'xbM'OPL  o\i]KOv6fjL0L  rrjs  iv  ^ ApcnvoLTTjiL  [Tifiepiov] K\avdtov  Aopv(p6pov  wporepou  Nap/ctcrcrtav^s  ovcrias.
 
 V.  Rich  Alexandrians:  (29)  G.  Julius  Theon,  archiereus  and  hypomnematographos  of  Alexandria,  P.  Oxyr.,  1434  (7-4  b,  c.  and  a.  d.  io-ii).  On  the  family^ see  B.  Grenfell,  note  to  I 10,  and  H.  L Hell,  Jews  and  Christians  in  Egypt,  p.  30 ;
 

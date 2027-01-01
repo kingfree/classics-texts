@@ -3,8 +3,8 @@
  "path": "07_艾德勒书单/100_爱默生_代表人物·随笔集日记/text/04_爱默生：随笔集_第一辑（Essays_—_First_Series，中译）.md",
  "src": "07_艾德勒书单/100_爱默生_代表人物·随笔集日记/text/01_爱默生：随笔集_第一辑（Essays_—_First_Series）.md",
  "srcSha256": "6de24204f113dfcdbae1cd20521d9ec64dcbf18373a5e03e9c9b469033dc14eb",
- "outSha256": "3ad306085f823bd435e0e8e3a358ed90af6fbcb61ff7ab23120785df60da9fc1",
- "bytes": 399109,
+ "outSha256": "864b368d61699e915e9ab1e5d5af13dfca3d55365edc1a106de2acd2e78e3425",
+ "bytes": 399256,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "6de24204f113dfcdbae1cd20521d9ec64dcbf18373a5e03e9c9b469033dc14eb"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_4",
+     "kind": "headings",
+     "insertions": 12,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }

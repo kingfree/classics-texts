@@ -3,8 +3,8 @@
  "path": "08_汉译名著/政治法律社会学/106_神学政治论/text/07_斯宾诺莎：神学政治论（中译）_·_卷三.md",
  "src": "08_汉译名著/政治法律社会学/106_神学政治论/text/03_斯宾诺莎：神学政治论（Theologico-Political_Treatise，英译）_·_卷三.md",
  "srcSha256": "f73a34d7f7255ab282b8bf7091e3bdc5b9532e857e5b0207ec7ee2b0691b915e",
- "outSha256": "da017698fd5629ee07a9e38ab920f7b423513b12611ce5213d2fb2f3d97049c4",
- "bytes": 81931,
+ "outSha256": "ff5e7cc81b84c93bcb186bcf8dc4550876238560b1a86f3c94a360d034455453",
+ "bytes": 82629,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "f73a34d7f7255ab282b8bf7091e3bdc5b9532e857e5b0207ec7ee2b0691b915e"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_2",
+     "kind": "headings",
+     "insertions": 6,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }

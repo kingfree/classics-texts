@@ -2358,7 +2358,7 @@ La variation survenue par suite de la prime, dans le revenu net du producteur , 
 
 P' F {p') — 9 [ F (/ ;i ')] + i ' F (P' )—[/’» F (/v)
 
-9 [ F (/>•)]] = * F (p'I) — [/>. F 00 — 9 [ F (P*)]
+9 [ F (/>•)] = * F (p'I) — [/>. F 00 — 9 [ F (P*)]
 
 [p F (P) — ? [ F (p')]~
 

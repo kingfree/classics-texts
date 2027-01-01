@@ -13297,7 +13297,7 @@ Now I will say no more of the kingdom of Basma, but tell you of the others in su
   _Gūnung Pasĕman_ is Mount Ophir.—H. C.]
 
   [Illustration: The three Asiatic Rhinoceroses; (upper) Indicus,
-    (middle) Sondaicus, (lower) Sumatranus.[2]]
+    (middle) Sondaicus, (lower) Sumatranus.[2]
 
   NOTE 5.—The elephant seems to abound in the forest-tracts
   throughout the whole length of Sumatra, and the species is now
@@ -15260,7 +15260,7 @@ So now you have heard how the Great Kaan came by those reliques; and a mighty gr
 
     “=Wie des Kunigs Sun in dem aufscziechen am ersten sahe in dem Weg
     eynen blinden und eyn aufsmörckigen und eynen alten krummen
-    Man.=”[7]]
+    Man.=”[7]
 
   Professor Gaston Paris, in answer to Mr. Jacobs, writes (_Poèmes
   et Lég. du Moyen Age_, p. 213): “Mr. Jacobs thinks that the Book
@@ -20739,7 +20739,7 @@ The trees are like small fir-trees; these are notched with a knife in several pl
 
   [Illustration: The Harvest of Frankincense in Arabia. Facsimile
     of an engraving in Thevet’s _Cosmographie Universelle_ (1575),
-    reproduced from the _Bible Educator_.[3]]
+    reproduced from the _Bible Educator_.[3]
 
   But neither Dr. Carter’s paper and specimens, nor the previous
   looser notices of the naval officers, seemed to attract any

@@ -3,8 +3,8 @@
  "path": "08_汉译名著/经济/001_经济论 雅典的收入/text/03_色诺芬：经济论（中译）.md",
  "src": "08_汉译名著/经济/001_经济论 雅典的收入/text/01_色诺芬：经济论（Oeconomicus，英译_The_Economist）.md",
  "srcSha256": "6eafd26f528db25cb4d00c85d773d53d9eb02611ca2be0c3e38cd148ddd81eab",
- "outSha256": "edc1ba3f21915617b008df8636e5d95e9ac18e1d92b3c4a0d50c89cf0ab30a1a",
- "bytes": 193366,
+ "outSha256": "6f72b325de4d38425813a674f43dc7e88d24bfa6af50c04630a3012b6b5eb4c2",
+ "bytes": 193696,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "6eafd26f528db25cb4d00c85d773d53d9eb02611ca2be0c3e38cd148ddd81eab"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_3",
+     "kind": "headings",
+     "insertions": 21,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }

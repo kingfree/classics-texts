@@ -1,1 +1,44 @@
-{"id":"tfafb42380e","path":"02_印度佛教/心经/text/09_般若波羅蜜多心經幽贊（窺基撰）.md","src":"02_印度佛教/心经/text/09_般若波羅蜜多心經幽贊（窺基撰）.md","srcSha256":"f855f5edb0e609ddbae1d37d9db1c247632b3bbfeb6d2ed36e22be33ccea6859","outSha256":"9261eacaceac7b784901621ef77e23e12219e4b84bdd8503794a4e384daa2399","bytes":113216,"lang":"zh","family":"cjk","force":[],"ops":{},"verify":[],"removedTotal":0,"removed":[],"emendations":[],"warnings":["行长过短，疑似韵文，保留原行结构"],"notes":[],"fm":{"title":"般若波羅蜜多心經幽贊（窺基撰）","author":"唐 窺基撰","edition":"大正新脩大藏經（CBETA TEI XML，xml-p5）","source":"CBETA（大正藏 T33n1710）","url":"https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T33/T33n1710.xml","license":"CBETA 授权（非营利使用，需注明出处）","retrieved":"2026-12-30","converter":"build.mjs/cbeta","note":"T33n1710，2卷，约28588字；唐窥基撰，注疏"}}
+{
+ "id": "tfafb42380e",
+ "path": "02_印度佛教/心经/text/09_般若波羅蜜多心經幽贊（窺基撰）.md",
+ "src": "02_印度佛教/心经/text/09_般若波羅蜜多心經幽贊（窺基撰）.md",
+ "srcSha256": "f855f5edb0e609ddbae1d37d9db1c247632b3bbfeb6d2ed36e22be33ccea6859",
+ "outSha256": "01e578e5b52cf7a61d14b99d3af002ce91297a3a0bb141ee81a56e194ac46c97",
+ "bytes": 113238,
+ "lang": "zh",
+ "family": "cjk",
+ "force": [],
+ "ops": {},
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [
+  "行长过短，疑似韵文，保留原行结构"
+ ],
+ "notes": [],
+ "fm": {
+  "title": "般若波羅蜜多心經幽贊（窺基撰）",
+  "author": "唐 窺基撰",
+  "edition": "大正新脩大藏經（CBETA TEI XML，xml-p5）",
+  "source": "CBETA（大正藏 T33n1710）",
+  "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/master/T/T33/T33n1710.xml",
+  "license": "CBETA 授权（非营利使用，需注明出处）",
+  "retrieved": "2026-12-30",
+  "converter": "build.mjs/cbeta",
+  "note": "T33n1710，2卷，约28588字；唐窥基撰，注疏"
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_4",
+     "kind": "headings",
+     "insertions": 2,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,1 +1,147 @@
-{"id":"t2e91e54980","path":"05_日本/平家物语/text/05_The_Heike_Monogatari（A._L._Sadler_英译）.md","src":"05_日本/平家物语/text/05_The_Heike_Monogatari（A._L._Sadler_英译）.md","srcSha256":"44ce44ccc61b3e8256924b8708d5be7af5b593efcac138b0d39a0ac99c8bcee3","outSha256":"9f7250904106f43c653fa9a3ef5214d8e02468a8f49bd1daf0c876e66e8245cf","bytes":1297062,"lang":"en","family":"latin","force":[],"ops":{"trailingWs":16167,"pageMarker":20,"blankCollapse":2997,"reflow":11673},"verify":[],"removedTotal":20,"removed":[{"kind":"page","line":13690,"text":"p.111"},{"kind":"page","line":13718,"text":"p.112"},{"kind":"page","line":13932,"text":"p.119"},{"kind":"page","line":13965,"text":"p.120"},{"kind":"page","line":14027,"text":"p.122"},{"kind":"page","line":14087,"text":"p.124"},{"kind":"page","line":14476,"text":"p. 136"},{"kind":"page","line":14544,"text":"p. 138"},{"kind":"page","line":14614,"text":"p. 140"},{"kind":"page","line":14647,"text":"p. 141"},{"kind":"page","line":14676,"text":"p. 142"},{"kind":"page","line":14738,"text":"p. 144"},{"kind":"page","line":14863,"text":"p. 148"},{"kind":"page","line":14925,"text":"p. 150"},{"kind":"page","line":14957,"text":"p. 151"},{"kind":"page","line":15317,"text":"p. 162"},{"kind":"page","line":15350,"text":"p. 163"},{"kind":"page","line":15442,"text":"p. 166"},{"kind":"page","line":15474,"text":"p. 167"},{"kind":"page","line":15505,"text":"p. 168"}],"emendations":[],"warnings":[],"notes":[],"fm":{"title":"The Heike Monogatari（A. L. Sadler 英译）","author":"作者不詳／A. L. Sadler 译","edition":"1928 年刊本扫描","source":"archive.org","url":"https://archive.org/download/TheHeikeMonogatari/HeikeMonogatari._djvu.txt","license":"公有领域（美国，1928 年出版已满 95 年；条目标注 publicdomain）","retrieved":"2026-12-30","converter":"build.mjs/url","note":"Sadler 1971 年去世，英国保护期未满；美国已满 95 年。OCR 文本。"}}
+{
+ "id": "t2e91e54980",
+ "path": "05_日本/平家物语/text/05_The_Heike_Monogatari（A._L._Sadler_英译）.md",
+ "src": "05_日本/平家物语/text/05_The_Heike_Monogatari（A._L._Sadler_英译）.md",
+ "srcSha256": "44ce44ccc61b3e8256924b8708d5be7af5b593efcac138b0d39a0ac99c8bcee3",
+ "outSha256": "8b0df9771f8a55253d28fa056e14416947e205bf488357e6de37da6503917c20",
+ "bytes": 1297061,
+ "lang": "en",
+ "family": "latin",
+ "force": [],
+ "ops": {
+  "trailingWs": 16167,
+  "pageMarker": 20,
+  "blankCollapse": 2997,
+  "reflow": 11673
+ },
+ "verify": [],
+ "removedTotal": 20,
+ "removed": [
+  {
+   "kind": "page",
+   "line": 13690,
+   "text": "p.111"
+  },
+  {
+   "kind": "page",
+   "line": 13718,
+   "text": "p.112"
+  },
+  {
+   "kind": "page",
+   "line": 13932,
+   "text": "p.119"
+  },
+  {
+   "kind": "page",
+   "line": 13965,
+   "text": "p.120"
+  },
+  {
+   "kind": "page",
+   "line": 14027,
+   "text": "p.122"
+  },
+  {
+   "kind": "page",
+   "line": 14087,
+   "text": "p.124"
+  },
+  {
+   "kind": "page",
+   "line": 14476,
+   "text": "p. 136"
+  },
+  {
+   "kind": "page",
+   "line": 14544,
+   "text": "p. 138"
+  },
+  {
+   "kind": "page",
+   "line": 14614,
+   "text": "p. 140"
+  },
+  {
+   "kind": "page",
+   "line": 14647,
+   "text": "p. 141"
+  },
+  {
+   "kind": "page",
+   "line": 14676,
+   "text": "p. 142"
+  },
+  {
+   "kind": "page",
+   "line": 14738,
+   "text": "p. 144"
+  },
+  {
+   "kind": "page",
+   "line": 14863,
+   "text": "p. 148"
+  },
+  {
+   "kind": "page",
+   "line": 14925,
+   "text": "p. 150"
+  },
+  {
+   "kind": "page",
+   "line": 14957,
+   "text": "p. 151"
+  },
+  {
+   "kind": "page",
+   "line": 15317,
+   "text": "p. 162"
+  },
+  {
+   "kind": "page",
+   "line": 15350,
+   "text": "p. 163"
+  },
+  {
+   "kind": "page",
+   "line": 15442,
+   "text": "p. 166"
+  },
+  {
+   "kind": "page",
+   "line": 15474,
+   "text": "p. 167"
+  },
+  {
+   "kind": "page",
+   "line": 15505,
+   "text": "p. 168"
+  }
+ ],
+ "emendations": [],
+ "warnings": [],
+ "notes": [],
+ "fm": {
+  "title": "The Heike Monogatari（A. L. Sadler 英译）",
+  "author": "作者不詳／A. L. Sadler 译",
+  "edition": "1928 年刊本扫描",
+  "source": "archive.org",
+  "url": "https://archive.org/download/TheHeikeMonogatari/HeikeMonogatari._djvu.txt",
+  "license": "公有领域（美国，1928 年出版已满 95 年；条目标注 publicdomain）",
+  "retrieved": "2026-12-30",
+  "converter": "build.mjs/url",
+  "note": "Sadler 1971 年去世，英国保护期未满；美国已满 95 年。OCR 文本。"
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "clean_a1/a2/a4",
+     "kind": "clean",
+     "note": "clean_a2: [..]] 重复闭合括号→删多余 ]；（共 1 行）"
+    }
+   ]
+  }
+ ]
+}

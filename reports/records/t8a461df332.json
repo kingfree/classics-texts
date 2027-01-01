@@ -1,1 +1,44 @@
-{"id":"t8a461df332","path":"03_希腊罗马基督教/神学大全/text/01_神学大全_第一部（Prima_Pars）.md","src":"03_希腊罗马基督教/神学大全/text/01_神学大全_第一部（Prima_Pars）.md","srcSha256":"861bec5e4082b46ba2fe56a635c7f4557d652caa86334c8c72ff6d94a49c640b","outSha256":"840bccfc1915515d36e14a5a98295eed26962d62b4f61e1b10dea4ca3dd1cf71","bytes":2838708,"lang":"en","family":"latin","force":[],"ops":{"blankCollapse":1,"reflow":36223},"verify":[],"removedTotal":0,"removed":[],"emendations":[],"warnings":[],"notes":[],"fm":{"title":"神学大全 第一部（Prima Pars）","author":"托马斯·阿奎那","edition":"Project Gutenberg #17611（Benziger Brothers 英文版）","source":"Project Gutenberg","url":"https://www.gutenberg.org/ebooks/17611","license":"公有领域（Project Gutenberg #17611，多明我会英国省教父译（Fathers of the English Dominican Province））","retrieved":"2026-12-30","converter":"build.mjs/gutenberg","note":"第一部 119 问"}}
+{
+ "id": "t8a461df332",
+ "path": "03_希腊罗马基督教/神学大全/text/01_神学大全_第一部（Prima_Pars）.md",
+ "src": "03_希腊罗马基督教/神学大全/text/01_神学大全_第一部（Prima_Pars）.md",
+ "srcSha256": "861bec5e4082b46ba2fe56a635c7f4557d652caa86334c8c72ff6d94a49c640b",
+ "outSha256": "6a2a07a57293633aa10e362faea2cc35413ec1c6f91a3f3e940d6f676eda64e2",
+ "bytes": 2838707,
+ "lang": "en",
+ "family": "latin",
+ "force": [],
+ "ops": {
+  "blankCollapse": 1,
+  "reflow": 36223
+ },
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [],
+ "fm": {
+  "title": "神学大全 第一部（Prima Pars）",
+  "author": "托马斯·阿奎那",
+  "edition": "Project Gutenberg #17611（Benziger Brothers 英文版）",
+  "source": "Project Gutenberg",
+  "url": "https://www.gutenberg.org/ebooks/17611",
+  "license": "公有领域（Project Gutenberg #17611，多明我会英国省教父译（Fathers of the English Dominican Province））",
+  "retrieved": "2026-12-30",
+  "converter": "build.mjs/gutenberg",
+  "note": "第一部 119 问"
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "clean_a1/a2/a4",
+     "kind": "clean",
+     "note": "clean_a2: [..]] 重复闭合括号→删多余 ]；（共 1 行）"
+    }
+   ]
+  }
+ ]
+}

@@ -427,7 +427,7 @@ That those translators stick in, that affect
   Their word-for-word traductions (where they lose
 The free grace of their natural dialect,
   And shame their authors with a forcéd gloss)
-I laugh to see; and yet as much abhor[4]]
+I laugh to see; and yet as much abhor[4]
   More license from the words than may express
 Their full compression, and make clear the author;
   From whose truth, if you think my feet digress,

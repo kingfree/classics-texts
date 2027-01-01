@@ -774,9 +774,9 @@ In this manner, there arise exactly so many pure conceptions of the understandin
 
                            4
                      _Of Modality_
-              Possibility&mdash;Impossibility
-              Existence&mdash;Non-existence
-              Necessity&mdash;Contingence
+              Possibility—Impossibility
+              Existence—Non-existence
+              Necessity—Contingence
 
 This, then, is a catalogue of all the originally pure conceptions of the synthesis which the understanding contains à priori, and these conceptions alone entitle it to be called a pure understanding; inasmuch as only by them it can render the manifold of intuition conceivable, in other words, think an object of intuition. This division is made systematically from a common principle, namely the faculty of judgement (which is just the same as the power of thought), and has not arisen rhapsodically from a search at haphazard after pure conceptions, respecting the full number of which we never could be certain, inasmuch as we employ induction alone in our search, without considering that in this way we can never understand wherefore precisely these conceptions, and none others, abide in the pure understanding. It was a design worthy of an acute thinker like
 Aristotle, to search for these fundamental conceptions. Destitute, however, of any guiding principle, he picked them up just as they occurred to him, and at first hunted out ten, which he called categories (predicaments). Afterwards be believed that he had discovered five others, which were added under the name of post predicaments. But his catalogue still remained defective. Besides, there are to be found among them some of the modes of pure sensibility (quando, ubi, situs, also prius, simul), and likewise an empirical conception (motus)—which can by no means belong to this genealogical register of the pure understanding. Moreover, there are deduced conceptions (actio, passio) enumerated among the original conceptions, and, of the latter, some are entirely wanting.

@@ -3621,7 +3621,7 @@ The Book of Swords is another appendix found only in some MSS of the book, and i
 The stories of the origin of the name Nippon, and of the Sacred Seal, are interesting examples of that combination called Rydbu Shinto. Another object was to show that the sword that was lost in the sea at the drowning of the Emperor Antoku was not the real Sacred Sword, but a copy, which deceived the Dragon King of the waters as well as the Heike. The Sea Deity, who has usually distinct Buddhist characteristics, is here identified with the Orochi in whose tail the Sacred Sword was found. The derivation of place-names from various mythological incidents found in this book is curiously reminiscent of Old Testament methods. The author seems to regard the Sacred Treasures as the Urim and Thummim or Tablets of Destiny of his country.
 
 The list of Sanskrit and Chinese words is added as a further
-[p.]]
+[p.]
 explanation of the Japanese equivalents used in the text, and to show the direction in which the
 
 literature of the Kamakura age borrowed from these sources. Eitel's Chin. Sansk. Dictionary and g ry

@@ -1,1 +1,44 @@
-{"id":"t3dfed3a550","path":"08_汉译名著/语言/008_普通语言学教程/text/01_索绪尔：普通语言学教程（Cours_de_linguistique_générale，法文原文）.md","src":"08_汉译名著/语言/008_普通语言学教程/text/01_索绪尔：普通语言学教程（Cours_de_linguistique_générale，法文原文）.md","srcSha256":"ce50e5aee454bfeed0c0a5c129e63cddacaf9c3d2c225fb08540966aed29af01","outSha256":"9b2fd5612e8cbacb0be60b88c4f0b064c0610ebb7aa076ceb719d6338b268621","bytes":557524,"lang":"fr","family":"latin","force":[],"ops":{"nbsp":2775,"trailingWs":14},"verify":[],"removedTotal":0,"removed":[],"emendations":[],"warnings":[],"notes":[],"fm":{"title":"索绪尔：普通语言学教程（Cours de linguistique générale，法文原文）","author":"费尔迪南·德·索绪尔","edition":"1916 年初版（fr.wikisource.org 据 1922 年第 2 版校本）","source":"维基文库（法语）","url":"https://fr.wikisource.org/wiki/Cours%20de%20linguistique%20g%C3%A9n%C3%A9rale","license":"公有领域（作者 1913 年卒，逝世满 70 年（英/欧/日）；1916 年初版，美国出版满 95 年；维基文库开放校对文本）","retrieved":"2026-12-30","converter":"build.mjs/wikisource-batch","note":"法文原文；经 lib.mjs fetchJson + rateLimit(\"wikimedia\", 2000) 抓取"}}
+{
+ "id": "t3dfed3a550",
+ "path": "08_汉译名著/语言/008_普通语言学教程/text/01_索绪尔：普通语言学教程（Cours_de_linguistique_générale，法文原文）.md",
+ "src": "08_汉译名著/语言/008_普通语言学教程/text/01_索绪尔：普通语言学教程（Cours_de_linguistique_générale，法文原文）.md",
+ "srcSha256": "ce50e5aee454bfeed0c0a5c129e63cddacaf9c3d2c225fb08540966aed29af01",
+ "outSha256": "29a7b5744f71979c68c904d60a8df1284a7e6cc456b91661f8b808e0e6d2881b",
+ "bytes": 557520,
+ "lang": "fr",
+ "family": "latin",
+ "force": [],
+ "ops": {
+  "nbsp": 2775,
+  "trailingWs": 14
+ },
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [],
+ "fm": {
+  "title": "索绪尔：普通语言学教程（Cours de linguistique générale，法文原文）",
+  "author": "费尔迪南·德·索绪尔",
+  "edition": "1916 年初版（fr.wikisource.org 据 1922 年第 2 版校本）",
+  "source": "维基文库（法语）",
+  "url": "https://fr.wikisource.org/wiki/Cours%20de%20linguistique%20g%C3%A9n%C3%A9rale",
+  "license": "公有领域（作者 1913 年卒，逝世满 70 年（英/欧/日）；1916 年初版，美国出版满 95 年；维基文库开放校对文本）",
+  "retrieved": "2026-12-30",
+  "converter": "build.mjs/wikisource-batch",
+  "note": "法文原文；经 lib.mjs fetchJson + rateLimit(\"wikimedia\", 2000) 抓取"
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "clean_a1/a2/a4",
+     "kind": "clean",
+     "note": "clean_a1: 换 thinspace:U+200A->U+0020 ×2"
+    }
+   ]
+  }
+ ]
+}

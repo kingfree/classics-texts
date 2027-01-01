@@ -1,1 +1,47 @@
-{"id":"t5d04eccca4","path":"07_艾德勒书单/089_华兹华斯_诗抒情歌谣集、露西组诗、十四行诗、序曲/text/02_华兹华斯诗全集_卷一（The_Poetical_Works_of_William_Wordsworth,_Volume_1_of_8）.md","src":"07_艾德勒书单/089_华兹华斯_诗抒情歌谣集、露西组诗、十四行诗、序曲/text/02_华兹华斯诗全集_卷一（The_Poetical_Works_of_William_Wordsworth,_Volume_1_of_8）.md","srcSha256":"e178eac027a9cd99c9559f505f82ee54c05b11de7e5670365b3c0af83b6a8bb4","outSha256":"3830e72b1d1a20581d9d8c14c1adcb371d5b31065f96067d596df96de3fafb8c","bytes":686354,"lang":"en","family":"latin","force":[],"ops":{"blankCollapse":1893},"verify":[],"removedTotal":0,"removed":[],"emendations":[],"warnings":["疑似韵文（续行几乎都以大写开头），保留原行结构"],"notes":["[6][10][86] 等是诗行脚注/尾注编号，不是页码"],"fm":{"title":"华兹华斯诗全集 卷一（The Poetical Works of William Wordsworth, Volume 1 of 8）","author":"华兹华斯","edition":"Project Gutenberg #10219","source":"Project Gutenberg","url":"https://www.gutenberg.org/ebooks/10219","license":"公有领域（Project Gutenberg #10219；作者 1850 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）","retrieved":"2026-12-30","converter":"build.mjs/gutenberg","note":"英文"}}
+{
+ "id": "t5d04eccca4",
+ "path": "07_艾德勒书单/089_华兹华斯_诗抒情歌谣集、露西组诗、十四行诗、序曲/text/02_华兹华斯诗全集_卷一（The_Poetical_Works_of_William_Wordsworth,_Volume_1_of_8）.md",
+ "src": "07_艾德勒书单/089_华兹华斯_诗抒情歌谣集、露西组诗、十四行诗、序曲/text/02_华兹华斯诗全集_卷一（The_Poetical_Works_of_William_Wordsworth,_Volume_1_of_8）.md",
+ "srcSha256": "e178eac027a9cd99c9559f505f82ee54c05b11de7e5670365b3c0af83b6a8bb4",
+ "outSha256": "ca9c11401d5ab8fde59220ccc487734101b0b3c2b67ec707c0b0c3ec55502c22",
+ "bytes": 686350,
+ "lang": "en",
+ "family": "latin",
+ "force": [],
+ "ops": {
+  "blankCollapse": 1893
+ },
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [
+  "疑似韵文（续行几乎都以大写开头），保留原行结构"
+ ],
+ "notes": [
+  "[6][10][86] 等是诗行脚注/尾注编号，不是页码"
+ ],
+ "fm": {
+  "title": "华兹华斯诗全集 卷一（The Poetical Works of William Wordsworth, Volume 1 of 8）",
+  "author": "华兹华斯",
+  "edition": "Project Gutenberg #10219",
+  "source": "Project Gutenberg",
+  "url": "https://www.gutenberg.org/ebooks/10219",
+  "license": "公有领域（Project Gutenberg #10219；作者 1850 年卒，逝世满 70 年（英/欧/日）；旧译（20 世纪 20 年代及以前出版），美国出版满 95 年）",
+  "retrieved": "2026-12-30",
+  "converter": "build.mjs/gutenberg",
+  "note": "英文"
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "clean_a1/a2/a4",
+     "kind": "clean",
+     "note": "clean_a2: [..]] 重复闭合括号→删多余 ]；（共 4 行）"
+    }
+   ]
+  }
+ ]
+}

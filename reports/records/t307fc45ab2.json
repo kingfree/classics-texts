@@ -3,8 +3,8 @@
  "path": "07_艾德勒书单/113_易卜生_戏剧海达·高布乐·玩偶之家·野鸭/text/04_易卜生：玩偶之家（中译）.md",
  "src": "07_艾德勒书单/113_易卜生_戏剧海达·高布乐·玩偶之家·野鸭/text/01_易卜生：玩偶之家（A_Doll's_House）.md",
  "srcSha256": "ace7e367aa348e5bc9c14a84d0f5947ee0a18da0013a8f4c034c18303199a964",
- "outSha256": "3c92e288e420450242d1b19afe3b133c395463c446c13d987178fe8b00e162f5",
- "bytes": 143168,
+ "outSha256": "fb2d650c7ee3c9f72911730f76d75ca3179c4a9599c03217853afde8f5e2b7a7",
+ "bytes": 143210,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "ace7e367aa348e5bc9c14a84d0f5947ee0a18da0013a8f4c034c18303199a964"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_1",
+     "kind": "headings",
+     "insertions": 3,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }

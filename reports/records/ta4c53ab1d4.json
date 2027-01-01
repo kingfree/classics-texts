@@ -3,8 +3,8 @@
  "path": "08_汉译名著/政治法律社会学/082_潘恩选集/text/02_潘恩：人的权利（Rights_of_Man，中译）.md",
  "src": "08_汉译名著/政治法律社会学/082_潘恩选集/text/02_潘恩：常识・人的权利（英文原文）_·_人的权利.md",
  "srcSha256": "67db892f957c6101848f895ee99f17da3edc9e033aeac931f57ebae12505acc2",
- "outSha256": "c7e373d409f754377e2fb8ee8e1dacf372f431dfdc97f2dd2efa029331431e37",
- "bytes": 482347,
+ "outSha256": "34d41fb6e9a3339324d162bf2cd42c815cdc3b81474689d256b5d3bda4b3922c",
+ "bytes": 482988,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "67db892f957c6101848f895ee99f17da3edc9e033aeac931f57ebae12505acc2"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_3",
+     "kind": "headings",
+     "insertions": 21,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }

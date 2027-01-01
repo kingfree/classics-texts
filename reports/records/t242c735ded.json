@@ -3,8 +3,8 @@
  "path": "07_艾德勒书单/059_莫里哀_喜剧吝啬鬼·太太学堂·厌世者·无病呻吟·伪君子/text/06_莫里哀：无病呻吟（中译）.md",
  "src": "07_艾德勒书单/059_莫里哀_喜剧吝啬鬼·太太学堂·厌世者·无病呻吟·伪君子/text/03_莫里哀：无病呻吟（The_Imaginary_Invalid）.md",
  "srcSha256": "7a430a6c5f64d426cbaf9d2fc76c06ce80336046bb34881e9003619721f4584a",
- "outSha256": "7d2d450487b6db1372078fe496574bea36b652a96318abee98619c69aac81446",
- "bytes": 118534,
+ "outSha256": "1953f62f36b647fdef7ed8810c9deb050bcd77cdd303eb1eed77b8cba0d0da4b",
+ "bytes": 118596,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "7a430a6c5f64d426cbaf9d2fc76c06ce80336046bb34881e9003619721f4584a"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_1",
+     "kind": "headings",
+     "insertions": 4,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }

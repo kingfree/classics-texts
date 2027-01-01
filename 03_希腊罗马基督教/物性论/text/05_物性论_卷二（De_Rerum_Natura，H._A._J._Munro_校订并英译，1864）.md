@@ -9118,7 +9118,7 @@ tinuata  tiatura  est.  nam  ex  terra  aqua,  ex  aqua  oritur  aer,  ex  aere 
 deinde  retroraum  vicissim  ex  aethere  aer,  inde  aqua,  ex  aqua  terra  injirna.
 sic  naturis  lis,  ex  quibus  omnia  constant,  sursus  deorsus  ultro  citro  com-
 meantihus  mundi  partium  conizmctio  continetur:  and  comp.  ib.  in  31.
-Martian.  Cap.  vii  738  p.  592  Kopp  ex  informi  materie  [their  airotos  v\r]]
+Martian.  Cap.  vii  738  p.  592  Kopp  ex  informi  materie  [their  airotos  v\r]
 primus  ignis,  ex  igni  aer,  ex  aere  aqua,  ex  aqua  terra ;  item  jit  adscensio
 et  ex  terra  aqua  est,  ex  aqua  aer,  ex  aere  ignis,  ex  igni  in  cet. :  with  787
 788  too  comp.  Emped.  122:  for  him  also  Lucr.  must  partially  include:

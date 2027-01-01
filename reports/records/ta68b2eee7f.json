@@ -3,8 +3,8 @@
  "path": "08_汉译名著/政治法律社会学/082_潘恩选集/text/01_潘恩：常识（Common_Sense，中译）.md",
  "src": "08_汉译名著/政治法律社会学/082_潘恩选集/text/01_潘恩：常识・人的权利（英文原文）_·_常识.md",
  "srcSha256": "e2410b287479690675ae7f746186b33dc41ded9038b6d3cf8f62f0c138cf1e44",
- "outSha256": "d829822aa7657efa498283fb6af5b32a2bb4a79682b464b39bba22895bc079f9",
- "bytes": 116221,
+ "outSha256": "ff1c568c53c797d2df563364e0eda27514ad476c644b8ada10ba626d3af8c63d",
+ "bytes": 116683,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "e2410b287479690675ae7f746186b33dc41ded9038b6d3cf8f62f0c138cf1e44"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_3",
+     "kind": "headings",
+     "insertions": 9,
+     "synthesized": 1
+    }
+   ]
+  }
+ ]
 }

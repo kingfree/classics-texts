@@ -3,8 +3,8 @@
  "path": "07_艾德勒书单/025_爱比克泰德_论说集·手册/text/03_爱比克泰德：论说集选与手册（中译）.md",
  "src": "07_艾德勒书单/025_爱比克泰德_论说集·手册/text/02_爱比克泰德：论说集选与手册（A_Selection_from_the_Discourses_of_Epictetus_with_the_Encheiridion）.md",
  "srcSha256": "d96c7d4d02fb4e1618e59604fcabbf625dcda160f0caa94f391858ffcea5e2cc",
- "outSha256": "f60d7e7a68a7bfde0f17933f1960e2956a0fbfb105d7839c57aa7c46b2e73674",
- "bytes": 308141,
+ "outSha256": "c07d183421fd934801b72a6e2e6fb1463523b8d9c94a58a8c61e2120901405f8",
+ "bytes": 310982,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "d96c7d4d02fb4e1618e59604fcabbf625dcda160f0caa94f391858ffcea5e2cc"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_3",
+     "kind": "headings",
+     "insertions": 71,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }

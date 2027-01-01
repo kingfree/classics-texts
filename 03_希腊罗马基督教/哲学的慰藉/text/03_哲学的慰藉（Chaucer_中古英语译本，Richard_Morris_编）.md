@@ -21591,7 +21591,7 @@ _Primary Text_
 
   nat now þ{a}t .I. be vnparygal to the strokes of fortune / as    1708
   who seyth. I. dar wel now suffren al the assautes of fortune
-    [[spacing unchanged: expected “seyth .I.”]
+    [spacing unchanged: expected “seyth .I.”]
 
   ¶ But forsoþe frendes ne shollen nat ben rekkened
     printed “rek-/kened” at line break;
@@ -21629,7 +21629,7 @@ _Primary Text_
 
   þe w[or]ste kynde of shrewednesse ne defouliþ nat ne    3436
   entecehiþ nat hem oonly but infectiþ {and} enuenemyþ
-    [[text unchanged: expected form “entecchiþ”]
+    [text unchanged: expected form “entecchiþ”]
 
                    ... þan sheweþ    3560
   it clerely þat þilke shrewednesse is wiþ outen ende ...

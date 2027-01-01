@@ -3,8 +3,8 @@
  "path": "07_艾德勒书单/058_弥尔顿_著作短诗、论出版自由·失乐园·力士参孙/text/03_弥尔顿：诗集（The_Poetical_Works_of_John_Milton，中译）.md",
  "src": "07_艾德勒书单/058_弥尔顿_著作短诗、论出版自由·失乐园·力士参孙/text/03_弥尔顿：诗集（The_Poetical_Works_of_John_Milton）.md",
  "srcSha256": "e4647ae697d2a7aa34cedea7ac75c34c406dfc99023c4da5b43e590e5c067606",
- "outSha256": "a2a36ad65d09cd5d47b97784dec218a44fc8596a9d4c40d0d08e7c4d9fb79346",
- "bytes": 956566,
+ "outSha256": "6fd5432beb30b7d74911763f1097ea4b8923a571996e24be2fb0a79d49c13e78",
+ "bytes": 958447,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "e4647ae697d2a7aa34cedea7ac75c34c406dfc99023c4da5b43e590e5c067606"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_4",
+     "kind": "headings",
+     "insertions": 73,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }

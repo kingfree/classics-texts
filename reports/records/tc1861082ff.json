@@ -3,8 +3,8 @@
  "path": "07_艾德勒书单/100_爱默生_代表人物·随笔集日记/text/05_爱默生：随笔集_第二辑（Essays_—_Second_Series，中译）.md",
  "src": "07_艾德勒书单/100_爱默生_代表人物·随笔集日记/text/02_爱默生：随笔集_第二辑（Essays_—_Second_Series）.md",
  "srcSha256": "72778de3aa894b1151c28feae5bf87a99f55956211919ea9dabc4be946688faf",
- "outSha256": "e430729f59dd01c3af38cdf5c00ecab98785589b754e57d8616668f13c469225",
- "bytes": 313577,
+ "outSha256": "c06802eec0d24ff8064daf24820b66fe5bb55afe6916ba16d88b6e217fc9a738",
+ "bytes": 313715,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "72778de3aa894b1151c28feae5bf87a99f55956211919ea9dabc4be946688faf"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_4",
+     "kind": "headings",
+     "insertions": 9,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }

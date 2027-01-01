@@ -1,1 +1,44 @@
-{"id":"t128655ec7f","path":"03_希腊罗马基督教/论美国的民主/text/05_论美国的民主_上卷（Democracy_in_America，Henry_Reeve_英译，Vol._1）.md","src":"03_希腊罗马基督教/论美国的民主/text/05_论美国的民主_上卷（Democracy_in_America，Henry_Reeve_英译，Vol._1）.md","srcSha256":"7a8b16e1939d12085e71a95f5fbad8ea8bdb5250b7b89bed70bfb650e9d0365c","outSha256":"59eda301998082b71f2a55662f4c6c3a2c2f3cac51675c32b735c011e70a7ed7","bytes":1112066,"lang":"en","family":"latin","force":[],"ops":{"blankCollapse":389,"reflow":14644},"verify":[],"removedTotal":0,"removed":[],"emendations":[],"warnings":[],"notes":[],"fm":{"title":"论美国的民主 上卷（Democracy in America，Henry Reeve 英译，Vol. 1）","author":"托克维尔","edition":"Project Gutenberg #815（Henry Reeve 译）","source":"Project Gutenberg","url":"https://www.gutenberg.org/ebooks/815","license":"公有领域（Project Gutenberg #815，Henry Reeve 译，1835；Reeve 1895 年去世）","retrieved":"2026-12-30","converter":"build.mjs/gutenberg","note":"英译上卷"}}
+{
+ "id": "t128655ec7f",
+ "path": "03_希腊罗马基督教/论美国的民主/text/05_论美国的民主_上卷（Democracy_in_America，Henry_Reeve_英译，Vol._1）.md",
+ "src": "03_希腊罗马基督教/论美国的民主/text/05_论美国的民主_上卷（Democracy_in_America，Henry_Reeve_英译，Vol._1）.md",
+ "srcSha256": "7a8b16e1939d12085e71a95f5fbad8ea8bdb5250b7b89bed70bfb650e9d0365c",
+ "outSha256": "38d964564ed995e056a2f21487d7f4fa4faaad46fe98f36d6768ad9651ead7f9",
+ "bytes": 1112054,
+ "lang": "en",
+ "family": "latin",
+ "force": [],
+ "ops": {
+  "blankCollapse": 389,
+  "reflow": 14644
+ },
+ "verify": [],
+ "removedTotal": 0,
+ "removed": [],
+ "emendations": [],
+ "warnings": [],
+ "notes": [],
+ "fm": {
+  "title": "论美国的民主 上卷（Democracy in America，Henry Reeve 英译，Vol. 1）",
+  "author": "托克维尔",
+  "edition": "Project Gutenberg #815（Henry Reeve 译）",
+  "source": "Project Gutenberg",
+  "url": "https://www.gutenberg.org/ebooks/815",
+  "license": "公有领域（Project Gutenberg #815，Henry Reeve 译，1835；Reeve 1895 年去世）",
+  "retrieved": "2026-12-30",
+  "converter": "build.mjs/gutenberg",
+  "note": "英译上卷"
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "clean_a1/a2/a4",
+     "kind": "clean",
+     "note": "clean_a2: [..]] 重复闭合括号→删多余 ]；（共 12 行）"
+    }
+   ]
+  }
+ ]
+}

@@ -3,8 +3,8 @@
  "path": "03_希腊罗马基督教/哲学的慰藉/text/04_波爱修斯：哲学的慰藉（H._R._James_英译，中译）.md",
  "src": "03_希腊罗马基督教/哲学的慰藉/text/01_哲学的慰藉（The_Consolation_of_Philosophy，H._R._James_英译）.md",
  "srcSha256": "a388f80476f3dadc09bf494dc69c3b21038522c29fbe51ff6f6d2e7aa55090d9",
- "outSha256": "00086593420aad9e64815a17d8e239fdee8d0f8bdf7fdc87b6a74c69f0cb34cd",
- "bytes": 226069,
+ "outSha256": "59fdc200cc0ce699e43bb3c9ae9b3a36d9ca62e653e59c0f14a547d78992a18c",
+ "bytes": 226855,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "a388f80476f3dadc09bf494dc69c3b21038522c29fbe51ff6f6d2e7aa55090d9"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_4",
+     "kind": "headings",
+     "insertions": 44,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }

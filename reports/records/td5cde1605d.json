@@ -3,8 +3,8 @@
  "path": "07_艾德勒书单/113_易卜生_戏剧海达·高布乐·玩偶之家·野鸭/text/06_易卜生：野鸭（中译）.md",
  "src": "07_艾德勒书单/113_易卜生_戏剧海达·高布乐·玩偶之家·野鸭/text/03_易卜生：野鸭（The_wild_duck）.md",
  "srcSha256": "0893276d7650923cd5a69e4e0b7063859fa5c3db871328b8da3cff52ee529fe3",
- "outSha256": "08e2a0213b46fe4f1bba8f10ba0423f0436932e74cf8f3f5fe05e77d6e09617b",
- "bytes": 182682,
+ "outSha256": "c17033a10f51ea62cde47f34e1f253849aae17608f267de532478e585f4fa70b",
+ "bytes": 182752,
  "lang": "zh",
  "family": "cjk",
  "force": [],
@@ -33,5 +33,18 @@
   "cleaned": "2026-12-31",
   "clean_ops": "",
   "src_sha256": "0893276d7650923cd5a69e4e0b7063859fa5c3db871328b8da3cff52ee529fe3"
- }
+ },
+ "manualClean": [
+  {
+   "date": "2027-01-01",
+   "entries": [
+    {
+     "agent": "head_1",
+     "kind": "headings",
+     "insertions": 5,
+     "synthesized": 0
+    }
+   ]
+  }
+ ]
 }
